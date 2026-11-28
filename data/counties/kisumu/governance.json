@@ -1,0 +1,475 @@
+{
+ "meta": {
+  "title": "Kisumu budget transparency and public participation: IBP Kenya CBTS 2021 and 2022 (held; not on pages)",
+  "schema_version": 1,
+  "extracted": "2026-11-28",
+  "rule": "Each edition is kept separate; no score is carried forward from one edition to another. Every item carries source_id, page, edition and year. Findings are attributed to the publishing body, quoted briefly, with no verdicts. No individuals are named; offices only. Aggregates only (docs/data-protection-policy.md).",
+  "page_convention": "page_pdf is the 1-based page in the PDF file whose SHA-256 is given under sources; page_printed is the number printed on the page where there is one.",
+  "county": "Kisumu",
+  "county_code": 42,
+  "status": "Provisional: awaiting editorial review"
+ },
+ "sources": [
+  {
+   "source_id": "IBP-CBTS-2021",
+   "title": "County Budget Transparency Survey 2021: county summaries",
+   "publisher": "International Budget Partnership Kenya",
+   "edition": "CBTS 2021",
+   "year": 2021,
+   "cover_date": "May 2022",
+   "period_assessed": "Budget documents for FY 2020/21",
+   "sha256": "78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a",
+   "pdf_pages": 98,
+   "county_pages_pdf": [
+    35,
+    36
+   ],
+   "printed_page_numbers": false,
+   "url": "https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf"
+  },
+  {
+   "source_id": "IBP-CBTS-2022-KISUMU",
+   "title": "Kenya's County Budget Transparency Survey 2022: Kisumu County Summary",
+   "publisher": "International Budget Partnership Kenya",
+   "edition": "CBTS 2022",
+   "year": 2022,
+   "cover_date": "not stated (PDF metadata created 29 May 2023)",
+   "period_assessed": "Budget documents required to be published in FY 2021/22",
+   "sha256": "2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298",
+   "pdf_pages": 2,
+   "county_pages_pdf": [
+    1,
+    2
+   ],
+   "printed_page_numbers": false,
+   "url": "https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf"
+  }
+ ],
+ "ibp_cbts": {
+  "method_note": "The CBTS checks whether ten key budget documents that the PFM Act requires counties to publish are available on the county's official website, then scores the comprehensiveness of the content of those found (revenue, expenditure, budget performance, non-financial information, public participation). The transparency index is out of 100. Public participation is evaluated only in three documents: Annual Development Plan, County Fiscal Strategy Paper and Approved Programme Based Budget.",
+  "score_range": {
+   "min": 0,
+   "max": 100,
+   "unit": "points out of 100"
+  },
+  "performance_scale": "81-100 A; 61-80 B; 41-60 C; 21-40 D; 0-20 E (IBP-CBTS-2022-KISUMU p.1)",
+  "editions": [
+   {
+    "edition": "CBTS 2021",
+    "year": 2021,
+    "source_id": "IBP-CBTS-2021",
+    "documents_assessed": 10,
+    "items": [
+     {
+      "id": "cbts2021-index",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 35,
+      "measure": "Transparency index",
+      "value": 23,
+      "unit": "points out of 100",
+      "quote": "has a transparency index of 23/100 points in CBTS 2021",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-documents-count",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 35,
+      "measure": "Key budget documents publicly available",
+      "value": 2,
+      "of": 10,
+      "unit": "documents",
+      "quote": "Kisumu county published 2 out of 10 key budget documents",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-documents-list",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 35,
+      "measure": "Documents by status (Table 1, CBTS 2021 column)",
+      "published": [
+       "County Budget Review and Outlook Paper 2020",
+       "Programme-Based Budget 2020/21"
+      ],
+      "not_published": [
+       "Annual Development Plan 2020/21",
+       "County Fiscal Strategy Paper 2020",
+       "Citizens Budget 2020/21",
+       "Finance Act 2020",
+       "County Quarterly Budget Implementation Report"
+      ],
+      "note": "Table 1 on this page shows rows 1 to 7 only; rows 8 to 10 are not printed, so three documents have no status here.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-comprehensiveness",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 35,
+      "measure": "Comprehensiveness score by document (Table 1, CBTS 2021 column)",
+      "unit": "points out of 100",
+      "scores": [
+       {
+        "document": "County Budget Review and Outlook Paper",
+        "value": 79
+       },
+       {
+        "document": "Programme-Based Budget",
+        "value": 55
+       }
+      ],
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-comprehensiveness-2020",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 35,
+      "measure": "Comprehensiveness score by document as reprinted for CBTS 2020 (Table 1, CBTS 2020 column)",
+      "unit": "points out of 100",
+      "scores": [
+       {
+        "document": "Annual Development Plan",
+        "value": 50
+       },
+       {
+        "document": "County Fiscal Strategy Paper",
+        "value": 65
+       }
+      ],
+      "note": "Earlier-round scores printed in this edition; kept in this block and marked as reprinted.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-share-available-series",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 35,
+      "measure": "Proportion of budget documents publicly available, as charted in this edition (Figure 1)",
+      "unit": "percent",
+      "series": [
+       {
+        "survey": "CBTS 2017",
+        "value": 0
+       },
+       {
+        "survey": "CBTS 2018",
+        "value": 0
+       },
+       {
+        "survey": "CBTS 2019",
+        "value": 0
+       },
+       {
+        "survey": "CBTS 2020",
+        "value": 27
+       },
+       {
+        "survey": "CBTS 2021",
+        "value": 20
+       }
+      ],
+      "score_range": {
+       "min": 0,
+       "max": 100
+      },
+      "note": "Bar labels as printed. The axis title reads \"out of 10\" but the labels are percentages (2 of 10 = 20).",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-participation",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 36,
+      "measure": "Public participation information in evaluated documents",
+      "value": null,
+      "unit": "points out of 100",
+      "reason": "No Kisumu participation score is printed. The text layer of this page carries a hidden line (\"40/100 points ... 60/100 points\") that is not visible on the rendered page and appears on many county pages; it is not used. The visible text says Kisumu published only one of the three documents evaluated for participation and that it lacked participation information."
+     },
+     {
+      "id": "cbts2021-observation-documents",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 36,
+      "measure": "Observation on document publication",
+      "quote": "Kisumu county stopped publishing the County Fiscal Strategy Paper and the Annual Development Plan in the current survey, which it previously published in the CBTS 2020.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-county-response",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 36,
+      "measure": "County response to draft survey results",
+      "quote": "Ten Counties provided feedback on the availability component, of which Kisumu county was not one, but it published one more budget document online upon the call.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2021-recommendation-feedback",
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 36,
+      "measure": "Survey recommendation on participation feedback",
+      "quote": "provide a section with feedback on the priorities provided by the public during the public engagement forums in the published budget documents",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "edition": "CBTS 2022",
+    "year": 2022,
+    "source_id": "IBP-CBTS-2022-KISUMU",
+    "documents_assessed": 10,
+    "items": [
+     {
+      "id": "cbts2022-index",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Transparency index",
+      "value": 26,
+      "unit": "points out of 100",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-national-average",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "National average transparency index (all counties)",
+      "value": 41,
+      "unit": "points out of 100",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-rank",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Kisumu rank among counties",
+      "value": 37,
+      "of": 47,
+      "unit": "rank",
+      "note": "Printed as '37th'; the denominator 47 is the number of counties, not printed on the page.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-index-earlier-rounds",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Transparency index for earlier rounds, as reprinted in this edition",
+      "unit": "points out of 100",
+      "series": [
+       {
+        "survey": "CBTS 2020",
+        "value": 26
+       },
+       {
+        "survey": "CBTS 2021",
+        "value": 23
+       }
+      ],
+      "score_range": {
+       "min": 0,
+       "max": 100
+      },
+      "note": "Retrospective figures reprinted by the 2022 edition; the 2021 figure matches the 2021 edition (23).",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-documents-count",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Key budget documents publicly available",
+      "value": 3,
+      "of": 10,
+      "unit": "documents",
+      "quote": "Kisumu county published 3 out of 10 key budget documents in CBTS 2022.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-documents-list",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Documents by status (availability grid, CBTS 2022 column)",
+      "published": [
+       "Annual Development Plan",
+       "Approved Programme-Based Budget",
+       "County Fiscal Strategy Paper"
+      ],
+      "not_published": [
+       "County Budget Review & Outlook Paper",
+       "Citizens Budget",
+       "County Quarterly Budget Implementation Report Q1",
+       "County Quarterly Budget Implementation Report Q2",
+       "County Quarterly Budget Implementation Report Q3",
+       "County Quarterly Budget Implementation Report Q4",
+       "Finance Act"
+      ],
+      "note": "Read from the coloured markers on the rendered page (no text in the grid).",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-documents-grid-earlier-rounds",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Availability grid for earlier rounds, as reprinted in this edition",
+      "rounds": [
+       {
+        "survey": "CBTS 2020",
+        "published": [
+         "Annual Development Plan",
+         "County Fiscal Strategy Paper"
+        ],
+        "published_count": 2
+       },
+       {
+        "survey": "CBTS 2021",
+        "published": [
+         "Approved Programme-Based Budget",
+         "County Budget Review & Outlook Paper"
+        ],
+        "published_count": 2
+       }
+      ],
+      "note": "Read from the coloured markers on the rendered page.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-comprehensiveness",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Comprehensiveness score by document (CBTS 2022 column)",
+      "unit": "points out of 100",
+      "scores": [
+       {
+        "document": "Annual Development Plan",
+        "value": 45
+       },
+       {
+        "document": "County Fiscal Strategy Paper",
+        "value": 32
+       },
+       {
+        "document": "Approved Programme-Based Budget",
+        "value": 58
+       }
+      ],
+      "note": "Values in coloured circles; confirmed against the text layer positions.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-participation-score",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "measure": "Information on public participation in its documents",
+      "value": 0,
+      "unit": "points out of 100",
+      "quote": "Kisumu county scored 0 out of 100 points on the level of information provided on public participation in its' documents.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-participation-finding",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 2,
+      "measure": "Public participation finding",
+      "quote": "Kisumu county provided no information on public participation in County Fiscal Strategy Paper, Annual Development Plan, and approved Programme Based Budget, which were evaluated.",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-observation-documents",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 2,
+      "measure": "Observation on document publication",
+      "quote": "the county did not publish the County Budget Review Outlook Paper, which it had published in CBTS 2021",
+      "confidence": "high"
+     },
+     {
+      "id": "cbts2022-recommendation-feedback",
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 2,
+      "measure": "Survey recommendation on participation feedback",
+      "quote": "Kisumu County should provide the section with feedback on public participation with justifications.",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
+  "conflicts": [
+   {
+    "id": "cbts-availability-2020",
+    "topic": "How many key budget documents were available in CBTS 2020?",
+    "positions": [
+     {
+      "source_id": "IBP-CBTS-2021",
+      "edition": "CBTS 2021",
+      "year": 2021,
+      "page_pdf": 35,
+      "says": "Figure 1: 27 per cent of documents available in CBTS 2020."
+     },
+     {
+      "source_id": "IBP-CBTS-2022-KISUMU",
+      "edition": "CBTS 2022",
+      "year": 2022,
+      "page_pdf": 1,
+      "says": "Availability grid reprinted for CBTS 2020: 2 of the 10 listed documents available (Annual Development Plan, County Fiscal Strategy Paper)."
+     }
+    ],
+    "resolution": "Unresolved; shown side by side. The 2022 edition notes that CBTS 2020 also assessed the CIDP, so the 2020 denominator may differ; not derived here."
+   }
+  ]
+ },
+ "aprm": null,
+ "gaps": [
+  {
+   "topic": "APRM County Peer Review",
+   "reason": "No Kisumu County Review Report is published on the NEPAD/APRM Kenya site (checked 28 Nov 2026). A Kenya News Agency item reports a validation exercise in Kisumu (library MEDIA-K15, a media claim kept as a lead only). Siaya's report (APRM-01) has no Kisumu counterpart yet."
+  },
+  {
+   "topic": "CBTS 2021 Table 1 rows 8 to 10",
+   "reason": "Not printed on the Kisumu summary page; their status in CBTS 2021 is not recorded here."
+  },
+  {
+   "topic": "CBTS 2023 and later",
+   "reason": "Not yet collected for Kisumu."
+  }
+ ],
+ "caveats": [
+  "Survey timing: each CBTS edition checks county websites at a point after the fiscal year it covers. The 2021 edition says Kisumu published one more document online after the draft results (IBP-CBTS-2021 p.36).",
+  "Editions are not merged. The 2022 edition reprints earlier-round figures; these are kept inside the 2022 block and marked as reprinted, not used to fill the 2021 block.",
+  "IBP-CBTS-2022-KISUMU p.1 prints '70/100' beside the heading 'How comprehensive is the content of budget documents'; its meaning is not explained on the page, so it is not recorded as a score."
+ ]
+}
