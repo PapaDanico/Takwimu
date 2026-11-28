@@ -23,7 +23,7 @@ export default function AnalysisTopic({ slug, abbrs, children }) {
       {abbrs ? <Abbrs list={abbrs} /> : null}
       <section className="card gold" aria-label="About these figures">
         <Provisional dataset={['siaya-analysis', 'siaya-analysis-layers']} lead={<><span className="tag warn" id="calc-label">{LABEL}</span> </>} />
-        <p className="how">Every value has a calc_id, its formula and its inputs, each linked to the document and page it was read from. How to read these calculations, and what they cannot tell you: <Link href={`${ANALYSIS_BASE}#an-read`}>Siaya analysis</Link>.{abbrs && abbrs.includes('FIF') ? null : <> Own-source revenue and how each publisher counts it: <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</>}</p>
+        <p className="how">How these calculations are made, traced and limited: <Link href={`${ANALYSIS_BASE}#an-read`}>Siaya analysis</Link>.{abbrs && abbrs.includes('FIF') ? null : <> Own-source revenue and how each publisher counts it: <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</>}</p>
       </section>
       <nav aria-label="Analysis topics" className="no-print"><ul className="toc">
         {ANALYSIS_TOPICS.map((x) => <li key={x.slug}><Link href={`${ANALYSIS_BASE}${x.slug}/`} aria-current={x.slug === slug ? 'page' : undefined}>{x.nav}</Link></li>)}
