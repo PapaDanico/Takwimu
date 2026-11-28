@@ -107,7 +107,7 @@ main a:not([class]):hover { text-decoration-thickness: 2px; }
 .chip:hover { background: color-mix(in srgb, var(--cream) 6%, transparent); color: var(--cream); }
 .chip.gold { border-color: color-mix(in srgb, var(--brand-orange) 60%, transparent); color: var(--brand-orange); }
 .chip.gold:hover { background: color-mix(in srgb, var(--brand-orange) 12%, transparent); }
-.footer-cols { display: none; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-7); }
+.footer-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--space-5) var(--space-7); }
 .footer-cols h3, .fold summary { margin: 0; font-size: var(--text-md); font-weight: 800; color: var(--cream); }
 .footer-cols ul, .fold ul { list-style: none; margin: var(--space-1) 0 0; padding: 0; }
 .footer-cols a, .fold a { display: block; padding: var(--space-3) 0; font-size: var(--text-md); color: color-mix(in srgb, var(--footer-ink) 72%, transparent); text-decoration: none; transition: color var(--dur-micro); }
@@ -117,7 +117,7 @@ main a:not([class]):hover { text-decoration-thickness: 2px; }
 .fold summary::-webkit-details-marker { display: none; }
 .fold summary span { font-size: var(--text-xl); color: var(--brand-orange); transition: transform var(--dur-small); }
 .fold[open] summary span { transform: rotate(45deg); }
-@media (min-width: 640px) { .footer-cols { display: grid; } .folds { display: none; } }
+
 .footer-base { margin-top: var(--space-10); padding-top: var(--space-6); border-top: 1px solid color-mix(in srgb, var(--footer-ink) 15%, transparent); }
 .footer-base p { margin: 0; font-size: var(--text-xs); line-height: 1.7; color: color-mix(in srgb, var(--footer-ink) 72%, transparent); }
 .footer-base p + p { margin-top: var(--space-4); color: color-mix(in srgb, var(--footer-ink) 62%, transparent); }
