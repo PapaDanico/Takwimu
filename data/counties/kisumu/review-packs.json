@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7577,
+   "total": 7583,
    "approved": 0,
-   "pending": 7577,
+   "pending": 7583,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6343
+   "needs_page_check": 6349
   },
-  "total": 7577
+  "total": 7583
  },
  "entries": [
   {
@@ -54133,6 +54133,300 @@
     "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
     "pages_checked": [
      24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2022-23-01",
+   "label": "water_company, FY 2022/23: Borrowings without loan agreements, confirmations or statements",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Borrowings without loan agreements, confirmations or statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2022-23",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company Limited for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/8e0aaa01-212a-4676-899f-a9e8e3ee28d1/content",
+     "sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Un-Supported Borrowings",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2022-23-01"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2022-23",
+    "source_sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7",
+    "pages_checked": [
+     34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2022-23-02",
+   "label": "water_company, FY 2022/23: Customer water deposits and a County Government contribution without supporting statements or details",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Customer water deposits and a County Government contribution without supporting statements or details",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2022-23",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company Limited for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/8e0aaa01-212a-4676-899f-a9e8e3ee28d1/content",
+     "sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Un-Supported Customer Deposits and County Government Contribution",
+   "note": "The report concludes on the water deposits balance of Kshs.167,994,612, which is the whole non-current payables balance. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2022-23-02"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2022-23",
+    "source_sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7",
+    "pages_checked": [
+     34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2022-23-03",
+   "label": "water_company, FY 2022/23: Payables older than one year without reasons for non-payment",
+   "kind": "audit finding (pending_bills)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Payables older than one year without reasons for non-payment",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2022-23",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company Limited for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/8e0aaa01-212a-4676-899f-a9e8e3ee28d1/content",
+     "sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Long Outstanding Payables",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2022-23-03"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2022-23",
+    "source_sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7",
+    "pages_checked": [
+     34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2022-23-04",
+   "label": "water_company, FY 2022/23: Non-revenue water of 37% against the 25% regulatory allowance",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Non-revenue water of 37% against the 25% regulatory allowance",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2022-23",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company Limited for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/8e0aaa01-212a-4676-899f-a9e8e3ee28d1/content",
+     "sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7"
+    }
+   ],
+   "pdf_page": 35,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Revenue Water",
+   "note": "Volumes are in cubic metres, not KSh. The text layer of this page is clipped at the left margin; figures read from the legible part of each line. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2022-23-04"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2022-23",
+    "source_sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7",
+    "pages_checked": [
+     35
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2022-23-05",
+   "label": "water_company, FY 2022/23: Casual workers engaged throughout the year, beyond the three-month limit",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Casual workers engaged throughout the year, beyond the three-month limit",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2022-23",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company Limited for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/8e0aaa01-212a-4676-899f-a9e8e3ee28d1/content",
+     "sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7"
+    }
+   ],
+   "pdf_page": 35,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Engagement of Casuals Beyond the Stipulated Period of Three (3) Months",
+   "note": "The paragraph continues on PDF page 36. Staff costs are printed as 333,498,747 here and in the statement but as 333,500,931 in paragraph 3; both kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2022-23-05"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2022-23",
+    "source_sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7",
+    "pages_checked": [
+     35
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2022-23-06",
+   "label": "water_company, FY 2022/23: 85% of staff from one community, above the one-third limit; all four new recruits from the same community",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "85% of staff from one community, above the one-third limit; all four new recruits from the same community",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2022-23",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company Limited for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/8e0aaa01-212a-4676-899f-a9e8e3ee28d1/content",
+     "sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7"
+    }
+   ],
+   "pdf_page": 36,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with the Law on Ethnic Composition",
+   "note": "312 employees, 266 (about 85%) from one community; 4 recruited in the year. Counts are not KSh amounts and are kept in this note. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2022-23-06"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2022-23",
+    "source_sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7",
+    "pages_checked": [
+     36
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,

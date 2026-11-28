@@ -14,7 +14,7 @@
   "checked_on": "2026-11-28",
   "counts": {
    "agree": 3262,
-   "not checkable": 4308,
+   "not checkable": 4314,
    "disagree": 7
   }
  },
@@ -11271,6 +11271,48 @@
   {
    "dataset": "kisumu-findings",
    "id": "audit-kisumu-assembly-2019-20-12",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-kiwasco-2022-23-01",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-kiwasco-2022-23-02",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-kiwasco-2022-23-03",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-kiwasco-2022-23-04",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-kiwasco-2022-23-05",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-kiwasco-2022-23-06",
    "result": "not checkable",
    "method": null,
    "reason": "Not a single number (text, a list of amounts or a series)."

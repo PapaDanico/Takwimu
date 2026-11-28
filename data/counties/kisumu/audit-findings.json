@@ -7034,6 +7034,225 @@
     "quoted": true
    },
    "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2022-23-01",
+   "entity": "water_company",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-kiwasco-2022-23",
+   "page": 34,
+   "paragraph": "Basis for Qualified Opinion 1",
+   "section": "financial_statements",
+   "title": "Borrowings without loan agreements, confirmations or statements",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 100797098,
+     "unit": "KSh",
+     "label": "non-current borrowings"
+    },
+    {
+     "value": 10038002,
+     "unit": "KSh",
+     "label": "current borrowings"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Un-Supported Borrowings",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2022-23-02",
+   "entity": "water_company",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-kiwasco-2022-23",
+   "page": 34,
+   "paragraph": "Basis for Qualified Opinion 2",
+   "section": "financial_statements",
+   "title": "Customer water deposits and a County Government contribution without supporting statements or details",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 167994612,
+     "unit": "KSh",
+     "label": "non-current trade and other payables"
+    },
+    {
+     "value": 152250778,
+     "unit": "KSh",
+     "label": "water deposits"
+    },
+    {
+     "value": 15743834,
+     "unit": "KSh",
+     "label": "County Government contribution without details"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Un-Supported Customer Deposits and County Government Contribution",
+    "quoted": true
+   },
+   "note": "The report concludes on the water deposits balance of Kshs.167,994,612, which is the whole non-current payables balance. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2022-23-03",
+   "entity": "water_company",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-kiwasco-2022-23",
+   "page": 34,
+   "paragraph": "Basis for Qualified Opinion 3",
+   "section": "financial_statements",
+   "title": "Payables older than one year without reasons for non-payment",
+   "category": "pending_bills",
+   "amounts": [
+    {
+     "value": 153010955,
+     "unit": "KSh",
+     "label": "current trade and other payables"
+    },
+    {
+     "value": 58345522,
+     "unit": "KSh",
+     "label": "bills more than one year old"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Long Outstanding Payables",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2022-23-04",
+   "entity": "water_company",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-kiwasco-2022-23",
+   "page": 35,
+   "paragraph": "Basis for Conclusion 1",
+   "section": "lawfulness",
+   "title": "Non-revenue water of 37% against the 25% regulatory allowance",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 11722677,
+     "unit": "KSh",
+     "label": "cubic metres produced"
+    },
+    {
+     "value": 1641174780,
+     "unit": "KSh",
+     "label": "approximate value of water produced"
+    },
+    {
+     "value": 7330450,
+     "unit": "KSh",
+     "label": "cubic metres billed"
+    },
+    {
+     "value": 1026263000,
+     "unit": "KSh",
+     "label": "approximate value billed"
+    },
+    {
+     "value": 4392226,
+     "unit": "KSh",
+     "label": "cubic metres lost (printed as 37% of production)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Revenue Water",
+    "quoted": true
+   },
+   "note": "Volumes are in cubic metres, not KSh. The text layer of this page is clipped at the left margin; figures read from the legible part of each line. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2022-23-05",
+   "entity": "water_company",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-kiwasco-2022-23",
+   "page": 35,
+   "paragraph": "Basis for Conclusion 2",
+   "section": "lawfulness",
+   "title": "Casual workers engaged throughout the year, beyond the three-month limit",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 333498747,
+     "unit": "KSh",
+     "label": "staff costs (statement, PDF page 40)"
+    },
+    {
+     "value": 25810460,
+     "unit": "KSh",
+     "label": "casual workers' wages"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Engagement of Casuals Beyond the Stipulated Period of Three (3) Months",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 36. Staff costs are printed as 333,498,747 here and in the statement but as 333,500,931 in paragraph 3; both kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2022-23-06",
+   "entity": "water_company",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-kiwasco-2022-23",
+   "page": 36,
+   "paragraph": "Basis for Conclusion 3",
+   "section": "lawfulness",
+   "title": "85% of staff from one community, above the one-third limit; all four new recruits from the same community",
+   "category": "governance",
+   "amounts": [
+    {
+     "value": 333500931,
+     "unit": "KSh",
+     "label": "staff costs as printed in this paragraph"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the Law on Ethnic Composition",
+    "quoted": true
+   },
+   "note": "312 employees, 266 (about 85%) from one community; 4 recruited in the year. Counts are not KSh amounts and are kept in this note. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   }
  ],
  "same_items": [],
@@ -7201,6 +7420,23 @@
    "governance": {
     "2022/23": 1
    }
+  },
+  "water_company": {
+   "financial_reporting": {
+    "2022/23": 2
+   },
+   "pending_bills": {
+    "2022/23": 1
+   },
+   "revenue": {
+    "2022/23": 1
+   },
+   "payroll": {
+    "2022/23": 1
+   },
+   "governance": {
+    "2022/23": 1
+   }
   }
  },
  "gaps": [
@@ -7250,13 +7486,6 @@
    "entity": "water_company",
    "fy": "2020/21",
    "doc_id": "audit-kisumu-kiwasco-2020-21",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "water_company",
-   "fy": "2022/23",
-   "doc_id": "audit-kisumu-kiwasco-2022-23",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   },
