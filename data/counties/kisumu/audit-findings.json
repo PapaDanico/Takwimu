@@ -7424,6 +7424,1097 @@
     "quoted": true
    },
    "note": "Printed volumes (cubic metres): produced 9,915,691; billed 6,842,992; non-revenue 3,072,699 (31%); above the allowance 594,942 (6%), valued at Kshs.30 per cubic metre. 594,942 x 30 = 17,848,260, against the printed 17,848,244; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-01",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 37,
+   "paragraph": "Basis for Adverse Opinion 1",
+   "section": "financial_statements",
+   "title": "Total receipts not supported by ledgers; mobile-money paybill and departmental collections without statements or receipts",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 10176279174,
+     "unit": "KSh",
+     "label": "total receipts"
+    },
+    {
+     "value": 1248063960,
+     "unit": "KSh",
+     "label": "county own generated receipts"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Receipts",
+    "quoted": true
+   },
+   "note": "Sub-items 1.1 to 1.3. The report counts 65 mobile-money paybill accounts whose statements were not provided; only the health department supported its collections. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-02",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 37,
+   "paragraph": "Basis for Adverse Opinion 2",
+   "section": "financial_statements",
+   "title": "Revised statements changed nine balances without supporting journal entries",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 316796178,
+     "unit": "KSh",
+     "label": "change in own generated receipts"
+    },
+    {
+     "value": 85105215,
+     "unit": "KSh",
+     "label": "change in compensation of employees"
+    },
+    {
+     "value": 134378954,
+     "unit": "KSh",
+     "label": "change in use of goods and services"
+    },
+    {
+     "value": 17334104,
+     "unit": "KSh",
+     "label": "change in other grants and transfers"
+    },
+    {
+     "value": 121230297,
+     "unit": "KSh",
+     "label": "change in transfers to other government entities"
+    },
+    {
+     "value": 11139474,
+     "unit": "KSh",
+     "label": "change in social security benefits"
+    },
+    {
+     "value": 28539726,
+     "unit": "KSh",
+     "label": "change in acquisition of assets"
+    },
+    {
+     "value": 48394358,
+     "unit": "KSh",
+     "label": "change in cash and cash equivalents"
+    },
+    {
+     "value": 437410432,
+     "unit": "KSh",
+     "label": "change in prior year adjustment"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Adjustments in the Financial Statements",
+    "quoted": true
+   },
+   "note": "Statements first submitted 30 September 2021, revised 21 March 2022. The table is on PDF page 38. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-03",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 38,
+   "paragraph": "Basis for Adverse Opinion 3.1",
+   "section": "financial_statements",
+   "title": "Compensation of employees exceeds the payroll; prior-year salaries paid and a variance unexplained",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 4464057566,
+     "unit": "KSh",
+     "label": "compensation of employees"
+    },
+    {
+     "value": 4080858578,
+     "unit": "KSh",
+     "label": "payroll balance"
+    },
+    {
+     "value": 308975405,
+     "unit": "KSh",
+     "label": "2019/20 salary deductions paid in the year"
+    },
+    {
+     "value": 69580147,
+     "unit": "KSh",
+     "label": "unexplained variance"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Wages",
+    "quoted": true
+   },
+   "note": "The reconciliation lines sum to 383,198,989, one more than the printed variance of 383,198,988 (which equals 4,464,057,566 - 4,080,858,578). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-04",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 38,
+   "paragraph": "Basis for Adverse Opinion 4.1",
+   "section": "financial_statements",
+   "title": "Payments charged to goods and services lines they do not relate to",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 1131806559,
+     "unit": "KSh",
+     "label": "use of goods and services"
+    },
+    {
+     "value": 133973007,
+     "unit": "KSh",
+     "label": "misclassified expenditure"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Misclassification of Expenditure Under Use of Goods and Services",
+    "quoted": true
+   },
+   "note": "The table on PDF page 39 lists 17 payments by line (hotels, transfers to county accounts and to intergovernmental bodies); its lines sum to the printed total. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-05",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 39,
+   "paragraph": "Basis for Adverse Opinion 4.2",
+   "section": "financial_statements",
+   "title": "Transfers to county accounts and bodies expensed on payment without supporting documents",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 97275692,
+     "unit": "KSh",
+     "label": "unsupported payments (table total)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Expenditures",
+    "quoted": true
+   },
+   "note": "The table is on PDF page 40; its 13 lines sum to the printed total. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-06",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 40,
+   "paragraph": "Basis for Adverse Opinion 5.1",
+   "section": "financial_statements",
+   "title": "Legal fees on a rates-collection dispute paid without a register, reconciliation or fee note",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 181319305,
+     "unit": "KSh",
+     "label": "other operating expenses"
+    },
+    {
+     "value": 46572175,
+     "unit": "KSh",
+     "label": "legal fees (as printed in the opening)"
+    },
+    {
+     "value": 20000000,
+     "unit": "KSh",
+     "label": "paid in the year"
+    },
+    {
+     "value": 141702730,
+     "unit": "KSh",
+     "label": "paid to date per the 2017/18 report"
+    },
+    {
+     "value": 115000000,
+     "unit": "KSh",
+     "label": "decretal debt under the consent order"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "The report refers to payments recorded in the Auditor-General's report for 2017/18."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Legal Fees in Relation to Collection of Rates",
+    "quoted": true
+   },
+   "note": "Sub-items i to v continue on PDF page 41. The opening prints 46,572,175 and the conclusion 46,572,172; both kept as printed. The certified costs of Kshs.148,249,465.80 are not stored as a whole-shilling amount. Firms are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-07",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 41,
+   "paragraph": "Basis for Adverse Opinion 5.2",
+   "section": "financial_statements",
+   "title": "A company's claim without fee notes or a register of decretal amounts; consent not shown as approved",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 98885826,
+     "unit": "KSh",
+     "label": "outstanding statement of account claimed"
+    },
+    {
+     "value": 56572175,
+     "unit": "KSh",
+     "label": "legal fees whose validity could not be confirmed (as printed)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Claim by Fabrication Company",
+    "quoted": true
+   },
+   "note": "The company and law firms are not named here. The concluding amount (56,572,175) differs from the amounts in paragraph 5.1; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-08",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 42,
+   "paragraph": "Basis for Adverse Opinion 6",
+   "section": "financial_statements",
+   "title": "Capital transfers to county projects and a referral hospital expensed without expenditure returns",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 2644103952,
+     "unit": "KSh",
+     "label": "transfers to other government entities"
+    },
+    {
+     "value": 935315351,
+     "unit": "KSh",
+     "label": "other capital grants and transfers"
+    },
+    {
+     "value": 816696249,
+     "unit": "KSh",
+     "label": "transfers to county projects without supporting documents"
+    },
+    {
+     "value": 414502177,
+     "unit": "KSh",
+     "label": "payments to the county referral hospital without expenditure returns"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Expenditure on Other Capital Grants and Transfers",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-09",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 42,
+   "paragraph": "Basis for Adverse Opinion 7",
+   "section": "financial_statements",
+   "title": "Pension contributions not remitted, with accrued interest",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 21305587,
+     "unit": "KSh",
+     "label": "social security benefits paid"
+    },
+    {
+     "value": 86808583,
+     "unit": "KSh",
+     "label": "unremitted contributions"
+    },
+    {
+     "value": 247485837,
+     "unit": "KSh",
+     "label": "accrued interest"
+    },
+    {
+     "value": 334294420,
+     "unit": "KSh",
+     "label": "total due"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unremitted Employee Pension Contributions",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-10",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 42,
+   "paragraph": "Basis for Adverse Opinion 8",
+   "section": "financial_statements",
+   "title": "Reconciliations show payments to other county accounts not reflected as receipts by those accounts",
+   "category": "cash_and_bank",
+   "amounts": [
+    {
+     "value": 2457925416,
+     "unit": "KSh",
+     "label": "bank balance"
+    },
+    {
+     "value": 41737955,
+     "unit": "KSh",
+     "label": "payment to the referral hospital not in its reconciliation"
+    },
+    {
+     "value": 100078922,
+     "unit": "KSh",
+     "label": "unpresented cheques to other county accounts"
+    },
+    {
+     "value": 18940133,
+     "unit": "KSh",
+     "label": "cheque to a sub-county hospital whose account is not disclosed"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Cash and Cash Equivalents-Inaccurate Bank Balances",
+    "quoted": true
+   },
+   "note": "The table continues on PDF page 43. The bank balance (2,457,925,416) differs from the revised cash and cash equivalents (2,458,254,901) in paragraph 2; both kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-11",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 43,
+   "paragraph": "Other Matter 1",
+   "section": "other_matter",
+   "title": "Receipts 15% below budget and expenditure 18% below budget",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 11968434257,
+     "unit": "KSh",
+     "label": "final budget"
+    },
+    {
+     "value": 9768370824,
+     "unit": "KSh",
+     "label": "actual expenditure"
+    },
+    {
+     "value": 1792155083,
+     "unit": "KSh",
+     "label": "under-funding (15%)"
+    },
+    {
+     "value": 2200063433,
+     "unit": "KSh",
+     "label": "under-expenditure (18%)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Budgetary Control and Performance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-12",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 43,
+   "paragraph": "Other Matter 2",
+   "section": "other_matter",
+   "title": "Exchequer issues received in June and July",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 7793347740,
+     "unit": "KSh",
+     "label": "exchequer issues"
+    },
+    {
+     "value": 2290194000,
+     "unit": "KSh",
+     "label": "received from 15 June to 2 July 2021"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Late Exchequer Releases",
+    "quoted": true
+   },
+   "note": "Four releases listed on PDF page 44; they sum to the printed total. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-13",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 44,
+   "paragraph": "Basis for Conclusion 1",
+   "section": "lawfulness",
+   "title": "County government entities did not submit financial statements",
+   "category": "financial_reporting",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Submission of Departmental Financial Statements",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-14",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 44,
+   "paragraph": "Basis for Conclusion 2",
+   "section": "lawfulness",
+   "title": "County Assembly budget at 7.25% of total revenue, above the 7% ceiling",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 738793294,
+     "unit": "KSh",
+     "label": "approved County Assembly budget"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the Law on Budget Allocation to the County Assembly",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-15",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 45,
+   "paragraph": "Basis for Conclusion 3",
+   "section": "lawfulness",
+   "title": "Wage bill at about 44% of revenue, above the 35% limit",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 10176160587,
+     "unit": "KSh",
+     "label": "total revenue (as printed in this paragraph)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the Law on Fiscal Responsibility-Wage Bill",
+    "quoted": true
+   },
+   "note": "This paragraph prints total revenue as 10,176,160,587; paragraph 1 prints 10,176,279,174. Both kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-16",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 45,
+   "paragraph": "Basis for Conclusion 4",
+   "section": "lawfulness",
+   "title": "84% of staff from one community, above the one-third limit",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with Law on Ethnic Composition",
+    "quoted": true
+   },
+   "note": "3,720 employees, 3,125 (84%) from one community. Counts are kept in this note. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-17",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 45,
+   "paragraph": "Basis for Conclusion 5",
+   "section": "lawfulness",
+   "title": "Payments to suppliers not prequalified for hospitality, fertiliser and a consultancy",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 82459515,
+     "unit": "KSh",
+     "label": "hospitality supplies and services"
+    },
+    {
+     "value": 2228983,
+     "unit": "KSh",
+     "label": "conference payments to hotels not prequalified"
+    },
+    {
+     "value": 1994580,
+     "unit": "KSh",
+     "label": "fertiliser supply"
+    },
+    {
+     "value": 2000000,
+     "unit": "KSh",
+     "label": "cooperative policy consultancy"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment of Goods and Services to Unregistered Suppliers",
+    "quoted": true
+   },
+   "note": "Suppliers and the consultancy firm are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-18",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 46,
+   "paragraph": "Basis for Conclusion 6",
+   "section": "lawfulness",
+   "title": "Unbudgeted subscription to an intergovernmental body charged across three expenditure items",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 5750000,
+     "unit": "KSh",
+     "label": "subscription paid"
+    },
+    {
+     "value": 2750000,
+     "unit": "KSh",
+     "label": "charged to domestic travel"
+    },
+    {
+     "value": 1830000,
+     "unit": "KSh",
+     "label": "charged to other operating expenses"
+    },
+    {
+     "value": 1170000,
+     "unit": "KSh",
+     "label": "charged to other capital grants"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Irregular Payment of Annual Subscription of Council of Governors",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-19",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 46,
+   "paragraph": "Basis for Conclusion 7",
+   "section": "lawfulness",
+   "title": "Dispensary works evaluated on two quotations from firms not prequalified",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 117652074,
+     "unit": "KSh",
+     "label": "construction of buildings"
+    },
+    {
+     "value": 999451,
+     "unit": "KSh",
+     "label": "dispensary completion contract"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Completion of Nyangore Dispensary",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-20",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 46,
+   "paragraph": "Basis for Conclusion 8",
+   "section": "lawfulness",
+   "title": "Emergency spending without a County Emergency Fund",
+   "category": "governance",
+   "amounts": [
+    {
+     "value": 291194619,
+     "unit": "KSh",
+     "label": "other grants and transfers"
+    },
+    {
+     "value": 86194619,
+     "unit": "KSh",
+     "label": "emergency relief and refugee assistance"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Establish County Emergency Fund",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-21",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 46,
+   "paragraph": "Basis for Conclusion 9",
+   "section": "lawfulness",
+   "title": "Asset register omits land and buildings; inherited assets without evidence of ownership",
+   "category": "assets",
+   "amounts": [
+    {
+     "value": 6262139791,
+     "unit": "KSh",
+     "label": "assets in the register summary"
+    },
+    {
+     "value": 5074776975,
+     "unit": "KSh",
+     "label": "balance brought forward"
+    },
+    {
+     "value": 1215902542,
+     "unit": "KSh",
+     "label": "additions"
+    },
+    {
+     "value": 2753928477,
+     "unit": "KSh",
+     "label": "land not in the register"
+    },
+    {
+     "value": 1165005023,
+     "unit": "KSh",
+     "label": "buildings not in the register"
+    },
+    {
+     "value": 15000000,
+     "unit": "KSh",
+     "label": "work in progress without support"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Summary of Non-Current Asset Register",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 47. Brought forward plus additions is 6,290,679,517, not the printed 6,262,139,791; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-22",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 47,
+   "paragraph": "Basis for Conclusion 10",
+   "section": "lawfulness",
+   "title": "Revenue held in a collection account not transferred to the County Revenue Fund",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 72224115,
+     "unit": "KSh",
+     "label": "collected but not transferred"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Remittance of Revenue to County Revenue Fund",
+    "quoted": true
+   },
+   "note": "The account number is not reproduced here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-23",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 47,
+   "paragraph": "Basis for Conclusion 11",
+   "section": "lawfulness",
+   "title": "Imprest not surrendered at year end, some from earlier years and some officers holding several",
+   "category": "imprest",
+   "amounts": [
+    {
+     "value": 87465098,
+     "unit": "KSh",
+     "label": "outstanding imprest"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the Law on Management of Imprests",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-24",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 47,
+   "paragraph": "Basis for Conclusion 12.1",
+   "section": "lawfulness",
+   "title": "Access-road drainage poorly built, part of the road cut off",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 194037391,
+     "unit": "KSh",
+     "label": "construction of roads"
+    },
+    {
+     "value": 5060234,
+     "unit": "KSh",
+     "label": "road improvement"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Improvement of Holo-Huma Access Road",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 48; verified on site in November 2021. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-25",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 48,
+   "paragraph": "Basis for Conclusion 12.2",
+   "section": "lawfulness",
+   "title": "Access road improved for 0.7 of 5.7 km although paid in full",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 6798047,
+     "unit": "KSh",
+     "label": "road improvement"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Improvement of Akado-Okiro-Ridore-Achola Junction Access Road",
+    "quoted": true
+   },
+   "note": "Contractor not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-26",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 48,
+   "paragraph": "Basis for Conclusion 12.3",
+   "section": "lawfulness",
+   "title": "Fleet tracking system without specifications, implementation, inspection or acceptance reports",
+   "category": "ict",
+   "amounts": [
+    {
+     "value": 54789000,
+     "unit": "KSh",
+     "label": "vehicles and other transport equipment"
+    },
+    {
+     "value": 19847400,
+     "unit": "KSh",
+     "label": "fleet tracking system"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Supply of Security and Implementation of Vehicle Tracking Fleet Management System",
+    "quoted": true
+   },
+   "note": "Supplier not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-27",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 48,
+   "paragraph": "Basis for Conclusion 12.4",
+   "section": "lawfulness",
+   "title": "Retail market with worn floors and cracked slabs within the defects period",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 13773602,
+     "unit": "KSh",
+     "label": "market construction"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Construction of Modern Retail Market at Kombewa",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-28",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 49,
+   "paragraph": "Basis for Conclusion 13",
+   "section": "lawfulness",
+   "title": "Pending bills differ from the schedule; a medical-supplies bill excluded; some bills outstanding since 2013",
+   "category": "pending_bills",
+   "amounts": [
+    {
+     "value": 1950176560,
+     "unit": "KSh",
+     "label": "pending accounts payable (annexure)"
+    },
+    {
+     "value": 2098178050,
+     "unit": "KSh",
+     "label": "supporting schedule"
+    },
+    {
+     "value": 148001490,
+     "unit": "KSh",
+     "label": "unexplained variance"
+    },
+    {
+     "value": 41393528,
+     "unit": "KSh",
+     "label": "medical supplies bills excluded"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Pending Bills",
+    "quoted": true
+   },
+   "note": "The excluded amount (41,393,528) was read from the page image; the text layer garbles it. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-29",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 49,
+   "paragraph": "Internal controls 1",
+   "section": "internal_controls",
+   "title": "Revenue systems not integrated",
+   "category": "ict",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Integrate Revenue Collection System",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2020-21-30",
+   "entity": "county_executive",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-exec-2020-21",
+   "page": 50,
+   "paragraph": "Internal controls 2",
+   "section": "internal_controls",
+   "title": "Employees sharing bank accounts in the payroll data",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Integrity of Payroll Data in IPPD",
+    "quoted": true
+   },
+   "note": "Eight employees in July 2020 and two in March 2021 shared bank account numbers. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   }
  ],
  "same_items": [],
@@ -7431,57 +8522,73 @@
   "county_executive": {
    "payroll": {
     "2023/24": 9,
-    "2022/23": 22
+    "2022/23": 22,
+    "2020/21": 4
    },
    "unsupported_expenditure": {
     "2023/24": 3,
-    "2022/23": 8
+    "2022/23": 8,
+    "2020/21": 3
    },
    "transfers": {
     "2023/24": 1,
-    "2022/23": 2
+    "2022/23": 2,
+    "2020/21": 2
    },
    "cash_and_bank": {
     "2023/24": 3,
-    "2022/23": 1
+    "2022/23": 1,
+    "2020/21": 1
    },
    "budget_control": {
     "2023/24": 3,
-    "2022/23": 2
+    "2022/23": 2,
+    "2020/21": 3
    },
    "governance": {
     "2023/24": 7,
-    "2022/23": 2
+    "2022/23": 2,
+    "2020/21": 2
    },
    "projects": {
     "2023/24": 6,
-    "2022/23": 4
+    "2022/23": 4,
+    "2020/21": 3
    },
    "financial_reporting": {
     "2023/24": 3,
-    "2022/23": 2
+    "2022/23": 2,
+    "2020/21": 3
    },
    "procurement": {
     "2023/24": 9,
-    "2022/23": 7
+    "2022/23": 7,
+    "2020/21": 2
    },
    "ict": {
     "2023/24": 1,
-    "2022/23": 2
+    "2022/23": 2,
+    "2020/21": 2
    },
    "pending_bills": {
     "2023/24": 1,
-    "2022/23": 1
+    "2022/23": 1,
+    "2020/21": 1
    },
    "imprest": {
     "2023/24": 1,
-    "2022/23": 1
+    "2022/23": 1,
+    "2020/21": 1
    },
    "other": {
     "2023/24": 1
    },
    "assets": {
-    "2022/23": 2
+    "2022/23": 2,
+    "2020/21": 1
+   },
+   "revenue": {
+    "2020/21": 2
    }
   },
   "county_assembly": {
@@ -7624,13 +8731,6 @@
    "entity": "county_executive",
    "fy": "2018/19",
    "doc_id": "audit-kisumu-exec-2018-19",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_executive",
-   "fy": "2020/21",
-   "doc_id": "audit-kisumu-exec-2020-21",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   },
