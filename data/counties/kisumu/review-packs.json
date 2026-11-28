@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 6811,
+   "total": 6825,
    "approved": 0,
-   "pending": 6811,
+   "pending": 6825,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6130
+   "needs_page_check": 6144
   },
-  "total": 6811
+  "total": 6825
  },
  "entries": [
   {
@@ -26134,6 +26134,692 @@
     "source_sha256": "72a8a2f73d1206e7b17b930544c667e9f659913db59be694d5a821fcc43be2f0",
     "pages_checked": [
      181
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-total-fertility-rate-kisumu",
+   "label": "Total fertility rate, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3.6,
+   "unit": "births per woman",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 96,
+   "printed_page": 68,
+   "read": "text layer",
+   "printed_text": "3.6",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-total-fertility-rate-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-total-fertility-rate-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     96
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-teenage-pregnancy-kisumu",
+   "label": "Women age 15-19 who have begun childbearing (had a live birth or pregnant with first child), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15.4,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 107,
+   "printed_page": 79,
+   "read": "text layer",
+   "printed_text": "15.4",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. The 2022 fact sheet measures women age 15-19 who have ever been pregnant; the two definitions are close but not identical. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-teenage-pregnancy-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "15.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-teenage-pregnancy-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     107
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-modern-fp-use-kisumu",
+   "label": "Married women age 15-49 using a modern method of family planning, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 59.3,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 123,
+   "printed_page": 95,
+   "read": "text layer",
+   "printed_text": "59.3",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-modern-fp-use-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "59.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-modern-fp-use-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     123
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-skilled-anc-kisumu",
+   "label": "Women with a live birth who received antenatal care from a skilled provider, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 98.4,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 151,
+   "printed_page": 123,
+   "read": "text layer",
+   "printed_text": "98.4",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "98.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-skilled-anc-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     151
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-facility-delivery-kisumu",
+   "label": "Live births delivered in a health facility, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 69.5,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 157,
+   "printed_page": 129,
+   "read": "text layer",
+   "printed_text": "69.5",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. The 2022 fact sheet does not print this indicator; the KDHS 2022 main report county table would be the pair.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "69.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-facility-delivery-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     157
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-skilled-birth-kisumu",
+   "label": "Births delivered by a skilled provider, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 69.2,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 159,
+   "printed_page": 131,
+   "read": "text layer",
+   "printed_text": "69.2",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-skilled-birth-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "69.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-skilled-birth-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     159
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-basic-vaccination-kisumu",
+   "label": "Children age 12-23 months with all basic vaccinations, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 78.9,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 172,
+   "printed_page": 144,
+   "read": "text layer",
+   "printed_text": "78.9",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Based on 96 children: a small sample, so the margin of error is wide. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-basic-vaccination-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "78.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-basic-vaccination-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     172
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-stunting-kisumu",
+   "label": "Children under 5 who are stunted (height-for-age below -2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 18,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "18.0",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-stunting-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-stunting-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-wasting-kisumu",
+   "label": "Children under 5 who are wasted (weight-for-height below -2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 0.8,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "0.8",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-wasting-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-wasting-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-overweight-kisumu",
+   "label": "Children under 5 who are overweight (weight-for-height above +2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 5.7,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "5.7",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-overweight-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-overweight-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-underweight-kisumu",
+   "label": "Children under 5 who are underweight (weight-for-age below -2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 6.6,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "6.6",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-underweight-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-underweight-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-itn-slept-under-kisumu",
+   "label": "Household population who slept under an ITN the night before the survey, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 70.3,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 219,
+   "printed_page": 191,
+   "read": "text layer",
+   "printed_text": "70.3",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-itn-slept-under-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "70.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-itn-slept-under-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     219
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-itn-slept-under-children-kisumu",
+   "label": "Children under 5 who slept under an ITN the night before the survey, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 81.7,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 224,
+   "printed_page": 196,
+   "read": "text layer",
+   "printed_text": "81.7",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "81.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-itn-slept-under-children-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     224
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-households-with-itn-kisumu",
+   "label": "Households with at least one insecticide-treated net, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 87.6,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 215,
+   "printed_page": 187,
+   "read": "text layer",
+   "printed_text": "87.6",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Kisumu is marked in the table as a county with routine (†) and mass-campaign (‡) ITN distribution. This is not the same measure as the 2022 fact sheet's \"population with access to an ITN\" and is not paired with it.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "87.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-households-with-itn-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     215
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,

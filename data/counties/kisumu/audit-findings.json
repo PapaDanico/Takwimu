@@ -3517,6 +3517,2099 @@
     "quoted": true
    },
    "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-01",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 46,
+   "paragraph": "Basis for Qualified Opinion 1",
+   "section": "financial_statements",
+   "title": "Reimbursements to members of the Assembly recorded as acquisition of assets",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 115066771,
+     "unit": "KSh",
+     "label": "acquisition of assets"
+    },
+    {
+     "value": 106431771,
+     "unit": "KSh",
+     "label": "reimbursements to members recorded as acquisition of assets (misstatement)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Misclassified Payments on Reimbursement to Members of County Assembly",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-02",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 46,
+   "paragraph": "Basis for Qualified Opinion 2",
+   "section": "financial_statements",
+   "title": "Car loan and mortgage deductions and contractor retention in pending payables not supported",
+   "category": "pending_bills",
+   "amounts": [
+    {
+     "value": 52689784,
+     "unit": "KSh",
+     "label": "other pending payables"
+    },
+    {
+     "value": 30760521,
+     "unit": "KSh",
+     "label": "unremitted car loan and mortgage deductions (from 2016/17)"
+    },
+    {
+     "value": 21929263,
+     "unit": "KSh",
+     "label": "retention to contractors"
+    },
+    {
+     "value": 18729354,
+     "unit": "KSh",
+     "label": "retention for the assembly building, without certificates or contracts"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unconfirmed Other Pending Payables",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 47. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-03",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 47,
+   "paragraph": "Basis for Qualified Opinion 3",
+   "section": "financial_statements",
+   "title": "Training payments without participant lists, programmes or attendance registers",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 394844450,
+     "unit": "KSh",
+     "label": "use of goods and services"
+    },
+    {
+     "value": 24736556,
+     "unit": "KSh",
+     "label": "training expenses"
+    },
+    {
+     "value": 9432158,
+     "unit": "KSh",
+     "label": "paid to a public training institution"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Training Expenses",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-04",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 47,
+   "paragraph": "Emphasis of Matter",
+   "section": "emphasis_of_matter",
+   "title": "Receipts fell short of the final budget by 27%",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 1140311910,
+     "unit": "KSh",
+     "label": "final receipts budget"
+    },
+    {
+     "value": 836065890,
+     "unit": "KSh",
+     "label": "actual receipts"
+    },
+    {
+     "value": 304246020,
+     "unit": "KSh",
+     "label": "under-funding (27% of the budget)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Budgetary Control and Performance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-05",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 47,
+   "paragraph": "Other Matter",
+   "section": "other_matter",
+   "title": "Prior-year audit matters not resolved",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "Other Matter paragraph: issues raised in the previous year's report were not resolved as at 30 June 2024."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unresolved Prior Year Matters",
+    "quoted": true
+   },
+   "note": "A general statement; the report does not list the paragraphs. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-06",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 48,
+   "paragraph": "Basis for Conclusion (lawfulness) 1",
+   "section": "lawfulness",
+   "title": "288 employees with net pay below one third of basic salary",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the One Third of Basic Salary Rule",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-07",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 48,
+   "paragraph": "Basis for Conclusion (lawfulness) 2",
+   "section": "lawfulness",
+   "title": "Salaries paid through a manual payroll outside the integrated payroll system",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 8069346,
+     "unit": "KSh",
+     "label": "salaries paid through the manual payroll"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment of Salaries Outside the IPPD System",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 49. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-08",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 49,
+   "paragraph": "Basis for Conclusion (lawfulness) 3",
+   "section": "lawfulness",
+   "title": "Statutory deductions remitted after the deadlines",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 66288787,
+     "unit": "KSh",
+     "label": "statutory deductions remitted late"
+    },
+    {
+     "value": 36845601,
+     "unit": "KSh",
+     "label": "income tax (PAYE)"
+    },
+    {
+     "value": 7609037,
+     "unit": "KSh",
+     "label": "pension deductions"
+    },
+    {
+     "value": 4818447,
+     "unit": "KSh",
+     "label": "loan recoveries"
+    },
+    {
+     "value": 17015702,
+     "unit": "KSh",
+     "label": "car loan and mortgage deductions"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Delays in Remittance of Statutory Deductions",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-09",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 49,
+   "paragraph": "Basis for Conclusion (lawfulness) 4",
+   "section": "lawfulness",
+   "title": "83 of 95 employees (87%) from one community, above the one-third limit in the cohesion law",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with Law on Ethnic Composition",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-10",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 49,
+   "paragraph": "Basis for Conclusion (lawfulness) 5",
+   "section": "lawfulness",
+   "title": "Assembly chambers about 48% complete after the contract period, site abandoned",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 418356349,
+     "unit": "KSh",
+     "label": "contract sum"
+    },
+    {
+     "value": 187293539,
+     "unit": "KSh",
+     "label": "paid to the contractor (four certificates)"
+    },
+    {
+     "value": 72340498,
+     "unit": "KSh",
+     "label": "certificate 1"
+    },
+    {
+     "value": 40150737,
+     "unit": "KSh",
+     "label": "certificate 2"
+    },
+    {
+     "value": 24363147,
+     "unit": "KSh",
+     "label": "certificate 3"
+    },
+    {
+     "value": 50439158,
+     "unit": "KSh",
+     "label": "certificate 4"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Delayed Completion of the Proposed Ultra-Modern Assembly Chambers Office and Associated Works",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-11",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 50,
+   "paragraph": "Basis for Conclusion (lawfulness) 6",
+   "section": "lawfulness",
+   "title": "Speaker's residence 95% paid, contract expired and site abandoned",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 34098539,
+     "unit": "KSh",
+     "label": "contract sum"
+    },
+    {
+     "value": 31999583,
+     "unit": "KSh",
+     "label": "paid to the contractor"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Delayed Construction of Speaker's Residence",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-12",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 50,
+   "paragraph": "Basis for Conclusion (lawfulness) 7",
+   "section": "lawfulness",
+   "title": "Foreign trips longer than allowed or during the suspension of non-essential travel",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 33764928,
+     "unit": "KSh",
+     "label": "foreign travel and subsistence"
+    },
+    {
+     "value": 1397400,
+     "unit": "KSh",
+     "label": "nine-day trip by three members (limit seven days)"
+    },
+    {
+     "value": 3529639,
+     "unit": "KSh",
+     "label": "committee study tour during the travel suspension"
+    },
+    {
+     "value": 4004917,
+     "unit": "KSh",
+     "label": "committee study tour during the travel suspension"
+    },
+    {
+     "value": 1010655,
+     "unit": "KSh",
+     "label": "familiarisation tour by three members during the travel suspension"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Foreign Travel and Subsistence",
+    "quoted": true
+   },
+   "note": "Sub-items 7.1 to 7.3 are kept in this record. The paragraph continues on PDF page 51. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-13",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 51,
+   "paragraph": "Basis for Conclusion (internal controls) 1",
+   "section": "internal_controls",
+   "title": "50 tablets bought in 2017/18 still in the asset register but not traced",
+   "category": "assets",
+   "amounts": [
+    {
+     "value": 7975000,
+     "unit": "KSh",
+     "label": "value of 50 tablets"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Maintain an Updated the Assets Register",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2023-24-14",
+   "entity": "county_assembly",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-assembly-2023-24",
+   "page": 51,
+   "paragraph": "Basis for Conclusion (internal controls) 2",
+   "section": "internal_controls",
+   "title": "Audit committee met three times, below the quarterly minimum",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Effectiveness of the Audit Committee",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2023-24-01",
+   "entity": "county_revenue_fund",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-crf-2023-24",
+   "page": 15,
+   "paragraph": "Basis for Adverse Opinion 1",
+   "section": "financial_statements",
+   "title": "Opening fund balance differs from the prior year's audited closing balance",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 234335252,
+     "unit": "KSh",
+     "label": "opening fund balance"
+    },
+    {
+     "value": 2021612102,
+     "unit": "KSh",
+     "label": "closing fund balance in the audited 2022/23 statements"
+    },
+    {
+     "value": 1787276850,
+     "unit": "KSh",
+     "label": "unexplained variance"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Inaccuracies in the Statement of Receipts and Payments",
+    "quoted": true
+   },
+   "note": "The 2022/23 Revenue Fund report (record audit-kisumu-crf-2022-23-02) raised the same two balances as an unreconciled fund balance. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2023-24-02",
+   "entity": "county_revenue_fund",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-crf-2023-24",
+   "page": 15,
+   "paragraph": "Basis for Adverse Opinion 2",
+   "section": "financial_statements",
+   "title": "Withdrawals to the County Executive without evidence of Controller of Budget approval, and part without bank statements",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 8584234710,
+     "unit": "KSh",
+     "label": "transfers to the County Executive (as printed in this paragraph)"
+    },
+    {
+     "value": 535948018,
+     "unit": "KSh",
+     "label": "withdrawals without evidence of Controller of Budget approval"
+    },
+    {
+     "value": 493012062,
+     "unit": "KSh",
+     "label": "withdrawals for projects"
+    },
+    {
+     "value": 146693767,
+     "unit": "KSh",
+     "label": "withdrawals without supporting bank statements"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unauthorized and Unsupported Transfer of Funds to the County Executive",
+    "quoted": true
+   },
+   "note": "The same transfers are printed as Kshs.8,584,243,710 in the lawfulness paragraph (PDF page 17); both kept as printed. Kshs.535,948,018 read from the page image (the text layer reads \"535,948,0'18\"). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2023-24-03",
+   "entity": "county_revenue_fund",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-crf-2023-24",
+   "page": 16,
+   "paragraph": "Emphasis of Matter 1",
+   "section": "emphasis_of_matter",
+   "title": "Receipts fell short of the final budget by 31%",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 13697865204,
+     "unit": "KSh",
+     "label": "final receipts budget"
+    },
+    {
+     "value": 9473428860,
+     "unit": "KSh",
+     "label": "actual receipts"
+    },
+    {
+     "value": 4224436344,
+     "unit": "KSh",
+     "label": "under-funding (31% of the budget)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Budgetary Control and Performance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2023-24-04",
+   "entity": "county_revenue_fund",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-crf-2023-24",
+   "page": 16,
+   "paragraph": "Emphasis of Matter 2",
+   "section": "emphasis_of_matter",
+   "title": "Exchequer releases received in the last month of the year",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 8418612884,
+     "unit": "KSh",
+     "label": "exchequer receipts"
+    },
+    {
+     "value": 1594872768,
+     "unit": "KSh",
+     "label": "received in June 2024"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Late Exchequer Releases",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2023-24-05",
+   "entity": "county_revenue_fund",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-crf-2023-24",
+   "page": 16,
+   "paragraph": "Other Matter",
+   "section": "other_matter",
+   "title": "Cash left unspent in the Revenue Fund while the Executive and Assembly reported budget deficits",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 60510420,
+     "unit": "KSh",
+     "label": "unspent closing fund balance"
+    },
+    {
+     "value": 3849401058,
+     "unit": "KSh",
+     "label": "budget deficit reported by the County Executive"
+    },
+    {
+     "value": 304246020,
+     "unit": "KSh",
+     "label": "budget deficit reported by the County Assembly"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unspent Cash Balance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2023-24-06",
+   "entity": "county_revenue_fund",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-crf-2023-24",
+   "page": 17,
+   "paragraph": "Basis for Conclusion (lawfulness)",
+   "section": "lawfulness",
+   "title": "Development withdrawals paid into recurrent accounts",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 8584243710,
+     "unit": "KSh",
+     "label": "transfers to the County Executive (as printed in this paragraph)"
+    },
+    {
+     "value": 11227143,
+     "unit": "KSh",
+     "label": "development withdrawal paid into a recurrent account"
+    },
+    {
+     "value": 26355169,
+     "unit": "KSh",
+     "label": "development withdrawal paid into a recurrent account"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Irregular Transfers of Development Vote into Recurrent Bank Account",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-01",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 16,
+   "paragraph": "Basis for Disclaimer of Opinion 1",
+   "section": "financial_statements",
+   "title": "Revenue statements submitted 11 days late and not signed by the substantive accounting officer",
+   "category": "financial_reporting",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Late Submission of Revenue Statements",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-02",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 16,
+   "paragraph": "Basis for Disclaimer of Opinion 2",
+   "section": "financial_statements",
+   "title": "Bank balances, amounts due for disbursement and payables to the Revenue Fund do not agree between statements and notes",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 2467430,
+     "unit": "KSh",
+     "label": "bank balances in the statement"
+    },
+    {
+     "value": 2834261,
+     "unit": "KSh",
+     "label": "bank balances in the note"
+    },
+    {
+     "value": 366831,
+     "unit": "KSh",
+     "label": "difference"
+    },
+    {
+     "value": 702047319,
+     "unit": "KSh",
+     "label": "balance due for disbursement"
+    },
+    {
+     "value": 699579889,
+     "unit": "KSh",
+     "label": "difference against bank balances"
+    },
+    {
+     "value": 704514749,
+     "unit": "KSh",
+     "label": "payables due to the Revenue Fund"
+    },
+    {
+     "value": 702047218,
+     "unit": "KSh",
+     "label": "recast amount in the note"
+    },
+    {
+     "value": 2467531,
+     "unit": "KSh",
+     "label": "variance"
+    },
+    {
+     "value": 764369744,
+     "unit": "KSh",
+     "label": "prior-year closing balance of payables due to the Revenue Fund, brought forward as nil"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Inaccuracies in the Revenue statements",
+    "quoted": true
+   },
+   "note": "Kshs.702,047,218 and Kshs.764,369,744 read from the page image (garbled in the text layer). The paragraph continues on PDF page 17. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-03",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 17,
+   "paragraph": "Basis for Disclaimer of Opinion 3",
+   "section": "financial_statements",
+   "title": "Receipts outside the Revenue Fund without explanatory notes",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 702047319,
+     "unit": "KSh",
+     "label": "other receipts not through the Revenue Fund"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Other Receipts not through County Revenue Fund (CRF)",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-04",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 17,
+   "paragraph": "Basis for Disclaimer of Opinion 4",
+   "section": "financial_statements",
+   "title": "No bank account register; unexplained reconciling items and an unexplained variance on two accounts",
+   "category": "cash_and_bank",
+   "amounts": [
+    {
+     "value": 3482138,
+     "unit": "KSh",
+     "label": "receipts in bank not in the cash book"
+    },
+    {
+     "value": 30830,
+     "unit": "KSh",
+     "label": "bank charges not in the cash book"
+    },
+    {
+     "value": 3075743,
+     "unit": "KSh",
+     "label": "receipts in the cash book not in the bank"
+    },
+    {
+     "value": 38645822,
+     "unit": "KSh",
+     "label": "unexplained variance on two accounts"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Weaknesses in Cash Management",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-05",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 17,
+   "paragraph": "Basis for Disclaimer of Opinion 5",
+   "section": "financial_statements",
+   "title": "Own-source revenue streams without ledgers, receipts or registers",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 1509121029,
+     "unit": "KSh",
+     "label": "own-source revenue"
+    },
+    {
+     "value": 98551263,
+     "unit": "KSh",
+     "label": "parking fees"
+    },
+    {
+     "value": 170957830,
+     "unit": "KSh",
+     "label": "advertising fees"
+    },
+    {
+     "value": 8608602,
+     "unit": "KSh",
+     "label": "public health service fees"
+    },
+    {
+     "value": 672749689,
+     "unit": "KSh",
+     "label": "hospital fees"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Own Source of Revenue",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 18; the report also notes the motorcycle parking fee in the county finance law was not collected. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-06",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 18,
+   "paragraph": "Basis for Disclaimer of Opinion 6",
+   "section": "financial_statements",
+   "title": "Revenue withdrawn from the mobile-money collection account instead of being banked",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 6415821,
+     "unit": "KSh",
+     "label": "withdrawn from the collection account instead of transferred to the bank"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unbanked Own Source of Revenue",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 19. Account numbers are not repeated here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-07",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 19,
+   "paragraph": "Basis for Disclaimer of Opinion 7",
+   "section": "financial_statements",
+   "title": "Liquor licence revenue still collected outside the automated system",
+   "category": "ict",
+   "amounts": [
+    {
+     "value": 20689030,
+     "unit": "KSh",
+     "label": "liquor licensing fees"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Automate Liquor Revenue Collection",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-08",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 19,
+   "paragraph": "Basis for Disclaimer of Opinion 8",
+   "section": "financial_statements",
+   "title": "Revenue arrears without an ageing analysis or supporting records",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 1223717801,
+     "unit": "KSh",
+     "label": "land rates arrears"
+    },
+    {
+     "value": 1862474,
+     "unit": "KSh",
+     "label": "property rent arrears"
+    },
+    {
+     "value": 1225580275,
+     "unit": "KSh",
+     "label": "total arrears"
+    },
+    {
+     "value": 23651393,
+     "unit": "KSh",
+     "label": "arrears received in the year, unsupported"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Revenue Arrears",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-09",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 19,
+   "paragraph": "Basis for Disclaimer of Opinion 9",
+   "section": "financial_statements",
+   "title": "Arrears outstanding for more than a year with no recovery strategy",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 1223717801,
+     "unit": "KSh",
+     "label": "land rates arrears"
+    },
+    {
+     "value": 1862474,
+     "unit": "KSh",
+     "label": "property rent arrears"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Long Outstanding Arrears of Revenue",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-10",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 20,
+   "paragraph": "Basis for Disclaimer of Opinion 10",
+   "section": "financial_statements",
+   "title": "Collected revenue not paid into the Revenue Fund within five working days",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 702047319,
+     "unit": "KSh",
+     "label": "balance due for disbursement"
+    },
+    {
+     "value": 2467430,
+     "unit": "KSh",
+     "label": "bank balances"
+    },
+    {
+     "value": 699579889,
+     "unit": "KSh",
+     "label": "unexplained difference"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Disburse Collected Revenue",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2023-24-11",
+   "entity": "receiver_of_revenue",
+   "fy": "2023/24",
+   "doc_id": "audit-kisumu-ror-2023-24",
+   "page": 20,
+   "paragraph": "Basis for Disclaimer of Opinion 11",
+   "section": "financial_statements",
+   "title": "Own-source revenue 34% below budget",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 2282844694,
+     "unit": "KSh",
+     "label": "budgeted receipts"
+    },
+    {
+     "value": 1509121029,
+     "unit": "KSh",
+     "label": "actual receipts"
+    },
+    {
+     "value": 773723667,
+     "unit": "KSh",
+     "label": "under-collection (34%)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Budgetary Control and Performance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2022-23-01",
+   "entity": "county_revenue_fund",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-crf-2022-23",
+   "page": 21,
+   "paragraph": "Basis for Qualified Opinion 1",
+   "section": "financial_statements",
+   "title": "Own-source revenue streams differ between the Revenue Fund and the Receiver of Revenue statements",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 695113273,
+     "unit": "KSh",
+     "label": "own-source revenue in the Revenue Fund statements"
+    },
+    {
+     "value": 27500,
+     "unit": "KSh",
+     "label": "parking fees variance"
+    },
+    {
+     "value": 3711768,
+     "unit": "KSh",
+     "label": "hire of county assets: in the Receiver statements only"
+    },
+    {
+     "value": 586001,
+     "unit": "KSh",
+     "label": "conservancy administration: in the Receiver statements only"
+    },
+    {
+     "value": 2546840,
+     "unit": "KSh",
+     "label": "park fees: in the Receiver statements only"
+    },
+    {
+     "value": 10609759,
+     "unit": "KSh",
+     "label": "fines, penalties and forfeiture variance"
+    },
+    {
+     "value": 26764620,
+     "unit": "KSh",
+     "label": "miscellaneous receipts: in the Receiver statements only"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unreconciled Variances in Own Source Revenue",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2022-23-02",
+   "entity": "county_revenue_fund",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-crf-2022-23",
+   "page": 21,
+   "paragraph": "Basis for Qualified Opinion 2",
+   "section": "financial_statements",
+   "title": "Revenue Fund bank balance differs from the fund balance in the statements",
+   "category": "cash_and_bank",
+   "amounts": [
+    {
+     "value": 234335252,
+     "unit": "KSh",
+     "label": "Revenue Fund bank account balance"
+    },
+    {
+     "value": 2021612102,
+     "unit": "KSh",
+     "label": "fund balance in the statements"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unreconciled Fund Balance",
+    "quoted": true
+   },
+   "note": "The 2023/24 Revenue Fund report (record audit-kisumu-crf-2023-24-01) raises the same two balances as an unexplained opening-balance variance. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2022-23-03",
+   "entity": "county_revenue_fund",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-crf-2022-23",
+   "page": 22,
+   "paragraph": "Other Matter 1",
+   "section": "other_matter",
+   "title": "Exchequer releases arrived at the end of June and in July for the 2022/23 budget",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 8533526659,
+     "unit": "KSh",
+     "label": "transfers to the County Executive"
+    },
+    {
+     "value": 594888816,
+     "unit": "KSh",
+     "label": "received towards the end of June 2023"
+    },
+    {
+     "value": 1389758573,
+     "unit": "KSh",
+     "label": "released in July 2023 for the 2022/23 budget"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Delay of Exchequer Releases",
+    "quoted": true
+   },
+   "note": "The same amounts appear in the County Executive report for 2022/23 (record audit-kisumu-exec-2022-23-10). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2022-23-04",
+   "entity": "county_revenue_fund",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-crf-2022-23",
+   "page": 22,
+   "paragraph": "Other Matter 2",
+   "section": "other_matter",
+   "title": "Follow-up of prior-year audit recommendations not updated for 2021/22 issues",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "Other Matter 2: the appendix on prior-year recommendations was not updated for issues raised in 2021/22, and the delay in resolving them was not explained."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Progress on Follow Up of Prior Year Auditor's Recommendations",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-crf-2022-23-05",
+   "entity": "county_revenue_fund",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-crf-2022-23",
+   "page": 22,
+   "paragraph": "Basis for Conclusion (lawfulness)",
+   "section": "lawfulness",
+   "title": "Withdrawals to the County Executive without evidence of Controller of Budget authorisation",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 8533526659,
+     "unit": "KSh",
+     "label": "transfers to the County Executive"
+    },
+    {
+     "value": 1380291492,
+     "unit": "KSh",
+     "label": "withdrawals without evidence of Controller of Budget authorisation"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Transfers to the County Executive",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 23. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-01",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 19,
+   "paragraph": "Basis for Adverse Opinion 1",
+   "section": "financial_statements",
+   "title": "Receipts outside the Revenue Fund without explanatory notes",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 612285307,
+     "unit": "KSh",
+     "label": "other receipts not through the Revenue Fund"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Other Receipts not Through CRF",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-02",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 19,
+   "paragraph": "Basis for Adverse Opinion 2",
+   "section": "financial_statements",
+   "title": "Revenue streams differ between the general ledger and the statements",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 1209024497,
+     "unit": "KSh",
+     "label": "own-source revenue"
+    },
+    {
+     "value": 4417362,
+     "unit": "KSh",
+     "label": "land and plot rent variance"
+    },
+    {
+     "value": 9273930,
+     "unit": "KSh",
+     "label": "single business permit variance"
+    },
+    {
+     "value": 2855029,
+     "unit": "KSh",
+     "label": "property rent variance"
+    },
+    {
+     "value": 27341281,
+     "unit": "KSh",
+     "label": "parking fees variance"
+    },
+    {
+     "value": 13274415,
+     "unit": "KSh",
+     "label": "market fees variance"
+    },
+    {
+     "value": 12797389,
+     "unit": "KSh",
+     "label": "advertisement fee variance"
+    },
+    {
+     "value": 14513034,
+     "unit": "KSh",
+     "label": "hospital fees variance"
+    },
+    {
+     "value": 913007,
+     "unit": "KSh",
+     "label": "public health service fee variance"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Variances between General Ledger and Financial Statements",
+    "quoted": true
+   },
+   "note": "Eight streams in the report table; the variances are printed without consistent signs and are kept as unsigned amounts here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-03",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 20,
+   "paragraph": "Basis for Adverse Opinion 3",
+   "section": "financial_statements",
+   "title": "2021/22 comparatives differ from the audited 2021/22 statements",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 234663172,
+     "unit": "KSh",
+     "label": "other receipts not through the Revenue Fund, comparative"
+    },
+    {
+     "value": 315107339,
+     "unit": "KSh",
+     "label": "same item, audited 2021/22"
+    },
+    {
+     "value": 80444167,
+     "unit": "KSh",
+     "label": "variance"
+    },
+    {
+     "value": 250458520,
+     "unit": "KSh",
+     "label": "payables due to the Revenue Fund, comparative"
+    },
+    {
+     "value": 330902687,
+     "unit": "KSh",
+     "label": "same item, audited 2021/22"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Inaccuracies in Comparative Balances",
+    "quoted": true
+   },
+   "note": "The report table also prints the balance due for disbursement at 330,902,677 against the comparative 250,458,520 (variance 80,444,157), one digit different from the payables row; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-04",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 20,
+   "paragraph": "Basis for Adverse Opinion 4",
+   "section": "financial_statements",
+   "title": "Bank balances in five accounts without reconciliations or bank statements",
+   "category": "cash_and_bank",
+   "amounts": [
+    {
+     "value": 53582514,
+     "unit": "KSh",
+     "label": "bank balance in five accounts"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Bank Balances",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-05",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 20,
+   "paragraph": "Basis for Adverse Opinion 5",
+   "section": "financial_statements",
+   "title": "Revenue from five streams without analyses or ledgers",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 58259756,
+     "unit": "KSh",
+     "label": "revenue from five streams"
+    },
+    {
+     "value": 14036005,
+     "unit": "KSh",
+     "label": "cess"
+    },
+    {
+     "value": 14884791,
+     "unit": "KSh",
+     "label": "administration control fees and charges"
+    },
+    {
+     "value": 2546840,
+     "unit": "KSh",
+     "label": "park fees"
+    },
+    {
+     "value": 27500,
+     "unit": "KSh",
+     "label": "other fines, penalties and forfeiture fees"
+    },
+    {
+     "value": 26764620,
+     "unit": "KSh",
+     "label": "miscellaneous receipts"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Receipt Balances",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 21. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-06",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 21,
+   "paragraph": "Basis for Adverse Opinion 6",
+   "section": "financial_statements",
+   "title": "No valuation roll for land and property rates",
+   "category": "revenue",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Lack of Valuation Roll",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-07",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 21,
+   "paragraph": "Basis for Adverse Opinion 7",
+   "section": "financial_statements",
+   "title": "Land rate and property rent arrears without ageing or recovery measures",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 1247369194,
+     "unit": "KSh",
+     "label": "land and plot rate arrears"
+    },
+    {
+     "value": 1862474,
+     "unit": "KSh",
+     "label": "property rent arrears"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Long Outstanding Land Rates",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-08",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 22,
+   "paragraph": "Emphasis of Matter",
+   "section": "emphasis_of_matter",
+   "title": "Own-source revenue 32% below budget",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 1762226587,
+     "unit": "KSh",
+     "label": "budgeted receipts"
+    },
+    {
+     "value": 1209024497,
+     "unit": "KSh",
+     "label": "actual receipts"
+    },
+    {
+     "value": 553202090,
+     "unit": "KSh",
+     "label": "shortfall (32% of the budget)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Budgetary Control and Performance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-09",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 22,
+   "paragraph": "Other Matter",
+   "section": "other_matter",
+   "title": "Prior-year audit matters not resolved",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "Other Matter paragraph: issues raised in the previous year's report were not resolved or explained."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unresolved Prior Year Audit Matters",
+    "quoted": true
+   },
+   "note": "A general statement; the report does not list the paragraphs. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-10",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 22,
+   "paragraph": "Basis for Conclusion (lawfulness) 1",
+   "section": "lawfulness",
+   "title": "Land rates 39% below budget, and waivers granted without evidence of the conditions or justification",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 243083466,
+     "unit": "KSh",
+     "label": "land rates budget"
+    },
+    {
+     "value": 149897898,
+     "unit": "KSh",
+     "label": "land rates collected"
+    },
+    {
+     "value": 93185568,
+     "unit": "KSh",
+     "label": "under-collection (39%)"
+    },
+    {
+     "value": 4337833,
+     "unit": "KSh",
+     "label": "waivers to ten individuals and three companies or associations"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Land Rates Waiver",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 23. Beneficiaries are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-11",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 23,
+   "paragraph": "Basis for Conclusion (lawfulness) 2",
+   "section": "lawfulness",
+   "title": "A sub-county hospital banked its revenue into the Revenue Fund instead of its own account, without reconciliations",
+   "category": "cash_and_bank",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Lack of a Revenue Bank Account",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-ror-2022-23-12",
+   "entity": "receiver_of_revenue",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-ror-2022-23",
+   "page": 23,
+   "paragraph": "Basis for Conclusion (internal controls)",
+   "section": "internal_controls",
+   "title": "Two hospitals still collected revenue manually",
+   "category": "ict",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Automate Revenue Collection",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-01",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 42,
+   "paragraph": "Basis for Qualified Opinion 1",
+   "section": "financial_statements",
+   "title": "Subsistence allowances to four staff implying 100 to 186 days away, and hotel payments without procurement records",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 338905188,
+     "unit": "KSh",
+     "label": "use of goods and services"
+    },
+    {
+     "value": 125386629,
+     "unit": "KSh",
+     "label": "domestic travel and subsistence"
+    },
+    {
+     "value": 9705000,
+     "unit": "KSh",
+     "label": "daily subsistence allowances to four staff"
+    },
+    {
+     "value": 26311246,
+     "unit": "KSh",
+     "label": "paid to a travel agent and three hotel companies"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unconfirmed Domestic Travel and Subsistence Allowance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-02",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 42,
+   "paragraph": "Basis for Qualified Opinion 2",
+   "section": "financial_statements",
+   "title": "63 of 81 foreign travel payments made in May, without explanation",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 19198416,
+     "unit": "KSh",
+     "label": "foreign travel and subsistence"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unconfirmed Foreign Travel",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-03",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 43,
+   "paragraph": "Emphasis of Matter 1",
+   "section": "emphasis_of_matter",
+   "title": "Receipts and spending each 7% below the final budget",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 933886220,
+     "unit": "KSh",
+     "label": "final budget"
+    },
+    {
+     "value": 869794309,
+     "unit": "KSh",
+     "label": "actual receipts"
+    },
+    {
+     "value": 64091911,
+     "unit": "KSh",
+     "label": "under-funding (7%)"
+    },
+    {
+     "value": 864013071,
+     "unit": "KSh",
+     "label": "actual expenditure"
+    },
+    {
+     "value": 69873149,
+     "unit": "KSh",
+     "label": "under-expenditure (7%)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Budgetary Control and Performance",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-04",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 43,
+   "paragraph": "Emphasis of Matter 2",
+   "section": "emphasis_of_matter",
+   "title": "Pending bills not settled in the year they arose",
+   "category": "pending_bills",
+   "amounts": [
+    {
+     "value": 19433977,
+     "unit": "KSh",
+     "label": "pending accounts payable at 30 June 2023"
+    },
+    {
+     "value": 19890469,
+     "unit": "KSh",
+     "label": "pending accounts payable at 30 June 2022"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Pending Bills",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-05",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 44,
+   "paragraph": "Basis for Conclusion (lawfulness) 1",
+   "section": "lawfulness",
+   "title": "Payment to the County Assemblies Forum, whose costs the law places on the national budget",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 56085019,
+     "unit": "KSh",
+     "label": "other operating expenses"
+    },
+    {
+     "value": 9000000,
+     "unit": "KSh",
+     "label": "paid to the County Assemblies Forum"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Irregular Payment to County Assemblies Forum (CAF)",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-06",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 44,
+   "paragraph": "Basis for Conclusion (lawfulness) 2",
+   "section": "lawfulness",
+   "title": "Eight employees with net pay below one third of basic salary",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the One Third of Basic Salary Rule",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-07",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 44,
+   "paragraph": "Basis for Conclusion (lawfulness) 3",
+   "section": "lawfulness",
+   "title": "One officer in an acting position for more than six months",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Acting Position over Six Months",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-08",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 44,
+   "paragraph": "Basis for Conclusion (lawfulness) 4",
+   "section": "lawfulness",
+   "title": "Salaries for 22 staff and three members paid from spreadsheets outside the integrated payroll",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment of Salaries Outside the Integrated Personnel and Payroll Database (IPPD)",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 45. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-09",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 45,
+   "paragraph": "Basis for Conclusion (lawfulness) 5",
+   "section": "lawfulness",
+   "title": "147 voided payment transactions without supporting documents",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 132077994,
+     "unit": "KSh",
+     "label": "value of 147 voided transactions"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Voided Transactions",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2022-23-10",
+   "entity": "county_assembly",
+   "fy": "2022/23",
+   "doc_id": "audit-kisumu-assembly-2022-23",
+   "page": 45,
+   "paragraph": "Basis for Conclusion (internal controls)",
+   "section": "internal_controls",
+   "title": "No human resource or recruitment plans; 12 approved posts unfilled",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Adhere to Human Resource Requirements",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   }
  ],
  "same_items": [],
@@ -3576,6 +5669,86 @@
    "assets": {
     "2022/23": 2
    }
+  },
+  "county_assembly": {
+   "financial_reporting": {
+    "2023/24": 1,
+    "2022/23": 1
+   },
+   "pending_bills": {
+    "2023/24": 1,
+    "2022/23": 1
+   },
+   "unsupported_expenditure": {
+    "2023/24": 2,
+    "2022/23": 2
+   },
+   "budget_control": {
+    "2023/24": 1,
+    "2022/23": 1
+   },
+   "governance": {
+    "2023/24": 3
+   },
+   "payroll": {
+    "2023/24": 3,
+    "2022/23": 4
+   },
+   "projects": {
+    "2023/24": 2
+   },
+   "assets": {
+    "2023/24": 1
+   },
+   "transfers": {
+    "2022/23": 1
+   }
+  },
+  "county_revenue_fund": {
+   "financial_reporting": {
+    "2023/24": 1
+   },
+   "transfers": {
+    "2023/24": 3,
+    "2022/23": 2
+   },
+   "budget_control": {
+    "2023/24": 2
+   },
+   "revenue": {
+    "2022/23": 1
+   },
+   "cash_and_bank": {
+    "2022/23": 1
+   },
+   "governance": {
+    "2022/23": 1
+   }
+  },
+  "receiver_of_revenue": {
+   "financial_reporting": {
+    "2023/24": 2,
+    "2022/23": 1
+   },
+   "revenue": {
+    "2023/24": 6,
+    "2022/23": 6
+   },
+   "cash_and_bank": {
+    "2023/24": 1,
+    "2022/23": 2
+   },
+   "ict": {
+    "2023/24": 1,
+    "2022/23": 1
+   },
+   "budget_control": {
+    "2023/24": 1,
+    "2022/23": 1
+   },
+   "governance": {
+    "2022/23": 1
+   }
   }
  },
  "gaps": [
@@ -3623,20 +5796,6 @@
   },
   {
    "entity": "county_assembly",
-   "fy": "2022/23",
-   "doc_id": "audit-kisumu-assembly-2022-23",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_assembly",
-   "fy": "2023/24",
-   "doc_id": "audit-kisumu-assembly-2023-24",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_assembly",
    "fy": "2024/25",
    "doc_id": "audit-kisumu-assembly-2024-25",
    "status": "not yet coded",
@@ -3651,20 +5810,6 @@
   },
   {
    "entity": "county_revenue_fund",
-   "fy": "2022/23",
-   "doc_id": "audit-kisumu-crf-2022-23",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_revenue_fund",
-   "fy": "2023/24",
-   "doc_id": "audit-kisumu-crf-2023-24",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_revenue_fund",
    "fy": "2024/25",
    "doc_id": "audit-kisumu-crf-2024-25",
    "status": "not yet coded",
@@ -3674,20 +5819,6 @@
    "entity": "receiver_of_revenue",
    "fy": "2021/22",
    "doc_id": "audit-kisumu-ror-2021-22",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "receiver_of_revenue",
-   "fy": "2022/23",
-   "doc_id": "audit-kisumu-ror-2022-23",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "receiver_of_revenue",
-   "fy": "2023/24",
-   "doc_id": "audit-kisumu-ror-2023-24",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   },
