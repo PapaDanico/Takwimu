@@ -183,3 +183,15 @@ Conclusion: the `licence_check_needed` flags for KNBS GCP, the Siaya abstract 20
     - 2.2.1 weights and measures: category and unit;
     - 2.3.5 beehives, 2.3.9 irrigated acreage and 3.1.9 trees planted: sub-county.
   - New test: no two values in a table may share row and column unless `age_group`, `sub_county` or `ward` tells them apart.
+- Release 19 evidence (28 Nov 2026, merged as main 7f18bbc), all held:
+  - `findings`: 104 coded Auditor-General findings, from the County Executive 2023/24 (48) and 2022/23 (56) reports.
+  - `departments`: CoB budget, exchequer, expenditure and absorption by department, FY 2021/22-2024/25; 58 rows read from page images.
+    - Every department column sums to its printed total, and all 24 totals agree with `counties-cob.json`.
+    - One source inconsistency is kept: in 2021/22 the Office of the Governor's recurrent absorption is printed as 38.3%, but its own amounts give 81.4%.
+- After Release 19 (next PR):
+  - County Assembly 2023/24 findings: 14.
+  - KDHS 2014 Kisumu county values (FR308): 14 indicators. These give the 2014 end of the ten-year health pair that Siaya already has in `history.json`; they are public, labelled Provisional.
+- CoB FY2019/20 annual county report: still a gap.
+  - cob.go.ke serves it behind a bot check, which was not bypassed.
+  - A Parliament library search (DSpace discover API, 28 Nov 2026) finds only the Senate committee's report on it (item a33fe8b9), not the CoB report itself.
+  - FY 2019/20 therefore stays on county sources (the CFSP 2021 quotation) in the ledger.
