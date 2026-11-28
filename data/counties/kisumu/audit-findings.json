@@ -11170,6 +11170,501 @@
     "quoted": true
    },
    "note": "The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-01",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 57,
+   "paragraph": "Basis for Qualified Opinion 1",
+   "section": "financial_statements",
+   "title": "Statements do not state the reporting basis chosen or the elements not yet recognised under the transitional provisions",
+   "category": "financial_reporting",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with Transitional IPSAS Reporting Template",
+    "quoted": true
+   },
+   "note": "The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-02",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 57,
+   "paragraph": "Basis for Qualified Opinion 2",
+   "section": "financial_statements",
+   "title": "Chambers work-in-progress certificates paid without re-measured bills of quantities; equipment total differs from the note",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 350936259,
+     "unit": "KSh",
+     "label": "property, plant and equipment"
+    },
+    {
+     "value": 70836833,
+     "unit": "KSh",
+     "label": "work-in-progress additions"
+    },
+    {
+     "value": 34631406,
+     "unit": "KSh",
+     "label": "certificate 5B (as printed here)"
+    },
+    {
+     "value": 350942040,
+     "unit": "KSh",
+     "label": "same in Note 14"
+    },
+    {
+     "value": 5781,
+     "unit": "KSh",
+     "label": "unreconciled variance"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Additions on Work in Progress",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 58. Certificate 5A is printed as Kshs.36,205,426.70 (not stored as a whole-shilling amount); 5A plus 5B is 70,836,832.70. Contractor not named here. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-03",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 58,
+   "paragraph": "Basis for Qualified Opinion 3",
+   "section": "financial_statements",
+   "title": "Transfers from the County Revenue Fund exceed the Fund's recorded transfers to the Assembly",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 1074231922,
+     "unit": "KSh",
+     "label": "transfers in the Assembly's statements"
+    },
+    {
+     "value": 1015692620,
+     "unit": "KSh",
+     "label": "transfers in the County Revenue Fund's statements"
+    },
+    {
+     "value": 58539302,
+     "unit": "KSh",
+     "label": "unexplained variance"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Variances in Transfers between County Assembly and County Revenue Fund",
+    "quoted": true
+   },
+   "note": "The same variance is reported from the Fund side in audit-kisumu-crf-2024-25-01. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-04",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 58,
+   "paragraph": "Emphasis of Matter",
+   "section": "emphasis_of_matter",
+   "title": "Receipts 8% below budget",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 1102019672,
+     "unit": "KSh",
+     "label": "receipts budget"
+    },
+    {
+     "value": 86327052,
+     "unit": "KSh",
+     "label": "under-funding"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Budgetary Control and Performance",
+    "quoted": true
+   },
+   "note": "Actual receipts here are 1,015,692,620, the County Revenue Fund's figure, not the 1,074,231,922 in paragraph 3. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-05",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 58,
+   "paragraph": "Other Matter",
+   "section": "other_matter",
+   "title": "Eight 2023/24 issues unresolved",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "The report lists eight 2023/24 issues as unresolved."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unresolved Prior Year Issues",
+    "quoted": true
+   },
+   "note": "The table on PDF page 59 is partly illegible; legible items include statutory deduction delays, ethnic composition, the Assembly chambers works and foreign travel. The paragraph says \"audit of the College\", an apparent drafting error; kept as printed. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-06",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 60,
+   "paragraph": "Basis for Conclusion 1",
+   "section": "lawfulness",
+   "title": "87.1% of staff from one community, above the one-third limit",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "Listed among the unresolved 2023/24 issues."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with Law on Ethnic Composition",
+    "quoted": true
+   },
+   "note": "85 employees, 74 (87.1%) from one community. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-07",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 60,
+   "paragraph": "Basis for Conclusion 2",
+   "section": "lawfulness",
+   "title": "Procurement capacity levy not deducted from contract payments",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 57190972,
+     "unit": "KSh",
+     "label": "contract payments"
+    },
+    {
+     "value": 17157,
+     "unit": "KSh",
+     "label": "levy not deducted (0.03%)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Deduct Capacity Levy on Contracts Issued",
+    "quoted": true
+   },
+   "note": "The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-08",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 60,
+   "paragraph": "Basis for Conclusion 3",
+   "section": "lawfulness",
+   "title": "Mandatory procurement reports not sent to the regulator",
+   "category": "procurement",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Submit Reports to Public Procurement Regulatory Authority",
+    "quoted": true
+   },
+   "note": "The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-09",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 60,
+   "paragraph": "Basis for Conclusion 4",
+   "section": "lawfulness",
+   "title": "Tax, pension and loan deductions remitted late",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 369565089,
+     "unit": "KSh",
+     "label": "compensation of employees"
+    },
+    {
+     "value": 74421455,
+     "unit": "KSh",
+     "label": "deductions remitted late (as printed)"
+    },
+    {
+     "value": 41560064,
+     "unit": "KSh",
+     "label": "PAYE"
+    },
+    {
+     "value": 7609037,
+     "unit": "KSh",
+     "label": "pension"
+    },
+    {
+     "value": 23516878,
+     "unit": "KSh",
+     "label": "car loan and mortgage"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "Listed among the unresolved 2023/24 issues."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with Remittance of Statutory Deductions",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 61, where the car loan figure is printed \"23,516.878\" (stop for comma), confirmed on the page image. The three parts sum to 72,685,979, not the printed 74,421,455; kept as printed. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-10",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 61,
+   "paragraph": "Basis for Conclusion 5",
+   "section": "lawfulness",
+   "title": "Three of four bank accounts without County Treasury approval",
+   "category": "cash_and_bank",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Lack of Approval for Opening Bank Accounts",
+    "quoted": true
+   },
+   "note": "The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-11",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 61,
+   "paragraph": "Basis for Conclusion 6",
+   "section": "lawfulness",
+   "title": "Payment for residence works made from the retention account",
+   "category": "cash_and_bank",
+   "amounts": [
+    {
+     "value": 1494982,
+     "unit": "KSh",
+     "label": "paid from the retention account"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Irregular Payments from Retention Account",
+    "quoted": true
+   },
+   "note": "Company not named here. The report dates the payment 8 April 2024. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-12",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 61,
+   "paragraph": "Basis for Conclusion 7",
+   "section": "lawfulness",
+   "title": "Assembly chambers 65% complete after the contract was assigned; not accessible beyond the lift; milestones late",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 418356349,
+     "unit": "KSh",
+     "label": "contract sum"
+    },
+    {
+     "value": 223498967,
+     "unit": "KSh",
+     "label": "paid to date (as printed)"
+    },
+    {
+     "value": 72340498,
+     "unit": "KSh",
+     "label": "certificate 1"
+    },
+    {
+     "value": 40150737,
+     "unit": "KSh",
+     "label": "certificate 2"
+    },
+    {
+     "value": 24363147,
+     "unit": "KSh",
+     "label": "certificate 3"
+    },
+    {
+     "value": 50439158,
+     "unit": "KSh",
+     "label": "certificate 4"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "Listed among the unresolved 2023/24 issues."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Delayed Completion of Ultra-Modern Assembly Chambers Office and Associated Works",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 62. Certificates 5 and 6 are printed with cents (36,205,426.71 and 34,631,406.29); the six certificates sum to 258,130,373, not the printed 223,498,967; kept as printed. Contractor and assignee not named here. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-13",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 62,
+   "paragraph": "Internal controls",
+   "section": "internal_controls",
+   "title": "No internal audit report discussed by the audit committee in four quarters",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Implementation of Internal Audit Work Plan for the Year 2024/2025",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 63. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-14",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 63,
+   "paragraph": "Internal controls 1",
+   "section": "internal_controls",
+   "title": "Internal audit covered one of four planned areas; two of three posts filled",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Inadequate Internal Audit Coverage",
+    "quoted": true
+   },
+   "note": "The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-15",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 63,
+   "paragraph": "Internal controls 2",
+   "section": "internal_controls",
+   "title": "64 employees with net pay below one-third of basic pay",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with Two Thirds of Basic Salary Rule",
+    "quoted": true
+   },
+   "note": "The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-assembly-2024-25-16",
+   "entity": "county_assembly",
+   "fy": "2024/25",
+   "doc_id": "audit-kisumu-assembly-2024-25",
+   "page": 63,
+   "paragraph": "Internal controls 3",
+   "section": "internal_controls",
+   "title": "Payroll overdraft without Assembly approval, treasury reports or a ceiling",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Bank Overdraft not Supported with Approval",
+    "quoted": true
+   },
+   "note": "The bank is not named in the report. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
   }
  ],
  "same_items": [],
@@ -11262,7 +11757,8 @@
   "county_assembly": {
    "financial_reporting": {
     "2023/24": 1,
-    "2022/23": 1
+    "2022/23": 1,
+    "2024/25": 1
    },
    "pending_bills": {
     "2023/24": 1,
@@ -11281,22 +11777,26 @@
     "2022/23": 1,
     "2021/22": 1,
     "2020/21": 1,
-    "2019/20": 1
+    "2019/20": 1,
+    "2024/25": 1
    },
    "governance": {
     "2023/24": 3,
     "2021/22": 1,
     "2020/21": 2,
-    "2019/20": 3
+    "2019/20": 3,
+    "2024/25": 5
    },
    "payroll": {
     "2023/24": 3,
     "2022/23": 4,
     "2021/22": 3,
-    "2019/20": 4
+    "2019/20": 4,
+    "2024/25": 2
    },
    "projects": {
-    "2023/24": 2
+    "2023/24": 2,
+    "2024/25": 2
    },
    "assets": {
     "2023/24": 1,
@@ -11305,14 +11805,19 @@
    "transfers": {
     "2022/23": 1,
     "2021/22": 1,
-    "2020/21": 1
+    "2020/21": 1,
+    "2024/25": 1
    },
    "procurement": {
     "2021/22": 2,
-    "2019/20": 1
+    "2019/20": 1,
+    "2024/25": 2
    },
    "imprest": {
     "2020/21": 1
+   },
+   "cash_and_bank": {
+    "2024/25": 2
    }
   },
   "county_revenue_fund": {
@@ -11421,13 +11926,6 @@
    "entity": "county_executive",
    "fy": "2024/25",
    "doc_id": "audit-kisumu-exec-2024-25",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_assembly",
-   "fy": "2024/25",
-   "doc_id": "audit-kisumu-assembly-2024-25",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   },
