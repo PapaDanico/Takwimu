@@ -37,6 +37,10 @@ slugs.forEach((slug) => {
       if (doc) ok(doc.pdf_pages.includes(x.page), `${p.id}: page ${x.page} is not a listed page of ${x.doc_id}`);
       if (doc && x.fy) ok(doc.fy === x.fy, `${p.id}: fy ${x.fy} differs from ${x.doc_id} (${doc.fy})`);
     });
+    if (p.status === 'planned') {
+      ok(Boolean(p.planned) && p.amounts.length === 0, `${p.id}: planned project needs a planned block and no reported amounts`);
+      if (p.planned) ok(Boolean(docs[p.planned.doc_id]) && docs[p.planned.doc_id].pdf_pages.includes(p.planned.page), `${p.id}: planned page not in its document`);
+    } else ok(!p.planned && p.amounts.length > 0 && p.reported_status.length > 0, `${p.id}: implemented project needs amounts and a reported status`);
     p.amounts.forEach((a) => ok(a.kind === 'absorption_pct' ? a.unit === 'percent' && a.value <= 200 : a.unit === 'KSh', `${p.id}: ${a.kind} unit`));
     p.finding_ids.forEach((f) => ok(findings.has(f), `${p.id}: finding ${f} not in the findings file`));
     ok(p.status !== 'completed-reported' || p.reported_status.some((r) => /complet/i.test(r.remark_as_printed || '')), `${p.id}: completed-reported without a printed completion remark`);
