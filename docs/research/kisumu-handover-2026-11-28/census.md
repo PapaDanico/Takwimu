@@ -293,11 +293,12 @@ data/machine-checks.json: 4122 checks; agree 2435, disagree 80, not checkable 16
 
 ### kisumu
 
-data/counties/kisumu/machine-checks.json: 7540 checks; agree 2795, disagree 6, not checkable 4739.
+data/counties/kisumu/machine-checks.json: 7540 checks; agree 3262, disagree 7, not checkable 4271.
 
 | Dataset | Id | Value | Unit | Source | PDF page | First reading (method; as printed) | Second reading (method; result) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | kisumu-abstract | csa24-t1-4-21-kisumu-west-2019 | 1.81 | as printed (see table title) | KNBS-CSA-KISUMU-2024 | 127 | PDF text layer; 1.81 | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 1.81 (as printed (see table title)) in any scale. |
+| kisumu-departments | kisumu-dept-2021-22-public-works-roads-transport:exchequer_rec | 191.78 | KSh million | cob-report-2021-22 | 204 | not recorded (page has a text layer; taken as text layer); (not recorded) | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 191.78 (KSh million) in any scale. |
 | kisumu-fiscal-ledger | K060 | 1004.04 | KSh million | cob-report-2018-19 | 139 | PDF text layer; 1,004.04 [chart label, FY 2016/17] | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 1004.04 (KSh million) in any scale. |
 | kisumu-fiscal-ledger | K089 | 7246 | KSh million | cob-report-2018-19 | 143 | PDF text layer; Total 7,246 4,629 7,153 3,211 5,703 2,676 79.7 83.3 78.7 57.8 | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 7246 (KSh million) in any scale. |
 | kisumu-fiscal-ledger | K090 | 4629 | KSh million | cob-report-2018-19 | 143 | PDF text layer; Total 7,246 4,629 ... | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 4629 (KSh million) in any scale. |
@@ -313,7 +314,7 @@ data/counties/kisumu/machine-checks.json: 7540 checks; agree 2795, disagree 6, n
 - data/conflicts.json: 5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8
 - data/corrections.json: f06dced7faf20c73a2770b278261459d515307d605658406ac5d350450c032c5
 - data/counties-cob.json: cb4c26d09550a90eb161e064fb5bec51cc26c87c35faa314731488acb40e7907
-- data/counties/kisumu/abstract.json: ebf513649470829d8aca2333f39ce7cccbf62d442ea6cf4e88b990688818cbd2
+- data/counties/kisumu/abstract.json: bec8e6f8a5d1991379030dcf60a402ebc71af26bdc91b7d34cf4a9373c434f38
 - data/counties/kisumu/audit-findings.json: 489cb0e3db7763a92107623fd7c3296cb4dadc03a7148ef0ac3173ba2ba8de4f
 - data/counties/kisumu/audits.json: 14ae1130ef8241dcb7f4fce1a1b6e77d21b9b6efd7e19c6cd82582c857e64f2f
 - data/counties/kisumu/conflicts.json: b49f7faf3bc31234f6fd9f7bb1d6e828c8d548533659ebf74d6ce1cb4bd5502c
@@ -322,9 +323,9 @@ data/counties/kisumu/machine-checks.json: 7540 checks; agree 2795, disagree 6, n
 - data/counties/kisumu/fiscal-ledger.json: 7e44267ad9ee8cdd38c878e0ff6d22ea664652ffda39be0c3a1292dd4c2fe590
 - data/counties/kisumu/geography.json: 43ea031c26cbd3cc1f54d523f9400223bcdf0d2c51c804e0cb73baa8f9bcc552
 - data/counties/kisumu/indicators.json: e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234
-- data/counties/kisumu/machine-checks.json: e8a28d383425defbe24266efe6864f67f9e6b43b01f3cdabfaf4a07e8cded51b
+- data/counties/kisumu/machine-checks.json: 3c3029d464a8c61afa01cd683373c9676ece65fcb6cf125c5339eb5b3740e2a6
 - data/counties/kisumu/population.json: 45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6
-- data/counties/kisumu/review-packs.json: 05e8e7b4745d77bd43e3a42b0eb037df7f2a9fdd92017759a7ae678e0b14f65b
+- data/counties/kisumu/review-packs.json: 6225faa3c9180b9769ce7123a72ffe5e54e37925732fb7d381fc536e0b335fa5
 - data/counties/kisumu/wards-geo.json: c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6
 - data/county.json: d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5
 - data/cpi.json: 3c91c889abaecd66ab7ad17e96ad2aa81a31f943a585484e6b257e361c4924e1

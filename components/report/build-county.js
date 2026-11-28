@@ -67,9 +67,11 @@ function cobRows(c, key, label) {
   return DATA[file].years.flatMap((y, yi) => {
     const ci = y.counties.findIndex((r) => r.slug === c.slug);
     const r = y.counties[ci];
-    if (!r || !r[key] || r[key].value == null) return [];
+    // A value withdrawn in review is null here (masked) but keeps its row, which prints as withdrawn; a null the table
+    // itself records (status blank, doubtful or not in table) is a gap and is left out.
+    if (!r || !r[key] || r[key].value === undefined || (r[key].value === null && r[key].status)) return [];
     const out = [{ f: fig(file, P('years', yi, 'counties', ci, key, 'value'), { rec: r[key], label: `${c.m.name}: ${label}`, period: fyLabel(y.fy), source: y.source_id, page: r[key].pdf_page, printed: r[key].printed_page, confidence: 'OCR (read the same way for all 47 counties)', note: r[key].table }) }];
-    if (y.total_row && y.total_row[key] && y.total_row[key].value != null) out.push({ f: fig(file, P('years', yi, 'total_row', key, 'value'), { rec: y.total_row[key], label: `All 47 counties: ${label}`, period: fyLabel(y.fy), source: y.source_id, page: y.total_row[key].pdf_page, printed: y.total_row[key].printed_page, confidence: 'OCR (read the same way for all 47 counties)', note: y.total_row[key].table }) });
+    if (y.total_row && y.total_row[key] && y.total_row[key].value !== undefined && !(y.total_row[key].value === null && y.total_row[key].status)) out.push({ f: fig(file, P('years', yi, 'total_row', key, 'value'), { rec: y.total_row[key], label: `All 47 counties: ${label}`, period: fyLabel(y.fy), source: y.source_id, page: y.total_row[key].pdf_page, printed: y.total_row[key].printed_page, confidence: 'OCR (read the same way for all 47 counties)', note: y.total_row[key].table }) });
     return out;
   });
 }
