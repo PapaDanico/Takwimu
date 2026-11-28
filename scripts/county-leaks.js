@@ -51,6 +51,10 @@ function sentinelsFor(slug, kinds, only = null) {
       const ds = cr.datasetName(slug, 'findings');
       d.findings.forEach((f) => rec(ds, f.id, f));
       if (!only) add(d.meta.title, 'findings title');
+    } else if (kind === 'grants') {
+      const ds = cr.datasetName(slug, 'grants');
+      d.records.forEach((x) => rec(ds, x.id, x));
+      if (!only) add(d.meta.title, 'grants title');
     } else if (kind === 'library') {
       const ds = cr.datasetName(slug, 'library');
       d.documents.forEach((x) => rec(ds, x.document_id, x));
