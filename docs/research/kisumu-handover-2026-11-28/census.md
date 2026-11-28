@@ -91,7 +91,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | README Status | Ten-year series: FY 2013/14 to FY 2025/26 | 2013/14, 2025/26 | yes | data/history.json years |
 | README Status | Corrections: 17 corrections footnoted beside 26 values, 14 source-error records | 17, 26, 14 | yes | lib/correction-notes.js; lib/editorial.js sourceErrors() |
 | README Status | Kisumu (published 28 Nov 2026: hub, fiscal reconciliation, audit opinions, population, indicators, health, education, trade and markets, governance, agriculture and fisheries, water and environment, social protection, road safety and communications, budget by department, grants and partners, audit findings, research library, analysis, a three-page fiscal brief with PDF, wards and constituencies with IEBC boundary maps, sources under `app/counties/[slug]/`, built from `lib/county-registry.js` through `lib/county-pages.js`): 331 values (291 ledger, 35 audit opinions, 5 population), 36 ledger discrepancy cases, 38 explained conflict cases, 51 values marked "Needs page check", 0 approved | 331, 291, 35, 5, 38, 0 | yes | lib/county-review.js entries and counts; data/counties/kisumu/conflicts.json |
-| README Status | Site: 136 pages | 138 | **NO** | .html files under dist/ |
+| README Status | Site: 138 pages | 138 | yes | .html files under dist/ |
 | README Status | 92 downloadable datasets plus 1 link-only (IMF) | 92, 1, IMF | yes | lib/explore.js catalogue() files.csv |
 | README Status | 9 draft reports | 9 | yes | components/report/reports.json |
 | CLAUDE.md | lib/counties.js lists 47 counties; Siaya (/counties/siaya/ hub, old URLs kept) and Kisumu (from 28 Nov 2026) are published | 47, Siaya, Kisumu | yes | lib/counties.js |
@@ -310,7 +310,7 @@ data/counties/kisumu/machine-checks.json: 7852 checks; agree 3262, disagree 7, n
 ## Inputs (SHA-256)
 
 - .claude/CLAUDE.md: 43f48204cc77419300351a696ba768d9ff36b7d3cd893ee1c244066ff7899342
-- README.md: 3d56fd3cb46440335566ffdfd094a209af8aba24efc16bfd9b9d9e555817cdc8
+- README.md: bdc6a80779630ecd48604a00a810197ee48362bd8cff5605fff1c5e25ab12d52
 - components/report/reports.json: e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be
 - data/cbk.json: 6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86
 - data/conflicts.json: 5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8
