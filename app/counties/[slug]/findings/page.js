@@ -26,13 +26,20 @@ export default function CountyFindings({ params }) {
   const m = cp.meta(slug);
   const f = cp.findings(slug);
   const base = `/counties/${slug}/findings/`;
+  const cov = (() => {
+    const fys = [...new Set([...f.groups.map((g) => g.fy), ...f.gaps.map((g) => g.fy)])].sort();
+    const ents = [...new Set([...f.groups.map((g) => g.entity), ...f.gaps.map((g) => g.entity)])];
+    const rows = ents.map((e) => ({ entity: e, label: (f.groups.find((g) => g.entity === e) || f.gaps.find((g) => g.entity === e)).entityLabel,
+      cells: Object.fromEntries(fys.map((fy) => { const g = f.groups.find((x) => x.entity === e && x.fy === fy); const gap = f.gaps.find((x) => x.entity === e && x.fy === fy); return [fy, g ? { coded: true, n: g.list.length } : gap ? { coded: false } : null]; })) }));
+    return { fys, rows };
+  })();
   const gid = (g) => `f-${g.entity}-${g.fy.replace('/', '-')}`;
   return (<>
     <main id="main" className="wrap page">
       <PageHead county={{ slug, name: m.name }} eyebrow="Audit findings" title="Audit findings"
         sub={`What the Auditor-General reported, paragraph by paragraph, on the accounts of ${m.name} County bodies: ${f.total} findings coded by topic, with the amounts the reports print. Offices and entities only; no person or firm is named.`}
         path={base} shareText={`${m.name}: audit findings`} />
-      <PageToc items={[['fi-topics', 'Findings by topic'], ...f.groups.map((g) => [gid(g), `${g.entityLabel}, FY ${g.fy}`]), ['fi-gaps', 'Reports not yet coded']]} />
+      <PageToc items={[['fi-cov', 'Which reports are coded'], ['fi-topics', 'Findings by topic'], ...f.groups.map((g) => [gid(g), `${g.entityLabel}, FY ${g.fy}`]), ['fi-gaps', 'Reports not yet coded']]} />
 
       <section className="card gold" aria-labelledby="fi-read">
         <h2 id="fi-read">How to read this page</h2>
@@ -43,6 +50,19 @@ export default function CountyFindings({ params }) {
           <li>Topics are Takwimu&rsquo;s coding, so that years can be compared; one paragraph has one topic. A count of findings is not a measure of how serious they are.</li>
           <li>Most reports were read from a machine text layer (OCR) of the Parliament library copy, so findings are marked &ldquo;Needs page check&rdquo; until a person compares them with the page image.</li>
         </ul>
+      </section>
+
+      <section className="card" aria-labelledby="fi-cov">
+        <h2 id="fi-cov">Which reports are coded</h2>
+        <p className="how">Findings are shown only for reports that have been coded. A report that is held but not yet coded is not a clean report: its findings are simply not on this page yet.</p>
+        <TableWrap label={`${m.name}: audit reports coded, by entity and year`}>
+          <table className="data">
+            <caption className="sr-only">Auditor-General reports on {m.name} County bodies by entity and fiscal year: coded (with the number of findings) or held but not yet coded</caption>
+            <thead><tr><th scope="col">Audited body</th>{cov.fys.map((fy) => <th scope="col" key={fy}>FY {fy}</th>)}</tr></thead>
+            <tbody>{cov.rows.map((r) => <tr key={r.entity}><th scope="row">{r.label}</th>{cov.fys.map((fy) => <td key={fy}>{r.cells[fy] ? (r.cells[fy].coded ? <b>{r.cells[fy].n} findings</b> : <span className="muted">Held, not yet coded</span>) : <span className="muted">&mdash;</span>}</td>)}</tr>)}</tbody>
+          </table>
+        </TableWrap>
+        <p className="how">&mdash; means no report for that body and year is held here; the full list of reports, with their hashes, is on the <Link href={`/counties/${slug}/audits/`}>audit opinions</Link> page.</p>
       </section>
 
       <section className="card" aria-labelledby="fi-topics">
@@ -57,7 +77,7 @@ export default function CountyFindings({ params }) {
             </tbody>
           </table>
         </TableWrap>
-        <p className="how">The two reports differ in how finely they split paragraphs into sub-items, so a change in a count can reflect the report&rsquo;s layout as well as the accounts.</p>
+        <p className="how">Amounts are never added up here: the same figure often appears in several findings, and a finding lists its total beside its sub-items. The reports differ in how finely they split paragraphs into sub-items, so a change in a count can reflect the report&rsquo;s layout as well as the accounts.</p>
       </section>
 
       {f.groups.map((g) => (

@@ -6,7 +6,7 @@ import TableWrap from '../../../../components/TableWrap';
 import CountyProvisional from '../../../../components/county/CountyProvisional';
 import CountyCite from '../../../../components/county/Cite';
 import { paramsFor } from '../../../../components/county/params';
-import { fmtFixed } from '../../../../lib/format';
+import { fmtFixed, fmtNum } from '../../../../lib/format';
 import * as cp from '../../../../lib/county-pages';
 import { pageMeta } from '../../../../lib/page-meta';
 
@@ -19,11 +19,11 @@ export function generateMetadata({ params }) {
 
 const SHORT = { budget_rec: 'Budget, recurrent', budget_dev: 'Budget, development', exchequer_rec: 'Exchequer, recurrent', exchequer_dev: 'Exchequer, development', expenditure_rec: 'Spent, recurrent', expenditure_dev: 'Spent, development', exp_to_exchequer_rec_pct: 'Spent / exchequer, recurrent %', exp_to_exchequer_dev_pct: 'Spent / exchequer, development %', absorption_rec_pct: 'Absorption, recurrent %', absorption_dev_pct: 'Absorption, development %' };
 
-function Cell({ c, mark }) {
+function Cell({ k, c, mark }) {
   if (c.status === 'dash') return <td data-obs-dash="true"><span className="muted" title="Printed as a dash">&ndash;</span></td>;
   if (c.value == null) return <td><span className="muted">Not printed</span></td>;
   if (c.review && c.review.hide) return <td><span className="muted withheld">{c.review.label}</span></td>;
-  return <td data-obs={c.key}>{fmtFixed(c.value, 2)}{mark ? <sup><a href={`#n-${mark.id}`} aria-label={`Note ${mark.n}`}>{mark.n}</a></sup> : null}</td>;
+  return <td data-obs={c.key}>{/_pct$/.test(k) ? fmtNum(c.value) : fmtFixed(c.value, 2)}{mark ? <sup><a href={`#n-${mark.id}`} aria-label={`Note ${mark.n}`}>{mark.n}</a></sup> : null}</td>;
 }
 
 export default function CountyDepartments({ params }) {
@@ -43,7 +43,7 @@ export default function CountyDepartments({ params }) {
       <PageHead county={{ slug, name: m.name }} eyebrow="Budget by department" title="Budget by department"
         sub={`How ${m.name} County's budget was split between departments, how much the National Treasury released (exchequer issues), how much each department spent and the share of its budget it spent, FY ${d.tables[0].fy} to ${d.tables[d.tables.length - 1].fy}, as the Controller of Budget prints it.`}
         path={base} shareText={`${m.name}: budget by department`} />
-      <PageToc items={[...d.tables.map((t) => [`fy-${t.fy.replace('/', '-')}`, `FY ${t.fy}`]), ['dep-notes', 'Notes on printed figures'], ['dep-checks', 'Checks'], ['dep-gaps', 'Gaps']]} />
+      <PageToc items={[...d.tables.map((t) => [`fy-${t.fy.replace('/', '-')}`, `FY ${t.fy}`]), ['dep-checks', 'Checks'], ['dep-gaps', 'Gaps']]} />
 
       <section className="card gold" aria-labelledby="dep-read">
         <h2 id="dep-read">How to read this page</h2>
@@ -68,21 +68,16 @@ export default function CountyDepartments({ params }) {
                 {t.rows.map((r) => (
                   <tr key={r.id} className={r.is_total ? 'total' : undefined}>
                     <th scope="row">{r.is_total ? <b>{r.department}</b> : r.department}</th>
-                    {d.cols.map((k) => <Cell key={k} c={r.cells[k]} mark={marks[`${r.id}:${k}`]} />)}
+                    {d.cols.map((k) => <Cell key={k} k={k} c={r.cells[k]} mark={marks[`${r.id}:${k}`]} />)}
                   </tr>
                 ))}
               </tbody>
             </table>
           </TableWrap>
+          {t.notes.length ? <ul className="how" aria-label={`Notes on the FY ${t.fy} table`}>{t.notes.map((x) => <li key={x.id} id={`n-${marks[x.id].id}`}><b>Note {marks[x.id].n}: {x.department}, {x.column}.</b> {x.note}</li>)}</ul> : null}
+          <p className="how">Percentages as printed{t.fy >= '2024/25' ? ' (whole numbers this year)' : ' (one decimal place)'}. Spending can exceed the year&rsquo;s exchequer issues, so &ldquo;spent / exchequer&rdquo; can be above 100%.</p>
         </section>
       ))}
-
-      <section className="card" aria-labelledby="dep-notes">
-        <h2 id="dep-notes">Notes on printed figures</h2>
-        <ol className="how">
-          {Object.values(marks).map((x) => <li key={x.id} id={`n-${x.id}`}><b>{x.department}, {x.column}.</b> {x.note}</li>)}
-        </ol>
-      </section>
 
       <section className="card" aria-labelledby="dep-checks">
         <h2 id="dep-checks">Checks</h2>
