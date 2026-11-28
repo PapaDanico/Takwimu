@@ -9,8 +9,8 @@ Rules: "provisional" is every value with no review record in force (values the d
 | Scope | Values | Provisional | Approved | Rejected | Disputed | Missing any metadata | Distinct source hashes | Nulls with reason | Nulls without reason |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Siaya review scope (16 datasets) | 4122 | 4122 | 0 | 0 | 235 | 466 | 91 | 185 | 57 |
-| Kisumu (published) | 7550 | 7550 | 0 | 0 | 74 | 7219 | 63 | 0 | 1 |
-| All itemised values | 16334 | 16334 | 0 | 0 | 309 | 12347 | 138 | 934 | 58 |
+| Kisumu (published) | 7852 | 7852 | 0 | 0 | 74 | 7521 | 63 | 0 | 1 |
+| All itemised values | 16636 | 16636 | 0 | 0 | 309 | 12649 | 138 | 934 | 58 |
 
 ## 2. Datasets
 
@@ -46,15 +46,16 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | data/conflicts.json | conflict register | 2026-2026 | conflicts 53 |
 | data/corrections.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2026-2026 | entries 7 |
 | data/counties/kisumu/abstract.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2013-2024 | sources 1, observations 6304, conflicts 0, gaps 0 |
-| data/counties/kisumu/audit-findings.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2013-2024 | findings 172, same_items 0, gaps 13 |
+| data/counties/kisumu/audit-findings.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2013-2024 | findings 294, same_items 0, gaps 4 |
 | data/counties/kisumu/conflicts.json | conflict register |  | conflicts 38 |
 | data/counties/kisumu/constituencies-geo.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  | features 7 |
 | data/counties/kisumu/departments.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2021-2024 | records 58, checks 242, comparisons 24, gaps 2 |
 | data/counties/kisumu/geography.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2022-2022 | sources 5, constituencies 7, knbs_sub_counties 8, wards 35, crosswalk 35 |
+| data/counties/kisumu/grants.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2018-2024 | records 90, checks 46, gaps 2 |
 | data/counties/kisumu/indicators.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2013-2029 | sources 9, observations 190, conflicts 4, gaps 4 |
-| data/counties/kisumu/machine-checks.json | machine cross-check results |  | checks 7550 |
-| data/counties/kisumu/review-packs.json | review packs (preparation, not review) | 2013-2029 | entries 7550 |
-| data/counties/kisumu/source-library.json | source register |  | documents 461 |
+| data/counties/kisumu/machine-checks.json | machine cross-check results |  | checks 7852 |
+| data/counties/kisumu/review-packs.json | review packs (preparation, not review) | 2013-2029 | entries 7852 |
+| data/counties/kisumu/source-library.json | source register |  | documents 463 |
 | data/counties/kisumu/wards-geo.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  | features 35 |
 | data/county.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  |  |
 | data/cpi.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2010-2025 |  |
@@ -89,8 +90,8 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | README Status | Conflict register: 53 cases | 53 | yes | data/conflicts.json |
 | README Status | Ten-year series: FY 2013/14 to FY 2025/26 | 2013/14, 2025/26 | yes | data/history.json years |
 | README Status | Corrections: 17 corrections footnoted beside 26 values, 14 source-error records | 17, 26, 14 | yes | lib/correction-notes.js; lib/editorial.js sourceErrors() |
-| README Status | Kisumu (published 28 Nov 2026: hub, fiscal reconciliation, audit opinions, population, indicators, health, education, trade and markets, governance, agriculture and fisheries, water and environment, social protection, road safety and communications, budget by department, audit findings, analysis, a three-page fiscal brief with PDF, wards and constituencies with IEBC boundary maps, sources under `app/counties/[slug]/`, built from `lib/county-registry.js` through `lib/county-pages.js`): 331 values (291 ledger, 35 audit opinions, 5 population), 36 ledger discrepancy cases, 38 explained conflict cases, 51 values marked "Needs page check", 0 approved | 331, 291, 35, 5, 38, 0 | yes | lib/county-review.js entries and counts; data/counties/kisumu/conflicts.json |
-| README Status | Site: 136 pages | 136 | yes | .html files under dist/ |
+| README Status | Kisumu (published 28 Nov 2026: hub, fiscal reconciliation, audit opinions, population, indicators, health, education, trade and markets, governance, agriculture and fisheries, water and environment, social protection, road safety and communications, budget by department, grants and partners, audit findings, research library, analysis, a three-page fiscal brief with PDF, wards and constituencies with IEBC boundary maps, sources under `app/counties/[slug]/`, built from `lib/county-registry.js` through `lib/county-pages.js`): 331 values (291 ledger, 35 audit opinions, 5 population), 36 ledger discrepancy cases, 38 explained conflict cases, 51 values marked "Needs page check", 0 approved | 331, 291, 35, 5, 38, 0 | yes | lib/county-review.js entries and counts; data/counties/kisumu/conflicts.json |
+| README Status | Site: 136 pages | 138 | **NO** | .html files under dist/ |
 | README Status | 92 downloadable datasets plus 1 link-only (IMF) | 92, 1, IMF | yes | lib/explore.js catalogue() files.csv |
 | README Status | 9 draft reports | 9 | yes | components/report/reports.json |
 | CLAUDE.md | lib/counties.js lists 47 counties; Siaya (/counties/siaya/ hub, old URLs kept) and Kisumu (from 28 Nov 2026) are published | 47, Siaya, Kisumu | yes | lib/counties.js |
@@ -294,7 +295,7 @@ data/machine-checks.json: 4122 checks; agree 2435, disagree 80, not checkable 16
 
 ### kisumu
 
-data/counties/kisumu/machine-checks.json: 7550 checks; agree 3262, disagree 7, not checkable 4281.
+data/counties/kisumu/machine-checks.json: 7852 checks; agree 3262, disagree 7, not checkable 4583.
 
 | Dataset | Id | Value | Unit | Source | PDF page | First reading (method; as printed) | Second reading (method; result) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -308,26 +309,27 @@ data/counties/kisumu/machine-checks.json: 7550 checks; agree 3262, disagree 7, n
 
 ## Inputs (SHA-256)
 
-- .claude/CLAUDE.md: a51cf542c9ef8081728d840cd624b7c4f0b19048d2529f646c1342c96d3ddf06
-- README.md: af5dc97b062f29d97038460aab55193bc2511c835ebf18e3d8a7768686fdf18a
+- .claude/CLAUDE.md: 43f48204cc77419300351a696ba768d9ff36b7d3cd893ee1c244066ff7899342
+- README.md: 3d56fd3cb46440335566ffdfd094a209af8aba24efc16bfd9b9d9e555817cdc8
 - components/report/reports.json: e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be
 - data/cbk.json: 6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86
 - data/conflicts.json: 5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8
 - data/corrections.json: f06dced7faf20c73a2770b278261459d515307d605658406ac5d350450c032c5
 - data/counties-cob.json: cb4c26d09550a90eb161e064fb5bec51cc26c87c35faa314731488acb40e7907
 - data/counties/kisumu/abstract.json: bec8e6f8a5d1991379030dcf60a402ebc71af26bdc91b7d34cf4a9373c434f38
-- data/counties/kisumu/audit-findings.json: 31e2b965d9496b52cb5e8d222a52ef66dcc577fd511017b0a4300f918404f67d
+- data/counties/kisumu/audit-findings.json: 75fe90f797dcad2143255383c7096a9cf4ba534e4fb334f715c0b4033dc262df
 - data/counties/kisumu/audits.json: 14ae1130ef8241dcb7f4fce1a1b6e77d21b9b6efd7e19c6cd82582c857e64f2f
 - data/counties/kisumu/conflicts.json: b49f7faf3bc31234f6fd9f7bb1d6e828c8d548533659ebf74d6ce1cb4bd5502c
 - data/counties/kisumu/constituencies-geo.json: 1dd5d40740e3438e91ef9d2c0ce61e4e7105398c04b283e8c4ac3f85acbc7496
 - data/counties/kisumu/departments.json: bb1d7be11675d9e4cc1aaedffb51293ce2c7b8ae983d8d030a7b4296c984e3aa
 - data/counties/kisumu/fiscal-ledger.json: 7e44267ad9ee8cdd38c878e0ff6d22ea664652ffda39be0c3a1292dd4c2fe590
 - data/counties/kisumu/geography.json: 43ea031c26cbd3cc1f54d523f9400223bcdf0d2c51c804e0cb73baa8f9bcc552
+- data/counties/kisumu/grants.json: badee7cddb4c63790933eff9a2add9819b027a0e73c909bdaf6b6d154af099ec
 - data/counties/kisumu/indicators.json: e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234
-- data/counties/kisumu/machine-checks.json: a5c1fbc1a9d4939977fa3a52a337f8d5d8a6154e42716c9839ed9feffa1e8f6b
+- data/counties/kisumu/machine-checks.json: c4ac8bea5c58516f047cdcce8c942f9dbb28461c24251d0607b8884593a0a84f
 - data/counties/kisumu/population.json: 45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6
-- data/counties/kisumu/review-packs.json: 8217dcbbd4a5ec7841d3f6cdd31fe217f0d84dbb9c24a69ee3b7f7c15cbdcce5
-- data/counties/kisumu/source-library.json: de5bd4853a7d37fbd5ee8bb006c9f661262b1b34350febcae527d56c4e23ef30
+- data/counties/kisumu/review-packs.json: aff958ba4ca6131057c34ec03f7f7014c419328e31a068bfbf1b17913b01dbb1
+- data/counties/kisumu/source-library.json: 972c27d42e1cf04fdf6b063a5a9bf548287c10906bf9acf5f11f043a0825fd9f
 - data/counties/kisumu/wards-geo.json: c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6
 - data/county.json: d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5
 - data/cpi.json: 3c91c889abaecd66ab7ad17e96ad2aa81a31f943a585484e6b257e361c4924e1
@@ -340,7 +342,7 @@ data/counties/kisumu/machine-checks.json: 7550 checks; agree 3262, disagree 7, n
 - data/machine-checks.json: d333bc59407cfc8e6e9a3f5329b417bf7ab937da16cf3838da2e873087d0d7a7
 - data/national.json: fda96171ab8130dbdb38299e9b4ac6e3eb7c3689d070d88168f86f35f6ca6701
 - data/ngo.json: fb9624766ee6d608c95fcefb65d0777a12fae30dc5f92a8a41b081b9b25c8c49
-- data/pdf-leak-scan.json: e84b28baa96e28b44de71ea73b255a5dd3bcf5122dbd4fae9e212b46b601b830
+- data/pdf-leak-scan.json: b2bd89a51f696cd279e65e6e1d5166705617503d8f83eca090f61cfb710ad562
 - data/political.json: d8345a13f1238abafe27c573151789c5f47d8a0b6e52a0300d84637711fd6345
 - data/review-packs.json: 98e2596b61f04bf18e2b8654d9ec08d369b77fe84aab70489956e6f8a67a6075
 - data/reviews.json: c9d511495ad60dfa3ea068a7c29087763cfd4b661f9b099d7fd323d3b672e72d
