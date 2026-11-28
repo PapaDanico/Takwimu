@@ -14,6 +14,25 @@ import * as cp from '../../lib/county-pages';
 const HEADLINE = ['budget_total', 'expenditure_total', 'osr_total_actual', 'pending_bills_close'];
 const amount = (o) => (o.unit === 'KSh billion' ? `KSh ${fmtNum(o.value, { dp: 2 })} billion` : `KSh ${fmtNum(o.value, { dp: 2 })} million`);
 
+// Kisumu topics with no page of their own (owner rule: one canonical home per table): one line each, linking the pages
+// that hold the published figures, and the evidence not yet held. A page is added only when a new kind supports it.
+const THEMES = {
+  kisumu: {
+    title: 'City, water, lake and transport',
+    lines: [
+      ['City of Kisumu', [['departments', 'the city\u2019s budget, spending and absorption, as a department of the county']]],
+      ['Water (KIWASCO)', [['indicators', 'regulator and utility service figures'], ['environment', 'piped water connections by sub-county'], ['audits', 'audit opinions on the county-owned water company']]],
+      ['Lake Victoria', [['agriculture', 'beach management units, fishing boats, fish outlets and aquaculture'], ['indicators', 'cage fish farming']]],
+      ['Transport', [['safety', 'reported road traffic accidents by category']]],
+    ],
+    gaps: [
+      'Urban upgrading programme spending and results in the city (KISIP): not yet held.',
+      'Lake Victoria fish landings for the county (KeFS annual statistics): the publisher\u2019s site certificate expired on 14 September 2026, so the file was not retrieved; the check is not bypassed.',
+      'National road agencies\u2019 spending on roads in the county (KURA and KeNHA): not yet held.',
+    ],
+  },
+};
+
 export default function CountyHub({ slug }) {
   const m = cp.meta(slug);
   const l = cp.ledger(slug);
@@ -107,6 +126,16 @@ export default function CountyHub({ slug }) {
           </table>
         </TableWrap>
       </section>
+
+      {THEMES[slug] ? (
+        <section className="card" aria-labelledby="hub-themes">
+          <h2 id="hub-themes">{THEMES[slug].title}</h2>
+          <p className="lead">Where the figures already published for these topics are held in full. There is no separate page for each yet: one will be added when new evidence for it is published.</p>
+          <ul className="how">{THEMES[slug].lines.filter(([, links]) => links.every(([p]) => m.pages.includes(p))).map(([topic, links]) => <li key={topic}><b>{topic}:</b> {links.map(([p, text], i) => <span key={p + text}>{i ? '; ' : ''}<Link href={`/counties/${slug}/${p}/`}>{text}</Link></span>)}.</li>)}</ul>
+          <p>Not yet held:</p>
+          <ul className="how">{THEMES[slug].gaps.map((g) => <li key={g}>{g}</li>)}</ul>
+        </section>
+      ) : null}
 
       <section className="card" aria-labelledby="hub-not">
         <h2 id="hub-not">Not yet here</h2>
