@@ -1,0 +1,2727 @@
+{
+ "meta": {
+  "title": "Kisumu County: conditional grants and additional allocations by year, FY 2018/19 and 2021/22 to 2024/25 (held; not on pages)",
+  "county": "Kisumu",
+  "county_code": 42,
+  "unit": "KSh (shillings); receipts_pct in per cent as printed",
+  "rule": "One record per grant row as printed in the Controller of Budget annual report, read from the page image. Grant names are kept as printed and are not mapped across years. funder_named is set only when the printed name itself names a funder (World Bank/IDA, DANIDA, EU, Sweden, UNICEF); otherwise it is null, even where the programme is known to be externally financed, because the table does not say so. \"-\" printed is null with status \"dash\", never zero. 2021/22 has no grant table: the narrative gives budgeted amounts only, and they do not add up to the printed total (see checks). Every value is provisional until a reviewer approves it.",
+  "source_ids": [
+   "cob-report-2018-19",
+   "cob-report-2021-22",
+   "cob-report-2022-23",
+   "cob-report-2023-24",
+   "cob-report-2024-25"
+  ],
+  "extracted": "2026-11-28",
+  "status": "Provisional: awaiting editorial review",
+  "held": true
+ },
+ "records": [
+  {
+   "id": "kisumu-grant-2018-19-01",
+   "fy": "2018/19",
+   "grant_as_printed": "World Bank credit for Kenya Urban Support Project (KUSP)",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 139,
+   "printed_page": 116,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 773573300,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 773573300,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 773573300,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 100,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-02",
+   "fy": "2018/19",
+   "grant_as_printed": "Conditional Grant to Level 5 Hospital",
+   "funder_named": null,
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 139,
+   "printed_page": 116,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 369017341,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 369017341,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 369017341,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 100,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-03",
+   "fy": "2018/19",
+   "grant_as_printed": "Universal Health Coverage",
+   "funder_named": null,
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 139,
+   "printed_page": 116,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 274576632,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 274576632,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 132164132,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 48.1,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-04",
+   "fy": "2018/19",
+   "grant_as_printed": "Conditional Allocation from the Road Maintenance Fuel Levy Fund",
+   "funder_named": null,
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 139,
+   "printed_page": 116,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 181881624,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 181881624,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 179467760,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 98.7,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-05",
+   "fy": "2018/19",
+   "grant_as_printed": "World Bank Grant for Kenya Climate Smart Agriculture Project (KCSAP)",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 139,
+   "printed_page": 116,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 117000000,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 117000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 39654018,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 33.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-06",
+   "fy": "2018/19",
+   "grant_as_printed": "EU Grant for Instrument for Devolution Advice & Support (IDEAS)",
+   "funder_named": "European Union, as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 139,
+   "printed_page": 116,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 90000000,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 90000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 58304401,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 64.8,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-07",
+   "fy": "2018/19",
+   "grant_as_printed": "EU - Water Tower and Protection Climate Change Mitigation and Adaptive Programme (WATER)",
+   "funder_named": "European Union, as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 80000000,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 80000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-08",
+   "fy": "2018/19",
+   "grant_as_printed": "World Bank credit for Transforming Health Systems for Universal Care Project",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 67364355,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 67364355,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 28263789,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 42.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-09",
+   "fy": "2018/19",
+   "grant_as_printed": "World Bank credit for Kenya Devolution Support Project (KDSP) - Level 1",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 49642674,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 49642674,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-10",
+   "fy": "2018/19",
+   "grant_as_printed": "Conditional Allocation for Rehabilitation of Youth Polytechnics",
+   "funder_named": null,
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 41650000,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 41650000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 31445750,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 75.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-11",
+   "fy": "2018/19",
+   "grant_as_printed": "IDA (World Bank) credit - Kenya Urban Support Project (KUSP) Urban Institution Grants",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 41200000,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 41200000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 41200000,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 100,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-12",
+   "fy": "2018/19",
+   "grant_as_printed": "DANIDA grant - Universal Healthcare for Devolved System Program",
+   "funder_named": "DANIDA (Denmark), as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 21971250,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 21971250,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 21971250,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 100,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-13",
+   "fy": "2018/19",
+   "grant_as_printed": "Conditional Allocation to support abolishment of user fees in health centres and dispensaries",
+   "funder_named": null,
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 21299489,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 21299489,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-14",
+   "fy": "2018/19",
+   "grant_as_printed": "Sweden Agricultural Sector Development Support Program (ASDSP)",
+   "funder_named": "Sweden, as named",
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 19953472,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 19953472,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 7264613,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 36.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2018-19-total",
+   "fy": "2018/19",
+   "grant_as_printed": "Total",
+   "funder_named": null,
+   "source_id": "cob-report-2018-19",
+   "table": "Table 3.47: Kisumu County, Conditional Grants/Loans Received in the FY 2018/19",
+   "pdf_page": 140,
+   "printed_page": 117,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "cara_allocation": {
+     "value": 2149130137,
+     "status": "printed"
+    },
+    "budget": {
+     "value": 2149130137,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 1682326354,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 78.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2021-22-01",
+   "fy": "2021/22",
+   "grant_as_printed": "DANIDA",
+   "funder_named": "DANIDA (Denmark), as named",
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 15130000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-02",
+   "fy": "2021/22",
+   "grant_as_printed": "KDSP",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 108560000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-03",
+   "fy": "2021/22",
+   "grant_as_printed": "Kenya Smart Agriculture Project",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 389670000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-04",
+   "fy": "2021/22",
+   "grant_as_printed": "ASDP",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 49830000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-05",
+   "fy": "2021/22",
+   "grant_as_printed": "World Bank Grant for transforming Health Care",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 134820000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-06",
+   "fy": "2021/22",
+   "grant_as_printed": "EU Ideas",
+   "funder_named": "European Union, as named",
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 35100000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-07",
+   "fy": "2021/22",
+   "grant_as_printed": "KISSIP",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 300000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-08",
+   "fy": "2021/22",
+   "grant_as_printed": "Youth Polytechnic",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 16360000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-09",
+   "fy": "2021/22",
+   "grant_as_printed": "KUSP (UDG)",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 135400000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-10",
+   "fy": "2021/22",
+   "grant_as_printed": "KUSP (Urban)",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 579000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-11",
+   "fy": "2021/22",
+   "grant_as_printed": "SEACAP",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 7130000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-12",
+   "fy": "2021/22",
+   "grant_as_printed": "RLMF",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 127620000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-13",
+   "fy": "2021/22",
+   "grant_as_printed": "Level Five Grant",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget": {
+     "value": 96330000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "not in source",
+     "note": "The report lists conditional grants for 2021/22 in its narrative with budgeted amounts only; Table 3.110 gives the total received (362,667,126), not by grant."
+    }
+   },
+   "note": "Budgeted amount as printed in millions in the narrative (e.g. \"Kshs. 108.56 million\"), converted to shillings by moving the decimal point only."
+  },
+  {
+   "id": "kisumu-grant-2021-22-total",
+   "fy": "2021/22",
+   "grant_as_printed": "Conditional Grants (Table 3.110)",
+   "funder_named": null,
+   "source_id": "cob-report-2021-22",
+   "table": "Section 3.17.1 (narrative) and Table 3.110: Kisumu County, Revenue Performance in FY 2021/22",
+   "pdf_page": 199,
+   "printed_page": 175,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 1448213910,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 362667126,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-01",
+   "fy": "2022/23",
+   "grant_as_printed": "DANIDA",
+   "funder_named": "DANIDA (Denmark), as named",
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 29565000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 21991500,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 74.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-02",
+   "fy": "2022/23",
+   "grant_as_printed": "KISSIP",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 500000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 200000000,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 40.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-03",
+   "fy": "2022/23",
+   "grant_as_printed": "Transforming Health",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 61190702,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-04",
+   "fy": "2022/23",
+   "grant_as_printed": "ASDSP",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 34629346,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 4830936,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 14.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-05",
+   "fy": "2022/23",
+   "grant_as_printed": "KCSAP",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 344635160,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 70007432,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 20.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-06",
+   "fy": "2022/23",
+   "grant_as_printed": "EU IDEAS",
+   "funder_named": "European Union, as named",
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 24604061,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-07",
+   "fy": "2022/23",
+   "grant_as_printed": "Finance Locally Led Climate Action Plan FLLOCA",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 22000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 22000000,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 100.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-08",
+   "fy": "2022/23",
+   "grant_as_printed": "Seacap",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 10000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-09",
+   "fy": "2022/23",
+   "grant_as_printed": "EU Water Tower",
+   "funder_named": "European Union, as named",
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 3524998,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-10",
+   "fy": "2022/23",
+   "grant_as_printed": "AFRICITIES",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 40000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-11",
+   "fy": "2022/23",
+   "grant_as_printed": "UNICEF",
+   "funder_named": "UNICEF, as named",
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 499000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-12",
+   "fy": "2022/23",
+   "grant_as_printed": "KUSP",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 2919156,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-13",
+   "fy": "2022/23",
+   "grant_as_printed": "Road Maintenance Fuel Levy",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 93997196,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 93997196,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 100.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-14",
+   "fy": "2022/23",
+   "grant_as_printed": "KDSP",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 64134545,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 2339915,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 3.6,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-15",
+   "fy": "2022/23",
+   "grant_as_printed": "TVET",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 254,
+   "printed_page": 228,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 15953192,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2022-23-total",
+   "fy": "2022/23",
+   "grant_as_printed": "Total",
+   "funder_named": null,
+   "source_id": "cob-report-2022-23",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in FY 2022/23 (B. Conditional Grants)",
+   "pdf_page": 255,
+   "printed_page": 229,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 1247652356,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 415166979,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 33.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-01",
+   "fy": "2023/24",
+   "grant_as_printed": "DANIDA",
+   "funder_named": "DANIDA (Denmark), as named",
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 36380926,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 12474000,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 34.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-02",
+   "fy": "2023/24",
+   "grant_as_printed": "Africities",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 40000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-03",
+   "fy": "2023/24",
+   "grant_as_printed": "KISIP",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 600000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 300000000,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 50.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-04",
+   "fy": "2023/24",
+   "grant_as_printed": "Financing Locally-Led Climate Action Plan (FLLoCA)",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 148500000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 184335666,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 124.1,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-05",
+   "fy": "2023/24",
+   "grant_as_printed": "Kenya Climate Smart Agriculture Project (KCSAP)",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 139274117,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-06",
+   "fy": "2023/24",
+   "grant_as_printed": "Change-Maker",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 30000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 15051795,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 50.2,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-07",
+   "fy": "2023/24",
+   "grant_as_printed": "IDA -World Bank Credit to Finance Agricultural Value Chain Development",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 250000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 195112951,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 78.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-08",
+   "fy": "2023/24",
+   "grant_as_printed": "ASDSP 11",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 10698643,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 1036771,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 9.7,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-09",
+   "fy": "2023/24",
+   "grant_as_printed": "Aquaculture Business Development Project (ABDP)",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 15407244,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-10",
+   "fy": "2023/24",
+   "grant_as_printed": "PRACTICE",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 28269703,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 17747754,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 62.8,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-11",
+   "fy": "2023/24",
+   "grant_as_printed": "Conditional Grant Transfer to Library Services",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 10494779,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-12",
+   "fy": "2023/24",
+   "grant_as_printed": "Allocation for Court Fines",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 233000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-13",
+   "fy": "2023/24",
+   "grant_as_printed": "County Aggregation and Industrial Park",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 100000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-14",
+   "fy": "2023/24",
+   "grant_as_printed": "Provision of Fertilizer Subsidy Programme",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 120042858,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-15",
+   "fy": "2023/24",
+   "grant_as_printed": "Livestock Value Chain Support Project",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 14323680,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-16",
+   "fy": "2023/24",
+   "grant_as_printed": "Transforming Health Systems (THS)",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 10699473,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-17",
+   "fy": "2023/24",
+   "grant_as_printed": "TVET",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 8332281,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-18",
+   "fy": "2023/24",
+   "grant_as_printed": "IDEAS",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 3898833,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-19",
+   "fy": "2023/24",
+   "grant_as_printed": "Climate Change",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 17950658,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-20",
+   "fy": "2023/24",
+   "grant_as_printed": "Kenya Devolution Support Programme (KDSP)",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 12742939,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-21",
+   "fy": "2023/24",
+   "grant_as_printed": "Kenya Urban Support Programme (KUSP)",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 2339915,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-22",
+   "fy": "2023/24",
+   "grant_as_printed": "Kenya Roads Board (KRB)",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 896372,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-23",
+   "fy": "2023/24",
+   "grant_as_printed": "Common Wealth of Learning Credit Information",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 2111500,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2023-24-total",
+   "fy": "2023/24",
+   "grant_as_printed": "Total",
+   "funder_named": null,
+   "source_id": "cob-report-2023-24",
+   "table": "Table 3.112: Kisumu County, Revenue Performance in the FY 2023/24 (B. Additional Allocations/Conditional Grants)",
+   "pdf_page": 236,
+   "printed_page": 213,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 1602596921,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 725758937,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 45.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-01",
+   "fy": "2024/25",
+   "grant_as_printed": "DANIDA Grant",
+   "funder_named": "DANIDA (Denmark), as named",
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 23123790,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 10530000,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 46,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-02",
+   "fy": "2024/25",
+   "grant_as_printed": "Financing Locally - Led Climate Action Plan (FFLOCA)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 490984978,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 36079883,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 7,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-03",
+   "fy": "2024/25",
+   "grant_as_printed": "Kenya Informal Settlement Improvement Project II (KISIP II)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 850000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 735000000,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 86,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-04",
+   "fy": "2024/25",
+   "grant_as_printed": "IDA - World Bank Credit to Finance Agricultural Value Chain Development Project (NAVCDP)",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 151515152,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 68473623,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 45,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-05",
+   "fy": "2024/25",
+   "grant_as_printed": "Aquaculture Business Development Project (ABDP)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 15407244,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-06",
+   "fy": "2024/25",
+   "grant_as_printed": "Potential of Agroecological Practices in East Africa with a focus on Circular Water Energy Nutrient System (PRAeCTICE)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 37227907,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 2931502,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 8,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-07",
+   "fy": "2024/25",
+   "grant_as_printed": "Allocation for Court Fines",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 66912,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-08",
+   "fy": "2024/25",
+   "grant_as_printed": "Kenya Devolution Support Programme (KDSP 1)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 656709,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-09",
+   "fy": "2024/25",
+   "grant_as_printed": "Kenya Devolution Support Programme II (KDSP II)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 37500000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-10",
+   "fy": "2024/25",
+   "grant_as_printed": "Community Health Promoters",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 165339627,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-11",
+   "fy": "2024/25",
+   "grant_as_printed": "Road Maintenance Levy Fund (RMLF)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 196615319,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 68301577,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 35,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-12",
+   "fy": "2024/25",
+   "grant_as_printed": "Change-Maker",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 30000000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-13",
+   "fy": "2024/25",
+   "grant_as_printed": "Kenya Aquaculture Business Development Project (KABDP)",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 21918919,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-14",
+   "fy": "2024/25",
+   "grant_as_printed": "IDA - World Bank Credit: Kenya Urban Support Project (KUSP -Urban Development Grant UDG)",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 36634916,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 32309300,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 88,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-15",
+   "fy": "2024/25",
+   "grant_as_printed": "IDA - World Bank Credit: Kenya Urban Support Project (KUSP -Urban Institutional Grant UIG)",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 340394236,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-16",
+   "fy": "2024/25",
+   "grant_as_printed": "Youth Polytechnics",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 7516000,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-17",
+   "fy": "2024/25",
+   "grant_as_printed": "Kenya Dairy Enterprise",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 237,
+   "printed_page": 194,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 400391,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-18",
+   "fy": "2024/25",
+   "grant_as_printed": "IDA World Bank: Credit to Finance Agricultural Value Chain Development Project (NVCDP)",
+   "funder_named": "World Bank (IDA), as named",
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 238,
+   "printed_page": 195,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 6020200,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-19",
+   "fy": "2024/25",
+   "grant_as_printed": "Transforming Health Centre",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 238,
+   "printed_page": 195,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 544976,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": null,
+     "status": "dash"
+    },
+    "receipts_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-20",
+   "fy": "2024/25",
+   "grant_as_printed": "Equalization Fund",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 238,
+   "printed_page": 195,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 23603602,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 23603602,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 100,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-grant-2024-25-total",
+   "fy": "2024/25",
+   "grant_as_printed": "Total",
+   "funder_named": null,
+   "source_id": "cob-report-2024-25",
+   "table": "Table 3.194: Kisumu County, Revenue Performance in FY 2024/25 (B. Conditional Grants)",
+   "pdf_page": 238,
+   "printed_page": 195,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget": {
+     "value": 2435470878,
+     "status": "printed"
+    },
+    "receipts": {
+     "value": 977229487,
+     "status": "printed"
+    },
+    "receipts_pct": {
+     "value": 40,
+     "status": "printed"
+    }
+   }
+  }
+ ],
+ "checks": [
+  {
+   "fy": "2018/19",
+   "check": "sum of grants, budget",
+   "computed": 2149130137,
+   "printed": 2149130137,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "sum of grants, receipts",
+   "computed": 1682326354,
+   "printed": 1682326354,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "World Bank credit for Kenya Urban Support Project (KUSP): receipts_pct",
+   "computed": 100.0,
+   "printed": 100,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "Conditional Grant to Level 5 Hospital: receipts_pct",
+   "computed": 100.0,
+   "printed": 100,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "Universal Health Coverage: receipts_pct",
+   "computed": 48.1,
+   "printed": 48.1,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "Conditional Allocation from the Road Maintenance Fuel Levy F: receipts_pct",
+   "computed": 98.7,
+   "printed": 98.7,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "World Bank Grant for Kenya Climate Smart Agriculture Project: receipts_pct",
+   "computed": 33.9,
+   "printed": 33.9,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "EU Grant for Instrument for Devolution Advice & Support (IDE: receipts_pct",
+   "computed": 64.8,
+   "printed": 64.8,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "World Bank credit for Transforming Health Systems for Univer: receipts_pct",
+   "computed": 42.0,
+   "printed": 42.0,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "Conditional Allocation for Rehabilitation of Youth Polytechn: receipts_pct",
+   "computed": 75.5,
+   "printed": 75.5,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "IDA (World Bank) credit - Kenya Urban Support Project (KUSP): receipts_pct",
+   "computed": 100.0,
+   "printed": 100,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "DANIDA grant - Universal Healthcare for Devolved System Prog: receipts_pct",
+   "computed": 100.0,
+   "printed": 100,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "Sweden Agricultural Sector Development Support Program (ASDS: receipts_pct",
+   "computed": 36.4,
+   "printed": 36.4,
+   "agrees": true
+  },
+  {
+   "fy": "2018/19",
+   "check": "Total: receipts_pct",
+   "computed": 78.3,
+   "printed": 78.3,
+   "agrees": true
+  },
+  {
+   "fy": "2021/22",
+   "check": "sum of grants, budget",
+   "computed": 1416529000,
+   "printed": 1448213910,
+   "agrees": false
+  },
+  {
+   "fy": "2022/23",
+   "check": "sum of grants, budget",
+   "computed": 1247652356,
+   "printed": 1247652356,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "sum of grants, receipts",
+   "computed": 415166979,
+   "printed": 415166979,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "DANIDA: receipts_pct",
+   "computed": 74.4,
+   "printed": 74.4,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "KISSIP: receipts_pct",
+   "computed": 40.0,
+   "printed": 40.0,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "ASDSP: receipts_pct",
+   "computed": 14.0,
+   "printed": 14.0,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "KCSAP: receipts_pct",
+   "computed": 20.3,
+   "printed": 20.3,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "Finance Locally Led Climate Action Plan FLLOCA: receipts_pct",
+   "computed": 100.0,
+   "printed": 100.0,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "Road Maintenance Fuel Levy: receipts_pct",
+   "computed": 100.0,
+   "printed": 100.0,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "KDSP: receipts_pct",
+   "computed": 3.6,
+   "printed": 3.6,
+   "agrees": true
+  },
+  {
+   "fy": "2022/23",
+   "check": "Total: receipts_pct",
+   "computed": 33.3,
+   "printed": 33.3,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "sum of grants, budget",
+   "computed": 1602596921,
+   "printed": 1602596921,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "sum of grants, receipts",
+   "computed": 725758937,
+   "printed": 725758937,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "DANIDA: receipts_pct",
+   "computed": 34.3,
+   "printed": 34.3,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "KISIP: receipts_pct",
+   "computed": 50.0,
+   "printed": 50.0,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "Financing Locally-Led Climate Action Plan (FLLoCA): receipts_pct",
+   "computed": 124.1,
+   "printed": 124.1,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "Change-Maker: receipts_pct",
+   "computed": 50.2,
+   "printed": 50.2,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "IDA -World Bank Credit to Finance Agricultural Value Chain D: receipts_pct",
+   "computed": 78.0,
+   "printed": 78.0,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "ASDSP 11: receipts_pct",
+   "computed": 9.7,
+   "printed": 9.7,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "PRACTICE: receipts_pct",
+   "computed": 62.8,
+   "printed": 62.8,
+   "agrees": true
+  },
+  {
+   "fy": "2023/24",
+   "check": "Total: receipts_pct",
+   "computed": 45.3,
+   "printed": 45.3,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "sum of grants, budget",
+   "computed": 2435470878,
+   "printed": 2435470878,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "sum of grants, receipts",
+   "computed": 977229487,
+   "printed": 977229487,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "DANIDA Grant: receipts_pct",
+   "computed": 45.5,
+   "printed": 46,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "Financing Locally - Led Climate Action Plan (FFLOCA): receipts_pct",
+   "computed": 7.3,
+   "printed": 7,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "Kenya Informal Settlement Improvement Project II (KISIP II): receipts_pct",
+   "computed": 86.5,
+   "printed": 86,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "IDA - World Bank Credit to Finance Agricultural Value Chain : receipts_pct",
+   "computed": 45.2,
+   "printed": 45,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "Potential of Agroecological Practices in East Africa with a : receipts_pct",
+   "computed": 7.9,
+   "printed": 8,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "Road Maintenance Levy Fund (RMLF): receipts_pct",
+   "computed": 34.7,
+   "printed": 35,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "IDA - World Bank Credit: Kenya Urban Support Project (KUSP -: receipts_pct",
+   "computed": 88.2,
+   "printed": 88,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "Equalization Fund: receipts_pct",
+   "computed": 100.0,
+   "printed": 100,
+   "agrees": true
+  },
+  {
+   "fy": "2024/25",
+   "check": "Total: receipts_pct",
+   "computed": 40.1,
+   "printed": 40,
+   "agrees": true
+  }
+ ],
+ "gaps": [
+  {
+   "item": "FY 2014/15 to 2017/18, 2019/20 and 2020/21 grant tables",
+   "status": "not yet read",
+   "reason": "CoB annual reports for these years are held in the ledger sources (2019/20 is not held: cob.go.ke bot check, not bypassed); their grant tables have not been read yet."
+  },
+  {
+   "item": "Grant agreements and donor disbursement records",
+   "status": "not held",
+   "reason": "The CoB tables are the county-reported view; donor-side records (e.g. World Bank project disbursements) are not held."
+  }
+ ]
+}
