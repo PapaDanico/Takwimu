@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7559,
+   "total": 7565,
    "approved": 0,
-   "pending": 7559,
+   "pending": 7565,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6325
+   "needs_page_check": 6331
   },
-  "total": 7559
+  "total": 7565
  },
  "entries": [
   {
@@ -52057,7 +52057,7 @@
    "printed_page": null,
    "read": "OCR text layer (Parliament library copy)",
    "printed_text": "Irregular Payment to County Assemblies Forum (CAF)",
-   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "note": "Payments to the County Assemblies Forum recur: audit-kisumu-assembly-2020-21-03 (Kshs.3,500,000), audit-kisumu-assembly-2021-22-04 (Kshs.4,000,000) and this record (Kshs.9,000,000). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
    "others": [],
    "machine_check": {
     "result": "not checkable",
@@ -52988,7 +52988,7 @@
    "printed_page": null,
    "read": "OCR text layer (Parliament library copy)",
    "printed_text": "Irregular Subscriptions",
-   "note": "The paragraph continues on PDF page 32. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "note": "The paragraph continues on PDF page 32. Payments to the County Assemblies Forum recur: audit-kisumu-assembly-2020-21-03 (Kshs.3,500,000), this record (Kshs.4,000,000) and audit-kisumu-assembly-2022-23-05 (Kshs.9,000,000). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
    "others": [],
    "machine_check": {
     "result": "not checkable",
@@ -53251,6 +53251,300 @@
     "source_sha256": "cab6326b76de0c34015dccd0eaaa703bbc0baad2edd8ae331a3390f85b75429f",
     "pages_checked": [
      33
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2020-21-01",
+   "label": "county_assembly, FY 2020/21: Deficit financed by borrowing from the members' car loan and mortgage fund without authorisation records",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Deficit financed by borrowing from the members' car loan and mortgage fund without authorisation records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2020-21",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/717558aa-6e15-4da2-9394-a503a7aec9fe/content",
+     "sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc"
+    }
+   ],
+   "pdf_page": 32,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Borrowing to Fund the County Assembly",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2020-21-01"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2020-21",
+    "source_sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc",
+    "pages_checked": [
+     32
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2020-21-02",
+   "label": "county_assembly, FY 2020/21: Pending payables rose, including car and mortgage loan recoveries not remitted to the fund",
+   "kind": "audit finding (pending_bills)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Pending payables rose, including car and mortgage loan recoveries not remitted to the fund",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2020-21",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/717558aa-6e15-4da2-9394-a503a7aec9fe/content",
+     "sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc"
+    }
+   ],
+   "pdf_page": 32,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Pending Accounts Payable",
+   "note": "The paragraph continues on PDF page 33. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2020-21-02"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2020-21",
+    "source_sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc",
+    "pages_checked": [
+     32
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2020-21-03",
+   "label": "county_assembly, FY 2020/21: Payment to the County Assemblies Forum with no legal framework for its financing",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Payment to the County Assemblies Forum with no legal framework for its financing",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2020-21",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/717558aa-6e15-4da2-9394-a503a7aec9fe/content",
+     "sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc"
+    }
+   ],
+   "pdf_page": 33,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Framework for Financing of County Assemblies Forum (CAF)",
+   "note": "The same kind of payment recurs: audit-kisumu-assembly-2020-21-03 (Kshs.3,500,000), audit-kisumu-assembly-2021-22-04 (Kshs.4,000,000) and audit-kisumu-assembly-2022-23-05 (Kshs.9,000,000). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2020-21-03"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2020-21",
+    "source_sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc",
+    "pages_checked": [
+     33
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2020-21-04",
+   "label": "county_assembly, FY 2020/21: 40 of 48 employees (83%) from one community, above the one-third limit in the cohesion law",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "40 of 48 employees (83%) from one community, above the one-third limit in the cohesion law",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2020-21",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/717558aa-6e15-4da2-9394-a503a7aec9fe/content",
+     "sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc"
+    }
+   ],
+   "pdf_page": 33,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with Law on Ethnic Composition",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2020-21-04"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2020-21",
+    "source_sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc",
+    "pages_checked": [
+     33
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2020-21-05",
+   "label": "county_assembly, FY 2020/21: Subsistence paid to officers expensed at payment instead of as imprest; new imprests before surrender",
+   "kind": "audit finding (imprest)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Subsistence paid to officers expensed at payment instead of as imprest; new imprests before surrender",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2020-21",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/717558aa-6e15-4da2-9394-a503a7aec9fe/content",
+     "sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Weak Internal Controls Over Management of Imprest",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2020-21-05"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2020-21",
+    "source_sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc",
+    "pages_checked": [
+     34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2020-21-06",
+   "label": "county_assembly, FY 2020/21: Assembly committee had not sent its 2017/18 audit recommendations to the Executive, and had not yet considered later reports",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Assembly committee had not sent its 2017/18 audit recommendations to the Executive, and had not yet considered later reports",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2020-21",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/717558aa-6e15-4da2-9394-a503a7aec9fe/content",
+     "sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Provide Oversight Role",
+   "note": "The paragraph continues on PDF page 35. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2020-21-06"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2020-21",
+    "source_sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc",
+    "pages_checked": [
+     34
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,

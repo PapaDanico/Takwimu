@@ -5488,7 +5488,7 @@
     "text": "Irregular Payment to County Assemblies Forum (CAF)",
     "quoted": true
    },
-   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+   "note": "Payments to the County Assemblies Forum recur: audit-kisumu-assembly-2020-21-03 (Kshs.3,500,000), audit-kisumu-assembly-2021-22-04 (Kshs.4,000,000) and this record (Kshs.9,000,000). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   },
   {
    "id": "audit-kisumu-assembly-2022-23-06",
@@ -6234,7 +6234,7 @@
     "text": "Irregular Subscriptions",
     "quoted": true
    },
-   "note": "The paragraph continues on PDF page 32. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+   "note": "The paragraph continues on PDF page 32. Payments to the County Assemblies Forum recur: audit-kisumu-assembly-2020-21-03 (Kshs.3,500,000), this record (Kshs.4,000,000) and audit-kisumu-assembly-2022-23-05 (Kshs.9,000,000). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   },
   {
    "id": "audit-kisumu-assembly-2021-22-05",
@@ -6388,6 +6388,218 @@
     "quoted": true
    },
    "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2020-21-01",
+   "entity": "county_assembly",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-assembly-2020-21",
+   "page": 32,
+   "paragraph": "Basis for Qualified Opinion",
+   "section": "financial_statements",
+   "title": "Deficit financed by borrowing from the members' car loan and mortgage fund without authorisation records",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 738793294,
+     "unit": "KSh",
+     "label": "total receipts"
+    },
+    {
+     "value": 743433824,
+     "unit": "KSh",
+     "label": "total payments"
+    },
+    {
+     "value": 4640530,
+     "unit": "KSh",
+     "label": "deficit"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Borrowing to Fund the County Assembly",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2020-21-02",
+   "entity": "county_assembly",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-assembly-2020-21",
+   "page": 32,
+   "paragraph": "Other Matter",
+   "section": "other_matter",
+   "title": "Pending payables rose, including car and mortgage loan recoveries not remitted to the fund",
+   "category": "pending_bills",
+   "amounts": [
+    {
+     "value": 85781448,
+     "unit": "KSh",
+     "label": "pending accounts payable at 30 June 2021"
+    },
+    {
+     "value": 61160148,
+     "unit": "KSh",
+     "label": "pending accounts payable at 30 June 2020"
+    },
+    {
+     "value": 54220993,
+     "unit": "KSh",
+     "label": "other pending payables"
+    },
+    {
+     "value": 4208362,
+     "unit": "KSh",
+     "label": "due to third parties"
+    },
+    {
+     "value": 50012631,
+     "unit": "KSh",
+     "label": "due to the car and mortgage fund"
+    },
+    {
+     "value": 44872631,
+     "unit": "KSh",
+     "label": "loan recoveries from 2019/20 and earlier not remitted"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Pending Accounts Payable",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 33. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2020-21-03",
+   "entity": "county_assembly",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-assembly-2020-21",
+   "page": 33,
+   "paragraph": "Basis for Conclusion (lawfulness) 1",
+   "section": "lawfulness",
+   "title": "Payment to the County Assemblies Forum with no legal framework for its financing",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 314773976,
+     "unit": "KSh",
+     "label": "use of goods and services"
+    },
+    {
+     "value": 83569271,
+     "unit": "KSh",
+     "label": "other operating expenses"
+    },
+    {
+     "value": 3500000,
+     "unit": "KSh",
+     "label": "paid to the County Assemblies Forum"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Lack of Framework for Financing of County Assemblies Forum (CAF)",
+    "quoted": true
+   },
+   "note": "The same kind of payment recurs: audit-kisumu-assembly-2020-21-03 (Kshs.3,500,000), audit-kisumu-assembly-2021-22-04 (Kshs.4,000,000) and audit-kisumu-assembly-2022-23-05 (Kshs.9,000,000). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2020-21-04",
+   "entity": "county_assembly",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-assembly-2020-21",
+   "page": 33,
+   "paragraph": "Basis for Conclusion (lawfulness) 2",
+   "section": "lawfulness",
+   "title": "40 of 48 employees (83%) from one community, above the one-third limit in the cohesion law",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with Law on Ethnic Composition",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2020-21-05",
+   "entity": "county_assembly",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-assembly-2020-21",
+   "page": 34,
+   "paragraph": "Basis for Conclusion (internal controls) 1",
+   "section": "internal_controls",
+   "title": "Subsistence paid to officers expensed at payment instead of as imprest; new imprests before surrender",
+   "category": "imprest",
+   "amounts": [
+    {
+     "value": 119925881,
+     "unit": "KSh",
+     "label": "domestic travel and subsistence"
+    },
+    {
+     "value": 32094717,
+     "unit": "KSh",
+     "label": "daily subsistence paid to officers"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Weak Internal Controls Over Management of Imprest",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2020-21-06",
+   "entity": "county_assembly",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-assembly-2020-21",
+   "page": 34,
+   "paragraph": "Basis for Conclusion (internal controls) 2",
+   "section": "internal_controls",
+   "title": "Assembly committee had not sent its 2017/18 audit recommendations to the Executive, and had not yet considered later reports",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Provide Oversight Role",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 35. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   }
  ],
  "same_items": [],
@@ -6455,7 +6667,8 @@
    },
    "pending_bills": {
     "2023/24": 1,
-    "2022/23": 1
+    "2022/23": 1,
+    "2020/21": 1
    },
    "unsupported_expenditure": {
     "2023/24": 2,
@@ -6465,11 +6678,13 @@
    "budget_control": {
     "2023/24": 1,
     "2022/23": 1,
-    "2021/22": 1
+    "2021/22": 1,
+    "2020/21": 1
    },
    "governance": {
     "2023/24": 3,
-    "2021/22": 1
+    "2021/22": 1,
+    "2020/21": 2
    },
    "payroll": {
     "2023/24": 3,
@@ -6484,10 +6699,14 @@
    },
    "transfers": {
     "2022/23": 1,
-    "2021/22": 1
+    "2021/22": 1,
+    "2020/21": 1
    },
    "procurement": {
     "2021/22": 2
+   },
+   "imprest": {
+    "2020/21": 1
    }
   },
   "county_revenue_fund": {
@@ -6569,13 +6788,6 @@
    "entity": "county_assembly",
    "fy": "2019/20",
    "doc_id": "audit-kisumu-assembly-2019-20",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_assembly",
-   "fy": "2020/21",
-   "doc_id": "audit-kisumu-assembly-2020-21",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   },
