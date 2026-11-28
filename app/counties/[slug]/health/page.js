@@ -28,7 +28,7 @@ export default function CountyHealth({ params }) {
       <PageToc items={tables.map((t) => [`t-${t.id}`, t.title.replace(/^Table [\d.]+:\s*/, '').replace(/ by Sub County.*| \d{4}-\d{4}$/, '')])} />
       <section className="card gold" aria-labelledby="h-read">
         <h2 id="h-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Every table is reproduced row by row as printed in the Kisumu County Statistical Abstract 2024 (KNBS with the County Government); the source line under each table names the county department that supplied it. Most figures are administrative records (counts of cases, beds or staff), not survey estimates.</li>
           <li>Rows are KNBS sub-counties or wards as printed, including Kadibo, which has no IEBC constituency. A sub-county total is never shared out to wards, and a cell the abstract does not print is shown as not printed.</li>

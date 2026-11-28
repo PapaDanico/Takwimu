@@ -37,7 +37,7 @@ export default function CountyWards({ params }) {
       <PageToc items={[['geo-sub', 'Constituencies'], ['geo-knbs', 'KNBS sub-counties'], ['geo-wards', 'Wards'], ...(wvTable.length ? [[`t-${wvTable[0].id}`, 'Registered voters by ward']] : []), ['geo-reg', 'IEBC ward register'], ['geo-checks', 'Boundary checks'], ['geo-scope', 'What these boundaries are']]} />
       <section className="card gold" aria-labelledby="geo-read">
         <h2 id="geo-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Two hierarchies are kept apart. The IEBC divides the county into {g.constituencies.length} constituencies and {g.wards.length} wards; those are the boundaries drawn here. KNBS reports some statistics by administrative sub-county ({g.knbs_sub_counties.length}, including Kadibo, which has no constituency). Figures are joined only to the hierarchy their source uses. The City of Kisumu is a different area and is not drawn.</li>
           <li>A value appears on a map only where a source reports it for that unit and hierarchy. Ward values come only from tables printed by ward.</li>

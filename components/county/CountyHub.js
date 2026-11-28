@@ -58,7 +58,7 @@ export default function CountyHub({ slug }) {
 
       <section className="card gold" aria-labelledby="hub-read">
         <h2 id="hub-read">How to read these pages</h2>
-        <CountyProvisional counts={counts} datasets={cp.datasets(slug)} />
+        <CountyProvisional counts={counts} datasets={cp.datasets(slug)} full />
         <ul className="how">
           <li>Every value carries its source, publication date, period, unit, confidence (1 to 5) and the page it was read from. Until an independent reviewer has checked a value against its page, it stays provisional (the label above).</li>
           <li>Where two official documents give different figures for the same thing, both are shown side by side with their definitions; none is averaged, preferred or corrected here.</li>
