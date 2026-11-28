@@ -48,6 +48,7 @@ export default function CountyFindings({ params }) {
           <li>A finding is the auditor&rsquo;s observation on the financial statements, on lawfulness or on internal controls. It is not a legal conclusion and not a verdict on any person. The audit opinion for each year is on the <Link href={`/counties/${slug}/audits/`}>audit opinions</Link> page.</li>
           <li>Titles are neutral summaries written by Takwimu; the report&rsquo;s own heading is shown beneath each one, and every finding links to its page in the report. Amounts are as printed, in shillings, with what each amount is.</li>
           <li>Topics are Takwimu&rsquo;s coding, so that years can be compared; one paragraph has one topic. A count of findings is not a measure of how serious they are.</li>
+          <li>Some findings concern own-source revenue (money the county raises itself, including hospital revenue): <Link href="/learn/#own-source-revenue">own-source revenue explained</Link>.</li>
           <li>Most reports were read from a machine text layer (OCR) of the Parliament library copy, so findings are marked &ldquo;Needs page check&rdquo; until a person compares them with the page image.</li>
         </ul>
       </section>
