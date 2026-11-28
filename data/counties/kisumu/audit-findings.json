@@ -6074,6 +6074,320 @@
     "quoted": true
    },
    "note": "Read from the page image (text layer clipped at the left margin). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-01",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 31,
+   "paragraph": "Basis for Qualified Opinion 1",
+   "section": "financial_statements",
+   "title": "Supplies payments to two companies without signed contracts",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 390285538,
+     "unit": "KSh",
+     "label": "use of goods and services"
+    },
+    {
+     "value": 17131880,
+     "unit": "KSh",
+     "label": "office and general supplies and services"
+    },
+    {
+     "value": 1455695,
+     "unit": "KSh",
+     "label": "paid to two companies without signed contracts"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unconfirmed Office and General Supplies and Services Expenses",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-02",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 31,
+   "paragraph": "Basis for Qualified Opinion 2",
+   "section": "financial_statements",
+   "title": "Internet and telephone payments without supporting documents",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 2765668,
+     "unit": "KSh",
+     "label": "communication supplies and services"
+    },
+    {
+     "value": 885600,
+     "unit": "KSh",
+     "label": "internet connections"
+    },
+    {
+     "value": 934000,
+     "unit": "KSh",
+     "label": "telephone and mobile services"
+    },
+    {
+     "value": 1819600,
+     "unit": "KSh",
+     "label": "unsupported total"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Communication Supplies and Services",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-03",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 31,
+   "paragraph": "Basis for Qualified Opinion 3",
+   "section": "financial_statements",
+   "title": "Legal fees for recovering a former office holder's car and mortgage loans charged to the Assembly instead of the loan fund",
+   "category": "budget_control",
+   "amounts": [
+    {
+     "value": 84488131,
+     "unit": "KSh",
+     "label": "other operating expenses"
+    },
+    {
+     "value": 1109982,
+     "unit": "KSh",
+     "label": "legal fees charged to the Assembly"
+    },
+    {
+     "value": 8389339,
+     "unit": "KSh",
+     "label": "outstanding car and mortgage loans being recovered"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Irregular Charge of Other Operating Expenses",
+    "quoted": true
+   },
+   "note": "The report names the office; the person is not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-04",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 31,
+   "paragraph": "Basis for Qualified Opinion 4",
+   "section": "financial_statements",
+   "title": "Subscriptions to two inter-assembly bodies without a legal basis",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 4000000,
+     "unit": "KSh",
+     "label": "subscription to the County Assemblies Forum"
+    },
+    {
+     "value": 1000000,
+     "unit": "KSh",
+     "label": "subscription to a clerks' association"
+    },
+    {
+     "value": 5000000,
+     "unit": "KSh",
+     "label": "total"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Irregular Subscriptions",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 32. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-05",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 32,
+   "paragraph": "Basis for Conclusion (lawfulness) 1",
+   "section": "lawfulness",
+   "title": "Income tax liability assessed for 2015-2018, mostly penalties and interest",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 318399031,
+     "unit": "KSh",
+     "label": "compensation of employees"
+    },
+    {
+     "value": 70989650,
+     "unit": "KSh",
+     "label": "tax liability assessed"
+    },
+    {
+     "value": 18142110,
+     "unit": "KSh",
+     "label": "principal tax"
+    },
+    {
+     "value": 45148581,
+     "unit": "KSh",
+     "label": "penalties"
+    },
+    {
+     "value": 7698958,
+     "unit": "KSh",
+     "label": "interest"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Outstanding Tax Liability",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-06",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 32,
+   "paragraph": "Basis for Conclusion (lawfulness) 2",
+   "section": "lawfulness",
+   "title": "80 of 89 employees (90%) from one community, above the one-third limit in the cohesion law",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the National Cohesion and Integration Act, 2008",
+    "quoted": true
+   },
+   "note": "The paragraph continues on PDF page 33. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-07",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 33,
+   "paragraph": "Basis for Conclusion (lawfulness) 3",
+   "section": "lawfulness",
+   "title": "Reserved-group procurement without the supplier's registration certificate",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 2975800,
+     "unit": "KSh",
+     "label": "sports gear procured under the reservation scheme"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the Public Procurement and Asset Disposal Regulation, 2020",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-08",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 33,
+   "paragraph": "Basis for Conclusion (lawfulness) 4",
+   "section": "lawfulness",
+   "title": "Seven employees with net pay below one third of basic salary",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Compliance with the Third Rule on Salary Deduction",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-assembly-2021-22-09",
+   "entity": "county_assembly",
+   "fy": "2021/22",
+   "doc_id": "audit-kisumu-assembly-2021-22",
+   "page": 33,
+   "paragraph": "Basis for Conclusion (lawfulness) 5",
+   "section": "lawfulness",
+   "title": "Ward staff, members and board members paid outside the integrated payroll",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 67140758,
+     "unit": "KSh",
+     "label": "paid outside the integrated payroll"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Irregular Payments Made Outside the Integrated Personnel and Payroll Database (IPPD)",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   }
  ],
  "same_items": [],
@@ -6145,18 +6459,22 @@
    },
    "unsupported_expenditure": {
     "2023/24": 2,
-    "2022/23": 2
+    "2022/23": 2,
+    "2021/22": 1
    },
    "budget_control": {
     "2023/24": 1,
-    "2022/23": 1
+    "2022/23": 1,
+    "2021/22": 1
    },
    "governance": {
-    "2023/24": 3
+    "2023/24": 3,
+    "2021/22": 1
    },
    "payroll": {
     "2023/24": 3,
-    "2022/23": 4
+    "2022/23": 4,
+    "2021/22": 3
    },
    "projects": {
     "2023/24": 2
@@ -6165,7 +6483,11 @@
     "2023/24": 1
    },
    "transfers": {
-    "2022/23": 1
+    "2022/23": 1,
+    "2021/22": 1
+   },
+   "procurement": {
+    "2021/22": 2
    }
   },
   "county_revenue_fund": {
@@ -6254,13 +6576,6 @@
    "entity": "county_assembly",
    "fy": "2020/21",
    "doc_id": "audit-kisumu-assembly-2020-21",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_assembly",
-   "fy": "2021/22",
-   "doc_id": "audit-kisumu-assembly-2021-22",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   },
