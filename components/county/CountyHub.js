@@ -14,6 +14,25 @@ import * as cp from '../../lib/county-pages';
 const HEADLINE = ['budget_total', 'expenditure_total', 'osr_total_actual', 'pending_bills_close'];
 const amount = (o) => (o.unit === 'KSh billion' ? `KSh ${fmtNum(o.value, { dp: 2 })} billion` : `KSh ${fmtNum(o.value, { dp: 2 })} million`);
 
+// Kisumu topics with no page of their own (owner rule: one canonical home per table): one line each, linking the pages
+// that hold the published figures, and the evidence not yet held. A page is added only when a new kind supports it.
+const THEMES = {
+  kisumu: {
+    title: 'City, water, lake and transport',
+    lines: [
+      ['City of Kisumu', [['departments', 'the city\u2019s budget, spending and absorption, as a department of the county']]],
+      ['Water (KIWASCO)', [['indicators', 'regulator and utility service figures'], ['environment', 'piped water connections by sub-county'], ['audits', 'audit opinions on the county-owned water company']]],
+      ['Lake Victoria', [['agriculture', 'beach management units, fishing boats, fish outlets and aquaculture'], ['indicators', 'cage fish farming']]],
+      ['Transport', [['safety', 'reported road traffic accidents by category']]],
+    ],
+    gaps: [
+      'Urban upgrading programme spending and results in the city (KISIP): not yet held.',
+      'Lake Victoria fish landings for the county (KeFS annual statistics): the publisher\u2019s site certificate expired on 14 September 2026, so the file was not retrieved; the check is not bypassed.',
+      'National road agencies\u2019 spending on roads in the county (KURA and KeNHA): not yet held.',
+    ],
+  },
+};
+
 export default function CountyHub({ slug }) {
   const m = cp.meta(slug);
   const l = cp.ledger(slug);
@@ -97,7 +116,9 @@ export default function CountyHub({ slug }) {
               {m.pages.includes('social') ? <tr><th scope="row"><Link href={`/counties/${slug}/social/`}>Social protection and community services</Link></th><td>Safe homes, women and youth groups, cash transfers, libraries and social halls</td><td>Books borrowed 2023 not in the record set</td></tr> : null}
               {m.pages.includes('safety') ? <tr><th scope="row"><Link href={`/counties/${slug}/safety/`}>Road safety and communications</Link></th><td>Reported traffic accidents by category, media and courier operators, 2019 to 2023</td><td>Counts only; no rates</td></tr> : null}
               {m.pages.includes('departments') ? <tr><th scope="row"><Link href={`/counties/${slug}/departments/`}>Budget by department</Link></th><td>Budget, exchequer issues, spending and absorption by department, FY 2021/22 to 2024/25, cell by cell</td><td>Department tables before FY 2021/22 not yet read</td></tr> : null}
+              {m.pages.includes('grants') ? <tr><th scope="row"><Link href={`/counties/${slug}/grants/`}>Grants and partners</Link></th><td>Conditional grants and development-partner loans and grants by year, as printed, funders named only where the table names them</td><td>Grant tables for FY 2014/15 to 2017/18, 2019/20 and 2020/21 not yet read</td></tr> : null}
               {m.pages.includes('findings') ? <tr><th scope="row"><Link href={`/counties/${slug}/findings/`}>Audit findings</Link></th><td>Auditor-General findings, one per report paragraph, coded by topic, with amounts as printed</td><td>Reports not yet coded are listed, not estimated</td></tr> : null}
+              {m.pages.includes('library') ? <tr><th scope="row"><Link href={`/counties/${slug}/library/`}>Research library</Link></th><td>Every document gathered, grouped by what it can support; media, claims and academic studies are listed but never cited as fact</td><td>Documents blocked to automated clients or not public are listed with their status</td></tr> : null}
               {m.pages.includes('analysis') ? <tr><th scope="row"><Link href={`/counties/${slug}/analysis/`}>Analysis</Link></th><td>Real spending per person, share of the budget spent, and the county beside Siaya and all 47 counties</td><td>No all-county spending per person (population bases differ)</td></tr> : null}
               {m.pages.includes('education') ? <tr><th scope="row"><Link href={`/counties/${slug}/education/`}>Education</Link></th><td>Thirteen education tables of the county statistical abstract, 2019 to 2023: ECDE centres, enrolment, teachers and facilities by ward (with a ward map); primary, secondary, adult and special needs by sub-county</td><td>Examination results and national school census not yet added</td></tr> : null}
               {ind ? <tr><th scope="row"><Link href={`/counties/${slug}/indicators/`}>Social and economic indicators</Link></th><td>{ind.domains.reduce((n, d) => n + d.rows.length, 0)} values: {ind.domains.map((d) => d.title.toLowerCase()).join(', ')}; {ind.conflicts.length} cases where publishers differ</td><td>{ind.gaps.length} listed</td></tr> : null}
@@ -106,6 +127,16 @@ export default function CountyHub({ slug }) {
           </table>
         </TableWrap>
       </section>
+
+      {THEMES[slug] ? (
+        <section className="card" aria-labelledby="hub-themes">
+          <h2 id="hub-themes">{THEMES[slug].title}</h2>
+          <p className="lead">Where the figures already published for these topics are held in full. There is no separate page for each yet: one will be added when new evidence for it is published.</p>
+          <ul className="how">{THEMES[slug].lines.filter(([, links]) => links.every(([p]) => m.pages.includes(p))).map(([topic, links]) => <li key={topic}><b>{topic}:</b> {links.map(([p, text], i) => <span key={p + text}>{i ? '; ' : ''}<Link href={`/counties/${slug}/${p}/`}>{text}</Link></span>)}.</li>)}</ul>
+          <p>Not yet held:</p>
+          <ul className="how">{THEMES[slug].gaps.map((g) => <li key={g}>{g}</li>)}</ul>
+        </section>
+      ) : null}
 
       <section className="card" aria-labelledby="hub-not">
         <h2 id="hub-not">Not yet here</h2>

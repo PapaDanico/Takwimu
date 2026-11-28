@@ -1,6 +1,6 @@
 # Kisumu: machine-check disagreements, read on the page image (28 Nov 2026)
 
-`data/counties/kisumu/machine-checks.json` lists seven values where the machine's second reading did not find the stored number on the page. The machine check is not editorial review and approves nothing (see its rule). Each value below was read by eye on the rendered page of the same file (SHA-256 as in the machine-check record). No value was changed.
+`data/counties/kisumu/machine-checks.json` lists eleven values (seven from the first real run; four grants cells added after Release 23, when the CoB FY 2018/19 PDF was checked against the published grants) where the machine's second reading did not find the stored number on the page. The machine check is not editorial review and approves nothing (see its rule). Each value below was read by eye on the rendered page of the same file (SHA-256 as in the machine-check record). No value was changed.
 
 | Record | Source, PDF page | Stored | Printed on the page | Outcome |
 |---|---|---|---|---|
@@ -9,6 +9,10 @@
 | kisumu-fiscal-ledger K090 (development budget, FY 2018/19) | p.143, Table 3.49, Total | 4,629 KSh m | 4,629 | Matches |
 | kisumu-fiscal-ledger K093 (conditional grants budgeted, FY 2018/19) | p.140, Table 3.47, Total | 2,149.130137 KSh m | 2,149,130,137 (KSh) | Matches (printed in shillings) |
 | kisumu-fiscal-ledger K094 (conditional grants received, FY 2018/19) | p.140, Table 3.47, Total | 1,682.326354 KSh m | 1,682,326,354 (KSh) | Matches (printed in shillings) |
+| kisumu-grants kisumu-grant-2018-19-total: cara_allocation | CoB FY 2018/19 annual report, p.140, Table 3.47, Total | 2,149,130,137 KSh | 2,149,130,137 | Matches; the shaded bold total row defeats the OCR second reading |
+| kisumu-grants kisumu-grant-2018-19-total: budget | p.140, Table 3.47, Total | 2,149,130,137 KSh | 2,149,130,137 | Matches (same row) |
+| kisumu-grants kisumu-grant-2018-19-total: receipts | p.140, Table 3.47, Total | 1,682,326,354 KSh | 1,682,326,354 | Matches (same row) |
+| kisumu-grants kisumu-grant-2018-19-total: receipts_pct | p.140, Table 3.47, Total | 78.3% | 78.3 | Matches (same row) |
 | kisumu-departments 2021/22 Public Works, roads & Transport, exchequer_rec | CoB FY 2021/22 annual report, p.204, Table 3.115 | 191.78 KSh m | "1 191.78" (a stray mark before 191.78) | Kept as 191.78: the printed expenditure-to-exchequer ratio (106.1%) and the column total confirm it; the cell carries a note |
 | kisumu-abstract csa24-t1-4-21-kisumu-west-2019 | Kisumu Statistical Abstract 2024, p.127, Table 1.4.21 | 1.81 | 1.81 | Matches |
 
