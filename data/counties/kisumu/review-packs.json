@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7583,
+   "total": 7589,
    "approved": 0,
-   "pending": 7583,
+   "pending": 7589,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6349
+   "needs_page_check": 6355
   },
-  "total": 7583
+  "total": 7589
  },
  "entries": [
   {
@@ -54311,7 +54311,7 @@
    "printed_page": null,
    "read": "OCR text layer (Parliament library copy)",
    "printed_text": "Non-Revenue Water",
-   "note": "Volumes are in cubic metres, not KSh. The text layer of this page is clipped at the left margin; figures read from the legible part of each line. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "note": "Volumes are in cubic metres, not KSh. 11,722,677 - 7,330,450 = 4,392,227, one more than the printed loss of 4,392,226; the loss is 37.5% of production, printed as 37%. The text layer of this page is clipped at the left margin; figures read from the legible part of each line. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
    "others": [],
    "machine_check": {
     "result": "not checkable",
@@ -54427,6 +54427,300 @@
     "source_sha256": "d2f36b0e999e47a20ca8661b90581d2ccc8d27a2a5698c7fe695514c22e797e7",
     "pages_checked": [
      36
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2020-21-01",
+   "label": "water_company, FY 2020/21: Asset register not updated with identification, location, cost and depreciation",
+   "kind": "audit finding (assets)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Asset register not updated with identification, location, cost and depreciation",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2020-21",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/748a8cce-7df0-4799-ad55-38594bd36c60/content",
+     "sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a"
+    }
+   ],
+   "pdf_page": 27,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Property, Plant and Equipment",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2020-21-01"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2020-21",
+    "source_sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a",
+    "pages_checked": [
+     27
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2020-21-02",
+   "label": "water_company, FY 2020/21: Bad debts provision without a disclosed basis, ageing or recovery measures",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Bad debts provision without a disclosed basis, ageing or recovery measures",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2020-21",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/748a8cce-7df0-4799-ad55-38594bd36c60/content",
+     "sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a"
+    }
+   ],
+   "pdf_page": 27,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Provision for Bad Debts",
+   "note": "The report notes that most of the customers provided for are schools. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2020-21-02"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2020-21",
+    "source_sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a",
+    "pages_checked": [
+     27
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2020-21-03",
+   "label": "water_company, FY 2020/21: Issues raised in the previous year on the accounting-standards templates not disclosed or resolved",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Issues raised in the previous year on the accounting-standards templates not disclosed or resolved",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2020-21",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/748a8cce-7df0-4799-ad55-38594bd36c60/content",
+     "sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a"
+    }
+   ],
+   "pdf_page": 28,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-compliance with the Public Sector Accounting Standards Board Requirements",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2020-21-03"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2020-21",
+    "source_sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a",
+    "pages_checked": [
+     28
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2020-21-04",
+   "label": "water_company, FY 2020/21: No register of bank accounts; eight accounts disclosed could not be confirmed as the only ones",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "No register of bank accounts; eight accounts disclosed could not be confirmed as the only ones",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2020-21",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/748a8cce-7df0-4799-ad55-38594bd36c60/content",
+     "sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a"
+    }
+   ],
+   "pdf_page": 29,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Bank Accounts Register",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2020-21-04"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2020-21",
+    "source_sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a",
+    "pages_checked": [
+     29
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2020-21-05",
+   "label": "water_company, FY 2020/21: 84% of permanent staff from one community, above the one-third limit",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "84% of permanent staff from one community, above the one-third limit",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2020-21",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/748a8cce-7df0-4799-ad55-38594bd36c60/content",
+     "sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a"
+    }
+   ],
+   "pdf_page": 29,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-compliance with the Law on Staff Ethnic Composition",
+   "note": "327 permanent employees, 276 (about 84%) from one community. Counts are not KSh amounts and are kept in this note. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2020-21-05"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2020-21",
+    "source_sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a",
+    "pages_checked": [
+     29
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-kiwasco-2020-21-06",
+   "label": "water_company, FY 2020/21: Non-revenue water of 31% against the 25% regulatory allowance",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Non-revenue water of 31% against the 25% regulatory allowance",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2020/21",
+   "scope": "water_company",
+   "source": [
+    {
+     "id": "audit-kisumu-kiwasco-2020-21",
+     "title": "Report of the Auditor-General on Kisumu Water and Sanitation Company for the Year Ended 30 June 2021",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/748a8cce-7df0-4799-ad55-38594bd36c60/content",
+     "sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a"
+    }
+   ],
+   "pdf_page": 29,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-compliance with the Law on Non-revenue Water",
+   "note": "Printed volumes (cubic metres): produced 9,915,691; billed 6,842,992; non-revenue 3,072,699 (31%); above the allowance 594,942 (6%), valued at Kshs.30 per cubic metre. 594,942 x 30 = 17,848,260, against the printed 17,848,244; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-kiwasco-2020-21-06"
+    ],
+    "source_document_id": "audit-kisumu-kiwasco-2020-21",
+    "source_sha256": "a751f4f13927c480c28387ed9dcf567611aac12a2096a3a735cf00e72b2b5c4a",
+    "pages_checked": [
+     29
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,

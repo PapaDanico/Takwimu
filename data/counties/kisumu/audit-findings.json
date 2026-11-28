@@ -7189,7 +7189,7 @@
     "text": "Non-Revenue Water",
     "quoted": true
    },
-   "note": "Volumes are in cubic metres, not KSh. The text layer of this page is clipped at the left margin; figures read from the legible part of each line. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+   "note": "Volumes are in cubic metres, not KSh. 11,722,677 - 7,330,450 = 4,392,227, one more than the printed loss of 4,392,226; the loss is 37.5% of production, printed as 37%. The text layer of this page is clipped at the left margin; figures read from the legible part of each line. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   },
   {
    "id": "audit-kisumu-kiwasco-2022-23-05",
@@ -7253,6 +7253,177 @@
     "quoted": true
    },
    "note": "312 employees, 266 (about 85%) from one community; 4 recruited in the year. Counts are not KSh amounts and are kept in this note. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2020-21-01",
+   "entity": "water_company",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-kiwasco-2020-21",
+   "page": 27,
+   "paragraph": "Basis for Qualified Opinion 1",
+   "section": "financial_statements",
+   "title": "Asset register not updated with identification, location, cost and depreciation",
+   "category": "assets",
+   "amounts": [
+    {
+     "value": 266509028,
+     "unit": "KSh",
+     "label": "property, plant and equipment"
+    },
+    {
+     "value": 26849851,
+     "unit": "KSh",
+     "label": "additions during the year"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Property, Plant and Equipment",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2020-21-02",
+   "entity": "water_company",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-kiwasco-2020-21",
+   "page": 27,
+   "paragraph": "Basis for Qualified Opinion 2",
+   "section": "financial_statements",
+   "title": "Bad debts provision without a disclosed basis, ageing or recovery measures",
+   "category": "financial_reporting",
+   "amounts": [
+    {
+     "value": 158955106,
+     "unit": "KSh",
+     "label": "administrative expenses"
+    },
+    {
+     "value": 48986667,
+     "unit": "KSh",
+     "label": "bad debts provision (747 customers)"
+    },
+    {
+     "value": 573824,
+     "unit": "KSh",
+     "label": "provision on accounts less than 180 days old"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Provision for Bad Debts",
+    "quoted": true
+   },
+   "note": "The report notes that most of the customers provided for are schools. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2020-21-03",
+   "entity": "water_company",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-kiwasco-2020-21",
+   "page": 28,
+   "paragraph": "Basis for Conclusion 1",
+   "section": "lawfulness",
+   "title": "Issues raised in the previous year on the accounting-standards templates not disclosed or resolved",
+   "category": "financial_reporting",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": true,
+    "basis": "The report states that issues raised in the previous year's audit were not disclosed or resolved."
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-compliance with the Public Sector Accounting Standards Board Requirements",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2020-21-04",
+   "entity": "water_company",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-kiwasco-2020-21",
+   "page": 29,
+   "paragraph": "Basis for Conclusion 2",
+   "section": "lawfulness",
+   "title": "No register of bank accounts; eight accounts disclosed could not be confirmed as the only ones",
+   "category": "cash_and_bank",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Lack of Bank Accounts Register",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2020-21-05",
+   "entity": "water_company",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-kiwasco-2020-21",
+   "page": 29,
+   "paragraph": "Basis for Conclusion 3",
+   "section": "lawfulness",
+   "title": "84% of permanent staff from one community, above the one-third limit",
+   "category": "governance",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-compliance with the Law on Staff Ethnic Composition",
+    "quoted": true
+   },
+   "note": "327 permanent employees, 276 (about 84%) from one community. Counts are not KSh amounts and are kept in this note. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-kiwasco-2020-21-06",
+   "entity": "water_company",
+   "fy": "2020/21",
+   "doc_id": "audit-kisumu-kiwasco-2020-21",
+   "page": 29,
+   "paragraph": "Basis for Conclusion 4",
+   "section": "lawfulness",
+   "title": "Non-revenue water of 31% against the 25% regulatory allowance",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 17848244,
+     "unit": "KSh",
+     "label": "estimated loss on water above the allowance (as printed)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-compliance with the Law on Non-revenue Water",
+    "quoted": true
+   },
+   "note": "Printed volumes (cubic metres): produced 9,915,691; billed 6,842,992; non-revenue 3,072,699 (31%); above the allowance 594,942 (6%), valued at Kshs.30 per cubic metre. 594,942 x 30 = 17,848,260, against the printed 17,848,244; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   }
  ],
  "same_items": [],
@@ -7423,19 +7594,28 @@
   },
   "water_company": {
    "financial_reporting": {
-    "2022/23": 2
+    "2022/23": 2,
+    "2020/21": 2
    },
    "pending_bills": {
     "2022/23": 1
    },
    "revenue": {
-    "2022/23": 1
+    "2022/23": 1,
+    "2020/21": 1
    },
    "payroll": {
     "2022/23": 1
    },
    "governance": {
-    "2022/23": 1
+    "2022/23": 1,
+    "2020/21": 1
+   },
+   "assets": {
+    "2020/21": 1
+   },
+   "cash_and_bank": {
+    "2020/21": 1
    }
   }
  },
@@ -7479,13 +7659,6 @@
    "entity": "receiver_of_revenue",
    "fy": "2024/25",
    "doc_id": "audit-kisumu-ror-2024-25",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "water_company",
-   "fy": "2020/21",
-   "doc_id": "audit-kisumu-kiwasco-2020-21",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   },
