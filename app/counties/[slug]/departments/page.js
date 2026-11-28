@@ -51,7 +51,7 @@ export default function CountyDepartments({ params }) {
         <ul className="how">
           <li>Each table is one year&rsquo;s department table from the Controller of Budget&rsquo;s annual county budget implementation review, cell by cell as printed (KSh million; percentages as printed). Every cell was read from the page image.</li>
           <li>Department names and groupings change between years and are kept as printed; a department is not followed across years, because a renamed or merged department may not cover the same work.</li>
-          <li>A dash printed in the report is shown as a dash, never as zero. Absorption is spending as a share of the budget; &ldquo;spent / exchequer&rdquo; is spending as a share of the money actually released.</li>
+          <li>A dash printed in the report is shown as a dash, never as zero. Absorption is spending as a share of the budget; &ldquo;spent / exchequer&rdquo; is spending as a share of the money actually released, and can be above 100% because spending can exceed the year&rsquo;s exchequer issues. Percentages are as printed (one decimal place until FY 2023/24).</li>
           <li>Where the report&rsquo;s own figures do not agree, the printed figure is shown and the difference is footnoted, never corrected. County totals by year are on the <Link href={`/counties/${slug}/ledger/`}>fiscal reconciliation</Link> and <Link href={`/counties/${slug}/analysis/`}>analysis</Link> pages.</li>
         </ul>
       </section>
@@ -75,7 +75,7 @@ export default function CountyDepartments({ params }) {
             </table>
           </TableWrap>
           {t.notes.length ? <ul className="how" aria-label={`Notes on the FY ${t.fy} table`}>{t.notes.map((x) => <li key={x.id} id={`n-${marks[x.id].id}`}><b>Note {marks[x.id].n}: {x.department}, {x.column}.</b> {x.note}</li>)}</ul> : null}
-          <p className="how">Percentages as printed{t.fy >= '2024/25' ? ' (whole numbers this year)' : ' (one decimal place)'}. Spending can exceed the year&rsquo;s exchequer issues, so &ldquo;spent / exchequer&rdquo; can be above 100%.</p>
+          {t.fy >= '2024/25' ? <p className="how">This year&rsquo;s report prints percentages as whole numbers and heads its columns &ldquo;Revised Budget Allocation&rdquo; and &ldquo;Exchequer Received&rdquo;.</p> : null}
         </section>
       ))}
 
