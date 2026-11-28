@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7565,
+   "total": 7577,
    "approved": 0,
-   "pending": 7565,
+   "pending": 7577,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6331
+   "needs_page_check": 6343
   },
-  "total": 7565
+  "total": 7577
  },
  "entries": [
   {
@@ -53545,6 +53545,594 @@
     "source_sha256": "e509f5790c54b3afb665c78ac1de2e37c1442ef53fbfe085dabf98cc9cbd1afc",
     "pages_checked": [
      34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-01",
+   "label": "county_assembly, FY 2019/20: Members' allowances differ across the financial statements, the financial system and the payroll",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Members' allowances differ across the financial statements, the financial system and the payroll",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in the Financial Statements",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-01"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-02",
+   "label": "county_assembly, FY 2019/20: Vehicle repairs, a foreign trip, legal fees, office lease and a conference paid without supporting or procurement records",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Vehicle repairs, a foreign trip, legal fees, office lease and a conference paid without supporting or procurement records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Use of Goods and Services",
+   "note": "Sub-items i-v; amounts 89,610 and 149,415 read from the page image (garbled in the text layer). The member is not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-02"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-03",
+   "label": "county_assembly, FY 2019/20: Overall absorption 99%, but 39% of the development budget unspent",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Overall absorption 99%, but 39% of the development budget unspent",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budgetary Control and Performance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-03"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-04",
+   "label": "county_assembly, FY 2019/20: Pending bills include borrowing from the members' car loan and mortgage fund not repaid",
+   "kind": "audit finding (pending_bills)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Pending bills include borrowing from the members' car loan and mortgage fund not repaid",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Pending Accounts Payables",
+   "note": "Kshs.61,160,148 read from the page image (garbled in the text layer). The same 44,872,631 appears as unremitted recoveries in the 2020/21 report (record audit-kisumu-assembly-2020-21-02). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-04"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-05",
+   "label": "county_assembly, FY 2019/20: Prior-year audit matters not resolved",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Prior-year audit matters not resolved",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unresolved Prior Year Matters",
+   "note": "A general statement; the report does not list the paragraphs. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-05"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-06",
+   "label": "county_assembly, FY 2019/20: 80 of 89 employees from one community, above the one-third limit in the cohesion law",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "80 of 89 employees from one community, above the one-third limit in the cohesion law",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with Law on Ethnic Composition",
+   "note": "Printed as \"eighty (80) or 97 %\" of 89 employees; 80 of 89 is 89.9%. Source arithmetic kept as printed (page image checked). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-06"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-07",
+   "label": "county_assembly, FY 2019/20: Wage bill above the 35% limit",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Wage bill above the 35% limit",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with the Law on Fiscal Responsibility - Wage Bill",
+   "note": "Printed as \"representing 49%\" of total receipts; 287,555,780 / 709,070,900 is 40.6%. Both above the 35% limit; source arithmetic kept as printed (page image checked). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-07"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-08",
+   "label": "county_assembly, FY 2019/20: Meal allowances paid alongside accommodation allowances to officers at their duty stations",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Meal allowances paid alongside accommodation allowances to officers at their duty stations",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Compliance with the Human Resource Policies and Procedures",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-08"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-09",
+   "label": "county_assembly, FY 2019/20: Vehicle insurance awarded to the highest of three quotations without justification",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Vehicle insurance awarded to the highest of three quotations without justification",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Compliance with the Public Procurement and Asset Disposal Act, 2015",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-09"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-10",
+   "label": "county_assembly, FY 2019/20: Fixed asset register incomplete: values, acquisition dates and asset codes missing",
+   "kind": "audit finding (assets)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Fixed asset register incomplete: values, acquisition dates and asset codes missing",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Incomplete Fixed Assets Register",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-10"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-11",
+   "label": "county_assembly, FY 2019/20: Salaries and deductions processed directly through the bank, not the salary control account",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Salaries and deductions processed directly through the bank, not the salary control account",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Weak Internal Control on Payroll Management",
+   "note": "The paragraph continues on PDF page 24. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-11"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2019-20-12",
+   "label": "county_assembly, FY 2019/20: Strategic plan 2013-2017 not implemented and no successor plan",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Strategic plan 2013-2017 not implemented and no successor plan",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2019/20",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2019-20",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2020",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/fa107d94-d62c-4906-9db9-3a504fc9ad8d/content",
+     "sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Implementation of a Strategic Plan",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2019-20-12"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2019-20",
+    "source_sha256": "a8079693bc6888747cf11da479ec7492dedd229ad03d885825a366f79cafd796",
+    "pages_checked": [
+     24
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
