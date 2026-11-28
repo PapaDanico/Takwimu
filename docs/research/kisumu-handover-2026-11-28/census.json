@@ -250,8 +250,8 @@
    "observations": null,
    "title": "Kisumu County: coded Auditor-General findings (published on /counties/kisumu/findings/)",
    "top_level_arrays": {
-    "findings": 294,
-    "gaps": 4,
+    "findings": 398,
+    "gaps": 0,
     "same_items": 0
    },
    "type": "support file (not itemised by lib/review-status.js or lib/county-registry.js)",
@@ -465,6 +465,21 @@
   },
   {
    "dataset": null,
+   "file": "data/counties/kisumu/gcp.json",
+   "observations": null,
+   "title": "Kisumu County: Gross County Product, KNBS GCP 2025 and GCP 2024 editions (published on /counties/kisumu/economy/)",
+   "top_level_arrays": {
+    "gaps": 5,
+    "observations": 154,
+    "revisions": 52,
+    "sectors": 19,
+    "sources": 2
+   },
+   "type": "support file (not itemised by lib/review-status.js or lib/county-registry.js)",
+   "years_in_fields": "2019-2024"
+  },
+  {
+   "dataset": null,
    "file": "data/counties/kisumu/geography.json",
    "observations": null,
    "title": "Kisumu County geographic registry: IEBC constituencies and county assembly wards, and the KNBS sub-county list",
@@ -511,7 +526,7 @@
    "observations": null,
    "title": "Machine cross-checks of Kisumu values (independent second reading)",
    "top_level_arrays": {
-    "checks": 7852
+    "checks": 8110
    },
    "type": "machine cross-check results",
    "years_in_fields": null
@@ -580,7 +595,7 @@
    "observations": null,
    "title": "Review packs: every Kisumu value with what a reviewer needs to check it (county published)",
    "top_level_arrays": {
-    "entries": 7852
+    "entries": 8110
    },
    "type": "review packs (preparation, not review)",
    "years_in_fields": "2013-2029"
@@ -2068,7 +2083,7 @@
  ],
  "generated_by": "scripts/census.js",
  "inputs": {
-  ".claude/CLAUDE.md": "43f48204cc77419300351a696ba768d9ff36b7d3cd893ee1c244066ff7899342",
+  ".claude/CLAUDE.md": "3b3b705218fe4c12a19f23308892a751bc9e9264e0bdae8dd1b7ff989bc45c80",
   "README.md": "bdc6a80779630ecd48604a00a810197ee48362bd8cff5605fff1c5e25ab12d52",
   "components/report/reports.json": "e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be",
   "data/cbk.json": "6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86",
@@ -2076,18 +2091,19 @@
   "data/corrections.json": "f06dced7faf20c73a2770b278261459d515307d605658406ac5d350450c032c5",
   "data/counties-cob.json": "cb4c26d09550a90eb161e064fb5bec51cc26c87c35faa314731488acb40e7907",
   "data/counties/kisumu/abstract.json": "bec8e6f8a5d1991379030dcf60a402ebc71af26bdc91b7d34cf4a9373c434f38",
-  "data/counties/kisumu/audit-findings.json": "75fe90f797dcad2143255383c7096a9cf4ba534e4fb334f715c0b4033dc262df",
+  "data/counties/kisumu/audit-findings.json": "3d381081b255030bce3a875b85f52da4aeca3100f3e1184c612c320871922f58",
   "data/counties/kisumu/audits.json": "14ae1130ef8241dcb7f4fce1a1b6e77d21b9b6efd7e19c6cd82582c857e64f2f",
   "data/counties/kisumu/conflicts.json": "b49f7faf3bc31234f6fd9f7bb1d6e828c8d548533659ebf74d6ce1cb4bd5502c",
   "data/counties/kisumu/constituencies-geo.json": "1dd5d40740e3438e91ef9d2c0ce61e4e7105398c04b283e8c4ac3f85acbc7496",
   "data/counties/kisumu/departments.json": "bb1d7be11675d9e4cc1aaedffb51293ce2c7b8ae983d8d030a7b4296c984e3aa",
   "data/counties/kisumu/fiscal-ledger.json": "7e44267ad9ee8cdd38c878e0ff6d22ea664652ffda39be0c3a1292dd4c2fe590",
+  "data/counties/kisumu/gcp.json": "cfc8d83d907ed946abe568accc92a6bebcbceed0ebb9357c284cee66b0c899a8",
   "data/counties/kisumu/geography.json": "43ea031c26cbd3cc1f54d523f9400223bcdf0d2c51c804e0cb73baa8f9bcc552",
   "data/counties/kisumu/grants.json": "badee7cddb4c63790933eff9a2add9819b027a0e73c909bdaf6b6d154af099ec",
   "data/counties/kisumu/indicators.json": "e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234",
-  "data/counties/kisumu/machine-checks.json": "c4ac8bea5c58516f047cdcce8c942f9dbb28461c24251d0607b8884593a0a84f",
+  "data/counties/kisumu/machine-checks.json": "88dd364132d5553944d636ca136061ef82f3d416b2fef948bf81c1be42f6324a",
   "data/counties/kisumu/population.json": "45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6",
-  "data/counties/kisumu/review-packs.json": "aff958ba4ca6131057c34ec03f7f7014c419328e31a068bfbf1b17913b01dbb1",
+  "data/counties/kisumu/review-packs.json": "29b134f2062ecdb1eabdd1bee6cce8574bb9b58285d8c19f230abf5e7256ca39",
   "data/counties/kisumu/source-library.json": "972c27d42e1cf04fdf6b063a5a9bf548287c10906bf9acf5f11f043a0825fd9f",
   "data/counties/kisumu/wards-geo.json": "c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6",
   "data/county.json": "d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5",
@@ -2137,11 +2153,11 @@
  "machine_checks": {
   "kisumu": {
    "actual_counts": {
-    "agree": 3262,
-    "disagree": 7,
-    "not checkable": 4583
+    "agree": 3423,
+    "disagree": 11,
+    "not checkable": 4676
    },
-   "checks": 7852,
+   "checks": 8110,
    "disagreements": [
     {
      "dataset": "kisumu-abstract",
@@ -2275,13 +2291,89 @@
      "source_id": "cob-report-2018-19",
      "unit": "KSh million",
      "value": 1682.326354
+    },
+    {
+     "dataset": "kisumu-grants",
+     "first_reading": {
+      "as_printed": null,
+      "method": "not recorded (page has a text layer; taken as text layer)"
+     },
+     "id": "kisumu-grant-2018-19-total:budget",
+     "pdf_page": 140,
+     "printed_page": 117,
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 2149130137 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "cob-report-2018-19",
+     "unit": "KSh",
+     "value": 2149130137
+    },
+    {
+     "dataset": "kisumu-grants",
+     "first_reading": {
+      "as_printed": null,
+      "method": "not recorded (page has a text layer; taken as text layer)"
+     },
+     "id": "kisumu-grant-2018-19-total:cara_allocation",
+     "pdf_page": 140,
+     "printed_page": 117,
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 2149130137 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "cob-report-2018-19",
+     "unit": "KSh",
+     "value": 2149130137
+    },
+    {
+     "dataset": "kisumu-grants",
+     "first_reading": {
+      "as_printed": null,
+      "method": "not recorded (page has a text layer; taken as text layer)"
+     },
+     "id": "kisumu-grant-2018-19-total:receipts",
+     "pdf_page": 140,
+     "printed_page": 117,
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 1682326354 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "cob-report-2018-19",
+     "unit": "KSh",
+     "value": 1682326354
+    },
+    {
+     "dataset": "kisumu-grants",
+     "first_reading": {
+      "as_printed": null,
+      "method": "not recorded (page has a text layer; taken as text layer)"
+     },
+     "id": "kisumu-grant-2018-19-total:receipts_pct",
+     "pdf_page": 140,
+     "printed_page": 117,
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 78.3 (%) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "cob-report-2018-19",
+     "unit": "%",
+     "value": 78.3
     }
    ],
    "file": "data/counties/kisumu/machine-checks.json",
    "meta_counts": {
-    "agree": 3262,
-    "disagree": 7,
-    "not checkable": 4583
+    "agree": 3423,
+    "disagree": 11,
+    "not checkable": 4676
    }
   },
   "siaya": {
@@ -4186,7 +4278,7 @@
    "by_state": {
     "approved": 0,
     "disputed": 309,
-    "provisional": 16636,
+    "provisional": 16894,
     "rejected": 0,
     "superseded": 0
    },
@@ -4194,7 +4286,7 @@
     "academic": 2,
     "official compilation": 848,
     "official mirror": 1562,
-    "primary": 14097,
+    "primary": 14355,
     "secondary-news": 6,
     "secondary-ngo": 74,
     "unclassified": 47
@@ -4202,7 +4294,7 @@
    "cited_sources_without_hash": 7,
    "confidence_inherited": 409,
    "distinct_source_hashes": 138,
-   "distinct_source_ids": 160,
+   "distinct_source_ids": 162,
    "first_period": "2003-04",
    "kinds": {
     "Auditor-General revenue figure (OCR, read twice)": 76,
@@ -4212,21 +4304,21 @@
     "agriculture (official statistic)": 70,
     "agriculture statistic": 105,
     "audit finding": 262,
-    "audit finding (assets)": 7,
-    "audit finding (budget_control)": 23,
-    "audit finding (cash_and_bank)": 14,
-    "audit finding (financial_reporting)": 29,
-    "audit finding (governance)": 28,
-    "audit finding (ict)": 8,
-    "audit finding (imprest)": 5,
+    "audit finding (assets)": 12,
+    "audit finding (budget_control)": 27,
+    "audit finding (cash_and_bank)": 19,
+    "audit finding (financial_reporting)": 33,
+    "audit finding (governance)": 43,
+    "audit finding (ict)": 10,
+    "audit finding (imprest)": 10,
     "audit finding (other)": 1,
-    "audit finding (payroll)": 53,
-    "audit finding (pending_bills)": 9,
-    "audit finding (procurement)": 29,
-    "audit finding (projects)": 17,
-    "audit finding (revenue)": 35,
-    "audit finding (transfers)": 16,
-    "audit finding (unsupported_expenditure)": 20,
+    "audit finding (payroll)": 76,
+    "audit finding (pending_bills)": 11,
+    "audit finding (procurement)": 42,
+    "audit finding (projects)": 27,
+    "audit finding (revenue)": 41,
+    "audit finding (transfers)": 21,
+    "audit finding (unsupported_expenditure)": 25,
     "audit opinion": 57,
     "audit opinion (secondary summary)": 9,
     "calculation by Takwimu": 814,
@@ -4248,6 +4340,7 @@
     "fisheries (official statistic)": 28,
     "governance finding": 18,
     "governance score": 20,
+    "gross county product (KNBS)": 154,
     "health indicator": 86,
     "household survey (survey estimate)": 70,
     "population": 11,
@@ -4263,29 +4356,29 @@
    },
    "last_period": "2031",
    "missing": {
-    "confidence": 12535,
+    "confidence": 12793,
     "page": 458,
     "period": 140,
-    "publication_date": 337,
+    "publication_date": 441,
     "publication_date_not_stated": 937,
     "source": 42,
     "source_unresolved": 5,
     "unit": 109
    },
-   "missing_any": 12649,
-   "missing_any_counting_not_stated": 13100,
+   "missing_any": 12907,
+   "missing_any_counting_not_stated": 13358,
    "nulls_with_reason": 934,
    "nulls_without_reason": 58,
-   "observations": 16636,
+   "observations": 16894,
    "page_by_derived_from": 784,
    "page_not_applicable": 30,
    "periods_unparsed": 148,
    "publication_date_null_with_reason": 35,
    "tier_basis": {
-    "inferred (TIER_RULES)": 3321,
+    "inferred (TIER_RULES)": 3475,
     "no source": 42,
     "none": 5,
-    "recorded (Kisumu register)": 12884,
+    "recorded (Kisumu register)": 12988,
     "recorded (observation)": 174,
     "recorded (source kind)": 65,
     "recorded (source record)": 145
@@ -4295,7 +4388,7 @@
    "by_state": {
     "approved": 0,
     "disputed": 74,
-    "provisional": 7852,
+    "provisional": 8110,
     "rejected": 0,
     "superseded": 0
    },
@@ -4303,33 +4396,33 @@
     "academic": 0,
     "official compilation": 22,
     "official mirror": 7,
-    "primary": 7816,
+    "primary": 8074,
     "secondary-news": 0,
     "secondary-ngo": 3,
     "unclassified": 4
    },
    "cited_sources_without_hash": 0,
    "confidence_inherited": 0,
-   "distinct_source_hashes": 63,
-   "distinct_source_ids": 68,
+   "distinct_source_hashes": 65,
+   "distinct_source_ids": 70,
    "first_period": "2013",
    "kinds": {
     "agriculture (official statistic)": 35,
-    "audit finding (assets)": 7,
-    "audit finding (budget_control)": 23,
-    "audit finding (cash_and_bank)": 14,
-    "audit finding (financial_reporting)": 29,
-    "audit finding (governance)": 28,
-    "audit finding (ict)": 8,
-    "audit finding (imprest)": 5,
+    "audit finding (assets)": 12,
+    "audit finding (budget_control)": 27,
+    "audit finding (cash_and_bank)": 19,
+    "audit finding (financial_reporting)": 33,
+    "audit finding (governance)": 43,
+    "audit finding (ict)": 10,
+    "audit finding (imprest)": 10,
     "audit finding (other)": 1,
-    "audit finding (payroll)": 53,
-    "audit finding (pending_bills)": 9,
-    "audit finding (procurement)": 29,
-    "audit finding (projects)": 17,
-    "audit finding (revenue)": 35,
-    "audit finding (transfers)": 16,
-    "audit finding (unsupported_expenditure)": 20,
+    "audit finding (payroll)": 76,
+    "audit finding (pending_bills)": 11,
+    "audit finding (procurement)": 42,
+    "audit finding (projects)": 27,
+    "audit finding (revenue)": 41,
+    "audit finding (transfers)": 21,
+    "audit finding (unsupported_expenditure)": 25,
     "audit opinion": 26,
     "audit opinion (secondary summary)": 9,
     "conditional grant value": 180,
@@ -4337,6 +4430,7 @@
     "department value": 513,
     "fiscal value": 291,
     "fisheries (official statistic)": 4,
+    "gross county product (KNBS)": 154,
     "household survey (survey estimate)": 45,
     "population": 5,
     "poverty (survey estimate)": 18,
@@ -4348,28 +4442,28 @@
    },
    "last_period": "FY 2029/2030",
    "missing": {
-    "confidence": 7521,
+    "confidence": 7779,
     "page": 10,
     "period": 0,
-    "publication_date": 294,
+    "publication_date": 398,
     "publication_date_not_stated": 530,
     "source": 0,
     "source_unresolved": 0,
     "unit": 0
    },
-   "missing_any": 7521,
-   "missing_any_counting_not_stated": 7639,
+   "missing_any": 7779,
+   "missing_any_counting_not_stated": 7897,
    "nulls_with_reason": 0,
    "nulls_without_reason": 1,
-   "observations": 7852,
+   "observations": 8110,
    "page_by_derived_from": 0,
    "page_not_applicable": 0,
    "periods_unparsed": 6,
    "publication_date_null_with_reason": 35,
    "tier_basis": {
-    "inferred (TIER_RULES)": 53,
+    "inferred (TIER_RULES)": 207,
     "none": 4,
-    "recorded (Kisumu register)": 7740,
+    "recorded (Kisumu register)": 7844,
     "recorded (observation)": 55
    }
   },
