@@ -21,7 +21,7 @@
    "bytes": 5080236,
    "pdf_pages": 603,
    "file_type": "PDF",
-   "licence": "Not stated: figures may be reused with the body and report named; the document is not redistributed (same record as data/source-library.json kdhs-2014)",
+   "licence": "Not stated: figures may be reused with the body and report named; the document is not redistributed (Kenyan public statistics). Same record as data/source-library.json kdhs-2014, whose commercial_reuse is \"unknown\" and whose terms check is still open: the KNBS repository holds only the KDHS 2014 chapter reports, under their own terms (see the library record), not the full FR308 report used here, and the DHS terms page was unreachable (checked 28 Nov 2026). The flag is not resolved here; commercial_reuse not_stated is this schema's value for unverified. The KDHS 2022 fact sheet in this file has its own terms from the KNBS repository record.",
    "commercial_reuse": "not_stated",
    "tier": "primary",
    "page_rule": "pdf_page is the PDF page; printed_page is the number printed in the page footer (printed = PDF - 28)",
