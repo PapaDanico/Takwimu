@@ -11665,6 +11665,1299 @@
     "quoted": true
    },
    "note": "The bank is not named in the report. The PDF has no text layer: read from OCR of the page images run for this dataset (tesseract, 200 dpi), with each printed difference checked against its components; page is the PDF page. Heading as printed."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-01",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 17,
+   "paragraph": "3.1.1",
+   "section": "financial_operations",
+   "title": "Allocation for the county referral hospital only partly released",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 395636481,
+     "unit": "KSh",
+     "label": "allocated to the referral hospital"
+    },
+    {
+     "value": 129556429,
+     "unit": "KSh",
+     "label": "released"
+    },
+    {
+     "value": 266080052,
+     "unit": "KSh",
+     "label": "not released"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Failure to Release Funds to a Referral Hospital",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-02",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 17,
+   "paragraph": "3.1.2",
+   "section": "financial_operations",
+   "title": "Transfers and retentions for devolved-staff salaries exceed the national demand; no joint reconciliation",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 418689044,
+     "unit": "KSh",
+     "label": "transferred to national ministries"
+    },
+    {
+     "value": 627315224,
+     "unit": "KSh",
+     "label": "retained by the National Treasury"
+    },
+    {
+     "value": 1046004268,
+     "unit": "KSh",
+     "label": "total"
+    },
+    {
+     "value": 858383650,
+     "unit": "KSh",
+     "label": "national demand note"
+    },
+    {
+     "value": 187620618,
+     "unit": "KSh",
+     "label": "overpayment per management"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Cash Transfers to Various National Ministries Headquarter",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-03",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 18,
+   "paragraph": "3.2.1",
+   "section": "financial_operations",
+   "title": "Tractors bought above the recommended price; implements bought without tendering",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 50044000,
+     "unit": "KSh",
+     "label": "eight tractors and accessories"
+    },
+    {
+     "value": 1450000,
+     "unit": "KSh",
+     "label": "overpayment on five tractors"
+    },
+    {
+     "value": 9270000,
+     "unit": "KSh",
+     "label": "implements bought without tender"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Procurement of Tractors",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-04",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 18,
+   "paragraph": "3.2.2",
+   "section": "financial_operations",
+   "title": "Vehicles for the Governor's office and 40 other vehicles bought by direct procurement",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 26075622,
+     "unit": "KSh",
+     "label": "two vehicles for the Governor's office"
+    },
+    {
+     "value": 181228280,
+     "unit": "KSh",
+     "label": "forty vehicles (as printed in the text)"
+    },
+    {
+     "value": 181229280,
+     "unit": "KSh",
+     "label": "forty vehicles (as printed in the table total)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Procurement of Motor vehicles",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Continues on PDF page 19. The text prints 181,228,280 and the table total 181,229,280; the table rows as printed (one row reads 5 tippers at 5,716,600 for 33,156,280) do not sum to either. Kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-05",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 19,
+   "paragraph": "3.2.3",
+   "section": "financial_operations",
+   "title": "Stadium works unbudgeted and soon after a national renovation; no procurement records; imprest not accounted for",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 8438616,
+     "unit": "KSh",
+     "label": "contracts awarded"
+    },
+    {
+     "value": 56212484,
+     "unit": "KSh",
+     "label": "earlier national renovation"
+    },
+    {
+     "value": 500000,
+     "unit": "KSh",
+     "label": "imprest not fully accounted for"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Rehabilitation of Kisumu Moi Stadium",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 20. The contract total was read from the page image (text layer garbled). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-06",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 20,
+   "paragraph": "3.2.4",
+   "section": "financial_operations",
+   "title": "Market freezers and solar panels paid for but not installed",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 1036460,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payments for Goods not Delivered",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-07",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 20,
+   "paragraph": "3.2.5",
+   "section": "financial_operations",
+   "title": "Murram from a supplier not prequalified, without quotations or delivery records",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 2970000,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Supply of Murram for Gravelling",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-08",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 21,
+   "paragraph": "3.2.6",
+   "section": "financial_operations",
+   "title": "Land and camp structures bought without minutes or a stated purpose",
+   "category": "assets",
+   "amounts": [
+    {
+     "value": 12500000,
+     "unit": "KSh",
+     "label": "cost"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Procurement of Land and Camp Site",
+    "quoted": true
+   },
+   "note": "The land reference is not reproduced here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-09",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 21,
+   "paragraph": "3.2.7",
+   "section": "financial_operations",
+   "title": "Project spending 2% of the budget; many projects not started or cancelled",
+   "category": "projects",
+   "amounts": [
+    {
+     "value": 81000194,
+     "unit": "KSh",
+     "label": "project expenditure"
+    },
+    {
+     "value": 4426120010,
+     "unit": "KSh",
+     "label": "budgeted expenditure"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Projects Implementation and Status",
+    "quoted": true
+   },
+   "note": "The budget figure was read from the page image (text layer garbled). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-10",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 21,
+   "paragraph": "3.3.1",
+   "section": "financial_operations",
+   "title": "Bank loan for Assembly members' travel withdrawn in cash, outside the cash book, without authority",
+   "category": "cash_and_bank",
+   "amounts": [
+    {
+     "value": 13032474,
+     "unit": "KSh",
+     "label": "loan withdrawn in cash"
+    },
+    {
+     "value": 1097100,
+     "unit": "KSh",
+     "label": "negotiation fees and interest"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Loan Facility and Related Charges",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 22. The bank and account number are not reproduced here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-11",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 22,
+   "paragraph": "3.4.1",
+   "section": "financial_operations",
+   "title": "Drug purchases without tender, quotation or receipt records",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 26916894,
+     "unit": "KSh",
+     "label": "drugs"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Procurement of Drugs",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-12",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 23,
+   "paragraph": "3.4.2",
+   "section": "financial_operations",
+   "title": "Consultancies and media payments procured directly without records",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 8664400,
+     "unit": "KSh",
+     "label": "consultancy payments (as printed)"
+    },
+    {
+     "value": 7034688,
+     "unit": "KSh",
+     "label": "advertisement in a foreign-language edition"
+    },
+    {
+     "value": 1508000,
+     "unit": "KSh",
+     "label": "magazine feature"
+    },
+    {
+     "value": 2800000,
+     "unit": "KSh",
+     "label": "recruitment consultancy contract"
+    },
+    {
+     "value": 1299200,
+     "unit": "KSh",
+     "label": "paid on it"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Procurement of Consultancy Services",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. The three consultancy payments listed sum to 7,342,000, not the printed 8,664,400; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-13",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 24,
+   "paragraph": "3.4.3",
+   "section": "financial_operations",
+   "title": "Consultant paid to prepare defunct local authority accounts, for the wrong period and still unfinished",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 1440000,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Preparation of Financial Statements for five Defunct Local Authorities",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-14",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 24,
+   "paragraph": "3.4.4",
+   "section": "financial_operations",
+   "title": "Payments to an intergovernmental body funded by the national budget",
+   "category": "transfers",
+   "amounts": [
+    {
+     "value": 9504018,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payments to the Council of Governors",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-15",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 24,
+   "paragraph": "3.4.5",
+   "section": "financial_operations",
+   "title": "Travel agency payments without prequalification evidence or stated duties",
+   "category": "procurement",
+   "amounts": [
+    {
+     "value": 3005530,
+     "unit": "KSh",
+     "label": "paid to four agencies"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Procurement of Tour and Travel Services",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-16",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 25,
+   "paragraph": "3.4.6",
+   "section": "financial_operations",
+   "title": "Fuel from a supplier without a pump station; register and work tickets unreconciled",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 26766348,
+     "unit": "KSh",
+     "label": "fuel"
+    },
+    {
+     "value": 24766348,
+     "unit": "KSh",
+     "label": "from the supplier without storage facilities"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Procurement of Fuel",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-17",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 25,
+   "paragraph": "3.4.7",
+   "section": "financial_operations",
+   "title": "Purchases not recorded in the stores ledger",
+   "category": "assets",
+   "amounts": [
+    {
+     "value": 31278047,
+     "unit": "KSh",
+     "label": "goods not taken on charge"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Goods not Taken on Charge",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-18",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 25,
+   "paragraph": "3.4.8",
+   "section": "financial_operations",
+   "title": "Court award paid without case records or legal opinion, recorded as civil works",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 13067928,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment to a Court Award",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Continues on PDF page 26. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-19",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 26,
+   "paragraph": "3.4.9",
+   "section": "financial_operations",
+   "title": "Excavator hire without supporting documents, receipt or work tickets",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 1917600,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Hire of Excavator",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-20",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 26,
+   "paragraph": "3.4.10",
+   "section": "financial_operations",
+   "title": "Hotel accommodation, rent and car hire for the Governor's office, partly double-paid and partly unsupported",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 20910169,
+     "unit": "KSh",
+     "label": "paid to the hotel (as printed)"
+    },
+    {
+     "value": 540000,
+     "unit": "KSh",
+     "label": "rent on a cancelled tenancy"
+    },
+    {
+     "value": 552124,
+     "unit": "KSh",
+     "label": "hotel accommodation overlapping rented premises"
+    },
+    {
+     "value": 1092124,
+     "unit": "KSh",
+     "label": "apparent double payment"
+    },
+    {
+     "value": 5552913,
+     "unit": "KSh",
+     "label": "car hire and fuel (as printed in the text)"
+    },
+    {
+     "value": 9213315,
+     "unit": "KSh",
+     "label": "payments without vouchers"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment for the Governor's Accommodation, Rent, Car Hire and Related Services",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 27. The table lines sum to 20,910,167, two less than the printed total; car hire is printed 5,552,912 in the table and 5,552,913 in the text. The hotel is not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-21",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 28,
+   "paragraph": "3.4.11",
+   "section": "financial_operations",
+   "title": "Supplier payments without supporting documents",
+   "category": "unsupported_expenditure",
+   "amounts": [
+    {
+     "value": 121194088,
+     "unit": "KSh",
+     "label": "unsupported payments"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unsupported Payments",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-22",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 28,
+   "paragraph": "3.4.12",
+   "section": "financial_operations",
+   "title": "Subsistence imprests surrendered without documents; no imprest register",
+   "category": "imprest",
+   "amounts": [
+    {
+     "value": 6372352,
+     "unit": "KSh",
+     "label": "imprests"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment of Subsistence Allowances",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-23",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 28,
+   "paragraph": "3.4.13",
+   "section": "financial_operations",
+   "title": "Per diem paid to five officers whose board was already paid",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 171500,
+     "unit": "KSh",
+     "label": "double payment"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Double Payments",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-24",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 29,
+   "paragraph": "3.5.1",
+   "section": "financial_operations",
+   "title": "National receipts at 94% of budget; local revenue at 29%",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 4550936547,
+     "unit": "KSh",
+     "label": "national government revenue"
+    },
+    {
+     "value": 4866678745,
+     "unit": "KSh",
+     "label": "budgeted"
+    },
+    {
+     "value": 526479919,
+     "unit": "KSh",
+     "label": "local revenue (as printed here)"
+    },
+    {
+     "value": 1800739230,
+     "unit": "KSh",
+     "label": "revised local revenue budget"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "County Revenue",
+    "quoted": true
+   },
+   "note": "Paragraph 3.5.2 prints collections as 526,235,506 and banking as 492,479,919; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-25",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 29,
+   "paragraph": "3.5.2",
+   "section": "financial_operations",
+   "title": "Revenue spent at source instead of banked, without supporting documents",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 526235506,
+     "unit": "KSh",
+     "label": "collected"
+    },
+    {
+     "value": 492479919,
+     "unit": "KSh",
+     "label": "banked"
+    },
+    {
+     "value": 33755587,
+     "unit": "KSh",
+     "label": "not banked"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Under banking",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-26",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 30,
+   "paragraph": "3.5.3",
+   "section": "financial_operations",
+   "title": "Cash borrowed from the cashier against IOUs, part spent and part not refunded",
+   "category": "imprest",
+   "amounts": [
+    {
+     "value": 31155527,
+     "unit": "KSh",
+     "label": "cash borrowed (as printed)"
+    },
+    {
+     "value": 26930499,
+     "unit": "KSh",
+     "label": "spent as IOUs"
+    },
+    {
+     "value": 4224758,
+     "unit": "KSh",
+     "label": "not refunded"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Unprocessed Payment Vouchers (IOU)",
+    "quoted": true
+   },
+   "note": "Spent plus not refunded is 31,155,257, not the printed 31,155,527; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-27",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 30,
+   "paragraph": "3.5.4",
+   "section": "financial_operations",
+   "title": "Health, agriculture, veterinary and fisheries revenue used at source or not transferred to the Revenue Fund",
+   "category": "revenue",
+   "amounts": [
+    {
+     "value": 279676506,
+     "unit": "KSh",
+     "label": "health facility collections used at source"
+    },
+    {
+     "value": 1292838,
+     "unit": "KSh",
+     "label": "tractor hire collections"
+    },
+    {
+     "value": 732000,
+     "unit": "KSh",
+     "label": "transferred"
+    },
+    {
+     "value": 466606,
+     "unit": "KSh",
+     "label": "tractor hire balance unaccounted for"
+    },
+    {
+     "value": 1288472,
+     "unit": "KSh",
+     "label": "veterinary collections"
+    },
+    {
+     "value": 370472,
+     "unit": "KSh",
+     "label": "veterinary balance not deposited"
+    },
+    {
+     "value": 180340,
+     "unit": "KSh",
+     "label": "fisheries not transferred"
+    },
+    {
+     "value": 691146,
+     "unit": "KSh",
+     "label": "training centre not transferred"
+    },
+    {
+     "value": 1528224,
+     "unit": "KSh",
+     "label": "recommended for recovery"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Non-Remittance of Revenues Collected by Devolved Functions to County Revenue Fund Account",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 31. The veterinary transfer is printed \"g18,000\" in the text layer; 1,288,472 - 370,472 = 918,000. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-28",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 31,
+   "paragraph": "3.5.5",
+   "section": "financial_operations",
+   "title": "Loss of cash and cheques at city offices; investigating firm hired without procurement records",
+   "category": "cash_and_bank",
+   "amounts": [
+    {
+     "value": 3021984,
+     "unit": "KSh",
+     "label": "lost"
+    },
+    {
+     "value": 2349105,
+     "unit": "KSh",
+     "label": "cash"
+    },
+    {
+     "value": 672879,
+     "unit": "KSh",
+     "label": "cheques"
+    },
+    {
+     "value": 280000,
+     "unit": "KSh",
+     "label": "hotel expenses for the investigation"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Cash Loss through Theft",
+    "quoted": true
+   },
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-29",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 32,
+   "paragraph": "3.6.1",
+   "section": "financial_operations",
+   "title": "Executive Committee members started at the top of the scale, then paid an unauthorised extraneous allowance",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 1350000,
+     "unit": "KSh",
+     "label": "salary overpayment"
+    },
+    {
+     "value": 5940000,
+     "unit": "KSh",
+     "label": "extraneous allowance to nine members"
+    },
+    {
+     "value": 360000,
+     "unit": "KSh",
+     "label": "extraneous allowance to the County Secretary"
+    },
+    {
+     "value": 6480000,
+     "unit": "KSh",
+     "label": "extraneous allowance total (as printed)"
+    },
+    {
+     "value": 7830000,
+     "unit": "KSh",
+     "label": "recommended for recovery"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment to the County Executive Committee Members",
+    "quoted": true
+   },
+   "note": "5,940,000 + 360,000 = 6,300,000, not the printed 6,480,000; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-30",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 32,
+   "paragraph": "3.6.2",
+   "section": "financial_operations",
+   "title": "23 staff recruited without advertisement, before the Public Service Board existed",
+   "category": "payroll",
+   "amounts": [],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Recruitment of Employees",
+    "quoted": true
+   },
+   "note": "Continues on PDF page 33. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-31",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 33,
+   "paragraph": "3.6.3",
+   "section": "financial_operations",
+   "title": "Stimulus-programme health workers not absorbed; casual wages far above budget",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 38133424,
+     "unit": "KSh",
+     "label": "casual wages"
+    },
+    {
+     "value": 2760000,
+     "unit": "KSh",
+     "label": "budget"
+    },
+    {
+     "value": 35373474,
+     "unit": "KSh",
+     "label": "excess (as printed)"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Absorption of Contract staff under Economic Stimulus Programme (ESP)",
+    "quoted": true
+   },
+   "note": "38,133,424 - 2,760,000 = 35,373,424; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-32",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 33,
+   "paragraph": "3.6.4",
+   "section": "financial_operations",
+   "title": "Allowance to ten Executive members without salaries commission approval",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 3600000,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment of Allowance to Executive Members",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-33",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 34,
+   "paragraph": "3.6.5",
+   "section": "financial_operations",
+   "title": "Accommodation and extraneous allowances to acting chief officers without authority",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 2511000,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment of Accommodation & Extraneous Allowances to Acting Chief Officers",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-34",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 34,
+   "paragraph": "3.6.6",
+   "section": "financial_operations",
+   "title": "House and commuter top-ups to chief officers without authority",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 2916000,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payments of Extra House and Commuter Allowances",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-35",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 34,
+   "paragraph": "3.6.7",
+   "section": "financial_operations",
+   "title": "Salary arrears paid without breakdown or purpose",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 50072310,
+     "unit": "KSh",
+     "label": "arrears April to June 2014"
+    },
+    {
+     "value": 906814,
+     "unit": "KSh",
+     "label": "April"
+    },
+    {
+     "value": 2825240,
+     "unit": "KSh",
+     "label": "May"
+    },
+    {
+     "value": 46340256,
+     "unit": "KSh",
+     "label": "June"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payments of Salaries Arrears",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
+  },
+  {
+   "id": "audit-kisumu-exec-2013-14-36",
+   "entity": "county_executive",
+   "fy": "2013/14",
+   "doc_id": "audit-kisumu-exec-2013-14",
+   "page": 35,
+   "paragraph": "3.6.8",
+   "section": "financial_operations",
+   "title": "Top-up allowances to seconded officers without authority",
+   "category": "payroll",
+   "amounts": [
+    {
+     "value": 2570500,
+     "unit": "KSh",
+     "label": "paid"
+    }
+   ],
+   "unresolved_prior_year": {
+    "flag": false,
+    "basis": "Not stated in the report"
+   },
+   "listed_unresolved_next_year": false,
+   "same_item": null,
+   "report_heading": {
+    "text": "Payment of Top Up Allowances",
+    "quoted": true
+   },
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected."
   }
  ],
  "same_items": [],
@@ -11674,24 +12967,28 @@
     "2023/24": 9,
     "2022/23": 22,
     "2020/21": 4,
-    "2018/19": 3
+    "2018/19": 3,
+    "2013/14": 9
    },
    "unsupported_expenditure": {
     "2023/24": 3,
     "2022/23": 8,
-    "2020/21": 3
+    "2020/21": 3,
+    "2013/14": 5
    },
    "transfers": {
     "2023/24": 1,
     "2022/23": 2,
     "2020/21": 2,
-    "2018/19": 2
+    "2018/19": 2,
+    "2013/14": 3
    },
    "cash_and_bank": {
     "2023/24": 3,
     "2022/23": 1,
     "2020/21": 1,
-    "2018/19": 2
+    "2018/19": 2,
+    "2013/14": 2
    },
    "budget_control": {
     "2023/24": 3,
@@ -11709,7 +13006,8 @@
     "2023/24": 6,
     "2022/23": 4,
     "2020/21": 3,
-    "2018/19": 2
+    "2018/19": 2,
+    "2013/14": 3
    },
    "financial_reporting": {
     "2023/24": 3,
@@ -11721,7 +13019,8 @@
     "2023/24": 9,
     "2022/23": 7,
     "2020/21": 2,
-    "2018/19": 8
+    "2018/19": 8,
+    "2013/14": 7
    },
    "ict": {
     "2023/24": 1,
@@ -11739,7 +13038,8 @@
     "2023/24": 1,
     "2022/23": 1,
     "2020/21": 1,
-    "2018/19": 1
+    "2018/19": 1,
+    "2013/14": 2
    },
    "other": {
     "2023/24": 1
@@ -11747,11 +13047,13 @@
    "assets": {
     "2022/23": 2,
     "2020/21": 1,
-    "2018/19": 1
+    "2018/19": 1,
+    "2013/14": 2
    },
    "revenue": {
     "2020/21": 2,
-    "2018/19": 2
+    "2018/19": 2,
+    "2013/14": 3
    }
   },
   "county_assembly": {
@@ -11926,13 +13228,6 @@
    "entity": "county_executive",
    "fy": "2024/25",
    "doc_id": "audit-kisumu-exec-2024-25",
-   "status": "not yet coded",
-   "reason": "Report held (hash in audits.json); findings not yet coded."
-  },
-  {
-   "entity": "county_executive",
-   "fy": "2013/14",
-   "doc_id": "audit-kisumu-exec-2013-14",
    "status": "not yet coded",
    "reason": "Report held (hash in audits.json); findings not yet coded."
   }

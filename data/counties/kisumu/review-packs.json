@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7706,
+   "total": 7742,
    "approved": 0,
-   "pending": 7706,
+   "pending": 7742,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6472
+   "needs_page_check": 6508
   },
-  "total": 7706
+  "total": 7742
  },
  "entries": [
   {
@@ -60454,6 +60454,1770 @@
     "source_sha256": "f78dee4c29cc69c14998628fbff714fb85f5f6990285b7eb4f52d968b9e101a3",
     "pages_checked": [
      63
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-01",
+   "label": "county_executive, FY 2013/14: Allocation for the county referral hospital only partly released",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Allocation for the county referral hospital only partly released",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Release Funds to a Referral Hospital",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-01"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-02",
+   "label": "county_executive, FY 2013/14: Transfers and retentions for devolved-staff salaries exceed the national demand; no joint reconciliation",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Transfers and retentions for devolved-staff salaries exceed the national demand; no joint reconciliation",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Cash Transfers to Various National Ministries Headquarter",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-02"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-03",
+   "label": "county_executive, FY 2013/14: Tractors bought above the recommended price; implements bought without tendering",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Tractors bought above the recommended price; implements bought without tendering",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Procurement of Tractors",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-03"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-04",
+   "label": "county_executive, FY 2013/14: Vehicles for the Governor's office and 40 other vehicles bought by direct procurement",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Vehicles for the Governor's office and 40 other vehicles bought by direct procurement",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Procurement of Motor vehicles",
+   "note": "Firms and individuals named in the report are not named here. Continues on PDF page 19. The text prints 181,228,280 and the table total 181,229,280; the table rows as printed (one row reads 5 tippers at 5,716,600 for 33,156,280) do not sum to either. Kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-04"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-05",
+   "label": "county_executive, FY 2013/14: Stadium works unbudgeted and soon after a national renovation; no procurement records; imprest not accounted for",
+   "kind": "audit finding (projects)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Stadium works unbudgeted and soon after a national renovation; no procurement records; imprest not accounted for",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Rehabilitation of Kisumu Moi Stadium",
+   "note": "Continues on PDF page 20. The contract total was read from the page image (text layer garbled). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-05"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-06",
+   "label": "county_executive, FY 2013/14: Market freezers and solar panels paid for but not installed",
+   "kind": "audit finding (projects)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Market freezers and solar panels paid for but not installed",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payments for Goods not Delivered",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-06"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-07",
+   "label": "county_executive, FY 2013/14: Murram from a supplier not prequalified, without quotations or delivery records",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Murram from a supplier not prequalified, without quotations or delivery records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Supply of Murram for Gravelling",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-07"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-08",
+   "label": "county_executive, FY 2013/14: Land and camp structures bought without minutes or a stated purpose",
+   "kind": "audit finding (assets)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Land and camp structures bought without minutes or a stated purpose",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Procurement of Land and Camp Site",
+   "note": "The land reference is not reproduced here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-08"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-09",
+   "label": "county_executive, FY 2013/14: Project spending 2% of the budget; many projects not started or cancelled",
+   "kind": "audit finding (projects)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Project spending 2% of the budget; many projects not started or cancelled",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Projects Implementation and Status",
+   "note": "The budget figure was read from the page image (text layer garbled). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-09"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-10",
+   "label": "county_executive, FY 2013/14: Bank loan for Assembly members' travel withdrawn in cash, outside the cash book, without authority",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Bank loan for Assembly members' travel withdrawn in cash, outside the cash book, without authority",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Loan Facility and Related Charges",
+   "note": "Continues on PDF page 22. The bank and account number are not reproduced here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-10"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-11",
+   "label": "county_executive, FY 2013/14: Drug purchases without tender, quotation or receipt records",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Drug purchases without tender, quotation or receipt records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Procurement of Drugs",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-11"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-12",
+   "label": "county_executive, FY 2013/14: Consultancies and media payments procured directly without records",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Consultancies and media payments procured directly without records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Procurement of Consultancy Services",
+   "note": "Firms and individuals named in the report are not named here. The three consultancy payments listed sum to 7,342,000, not the printed 8,664,400; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-12"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-13",
+   "label": "county_executive, FY 2013/14: Consultant paid to prepare defunct local authority accounts, for the wrong period and still unfinished",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Consultant paid to prepare defunct local authority accounts, for the wrong period and still unfinished",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Preparation of Financial Statements for five Defunct Local Authorities",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-13"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-14",
+   "label": "county_executive, FY 2013/14: Payments to an intergovernmental body funded by the national budget",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Payments to an intergovernmental body funded by the national budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payments to the Council of Governors",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-14"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-15",
+   "label": "county_executive, FY 2013/14: Travel agency payments without prequalification evidence or stated duties",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Travel agency payments without prequalification evidence or stated duties",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Procurement of Tour and Travel Services",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-15"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-16",
+   "label": "county_executive, FY 2013/14: Fuel from a supplier without a pump station; register and work tickets unreconciled",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Fuel from a supplier without a pump station; register and work tickets unreconciled",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 25,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Procurement of Fuel",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-16"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     25
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-17",
+   "label": "county_executive, FY 2013/14: Purchases not recorded in the stores ledger",
+   "kind": "audit finding (assets)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Purchases not recorded in the stores ledger",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 25,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Goods not Taken on Charge",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-17"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     25
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-18",
+   "label": "county_executive, FY 2013/14: Court award paid without case records or legal opinion, recorded as civil works",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Court award paid without case records or legal opinion, recorded as civil works",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 25,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment to a Court Award",
+   "note": "Firms and individuals named in the report are not named here. Continues on PDF page 26. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-18"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     25
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-19",
+   "label": "county_executive, FY 2013/14: Excavator hire without supporting documents, receipt or work tickets",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Excavator hire without supporting documents, receipt or work tickets",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 26,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Hire of Excavator",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-19"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     26
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-20",
+   "label": "county_executive, FY 2013/14: Hotel accommodation, rent and car hire for the Governor's office, partly double-paid and partly unsupported",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Hotel accommodation, rent and car hire for the Governor's office, partly double-paid and partly unsupported",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 26,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment for the Governor's Accommodation, Rent, Car Hire and Related Services",
+   "note": "Continues on PDF page 27. The table lines sum to 20,910,167, two less than the printed total; car hire is printed 5,552,912 in the table and 5,552,913 in the text. The hotel is not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-20"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     26
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-21",
+   "label": "county_executive, FY 2013/14: Supplier payments without supporting documents",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Supplier payments without supporting documents",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 28,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Payments",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-21"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     28
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-22",
+   "label": "county_executive, FY 2013/14: Subsistence imprests surrendered without documents; no imprest register",
+   "kind": "audit finding (imprest)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Subsistence imprests surrendered without documents; no imprest register",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 28,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment of Subsistence Allowances",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-22"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     28
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-23",
+   "label": "county_executive, FY 2013/14: Per diem paid to five officers whose board was already paid",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Per diem paid to five officers whose board was already paid",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 28,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Double Payments",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-23"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     28
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-24",
+   "label": "county_executive, FY 2013/14: National receipts at 94% of budget; local revenue at 29%",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "National receipts at 94% of budget; local revenue at 29%",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 29,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "County Revenue",
+   "note": "Paragraph 3.5.2 prints collections as 526,235,506 and banking as 492,479,919; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-24"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     29
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-25",
+   "label": "county_executive, FY 2013/14: Revenue spent at source instead of banked, without supporting documents",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue spent at source instead of banked, without supporting documents",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 29,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Under banking",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-25"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     29
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-26",
+   "label": "county_executive, FY 2013/14: Cash borrowed from the cashier against IOUs, part spent and part not refunded",
+   "kind": "audit finding (imprest)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Cash borrowed from the cashier against IOUs, part spent and part not refunded",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 30,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unprocessed Payment Vouchers (IOU)",
+   "note": "Spent plus not refunded is 31,155,257, not the printed 31,155,527; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-26"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     30
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-27",
+   "label": "county_executive, FY 2013/14: Health, agriculture, veterinary and fisheries revenue used at source or not transferred to the Revenue Fund",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Health, agriculture, veterinary and fisheries revenue used at source or not transferred to the Revenue Fund",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 30,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Remittance of Revenues Collected by Devolved Functions to County Revenue Fund Account",
+   "note": "Continues on PDF page 31. The veterinary transfer is printed \"g18,000\" in the text layer; 1,288,472 - 370,472 = 918,000. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-27"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     30
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-28",
+   "label": "county_executive, FY 2013/14: Loss of cash and cheques at city offices; investigating firm hired without procurement records",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Loss of cash and cheques at city offices; investigating firm hired without procurement records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 31,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Cash Loss through Theft",
+   "note": "Firms and individuals named in the report are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-28"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     31
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-29",
+   "label": "county_executive, FY 2013/14: Executive Committee members started at the top of the scale, then paid an unauthorised extraneous allowance",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Executive Committee members started at the top of the scale, then paid an unauthorised extraneous allowance",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 32,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment to the County Executive Committee Members",
+   "note": "5,940,000 + 360,000 = 6,300,000, not the printed 6,480,000; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-29"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     32
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-30",
+   "label": "county_executive, FY 2013/14: 23 staff recruited without advertisement, before the Public Service Board existed",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "23 staff recruited without advertisement, before the Public Service Board existed",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 32,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Recruitment of Employees",
+   "note": "Continues on PDF page 33. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-30"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     32
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-31",
+   "label": "county_executive, FY 2013/14: Stimulus-programme health workers not absorbed; casual wages far above budget",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Stimulus-programme health workers not absorbed; casual wages far above budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 33,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Absorption of Contract staff under Economic Stimulus Programme (ESP)",
+   "note": "38,133,424 - 2,760,000 = 35,373,424; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-31"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     33
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-32",
+   "label": "county_executive, FY 2013/14: Allowance to ten Executive members without salaries commission approval",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Allowance to ten Executive members without salaries commission approval",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 33,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment of Allowance to Executive Members",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-32"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     33
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-33",
+   "label": "county_executive, FY 2013/14: Accommodation and extraneous allowances to acting chief officers without authority",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Accommodation and extraneous allowances to acting chief officers without authority",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment of Accommodation & Extraneous Allowances to Acting Chief Officers",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-33"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-34",
+   "label": "county_executive, FY 2013/14: House and commuter top-ups to chief officers without authority",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "House and commuter top-ups to chief officers without authority",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payments of Extra House and Commuter Allowances",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-34"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-35",
+   "label": "county_executive, FY 2013/14: Salary arrears paid without breakdown or purpose",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Salary arrears paid without breakdown or purpose",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 34,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payments of Salaries Arrears",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-35"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     34
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2013-14-36",
+   "label": "county_executive, FY 2013/14: Top-up allowances to seconded officers without authority",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Top-up allowances to seconded officers without authority",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2013/14",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2013-14",
+     "title": "Report of the Auditor-General on the Financial Operations of Kisumu County Executive for the Period Ended 30 June 2014",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/f7030654-f2e0-4ae7-ae16-57d2b3565149/content",
+     "sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7"
+    }
+   ],
+   "pdf_page": 35,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment of Top Up Allowances",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2013-14-36"
+    ],
+    "source_document_id": "audit-kisumu-exec-2013-14",
+    "source_sha256": "6ae0c79993ec842294570b37475afe80f53875fa82536acd713e11c43d0e9df7",
+    "pages_checked": [
+     35
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
