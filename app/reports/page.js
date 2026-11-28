@@ -7,7 +7,7 @@ import { pageMeta } from '../../lib/page-meta';
 
 export const metadata = pageMeta('/reports/', {
   title: 'Publications',
-  description: 'Takwimu Kenya publications for Siaya County: the one-page fiscal brief (HTML and PDF), five print-ready evidence reports, and how to ask for a brief on another county or constituency.',
+  description: 'Takwimu Kenya publications for Siaya and Kisumu counties: three-page fiscal briefs (HTML and PDF), print-ready evidence reports, and how to ask for a brief on another county or constituency.',
 });
 
 // Publications (owner decision U2, 21 Nov 2026): the one-page brief, its PDF, reports A to E and "About our briefs"
@@ -34,17 +34,23 @@ export default function Publications() {
       </section>
 
       <section className="card" aria-labelledby="evidence-h" id="evidence">
-        <h2 id="evidence-h">Siaya evidence reports A to E</h2>
-        <p>Five print-ready reports. Shared method, licence and how to read them are set out once in the <Link href="/reports/method/">reports appendix</Link>.</p>
-        <ul className="steps">
-          {reports.map((r) => (
-            <li key={r.meta.slug}>
-              <h3 className="mini"><Link href={`/reports/${r.meta.slug}/`}>Report {r.meta.letter}: {r.meta.title}</Link></h3>
-              <p>{r.meta.subtitle}.</p>
-              <p className="rp-index-meta">{r.edition} · data as of {r.date} · snapshot <span className="mono">{r.snapshot.id}</span>{r.draft ? ' · DRAFT' : ''} · <a href={`/reports/${r.meta.slug}.pdf`}>PDF (A4)</a></p>
-            </li>
-          ))}
-        </ul>
+        <h2 id="evidence-h">Evidence reports</h2>
+        <p>Print-ready reports, each marked DRAFT until its figures are reviewed. Shared method, licence and how to read them are set out once in the <Link href="/reports/method/">reports appendix</Link>.</p>
+        {[['Siaya', reports.filter((r) => !r.meta.county)], ['Kisumu', reports.filter((r) => r.meta.county === 'kisumu')]].filter(([, list]) => list.length).map(([name, list]) => (
+          <div key={name}>
+            <h3 id={`evidence-${name.toLowerCase()}`}>{name}: reports {list.map((r) => r.meta.letter).join(', ')}</h3>
+            <ul className="steps">
+              {list.map((r) => (
+                <li key={r.meta.slug}>
+                  <h4 className="mini"><Link href={`/reports/${r.meta.slug}/`}>Report {r.meta.letter}: {r.meta.title}</Link></h4>
+                  <p>{r.meta.subtitle}.</p>
+                  <p className="rp-index-meta">{r.edition} · data as of {r.date || 'not stated'} · snapshot <span className="mono">{r.snapshot.id}</span>{r.draft ? ' · DRAFT' : ''} · <a href={`/reports/${r.meta.slug}.pdf`}>PDF (A4)</a></p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <p className="how">Kisumu has no report E: there is no programme register (NGO, CSO and donor programmes) for Kisumu yet, so a programme atlas cannot be built from published evidence.</p>
       </section>
 
       <section className="card" aria-labelledby="briefs-h" id="briefs">
