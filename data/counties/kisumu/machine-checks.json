@@ -14,7 +14,7 @@
   "checked_on": "2026-11-28",
   "counts": {
    "agree": 2786,
-   "not checkable": 4019,
+   "not checkable": 4676,
    "disagree": 6
   }
  },
@@ -3667,6 +3667,4605 @@
   {
    "dataset": "kisumu-audits",
    "id": "opinion:water_company:2018/19",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-office-of-governor-and-county-administration:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-office-of-governor-and-county-administration:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-office-of-governor-and-county-administration:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-office-of-governor-and-county-administration:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-office-of-governor-and-county-administration:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-office-of-governor-and-county-administration:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-office-of-governor-and-county-administration:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-health-medical-services:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-tourism-culture-arts-sports:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-works-roads-transport:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-physical-planning-lands-housing-urban-dev:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-agriculture-livestock-food-fisheries:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-education-human-resource-dev-ict:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-environment-water-irrigation-natural-resource:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-public-service-board:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-public-service-board:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-public-service-board:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-public-service-board:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-public-service-board:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-public-service-board:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-public-service-board:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-kisumu-city:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-finance-and-economic-planning:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-public-administration-devolution:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-trade-energy-and-industry:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-county-assembly:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2021-22-total:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-agriculture-irrigation-livestock-and-fisheries:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-city-of-kisumu:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-roads-transport-and-public-works:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-public-service-board:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-public-service-board:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-public-service-board:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-public-service-board:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-public-service-board:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-education-human-resource-development-and-ict:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-office-of-the-governor:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-health-services:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-public-service-administration-devolution:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-public-service-administration-devolution:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-public-service-administration-devolution:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-public-service-administration-devolution:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-public-service-administration-devolution:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-public-service-administration-devolution:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-tourism-culture-arts-and-sports:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-lands-housing-and-physical-planning:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-trade-energy-and-industry:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-finance-and-economic-planning:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-water-environment-and-natural-resources:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-county-assembly:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2022-23-total:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-agriculture-livestock-and-fisheries:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-assembly-of-kisumu:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-city-of-kisumu:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-public-service-board:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-public-service-board:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-public-service-board:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-public-service-board:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-county-public-service-board:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-education-technical-training-innovation-and-social-services:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-public-services-county-administration-participatory-development-and-office-of-the-governor:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-medical-services-public-health-and-sanitation:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-trade-energy-industry-and-tourism:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-sports-culture-gender-and-youth-affairs:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-roads-infrastructure-transport-and-public-works:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-lands-housing-physical-planning-and-urban-development:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-finance-economic-planning-and-ict-services:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-water-environment-and-natural-resources:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2023-24-total:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-physical-planning-lands-housing-and-urban-development:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-agriculture-livestock-food-and-fisheries:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-city-of-kisumu:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-assembly-of-kisumu:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-public-service-board:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-public-service-board:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-public-service-board:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-public-service-board:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-county-public-service-board:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-education-technical-training-innovation-and-social-service:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-infrastructure-energy-and-public-works:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-finance-economic-planning-and-ict-services:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-trade-tourism-industry-and-marketing:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-medical-services-public-health-and-sanitation:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-sports-culture-gender-and-youth-affairs:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-water-environment-natural-resources-and-climate-change:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-public-service-county-administration-and-participatory-development:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:budget_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:budget_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:exchequer_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:exchequer_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:expenditure_rec",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:expenditure_dev",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:exp_to_exchequer_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:exp_to_exchequer_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:absorption_rec_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-departments",
+   "id": "kisumu-dept-2024-25-total:absorption_dev_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-01",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-02",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-03",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-04",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-05",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-06",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-07",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-08",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-09",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-10",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-11",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-12",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-13",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-14",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-15",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-16",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-17",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-18",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-19",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-20",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-21",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-22",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-23",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-24",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-25",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-26",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-27",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-28",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-29",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-30",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-31",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-32",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-33",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-34",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-35",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-36",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-37",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-38",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-39",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-40",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-41",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-42",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-43",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-44",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-45",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-46",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-47",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2023-24-48",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-01",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-02",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-03",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-04",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-05",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-06",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-07",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-08",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-09",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-10",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-11",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-12",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-13",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-14",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-15",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-16",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-17",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-18",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-19",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-20",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-21",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-22",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-23",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-24",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-25",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-26",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-27",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-28",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-29",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-30",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-31",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-32",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-33",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-34",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-35",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-36",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-37",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-38",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-39",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-40",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-41",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-42",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-43",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-44",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-45",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-46",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-47",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-48",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-49",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-50",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-51",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-52",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-53",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-54",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-55",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2022-23-56",
    "result": "not checkable",
    "method": null,
    "reason": "Not a single number (text, a list of amounts or a series)."
