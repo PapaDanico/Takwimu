@@ -65922,7 +65922,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 127 (printed p. 102); read by text layer
 - As printed or read: "377"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health. Page image checked (PDF p.127): printed "377", with no decimal point, where the same row prints 2.22-3.63 in 2019-2022 and every other sub-county prints 0.8-1.56; probably 3.77 with the decimal point lost. Kept as printed, not corrected; do not use without the source.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "377"
 - Current state: Provisional: awaiting editorial review
@@ -65937,7 +65937,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 127 (printed p. 102); read by text layer
 - As printed or read: "1.81"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health. Page image checked (PDF p.127): printed 1.81, as stored; the machine second reading did not find it.
 - Other sources, same measure and period: none
 - Machine cross-check: disagree (tesseract-600dpi-psm6+psm4+more); The second method read the page but did not find 1.81 (as printed (see table title)) in any scale.
 - Current state: Provisional: awaiting editorial review
@@ -66312,7 +66312,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 127 (printed p. 102); read by text layer
 - As printed or read: "10.57"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health. The printed "Total" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "10.57"
 - Current state: Provisional: awaiting editorial review
@@ -66327,7 +66327,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 127 (printed p. 102); read by text layer
 - As printed or read: "10.59"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2020: sub-county rows add to the printed Total. Domain: health.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2020: sub-county rows add to the printed Total. Domain: health. The printed "Total" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "10.59"
 - Current state: Provisional: awaiting editorial review
@@ -66342,7 +66342,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 127 (printed p. 102); read by text layer
 - As printed or read: "10.63"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2021: sub-county rows add to the printed Total. Domain: health.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2021: sub-county rows add to the printed Total. Domain: health. The printed "Total" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "10.63"
 - Current state: Provisional: awaiting editorial review
@@ -66357,7 +66357,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 127 (printed p. 102); read by text layer
 - As printed or read: "10.1"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2022: sub-county rows add to the printed Total. Domain: health.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2022: sub-county rows add to the printed Total. Domain: health. The printed "Total" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "10.1"
 - Current state: Provisional: awaiting editorial review
@@ -66372,7 +66372,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 127 (printed p. 102); read by text layer
 - As printed or read: "10.08"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health. The printed "Total" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "10.1"
 - Current state: Provisional: awaiting editorial review
