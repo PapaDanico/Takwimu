@@ -14,7 +14,7 @@
   "checked_on": "2026-11-28",
   "counts": {
    "agree": 3262,
-   "not checkable": 4403,
+   "not checkable": 4583,
    "disagree": 7
   }
  },
@@ -9881,6 +9881,1266 @@
    "result": "not checkable",
    "method": null,
    "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-01:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-01:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-01:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-01:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-02:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-02:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-02:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-02:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-03:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-03:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-03:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-03:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-04:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-04:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-04:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-04:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-05:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-05:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-05:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-05:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-06:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-06:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-06:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-06:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-07:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-07:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-08:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-08:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-08:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-08:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-09:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-09:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-10:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-10:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-10:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-10:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-11:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-11:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-11:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-11:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-12:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-12:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-12:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-12:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-13:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-13:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-14:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-14:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-14:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-14:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-total:cara_allocation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-total:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-total:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2018-19-total:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-01:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-02:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-03:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-04:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-05:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-06:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-07:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-08:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-09:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-10:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-11:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-12:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-13:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-total:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2021-22-total:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-01:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-01:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-01:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-02:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-02:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-02:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-03:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-04:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-04:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-04:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-05:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-05:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-05:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-06:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-07:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-07:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-07:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-08:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-09:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-10:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-11:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-12:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-13:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-13:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-13:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-14:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-14:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-14:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-15:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-total:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-total:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2022-23-total:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-01:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-01:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-01:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-02:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-03:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-03:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-03:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-04:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-04:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-04:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-05:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-06:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-06:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-06:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-07:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-07:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-07:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-08:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-08:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-08:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-09:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-10:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-10:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-10:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-11:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-12:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-13:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-14:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-15:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-16:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-17:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-18:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-19:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-20:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-21:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-22:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-23:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-total:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-total:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2023-24-total:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-01:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-01:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-01:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-02:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-02:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-02:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-03:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-03:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-03:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-04:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-04:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-04:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-05:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-06:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-06:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-06:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-07:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-08:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-09:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-10:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-11:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-11:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-11:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-12:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-13:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-14:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-14:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-14:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-15:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-16:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-17:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-18:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-19:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-20:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-20:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-20:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-total:budget",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-total:receipts",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-grants",
+   "id": "kisumu-grant-2024-25-total:receipts_pct",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
   },
   {
    "dataset": "kisumu-findings",
