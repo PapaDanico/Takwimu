@@ -86,7 +86,7 @@ function reportA(slug) {
       { type: 'list', items: [
         ...(bud25 ? [['Budget, FY 2024/25 (Controller of Budget): ', bud25, '.']] : []),
         ...(exp25 ? [['Spending, FY 2024/25 (Controller of Budget): ', exp25, '.']] : []),
-        ['Every figure in this report is provisional: awaiting editorial review. Conflicting figures are kept side by side on the county pages, never averaged.'],
+        ['No figure in this report has yet been approved by a reviewer. Conflicting figures are kept side by side on the county pages, never averaged.'],
       ] },
     ], interpretation: ['This compendium gathers the published county evidence in one place; Reports B, C and D go deeper on public finance, services and the economy. It makes no recommendation about any named individual.'] },
     { id: 'people', title: 'Population', topics: [c.T.people], findings: [

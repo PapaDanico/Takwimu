@@ -89,9 +89,9 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | README Status | Ten-year series: FY 2013/14 to FY 2025/26 | 2013/14, 2025/26 | yes | data/history.json years |
 | README Status | Corrections: 17 corrections footnoted beside 26 values, 14 source-error records | 17, 26, 14 | yes | lib/correction-notes.js; lib/editorial.js sourceErrors() |
 | README Status | Kisumu (published 28 Nov 2026: hub, fiscal reconciliation, audit opinions, population, indicators, health, education, trade and markets, governance, agriculture and fisheries, water and environment, social protection, road safety and communications, budget by department, audit findings, analysis, a three-page fiscal brief with PDF, wards and constituencies with IEBC boundary maps, sources under `app/counties/[slug]/`, built from `lib/county-registry.js` through `lib/county-pages.js`): 331 values (291 ledger, 35 audit opinions, 5 population), 36 ledger discrepancy cases, 38 explained conflict cases, 51 values marked "Needs page check", 0 approved | 331, 291, 35, 5, 38, 0 | yes | lib/county-review.js entries and counts; data/counties/kisumu/conflicts.json |
-| README Status | Site: 128 pages | 128 | yes | .html files under dist/ |
+| README Status | Site: 136 pages | 136 | yes | .html files under dist/ |
 | README Status | 92 downloadable datasets plus 1 link-only (IMF) | 92, 1, IMF | yes | lib/explore.js catalogue() files.csv |
-| README Status | 5 draft reports | 5 | yes | components/report/reports.json |
+| README Status | 9 draft reports | 9 | yes | components/report/reports.json |
 | CLAUDE.md | lib/counties.js lists 47 counties; Siaya (/counties/siaya/ hub, old URLs kept) and Kisumu (from 28 Nov 2026) are published | 47, Siaya, Kisumu | yes | lib/counties.js |
 | CLAUDE.md | data/counties-cob.json (47 counties, FY 2021/22-2024/25 | 47, 2021/22, 2024/25 | yes | data/counties-cob.json years |
 | CLAUDE.md | Series must go back 10 years | 10 | yes | data/history.json years, data/cpi.json fiscal_year |
@@ -307,8 +307,8 @@ data/counties/kisumu/machine-checks.json: 7540 checks; agree 2795, disagree 6, n
 ## Inputs (SHA-256)
 
 - .claude/CLAUDE.md: a51cf542c9ef8081728d840cd624b7c4f0b19048d2529f646c1342c96d3ddf06
-- README.md: f366dafbb6da2bc99fc7fb7158004d3eb045b7ad5f8b095c85565c51ec386cf8
-- components/report/reports.json: af38ebeb395f6af7d863f47bc9a08de0ada926f67d01cfb202052896243738a7
+- README.md: af5dc97b062f29d97038460aab55193bc2511c835ebf18e3d8a7768686fdf18a
+- components/report/reports.json: e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be
 - data/cbk.json: 6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86
 - data/conflicts.json: 5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8
 - data/corrections.json: f06dced7faf20c73a2770b278261459d515307d605658406ac5d350450c032c5

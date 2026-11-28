@@ -277,7 +277,7 @@ export default function Report({ r, edition = 'web' }) {
           </ol>
         </nav>
         {web ? (
-          <p className="rp-howto">This page shows what is unique to Report {r.meta.letter}; tables held in full on a county page or in another report are summarised and linked. The <a href={`/reports/${r.meta.slug}.pdf`}>PDF</a> is the complete, standalone edition.{/own[- ]source revenue|\bFIF\b/i.test(JSON.stringify(r.sections)) ? <> Own-source revenue terms: <a href="/learn/#own-source-revenue">explained</a>.</> : null}</p>
+          <p className="rp-howto">This page shows what is unique to Report {r.meta.letter}; tables held in full on a county page or in another report are summarised and linked. The <a href={`/reports/${r.meta.slug}.pdf`}>PDF</a> is the complete, standalone edition.{/own[- ]source revenue|\bFIF\b/i.test(JSON.stringify([r.sections, r.gaps])) ? <> Own-source revenue terms: <a href="/learn/#own-source-revenue">explained</a>.</> : null}</p>
         ) : <p className="rp-howto">How to read this report, the method, the confidence scales and the licence are set out once for all five reports at <a href={METHOD_HREF}>How to read these reports</a> <span className="rp-url">({SITE_HOST}{METHOD_HREF})</span>. In short: <strong>Findings</strong> are values as the documents print them; <strong>Interpretation</strong> is Takwimu’s reading, not a finding; where documents disagree all values are shown and none is chosen.{/own[- ]source revenue|\bFIF\b/i.test(JSON.stringify(r)) ? <> Own-source revenue, hospital income (FIF) and A-i-A are counted differently by each publisher: <a href="/learn/#own-source-revenue">explained</a> <span className="rp-url">({SITE_HOST}/learn/#own-source-revenue)</span>.</> : null}</p>}
       </header>
 
