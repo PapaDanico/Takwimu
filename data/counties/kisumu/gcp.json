@@ -160,7 +160,7 @@
  ],
  "observations": [
   {
-   "id": "GCP2025-gcp_total-all-2020-current",
+   "id": "kisumu-GCP2025-gcp_total-all-2020-current",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -179,7 +179,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2021-current",
+   "id": "kisumu-GCP2025-gcp_total-all-2021-current",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -198,7 +198,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2022-current",
+   "id": "kisumu-GCP2025-gcp_total-all-2022-current",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -217,7 +217,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2023-current",
+   "id": "kisumu-GCP2025-gcp_total-all-2023-current",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -236,7 +236,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2024-current",
+   "id": "kisumu-GCP2025-gcp_total-all-2024-current",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -255,7 +255,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2020-constant_2016",
+   "id": "kisumu-GCP2025-gcp_total-all-2020-constant_2016",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -274,7 +274,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2021-constant_2016",
+   "id": "kisumu-GCP2025-gcp_total-all-2021-constant_2016",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -293,7 +293,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2022-constant_2016",
+   "id": "kisumu-GCP2025-gcp_total-all-2022-constant_2016",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -312,7 +312,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2023-constant_2016",
+   "id": "kisumu-GCP2025-gcp_total-all-2023-constant_2016",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -331,7 +331,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gcp_total-all-2024-constant_2016",
+   "id": "kisumu-GCP2025-gcp_total-all-2024-constant_2016",
    "vintage": "GCP2025",
    "indicator": "gcp_total",
    "sector": null,
@@ -350,7 +350,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-share_of_county_gva_total-all-2020-current",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2020-current",
    "vintage": "GCP2025",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -369,7 +369,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-share_of_county_gva_total-all-2021-current",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2021-current",
    "vintage": "GCP2025",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -388,7 +388,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-share_of_county_gva_total-all-2022-current",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2022-current",
    "vintage": "GCP2025",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -407,7 +407,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-share_of_county_gva_total-all-2023-current",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2023-current",
    "vintage": "GCP2025",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -426,7 +426,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-share_of_county_gva_total-all-2024-current",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2024-current",
    "vintage": "GCP2025",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -445,7 +445,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-share_of_county_gva_total-all-2020-2024-current",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2020-2024-current",
    "vintage": "GCP2025",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -465,7 +465,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-gcp_total-all-2019-current",
+   "id": "kisumu-GCP2024-gcp_total-all-2019-current",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -484,7 +484,7 @@
    "printed_page": 14
   },
   {
-   "id": "GCP2024-gcp_total-all-2020-current",
+   "id": "kisumu-GCP2024-gcp_total-all-2020-current",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -503,7 +503,7 @@
    "printed_page": 14
   },
   {
-   "id": "GCP2024-gcp_total-all-2021-current",
+   "id": "kisumu-GCP2024-gcp_total-all-2021-current",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -522,7 +522,7 @@
    "printed_page": 14
   },
   {
-   "id": "GCP2024-gcp_total-all-2022-current",
+   "id": "kisumu-GCP2024-gcp_total-all-2022-current",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -541,7 +541,7 @@
    "printed_page": 14
   },
   {
-   "id": "GCP2024-gcp_total-all-2023-current",
+   "id": "kisumu-GCP2024-gcp_total-all-2023-current",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -560,7 +560,7 @@
    "printed_page": 14
   },
   {
-   "id": "GCP2024-gcp_total-all-2019-constant_2016",
+   "id": "kisumu-GCP2024-gcp_total-all-2019-constant_2016",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -579,7 +579,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-gcp_total-all-2020-constant_2016",
+   "id": "kisumu-GCP2024-gcp_total-all-2020-constant_2016",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -598,7 +598,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-gcp_total-all-2021-constant_2016",
+   "id": "kisumu-GCP2024-gcp_total-all-2021-constant_2016",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -617,7 +617,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-gcp_total-all-2022-constant_2016",
+   "id": "kisumu-GCP2024-gcp_total-all-2022-constant_2016",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -636,7 +636,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-gcp_total-all-2023-constant_2016",
+   "id": "kisumu-GCP2024-gcp_total-all-2023-constant_2016",
    "vintage": "GCP2024",
    "indicator": "gcp_total",
    "sector": null,
@@ -655,7 +655,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-share_of_county_gva_total-all-2019-current",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2019-current",
    "vintage": "GCP2024",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -674,7 +674,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-share_of_county_gva_total-all-2020-current",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2020-current",
    "vintage": "GCP2024",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -693,7 +693,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-share_of_county_gva_total-all-2021-current",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2021-current",
    "vintage": "GCP2024",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -712,7 +712,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-share_of_county_gva_total-all-2022-current",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2022-current",
    "vintage": "GCP2024",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -731,7 +731,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-share_of_county_gva_total-all-2023-current",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2023-current",
    "vintage": "GCP2024",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -750,7 +750,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-share_of_county_gva_total-all-2019-2023-current",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2019-2023-current",
    "vintage": "GCP2024",
    "indicator": "share_of_county_gva_total",
    "sector": null,
@@ -770,7 +770,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2025-gva_by_activity-agriculture_forestry_fishing-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "agriculture_forestry_fishing",
@@ -789,7 +789,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-mining_quarrying-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "mining_quarrying",
@@ -808,7 +808,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-manufacturing-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "manufacturing",
@@ -827,7 +827,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-electricity_supply-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "electricity_supply",
@@ -846,7 +846,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-water_supply_waste-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "water_supply_waste",
@@ -865,7 +865,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-construction-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-construction-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "construction",
@@ -884,7 +884,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-wholesale_retail_trade-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "wholesale_retail_trade",
@@ -903,7 +903,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-transport_storage-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "transport_storage",
@@ -922,7 +922,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-accommodation_food-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "accommodation_food",
@@ -941,7 +941,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-information_communication-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-information_communication-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "information_communication",
@@ -960,7 +960,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-financial_insurance-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "financial_insurance",
@@ -979,7 +979,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-real_estate-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-real_estate-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "real_estate",
@@ -998,7 +998,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-professional_technical-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "professional_technical",
@@ -1017,7 +1017,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-administrative_support-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "administrative_support",
@@ -1036,7 +1036,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-public_administration_defence-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "public_administration_defence",
@@ -1055,7 +1055,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-education-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-education-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "education",
@@ -1074,7 +1074,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-human_health_social_work-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "human_health_social_work",
@@ -1093,7 +1093,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-other_service_activities-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "other_service_activities",
@@ -1112,7 +1112,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-fisim-2024-current",
+   "id": "kisumu-GCP2025-gva_by_activity-fisim-2024-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "fisim",
@@ -1131,7 +1131,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gcp_annex_total-all-2024-current",
+   "id": "kisumu-GCP2025-gcp_annex_total-all-2024-current",
    "vintage": "GCP2025",
    "indicator": "gcp_annex_total",
    "sector": null,
@@ -1151,7 +1151,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "agriculture_forestry_fishing",
@@ -1170,7 +1170,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-mining_quarrying-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "mining_quarrying",
@@ -1189,7 +1189,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-manufacturing-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "manufacturing",
@@ -1208,7 +1208,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-electricity_supply-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "electricity_supply",
@@ -1227,7 +1227,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-water_supply_waste-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "water_supply_waste",
@@ -1246,7 +1246,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-construction-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-construction-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "construction",
@@ -1265,7 +1265,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-wholesale_retail_trade-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "wholesale_retail_trade",
@@ -1284,7 +1284,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-transport_storage-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "transport_storage",
@@ -1303,7 +1303,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-accommodation_food-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "accommodation_food",
@@ -1322,7 +1322,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-information_communication-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-information_communication-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "information_communication",
@@ -1341,7 +1341,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-financial_insurance-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "financial_insurance",
@@ -1360,7 +1360,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-real_estate-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-real_estate-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "real_estate",
@@ -1379,7 +1379,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-professional_technical-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "professional_technical",
@@ -1398,7 +1398,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-administrative_support-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "administrative_support",
@@ -1417,7 +1417,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-public_administration_defence-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "public_administration_defence",
@@ -1436,7 +1436,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-education-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-education-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "education",
@@ -1455,7 +1455,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-human_health_social_work-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "human_health_social_work",
@@ -1474,7 +1474,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-other_service_activities-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "other_service_activities",
@@ -1493,7 +1493,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-fisim-2023-current",
+   "id": "kisumu-GCP2025-gva_by_activity-fisim-2023-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "fisim",
@@ -1512,7 +1512,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gcp_annex_total-all-2023-current",
+   "id": "kisumu-GCP2025-gcp_annex_total-all-2023-current",
    "vintage": "GCP2025",
    "indicator": "gcp_annex_total",
    "sector": null,
@@ -1532,7 +1532,7 @@
    "printed_page": 42
   },
   {
-   "id": "GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "agriculture_forestry_fishing",
@@ -1551,7 +1551,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-mining_quarrying-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "mining_quarrying",
@@ -1570,7 +1570,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-manufacturing-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "manufacturing",
@@ -1589,7 +1589,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-electricity_supply-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "electricity_supply",
@@ -1608,7 +1608,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-water_supply_waste-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "water_supply_waste",
@@ -1627,7 +1627,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-construction-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-construction-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "construction",
@@ -1646,7 +1646,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-wholesale_retail_trade-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "wholesale_retail_trade",
@@ -1665,7 +1665,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-transport_storage-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "transport_storage",
@@ -1684,7 +1684,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-accommodation_food-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "accommodation_food",
@@ -1703,7 +1703,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-information_communication-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-information_communication-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "information_communication",
@@ -1722,7 +1722,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-financial_insurance-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "financial_insurance",
@@ -1741,7 +1741,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-real_estate-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-real_estate-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "real_estate",
@@ -1760,7 +1760,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-professional_technical-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "professional_technical",
@@ -1779,7 +1779,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-administrative_support-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "administrative_support",
@@ -1798,7 +1798,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-public_administration_defence-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "public_administration_defence",
@@ -1817,7 +1817,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-education-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-education-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "education",
@@ -1836,7 +1836,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-human_health_social_work-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "human_health_social_work",
@@ -1855,7 +1855,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-other_service_activities-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "other_service_activities",
@@ -1874,7 +1874,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gva_by_activity-fisim-2022-current",
+   "id": "kisumu-GCP2025-gva_by_activity-fisim-2022-current",
    "vintage": "GCP2025",
    "indicator": "gva_by_activity",
    "sector": "fisim",
@@ -1893,7 +1893,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2025-gcp_annex_total-all-2022-current",
+   "id": "kisumu-GCP2025-gcp_annex_total-all-2022-current",
    "vintage": "GCP2025",
    "indicator": "gcp_annex_total",
    "sector": null,
@@ -1913,7 +1913,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "agriculture_forestry_fishing",
@@ -1932,7 +1932,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-mining_quarrying-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "mining_quarrying",
@@ -1951,7 +1951,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-manufacturing-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "manufacturing",
@@ -1970,7 +1970,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-electricity_supply-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "electricity_supply",
@@ -1989,7 +1989,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-water_supply_waste-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "water_supply_waste",
@@ -2008,7 +2008,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-construction-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-construction-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "construction",
@@ -2027,7 +2027,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-wholesale_retail_trade-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "wholesale_retail_trade",
@@ -2046,7 +2046,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-transport_storage-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "transport_storage",
@@ -2065,7 +2065,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-accommodation_food-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "accommodation_food",
@@ -2084,7 +2084,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-information_communication-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-information_communication-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "information_communication",
@@ -2103,7 +2103,7 @@
    "printed_page": 36
   },
   {
-   "id": "GCP2024-gva_by_activity-financial_insurance-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "financial_insurance",
@@ -2123,7 +2123,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-real_estate-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-real_estate-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "real_estate",
@@ -2143,7 +2143,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-professional_technical-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "professional_technical",
@@ -2163,7 +2163,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-administrative_support-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "administrative_support",
@@ -2183,7 +2183,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-public_administration_defence-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "public_administration_defence",
@@ -2203,7 +2203,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-education-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-education-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "education",
@@ -2223,7 +2223,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-human_health_social_work-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "human_health_social_work",
@@ -2243,7 +2243,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-other_service_activities-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "other_service_activities",
@@ -2263,7 +2263,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-fisim-2023-current",
+   "id": "kisumu-GCP2024-gva_by_activity-fisim-2023-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "fisim",
@@ -2283,7 +2283,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gcp_annex_total-all-2023-current",
+   "id": "kisumu-GCP2024-gcp_annex_total-all-2023-current",
    "vintage": "GCP2024",
    "indicator": "gcp_annex_total",
    "sector": null,
@@ -2303,7 +2303,7 @@
    "printed_page": 37
   },
   {
-   "id": "GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "agriculture_forestry_fishing",
@@ -2322,7 +2322,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-mining_quarrying-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "mining_quarrying",
@@ -2341,7 +2341,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-manufacturing-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "manufacturing",
@@ -2360,7 +2360,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-electricity_supply-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "electricity_supply",
@@ -2379,7 +2379,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-water_supply_waste-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "water_supply_waste",
@@ -2398,7 +2398,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-construction-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-construction-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "construction",
@@ -2417,7 +2417,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-wholesale_retail_trade-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "wholesale_retail_trade",
@@ -2436,7 +2436,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-transport_storage-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "transport_storage",
@@ -2455,7 +2455,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-accommodation_food-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "accommodation_food",
@@ -2474,7 +2474,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-information_communication-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-information_communication-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "information_communication",
@@ -2493,7 +2493,7 @@
    "printed_page": 40
   },
   {
-   "id": "GCP2024-gva_by_activity-financial_insurance-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "financial_insurance",
@@ -2513,7 +2513,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-real_estate-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-real_estate-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "real_estate",
@@ -2533,7 +2533,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-professional_technical-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "professional_technical",
@@ -2553,7 +2553,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-administrative_support-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "administrative_support",
@@ -2573,7 +2573,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-public_administration_defence-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "public_administration_defence",
@@ -2593,7 +2593,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-education-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-education-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "education",
@@ -2613,7 +2613,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-human_health_social_work-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "human_health_social_work",
@@ -2633,7 +2633,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-other_service_activities-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "other_service_activities",
@@ -2653,7 +2653,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-fisim-2022-current",
+   "id": "kisumu-GCP2024-gva_by_activity-fisim-2022-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "fisim",
@@ -2673,7 +2673,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gcp_annex_total-all-2022-current",
+   "id": "kisumu-GCP2024-gcp_annex_total-all-2022-current",
    "vintage": "GCP2024",
    "indicator": "gcp_annex_total",
    "sector": null,
@@ -2693,7 +2693,7 @@
    "printed_page": 41
   },
   {
-   "id": "GCP2024-gva_by_activity-agriculture_forestry_fishing-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "agriculture_forestry_fishing",
@@ -2712,7 +2712,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-mining_quarrying-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "mining_quarrying",
@@ -2731,7 +2731,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-manufacturing-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "manufacturing",
@@ -2750,7 +2750,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-electricity_supply-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "electricity_supply",
@@ -2769,7 +2769,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-water_supply_waste-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "water_supply_waste",
@@ -2788,7 +2788,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-construction-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-construction-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "construction",
@@ -2807,7 +2807,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-wholesale_retail_trade-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "wholesale_retail_trade",
@@ -2826,7 +2826,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-transport_storage-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "transport_storage",
@@ -2845,7 +2845,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-accommodation_food-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "accommodation_food",
@@ -2864,7 +2864,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-information_communication-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-information_communication-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "information_communication",
@@ -2883,7 +2883,7 @@
    "printed_page": 44
   },
   {
-   "id": "GCP2024-gva_by_activity-financial_insurance-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "financial_insurance",
@@ -2903,7 +2903,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-real_estate-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-real_estate-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "real_estate",
@@ -2923,7 +2923,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-professional_technical-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "professional_technical",
@@ -2943,7 +2943,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-administrative_support-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "administrative_support",
@@ -2963,7 +2963,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-public_administration_defence-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "public_administration_defence",
@@ -2983,7 +2983,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-education-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-education-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "education",
@@ -3003,7 +3003,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-human_health_social_work-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "human_health_social_work",
@@ -3023,7 +3023,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-other_service_activities-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "other_service_activities",
@@ -3043,7 +3043,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gva_by_activity-fisim-2021-current",
+   "id": "kisumu-GCP2024-gva_by_activity-fisim-2021-current",
    "vintage": "GCP2024",
    "indicator": "gva_by_activity",
    "sector": "fisim",
@@ -3063,7 +3063,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2024-gcp_annex_total-all-2021-current",
+   "id": "kisumu-GCP2024-gcp_annex_total-all-2021-current",
    "vintage": "GCP2024",
    "indicator": "gcp_annex_total",
    "sector": null,
@@ -3083,7 +3083,7 @@
    "printed_page": 45
   },
   {
-   "id": "GCP2025-real_growth_avg-all-2020-2024-constant_2016",
+   "id": "kisumu-GCP2025-real_growth_avg-all-2020-2024-constant_2016",
    "vintage": "GCP2025",
    "indicator": "real_growth_avg",
    "sector": null,
@@ -3103,7 +3103,7 @@
    "printed_page_shown": true
   },
   {
-   "id": "GCP2024-real_growth_avg-all-2019-2023-constant_2016",
+   "id": "kisumu-GCP2024-real_growth_avg-all-2019-2023-constant_2016",
    "vintage": "GCP2024",
    "indicator": "real_growth_avg",
    "sector": null,
@@ -3132,10 +3132,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 247324,
-   "earlier_id": "GCP2024-gcp_total-all-2020-current",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2020-current",
    "later_vintage": "GCP2025",
    "later_value": 246965,
-   "later_id": "GCP2025-gcp_total-all-2020-current",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2020-current",
    "difference": -359,
    "difference_pct": -0.1
   },
@@ -3147,10 +3147,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 271351,
-   "earlier_id": "GCP2024-gcp_total-all-2021-current",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2021-current",
    "later_vintage": "GCP2025",
    "later_value": 271383,
-   "later_id": "GCP2025-gcp_total-all-2021-current",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2021-current",
    "difference": 32,
    "difference_pct": 0.0
   },
@@ -3162,10 +3162,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 310090,
-   "earlier_id": "GCP2024-gcp_total-all-2022-current",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 309513,
-   "later_id": "GCP2025-gcp_total-all-2022-current",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2022-current",
    "difference": -577,
    "difference_pct": -0.2
   },
@@ -3177,10 +3177,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 343264,
-   "earlier_id": "GCP2024-gcp_total-all-2023-current",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 341154,
-   "later_id": "GCP2025-gcp_total-all-2023-current",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2023-current",
    "difference": -2110,
    "difference_pct": -0.6
   },
@@ -3192,10 +3192,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 209365,
-   "earlier_id": "GCP2024-gcp_total-all-2020-constant_2016",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2020-constant_2016",
    "later_vintage": "GCP2025",
    "later_value": 209058,
-   "later_id": "GCP2025-gcp_total-all-2020-constant_2016",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2020-constant_2016",
    "difference": -307,
    "difference_pct": -0.1
   },
@@ -3207,10 +3207,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 218435,
-   "earlier_id": "GCP2024-gcp_total-all-2021-constant_2016",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2021-constant_2016",
    "later_vintage": "GCP2025",
    "later_value": 218506,
-   "later_id": "GCP2025-gcp_total-all-2021-constant_2016",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2021-constant_2016",
    "difference": 71,
    "difference_pct": 0.0
   },
@@ -3222,10 +3222,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 230429,
-   "earlier_id": "GCP2024-gcp_total-all-2022-constant_2016",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2022-constant_2016",
    "later_vintage": "GCP2025",
    "later_value": 229783,
-   "later_id": "GCP2025-gcp_total-all-2022-constant_2016",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2022-constant_2016",
    "difference": -646,
    "difference_pct": -0.3
   },
@@ -3237,10 +3237,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 241337,
-   "earlier_id": "GCP2024-gcp_total-all-2023-constant_2016",
+   "earlier_id": "kisumu-GCP2024-gcp_total-all-2023-constant_2016",
    "later_vintage": "GCP2025",
    "later_value": 240024,
-   "later_id": "GCP2025-gcp_total-all-2023-constant_2016",
+   "later_id": "kisumu-GCP2025-gcp_total-all-2023-constant_2016",
    "difference": -1313,
    "difference_pct": -0.5
   },
@@ -3252,10 +3252,10 @@
    "unit": "percent",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2.5,
-   "earlier_id": "GCP2024-share_of_county_gva_total-all-2020-current",
+   "earlier_id": "kisumu-GCP2024-share_of_county_gva_total-all-2020-current",
    "later_vintage": "GCP2025",
    "later_value": 2.5,
-   "later_id": "GCP2025-share_of_county_gva_total-all-2020-current",
+   "later_id": "kisumu-GCP2025-share_of_county_gva_total-all-2020-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3267,10 +3267,10 @@
    "unit": "percent",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2.5,
-   "earlier_id": "GCP2024-share_of_county_gva_total-all-2021-current",
+   "earlier_id": "kisumu-GCP2024-share_of_county_gva_total-all-2021-current",
    "later_vintage": "GCP2025",
    "later_value": 2.5,
-   "later_id": "GCP2025-share_of_county_gva_total-all-2021-current",
+   "later_id": "kisumu-GCP2025-share_of_county_gva_total-all-2021-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3282,10 +3282,10 @@
    "unit": "percent",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2.5,
-   "earlier_id": "GCP2024-share_of_county_gva_total-all-2022-current",
+   "earlier_id": "kisumu-GCP2024-share_of_county_gva_total-all-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 2.5,
-   "later_id": "GCP2025-share_of_county_gva_total-all-2022-current",
+   "later_id": "kisumu-GCP2025-share_of_county_gva_total-all-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3297,10 +3297,10 @@
    "unit": "percent",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2.5,
-   "earlier_id": "GCP2024-share_of_county_gva_total-all-2023-current",
+   "earlier_id": "kisumu-GCP2024-share_of_county_gva_total-all-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 2.5,
-   "later_id": "GCP2025-share_of_county_gva_total-all-2023-current",
+   "later_id": "kisumu-GCP2025-share_of_county_gva_total-all-2023-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3312,10 +3312,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 52525,
-   "earlier_id": "GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 53623,
-   "later_id": "GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current",
    "difference": 1098,
    "difference_pct": 2.1
   },
@@ -3327,10 +3327,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2549,
-   "earlier_id": "GCP2024-gva_by_activity-mining_quarrying-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 2746,
-   "later_id": "GCP2025-gva_by_activity-mining_quarrying-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2023-current",
    "difference": 197,
    "difference_pct": 7.7
   },
@@ -3342,10 +3342,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 39534,
-   "earlier_id": "GCP2024-gva_by_activity-manufacturing-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-manufacturing-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 38864,
-   "later_id": "GCP2025-gva_by_activity-manufacturing-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-manufacturing-2023-current",
    "difference": -670,
    "difference_pct": -1.7
   },
@@ -3357,10 +3357,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 7620,
-   "earlier_id": "GCP2024-gva_by_activity-electricity_supply-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 8611,
-   "later_id": "GCP2025-gva_by_activity-electricity_supply-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2023-current",
    "difference": 991,
    "difference_pct": 13.0
   },
@@ -3372,10 +3372,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2257,
-   "earlier_id": "GCP2024-gva_by_activity-water_supply_waste-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 2368,
-   "later_id": "GCP2025-gva_by_activity-water_supply_waste-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2023-current",
    "difference": 111,
    "difference_pct": 4.9
   },
@@ -3387,10 +3387,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 25308,
-   "earlier_id": "GCP2024-gva_by_activity-construction-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-construction-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 25427,
-   "later_id": "GCP2025-gva_by_activity-construction-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-construction-2023-current",
    "difference": 119,
    "difference_pct": 0.5
   },
@@ -3402,10 +3402,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 24669,
-   "earlier_id": "GCP2024-gva_by_activity-wholesale_retail_trade-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 25338,
-   "later_id": "GCP2025-gva_by_activity-wholesale_retail_trade-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2023-current",
    "difference": 669,
    "difference_pct": 2.7
   },
@@ -3417,10 +3417,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 65481,
-   "earlier_id": "GCP2024-gva_by_activity-transport_storage-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-transport_storage-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 61919,
-   "later_id": "GCP2025-gva_by_activity-transport_storage-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-transport_storage-2023-current",
    "difference": -3562,
    "difference_pct": -5.4
   },
@@ -3432,10 +3432,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 7036,
-   "earlier_id": "GCP2024-gva_by_activity-accommodation_food-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 7123,
-   "later_id": "GCP2025-gva_by_activity-accommodation_food-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2023-current",
    "difference": 87,
    "difference_pct": 1.2
   },
@@ -3447,10 +3447,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 5650,
-   "earlier_id": "GCP2024-gva_by_activity-information_communication-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-information_communication-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 5747,
-   "later_id": "GCP2025-gva_by_activity-information_communication-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-information_communication-2023-current",
    "difference": 97,
    "difference_pct": 1.7
   },
@@ -3462,10 +3462,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 17649,
-   "earlier_id": "GCP2024-gva_by_activity-financial_insurance-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 17916,
-   "later_id": "GCP2025-gva_by_activity-financial_insurance-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2023-current",
    "difference": 267,
    "difference_pct": 1.5
   },
@@ -3477,10 +3477,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 39929,
-   "earlier_id": "GCP2024-gva_by_activity-real_estate-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-real_estate-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 39920,
-   "later_id": "GCP2025-gva_by_activity-real_estate-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-real_estate-2023-current",
    "difference": -9,
    "difference_pct": 0.0
   },
@@ -3492,10 +3492,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 6280,
-   "earlier_id": "GCP2024-gva_by_activity-professional_technical-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-professional_technical-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 6341,
-   "later_id": "GCP2025-gva_by_activity-professional_technical-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-professional_technical-2023-current",
    "difference": 61,
    "difference_pct": 1.0
   },
@@ -3507,10 +3507,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 4471,
-   "earlier_id": "GCP2024-gva_by_activity-administrative_support-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-administrative_support-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 4461,
-   "later_id": "GCP2025-gva_by_activity-administrative_support-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-administrative_support-2023-current",
    "difference": -10,
    "difference_pct": -0.2
   },
@@ -3522,10 +3522,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 17405,
-   "earlier_id": "GCP2024-gva_by_activity-public_administration_defence-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 15954,
-   "later_id": "GCP2025-gva_by_activity-public_administration_defence-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2023-current",
    "difference": -1451,
    "difference_pct": -8.3
   },
@@ -3537,10 +3537,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 17761,
-   "earlier_id": "GCP2024-gva_by_activity-education-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-education-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 17793,
-   "later_id": "GCP2025-gva_by_activity-education-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-education-2023-current",
    "difference": 32,
    "difference_pct": 0.2
   },
@@ -3552,10 +3552,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 6043,
-   "earlier_id": "GCP2024-gva_by_activity-human_health_social_work-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 5863,
-   "later_id": "GCP2025-gva_by_activity-human_health_social_work-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2023-current",
    "difference": -180,
    "difference_pct": -3.0
   },
@@ -3567,10 +3567,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 7900,
-   "earlier_id": "GCP2024-gva_by_activity-other_service_activities-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 7943,
-   "later_id": "GCP2025-gva_by_activity-other_service_activities-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2023-current",
    "difference": 43,
    "difference_pct": 0.5
   },
@@ -3582,10 +3582,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": -6804,
-   "earlier_id": "GCP2024-gva_by_activity-fisim-2023-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-fisim-2023-current",
    "later_vintage": "GCP2025",
    "later_value": -6804,
-   "later_id": "GCP2025-gva_by_activity-fisim-2023-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-fisim-2023-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3597,10 +3597,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 343264,
-   "earlier_id": "GCP2024-gcp_annex_total-all-2023-current",
+   "earlier_id": "kisumu-GCP2024-gcp_annex_total-all-2023-current",
    "later_vintage": "GCP2025",
    "later_value": 341154,
-   "later_id": "GCP2025-gcp_annex_total-all-2023-current",
+   "later_id": "kisumu-GCP2025-gcp_annex_total-all-2023-current",
    "difference": -2110,
    "difference_pct": -0.6
   },
@@ -3612,10 +3612,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 49528,
-   "earlier_id": "GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 49528,
-   "later_id": "GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3627,10 +3627,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2938,
-   "earlier_id": "GCP2024-gva_by_activity-mining_quarrying-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 2938,
-   "later_id": "GCP2025-gva_by_activity-mining_quarrying-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3642,10 +3642,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 35694,
-   "earlier_id": "GCP2024-gva_by_activity-manufacturing-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-manufacturing-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 35694,
-   "later_id": "GCP2025-gva_by_activity-manufacturing-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-manufacturing-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3657,10 +3657,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 5775,
-   "earlier_id": "GCP2024-gva_by_activity-electricity_supply-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 5690,
-   "later_id": "GCP2025-gva_by_activity-electricity_supply-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2022-current",
    "difference": -85,
    "difference_pct": -1.5
   },
@@ -3672,10 +3672,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 2228,
-   "earlier_id": "GCP2024-gva_by_activity-water_supply_waste-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 2228,
-   "later_id": "GCP2025-gva_by_activity-water_supply_waste-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3687,10 +3687,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 24044,
-   "earlier_id": "GCP2024-gva_by_activity-construction-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-construction-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 24044,
-   "later_id": "GCP2025-gva_by_activity-construction-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-construction-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3702,10 +3702,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 22528,
-   "earlier_id": "GCP2024-gva_by_activity-wholesale_retail_trade-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 22528,
-   "later_id": "GCP2025-gva_by_activity-wholesale_retail_trade-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3717,10 +3717,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 56980,
-   "earlier_id": "GCP2024-gva_by_activity-transport_storage-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-transport_storage-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 56540,
-   "later_id": "GCP2025-gva_by_activity-transport_storage-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-transport_storage-2022-current",
    "difference": -440,
    "difference_pct": -0.8
   },
@@ -3732,10 +3732,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 5379,
-   "earlier_id": "GCP2024-gva_by_activity-accommodation_food-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 5379,
-   "later_id": "GCP2025-gva_by_activity-accommodation_food-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3747,10 +3747,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 5293,
-   "earlier_id": "GCP2024-gva_by_activity-information_communication-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-information_communication-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 5293,
-   "later_id": "GCP2025-gva_by_activity-information_communication-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-information_communication-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3762,10 +3762,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 15027,
-   "earlier_id": "GCP2024-gva_by_activity-financial_insurance-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 14975,
-   "later_id": "GCP2025-gva_by_activity-financial_insurance-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2022-current",
    "difference": -52,
    "difference_pct": -0.3
   },
@@ -3777,10 +3777,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 36081,
-   "earlier_id": "GCP2024-gva_by_activity-real_estate-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-real_estate-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 36081,
-   "later_id": "GCP2025-gva_by_activity-real_estate-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-real_estate-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3792,10 +3792,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 5745,
-   "earlier_id": "GCP2024-gva_by_activity-professional_technical-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-professional_technical-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 5745,
-   "later_id": "GCP2025-gva_by_activity-professional_technical-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-professional_technical-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3807,10 +3807,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 3777,
-   "earlier_id": "GCP2024-gva_by_activity-administrative_support-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-administrative_support-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 3777,
-   "later_id": "GCP2025-gva_by_activity-administrative_support-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-administrative_support-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3822,10 +3822,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 14850,
-   "earlier_id": "GCP2024-gva_by_activity-public_administration_defence-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 14850,
-   "later_id": "GCP2025-gva_by_activity-public_administration_defence-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3837,10 +3837,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 16761,
-   "earlier_id": "GCP2024-gva_by_activity-education-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-education-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 16761,
-   "later_id": "GCP2025-gva_by_activity-education-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-education-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3852,10 +3852,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 5589,
-   "earlier_id": "GCP2024-gva_by_activity-human_health_social_work-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 5589,
-   "later_id": "GCP2025-gva_by_activity-human_health_social_work-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3867,10 +3867,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 7330,
-   "earlier_id": "GCP2024-gva_by_activity-other_service_activities-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 7330,
-   "later_id": "GCP2025-gva_by_activity-other_service_activities-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3882,10 +3882,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": -5457,
-   "earlier_id": "GCP2024-gva_by_activity-fisim-2022-current",
+   "earlier_id": "kisumu-GCP2024-gva_by_activity-fisim-2022-current",
    "later_vintage": "GCP2025",
    "later_value": -5457,
-   "later_id": "GCP2025-gva_by_activity-fisim-2022-current",
+   "later_id": "kisumu-GCP2025-gva_by_activity-fisim-2022-current",
    "difference": 0,
    "difference_pct": 0.0
   },
@@ -3897,10 +3897,10 @@
    "unit": "KSh million",
    "earlier_vintage": "GCP2024",
    "earlier_value": 310090,
-   "earlier_id": "GCP2024-gcp_annex_total-all-2022-current",
+   "earlier_id": "kisumu-GCP2024-gcp_annex_total-all-2022-current",
    "later_vintage": "GCP2025",
    "later_value": 309513,
-   "later_id": "GCP2025-gcp_annex_total-all-2022-current",
+   "later_id": "kisumu-GCP2025-gcp_annex_total-all-2022-current",
    "difference": -577,
    "difference_pct": -0.2
   }
