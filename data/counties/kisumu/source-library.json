@@ -7,7 +7,7 @@
   "rule": "One record per document. evidence_class says what a document can support: primary official and official statistics carry figures; official secondary is labelled as such; academic items are contextual only; media reports are claims to verify, never cited as fact (may_cite_as_fact false), each with the primary document that would confirm it where one is known. Official claims (a county press release or utility self-report) are the claimant's statement, to reconcile against a primary source; mirrors and civil-society summaries are secondary copies: none of these is cited as fact. sha256 and bytes are recorded only for documents held here. No document is redistributed (document_redistribution false). commercial_reuse is derived from the licence as in lib/licence.js, never \"allowed\" without a stated licence. No personal data; people by role only; contractor names withheld.",
   "updated": "2026-11-28",
   "status": "Provisional: awaiting editorial review",
-  "held": true,
+  "held": false,
   "counts": {
    "total": 461,
    "by_evidence_class": {
