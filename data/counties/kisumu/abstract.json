@@ -138024,9 +138024,9 @@
    "pdf_page": 127,
    "printed_page": 102,
    "read_method": "text layer",
-   "confidence": 2,
+   "confidence": 1,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health. Page image checked (PDF p.127): printed \"377\", with no decimal point, where the same row prints 2.22-3.63 in 2019-2022 and every other sub-county prints 0.8-1.56; probably 3.77 with the decimal point lost. Kept as printed, not corrected; do not use without the source.",
    "bound": null,
    "comparator": null
   },
@@ -138056,7 +138056,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health. Page image checked (PDF p.127): printed 1.81, as stored; the machine second reading did not find it.",
    "bound": null,
    "comparator": null
   },
@@ -138806,7 +138806,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2019: sub-county rows add to the printed Total. Domain: health. The printed \"Total\" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.",
    "bound": null,
    "comparator": null
   },
@@ -138836,7 +138836,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2020: sub-county rows add to the printed Total. Domain: health.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2020: sub-county rows add to the printed Total. Domain: health. The printed \"Total\" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.",
    "bound": null,
    "comparator": null
   },
@@ -138866,7 +138866,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2021: sub-county rows add to the printed Total. Domain: health.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2021: sub-county rows add to the printed Total. Domain: health. The printed \"Total\" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.",
    "bound": null,
    "comparator": null
   },
@@ -138896,7 +138896,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2022: sub-county rows add to the printed Total. Domain: health.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2022: sub-county rows add to the printed Total. Domain: health. The printed \"Total\" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.",
    "bound": null,
    "comparator": null
   },
@@ -138926,7 +138926,7 @@
    "read_method": "text layer",
    "confidence": 2,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: Department of Medical Services, Public Health and Sanitation, County Government of Kisumu. Sum check for column 2023: sub-county rows add to 383.31, the printed Total is 10.08; both kept as printed. Domain: health. The printed \"Total\" equals the sum of the seven sub-county rates (10.57 in 2019 = 1.13+2.22+1.81+1.56+1.23+1.39+1.23), so it is not a county utilisation rate; kept as printed.",
    "bound": null,
    "comparator": null
   },
