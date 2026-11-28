@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7468,
+   "total": 7540,
    "approved": 0,
-   "pending": 7468,
+   "pending": 7540,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6234
+   "needs_page_check": 6306
   },
-  "total": 7468
+  "total": 7540
  },
  "entries": [
   {
@@ -49488,6 +49488,2848 @@
    }
   },
   {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-01",
+   "label": "county_assembly, FY 2023/24: Reimbursements to members of the Assembly recorded as acquisition of assets",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Reimbursements to members of the Assembly recorded as acquisition of assets",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 46,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Misclassified Payments on Reimbursement to Members of County Assembly",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-01"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     46
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-02",
+   "label": "county_assembly, FY 2023/24: Car loan and mortgage deductions and contractor retention in pending payables not supported",
+   "kind": "audit finding (pending_bills)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Car loan and mortgage deductions and contractor retention in pending payables not supported",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 46,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unconfirmed Other Pending Payables",
+   "note": "The paragraph continues on PDF page 47. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-02"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     46
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-03",
+   "label": "county_assembly, FY 2023/24: Training payments without participant lists, programmes or attendance registers",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Training payments without participant lists, programmes or attendance registers",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 47,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Training Expenses",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-03"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     47
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-04",
+   "label": "county_assembly, FY 2023/24: Receipts fell short of the final budget by 27%",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Receipts fell short of the final budget by 27%",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 47,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budgetary Control and Performance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-04"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     47
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-05",
+   "label": "county_assembly, FY 2023/24: Prior-year audit matters not resolved",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Prior-year audit matters not resolved",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 47,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unresolved Prior Year Matters",
+   "note": "A general statement; the report does not list the paragraphs. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-05"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     47
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-06",
+   "label": "county_assembly, FY 2023/24: 288 employees with net pay below one third of basic salary",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "288 employees with net pay below one third of basic salary",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 48,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with the One Third of Basic Salary Rule",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-06"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     48
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-07",
+   "label": "county_assembly, FY 2023/24: Salaries paid through a manual payroll outside the integrated payroll system",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Salaries paid through a manual payroll outside the integrated payroll system",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 48,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment of Salaries Outside the IPPD System",
+   "note": "The paragraph continues on PDF page 49. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-07"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     48
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-08",
+   "label": "county_assembly, FY 2023/24: Statutory deductions remitted after the deadlines",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Statutory deductions remitted after the deadlines",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 49,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Delays in Remittance of Statutory Deductions",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-08"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     49
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-09",
+   "label": "county_assembly, FY 2023/24: 83 of 95 employees (87%) from one community, above the one-third limit in the cohesion law",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "83 of 95 employees (87%) from one community, above the one-third limit in the cohesion law",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 49,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with Law on Ethnic Composition",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-09"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     49
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-10",
+   "label": "county_assembly, FY 2023/24: Assembly chambers about 48% complete after the contract period, site abandoned",
+   "kind": "audit finding (projects)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Assembly chambers about 48% complete after the contract period, site abandoned",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 49,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Delayed Completion of the Proposed Ultra-Modern Assembly Chambers Office and Associated Works",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-10"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     49
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-11",
+   "label": "county_assembly, FY 2023/24: Speaker's residence 95% paid, contract expired and site abandoned",
+   "kind": "audit finding (projects)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Speaker's residence 95% paid, contract expired and site abandoned",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 50,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Delayed Construction of Speaker's Residence",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-11"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     50
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-12",
+   "label": "county_assembly, FY 2023/24: Foreign trips longer than allowed or during the suspension of non-essential travel",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Foreign trips longer than allowed or during the suspension of non-essential travel",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 50,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Foreign Travel and Subsistence",
+   "note": "Sub-items 7.1 to 7.3 are kept in this record. The paragraph continues on PDF page 51. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-12"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     50
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-13",
+   "label": "county_assembly, FY 2023/24: 50 tablets bought in 2017/18 still in the asset register but not traced",
+   "kind": "audit finding (assets)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "50 tablets bought in 2017/18 still in the asset register but not traced",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 51,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Maintain an Updated the Assets Register",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-13"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     51
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2023-24-14",
+   "label": "county_assembly, FY 2023/24: Audit committee met three times, below the quarterly minimum",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Audit committee met three times, below the quarterly minimum",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2023-24",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2024",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/caa234d0-4f34-44c2-ac11-74d38c137351/content",
+     "sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3"
+    }
+   ],
+   "pdf_page": 51,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Effectiveness of the Audit Committee",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2023-24-14"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2023-24",
+    "source_sha256": "ef1839e541c3dd1000a618fb6848cc5198e49a94eabc26def4825d0ae1c065a3",
+    "pages_checked": [
+     51
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2023-24-01",
+   "label": "county_revenue_fund, FY 2023/24: Opening fund balance differs from the prior year's audited closing balance",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Opening fund balance differs from the prior year's audited closing balance",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2023-24",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/c0ace2d9-d4c8-4cfb-8b16-e2203ed4e264/content",
+     "sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114"
+    }
+   ],
+   "pdf_page": 15,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in the Statement of Receipts and Payments",
+   "note": "The 2022/23 Revenue Fund report (record audit-kisumu-crf-2022-23-02) raised the same two balances as an unreconciled fund balance. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2023-24-01"
+    ],
+    "source_document_id": "audit-kisumu-crf-2023-24",
+    "source_sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114",
+    "pages_checked": [
+     15
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2023-24-02",
+   "label": "county_revenue_fund, FY 2023/24: Withdrawals to the County Executive without evidence of Controller of Budget approval, and part without bank statements",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Withdrawals to the County Executive without evidence of Controller of Budget approval, and part without bank statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2023-24",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/c0ace2d9-d4c8-4cfb-8b16-e2203ed4e264/content",
+     "sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114"
+    }
+   ],
+   "pdf_page": 15,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unauthorized and Unsupported Transfer of Funds to the County Executive",
+   "note": "The same transfers are printed as Kshs.8,584,243,710 in the lawfulness paragraph (PDF page 17); both kept as printed. Kshs.535,948,018 read from the page image (the text layer reads \"535,948,0'18\"). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2023-24-02"
+    ],
+    "source_document_id": "audit-kisumu-crf-2023-24",
+    "source_sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114",
+    "pages_checked": [
+     15
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2023-24-03",
+   "label": "county_revenue_fund, FY 2023/24: Receipts fell short of the final budget by 31%",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Receipts fell short of the final budget by 31%",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2023-24",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/c0ace2d9-d4c8-4cfb-8b16-e2203ed4e264/content",
+     "sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budgetary Control and Performance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2023-24-03"
+    ],
+    "source_document_id": "audit-kisumu-crf-2023-24",
+    "source_sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2023-24-04",
+   "label": "county_revenue_fund, FY 2023/24: Exchequer releases received in the last month of the year",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Exchequer releases received in the last month of the year",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2023-24",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/c0ace2d9-d4c8-4cfb-8b16-e2203ed4e264/content",
+     "sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Late Exchequer Releases",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2023-24-04"
+    ],
+    "source_document_id": "audit-kisumu-crf-2023-24",
+    "source_sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2023-24-05",
+   "label": "county_revenue_fund, FY 2023/24: Cash left unspent in the Revenue Fund while the Executive and Assembly reported budget deficits",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Cash left unspent in the Revenue Fund while the Executive and Assembly reported budget deficits",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2023-24",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/c0ace2d9-d4c8-4cfb-8b16-e2203ed4e264/content",
+     "sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unspent Cash Balance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2023-24-05"
+    ],
+    "source_document_id": "audit-kisumu-crf-2023-24",
+    "source_sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2023-24-06",
+   "label": "county_revenue_fund, FY 2023/24: Development withdrawals paid into recurrent accounts",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Development withdrawals paid into recurrent accounts",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2023-24",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/c0ace2d9-d4c8-4cfb-8b16-e2203ed4e264/content",
+     "sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Transfers of Development Vote into Recurrent Bank Account",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2023-24-06"
+    ],
+    "source_document_id": "audit-kisumu-crf-2023-24",
+    "source_sha256": "320b07e663c72577c28f17645a18c983a46806535a94d79c2d2f70c7f1551114",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-01",
+   "label": "receiver_of_revenue, FY 2023/24: Revenue statements submitted 11 days late and not signed by the substantive accounting officer",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue statements submitted 11 days late and not signed by the substantive accounting officer",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Late Submission of Revenue Statements",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-01"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-02",
+   "label": "receiver_of_revenue, FY 2023/24: Bank balances, amounts due for disbursement and payables to the Revenue Fund do not agree between statements and notes",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Bank balances, amounts due for disbursement and payables to the Revenue Fund do not agree between statements and notes",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in the Revenue statements",
+   "note": "Kshs.702,047,218 and Kshs.764,369,744 read from the page image (garbled in the text layer). The paragraph continues on PDF page 17. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-02"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-03",
+   "label": "receiver_of_revenue, FY 2023/24: Receipts outside the Revenue Fund without explanatory notes",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Receipts outside the Revenue Fund without explanatory notes",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Other Receipts not through County Revenue Fund (CRF)",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-03"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-04",
+   "label": "receiver_of_revenue, FY 2023/24: No bank account register; unexplained reconciling items and an unexplained variance on two accounts",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "No bank account register; unexplained reconciling items and an unexplained variance on two accounts",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Weaknesses in Cash Management",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-04"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-05",
+   "label": "receiver_of_revenue, FY 2023/24: Own-source revenue streams without ledgers, receipts or registers",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Own-source revenue streams without ledgers, receipts or registers",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Own Source of Revenue",
+   "note": "The paragraph continues on PDF page 18; the report also notes the motorcycle parking fee in the county finance law was not collected. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-05"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-06",
+   "label": "receiver_of_revenue, FY 2023/24: Revenue withdrawn from the mobile-money collection account instead of being banked",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue withdrawn from the mobile-money collection account instead of being banked",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unbanked Own Source of Revenue",
+   "note": "The paragraph continues on PDF page 19. Account numbers are not repeated here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-06"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-07",
+   "label": "receiver_of_revenue, FY 2023/24: Liquor licence revenue still collected outside the automated system",
+   "kind": "audit finding (ict)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Liquor licence revenue still collected outside the automated system",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Automate Liquor Revenue Collection",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-07"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-08",
+   "label": "receiver_of_revenue, FY 2023/24: Revenue arrears without an ageing analysis or supporting records",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue arrears without an ageing analysis or supporting records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Revenue Arrears",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-08"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-09",
+   "label": "receiver_of_revenue, FY 2023/24: Arrears outstanding for more than a year with no recovery strategy",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Arrears outstanding for more than a year with no recovery strategy",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Long Outstanding Arrears of Revenue",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-09"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-10",
+   "label": "receiver_of_revenue, FY 2023/24: Collected revenue not paid into the Revenue Fund within five working days",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Collected revenue not paid into the Revenue Fund within five working days",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Disburse Collected Revenue",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-10"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2023-24-11",
+   "label": "receiver_of_revenue, FY 2023/24: Own-source revenue 34% below budget",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Own-source revenue 34% below budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2023/24",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2023-24",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2024, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/efd57a8d-02c3-4cf7-a7b6-bf2acc0ebf86/content",
+     "sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budgetary Control and Performance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2023-24-11"
+    ],
+    "source_document_id": "audit-kisumu-ror-2023-24",
+    "source_sha256": "d756df0677346252ec55a634e87a4e4b2cfa91ec84c5a769cd4cbfd252eed1a8",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2022-23-01",
+   "label": "county_revenue_fund, FY 2022/23: Own-source revenue streams differ between the Revenue Fund and the Receiver of Revenue statements",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Own-source revenue streams differ between the Revenue Fund and the Receiver of Revenue statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2022-23",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/80cea98e-a24b-4afc-85e4-f96648e76b27/content",
+     "sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unreconciled Variances in Own Source Revenue",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2022-23-01"
+    ],
+    "source_document_id": "audit-kisumu-crf-2022-23",
+    "source_sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2022-23-02",
+   "label": "county_revenue_fund, FY 2022/23: Revenue Fund bank balance differs from the fund balance in the statements",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue Fund bank balance differs from the fund balance in the statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2022-23",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/80cea98e-a24b-4afc-85e4-f96648e76b27/content",
+     "sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unreconciled Fund Balance",
+   "note": "The 2023/24 Revenue Fund report (record audit-kisumu-crf-2023-24-01) raises the same two balances as an unexplained opening-balance variance. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2022-23-02"
+    ],
+    "source_document_id": "audit-kisumu-crf-2022-23",
+    "source_sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2022-23-03",
+   "label": "county_revenue_fund, FY 2022/23: Exchequer releases arrived at the end of June and in July for the 2022/23 budget",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Exchequer releases arrived at the end of June and in July for the 2022/23 budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2022-23",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/80cea98e-a24b-4afc-85e4-f96648e76b27/content",
+     "sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Delay of Exchequer Releases",
+   "note": "The same amounts appear in the County Executive report for 2022/23 (record audit-kisumu-exec-2022-23-10). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2022-23-03"
+    ],
+    "source_document_id": "audit-kisumu-crf-2022-23",
+    "source_sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2022-23-04",
+   "label": "county_revenue_fund, FY 2022/23: Follow-up of prior-year audit recommendations not updated for 2021/22 issues",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Follow-up of prior-year audit recommendations not updated for 2021/22 issues",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2022-23",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/80cea98e-a24b-4afc-85e4-f96648e76b27/content",
+     "sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Progress on Follow Up of Prior Year Auditor's Recommendations",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2022-23-04"
+    ],
+    "source_document_id": "audit-kisumu-crf-2022-23",
+    "source_sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2022-23-05",
+   "label": "county_revenue_fund, FY 2022/23: Withdrawals to the County Executive without evidence of Controller of Budget authorisation",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Withdrawals to the County Executive without evidence of Controller of Budget authorisation",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2022-23",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/80cea98e-a24b-4afc-85e4-f96648e76b27/content",
+     "sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Transfers to the County Executive",
+   "note": "The paragraph continues on PDF page 23. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2022-23-05"
+    ],
+    "source_document_id": "audit-kisumu-crf-2022-23",
+    "source_sha256": "2b41a3cb2e4e3b1128ce542f9047263b89c8864a2dc6dd1b6d8b9fe182a21dbb",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-01",
+   "label": "receiver_of_revenue, FY 2022/23: Receipts outside the Revenue Fund without explanatory notes",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Receipts outside the Revenue Fund without explanatory notes",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Other Receipts not Through CRF",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-01"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-02",
+   "label": "receiver_of_revenue, FY 2022/23: Revenue streams differ between the general ledger and the statements",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue streams differ between the general ledger and the statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Variances between General Ledger and Financial Statements",
+   "note": "Eight streams in the report table; the variances are printed without consistent signs and are kept as unsigned amounts here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-02"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-03",
+   "label": "receiver_of_revenue, FY 2022/23: 2021/22 comparatives differ from the audited 2021/22 statements",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "2021/22 comparatives differ from the audited 2021/22 statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in Comparative Balances",
+   "note": "The report table also prints the balance due for disbursement at 330,902,677 against the comparative 250,458,520 (variance 80,444,157), one digit different from the payables row; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-03"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-04",
+   "label": "receiver_of_revenue, FY 2022/23: Bank balances in five accounts without reconciliations or bank statements",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Bank balances in five accounts without reconciliations or bank statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Bank Balances",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-04"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-05",
+   "label": "receiver_of_revenue, FY 2022/23: Revenue from five streams without analyses or ledgers",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue from five streams without analyses or ledgers",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Receipt Balances",
+   "note": "The paragraph continues on PDF page 21. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-05"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-06",
+   "label": "receiver_of_revenue, FY 2022/23: No valuation roll for land and property rates",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "No valuation roll for land and property rates",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Valuation Roll",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-06"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-07",
+   "label": "receiver_of_revenue, FY 2022/23: Land rate and property rent arrears without ageing or recovery measures",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Land rate and property rent arrears without ageing or recovery measures",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Long Outstanding Land Rates",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-07"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-08",
+   "label": "receiver_of_revenue, FY 2022/23: Own-source revenue 32% below budget",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Own-source revenue 32% below budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budgetary Control and Performance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-08"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-09",
+   "label": "receiver_of_revenue, FY 2022/23: Prior-year audit matters not resolved",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Prior-year audit matters not resolved",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unresolved Prior Year Audit Matters",
+   "note": "A general statement; the report does not list the paragraphs. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-09"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-10",
+   "label": "receiver_of_revenue, FY 2022/23: Land rates 39% below budget, and waivers granted without evidence of the conditions or justification",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Land rates 39% below budget, and waivers granted without evidence of the conditions or justification",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Land Rates Waiver",
+   "note": "The paragraph continues on PDF page 23. Beneficiaries are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-10"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-11",
+   "label": "receiver_of_revenue, FY 2022/23: A sub-county hospital banked its revenue into the Revenue Fund instead of its own account, without reconciliations",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "A sub-county hospital banked its revenue into the Revenue Fund instead of its own account, without reconciliations",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of a Revenue Bank Account",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-11"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2022-23-12",
+   "label": "receiver_of_revenue, FY 2022/23: Two hospitals still collected revenue manually",
+   "kind": "audit finding (ict)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Two hospitals still collected revenue manually",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2022-23",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2023, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/41118407-4c38-407f-9c9c-e558a99e916a/content",
+     "sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Automate Revenue Collection",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2022-23-12"
+    ],
+    "source_document_id": "audit-kisumu-ror-2022-23",
+    "source_sha256": "ad47a0a2851660a50a02895f0d3813b8f8f1b251564b2eb418a83a2a887b99ad",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-01",
+   "label": "county_assembly, FY 2022/23: Subsistence allowances to four staff implying 100 to 186 days away, and hotel payments without procurement records",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Subsistence allowances to four staff implying 100 to 186 days away, and hotel payments without procurement records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 42,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unconfirmed Domestic Travel and Subsistence Allowance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-01"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     42
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-02",
+   "label": "county_assembly, FY 2022/23: 63 of 81 foreign travel payments made in May, without explanation",
+   "kind": "audit finding (unsupported_expenditure)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "63 of 81 foreign travel payments made in May, without explanation",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 42,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unconfirmed Foreign Travel",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-02"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     42
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-03",
+   "label": "county_assembly, FY 2022/23: Receipts and spending each 7% below the final budget",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Receipts and spending each 7% below the final budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 43,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budgetary Control and Performance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-03"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     43
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-04",
+   "label": "county_assembly, FY 2022/23: Pending bills not settled in the year they arose",
+   "kind": "audit finding (pending_bills)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Pending bills not settled in the year they arose",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 43,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Pending Bills",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-04"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     43
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-05",
+   "label": "county_assembly, FY 2022/23: Payment to the County Assemblies Forum, whose costs the law places on the national budget",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Payment to the County Assemblies Forum, whose costs the law places on the national budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Payment to County Assemblies Forum (CAF)",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-05"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-06",
+   "label": "county_assembly, FY 2022/23: Eight employees with net pay below one third of basic salary",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Eight employees with net pay below one third of basic salary",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with the One Third of Basic Salary Rule",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-06"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-07",
+   "label": "county_assembly, FY 2022/23: One officer in an acting position for more than six months",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "One officer in an acting position for more than six months",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Acting Position over Six Months",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-07"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-08",
+   "label": "county_assembly, FY 2022/23: Salaries for 22 staff and three members paid from spreadsheets outside the integrated payroll",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Salaries for 22 staff and three members paid from spreadsheets outside the integrated payroll",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment of Salaries Outside the Integrated Personnel and Payroll Database (IPPD)",
+   "note": "The paragraph continues on PDF page 45. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-08"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-09",
+   "label": "county_assembly, FY 2022/23: 147 voided payment transactions without supporting documents",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "147 voided payment transactions without supporting documents",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Voided Transactions",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-09"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-assembly-2022-23-10",
+   "label": "county_assembly, FY 2022/23: No human resource or recruitment plans; 12 approved posts unfilled",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "No human resource or recruitment plans; 12 approved posts unfilled",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2022/23",
+   "scope": "county_assembly",
+   "source": [
+    {
+     "id": "audit-kisumu-assembly-2022-23",
+     "title": "Report of the Auditor-General on County Assembly of Kisumu for the Year Ended 30 June 2023",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/545c75e4-c213-4ebc-967c-f75699849ec3/content",
+     "sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Adhere to Human Resource Requirements",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-assembly-2022-23-10"
+    ],
+    "source_document_id": "audit-kisumu-assembly-2022-23",
+    "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
    "dataset": "kisumu-population",
    "record_id": "P01",
    "label": "Population, 2019 (census)",
@@ -58327,6 +61169,692 @@
     "source_sha256": "72a8a2f73d1206e7b17b930544c667e9f659913db59be694d5a821fcc43be2f0",
     "pages_checked": [
      181
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-total-fertility-rate-kisumu",
+   "label": "Total fertility rate, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3.6,
+   "unit": "births per woman",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 96,
+   "printed_page": 68,
+   "read": "text layer",
+   "printed_text": "3.6",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-total-fertility-rate-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-total-fertility-rate-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     96
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-teenage-pregnancy-kisumu",
+   "label": "Women age 15-19 who have begun childbearing (had a live birth or pregnant with first child), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15.4,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 107,
+   "printed_page": 79,
+   "read": "text layer",
+   "printed_text": "15.4",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. The 2022 fact sheet measures women age 15-19 who have ever been pregnant; the two definitions are close but not identical. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-teenage-pregnancy-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "15.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-teenage-pregnancy-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     107
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-modern-fp-use-kisumu",
+   "label": "Married women age 15-49 using a modern method of family planning, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 59.3,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 123,
+   "printed_page": 95,
+   "read": "text layer",
+   "printed_text": "59.3",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-modern-fp-use-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "59.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-modern-fp-use-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     123
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-skilled-anc-kisumu",
+   "label": "Women with a live birth who received antenatal care from a skilled provider, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 98.4,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 151,
+   "printed_page": 123,
+   "read": "text layer",
+   "printed_text": "98.4",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "98.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-skilled-anc-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     151
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-facility-delivery-kisumu",
+   "label": "Live births delivered in a health facility, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 69.5,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 157,
+   "printed_page": 129,
+   "read": "text layer",
+   "printed_text": "69.5",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. The 2022 fact sheet does not print this indicator; the KDHS 2022 main report county table would be the pair.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "69.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-facility-delivery-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     157
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-skilled-birth-kisumu",
+   "label": "Births delivered by a skilled provider, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 69.2,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 159,
+   "printed_page": 131,
+   "read": "text layer",
+   "printed_text": "69.2",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-skilled-birth-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "69.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-skilled-birth-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     159
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-basic-vaccination-kisumu",
+   "label": "Children age 12-23 months with all basic vaccinations, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 78.9,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 172,
+   "printed_page": 144,
+   "read": "text layer",
+   "printed_text": "78.9",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Based on 96 children: a small sample, so the margin of error is wide. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-basic-vaccination-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "78.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-basic-vaccination-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     172
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-stunting-kisumu",
+   "label": "Children under 5 who are stunted (height-for-age below -2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 18,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "18.0",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-stunting-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-stunting-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-wasting-kisumu",
+   "label": "Children under 5 who are wasted (weight-for-height below -2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 0.8,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "0.8",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-wasting-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-wasting-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-overweight-kisumu",
+   "label": "Children under 5 who are overweight (weight-for-height above +2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 5.7,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "5.7",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-overweight-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-overweight-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-underweight-kisumu",
+   "label": "Children under 5 who are underweight (weight-for-age below -2 SD), Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 6.6,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 190,
+   "printed_page": 162,
+   "read": "text layer",
+   "printed_text": "6.6",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-underweight-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-underweight-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     190
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-itn-slept-under-kisumu",
+   "label": "Household population who slept under an ITN the night before the survey, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 70.3,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 219,
+   "printed_page": 191,
+   "read": "text layer",
+   "printed_text": "70.3",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Pairs with the KDHS 2022 fact-sheet value for Kisumu (kdhs22fs-itn-slept-under-kisumu); both are survey samples with sampling error, so a small change should not be over-read. No confidence interval is given here.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "70.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-itn-slept-under-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     219
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-itn-slept-under-children-kisumu",
+   "label": "Children under 5 who slept under an ITN the night before the survey, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 81.7,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 224,
+   "printed_page": 196,
+   "read": "text layer",
+   "printed_text": "81.7",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "81.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-itn-slept-under-children-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     224
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-indicators",
+   "record_id": "kdhs14-households-with-itn-kisumu",
+   "label": "Households with at least one insecticide-treated net, Kisumu County, 2014",
+   "kind": "household survey (survey estimate)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 87.6,
+   "unit": "%",
+   "period": "2014",
+   "scope": "Kisumu County",
+   "source": [
+    {
+     "id": "KDHS-2014-FR308",
+     "title": "Kenya Demographic and Health Survey 2014 (Final Report FR308)",
+     "url": "https://dhsprogram.com/pubs/pdf/fr308/fr308.pdf",
+     "sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf"
+    }
+   ],
+   "pdf_page": 215,
+   "printed_page": 187,
+   "read": "text layer",
+   "printed_text": "87.6",
+   "note": "KDHS 2014 county table, Kisumu row, read from the text layer of the born-digital PDF. Survey estimate for the county. Kisumu is marked in the table as a county with routine (†) and mass-campaign (‡) ITN distribution. This is not the same measure as the 2022 fact sheet's \"population with access to an ITN\" and is not paired with it.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "87.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-indicators",
+    "record_ids": [
+     "kdhs14-households-with-itn-kisumu"
+    ],
+    "source_document_id": "KDHS-2014-FR308",
+    "source_sha256": "5ac71fce63afa5246cd58c2c3fdf26f6b01f42dd45b16c93b200989335e189cf",
+    "pages_checked": [
+     215
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
