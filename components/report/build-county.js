@@ -151,11 +151,11 @@ function reportC(slug) {
       { type: 'p', text: `Household survey estimates for ${c.m.name} from the KDHS 2022 county fact sheet and administrative immunisation figures from the county statistical abstract, each as printed. The health and social protection pages show every statistical-abstract table in full.` },
     ], interpretation: ['Survey estimates and administrative counts measure different things and are never merged.'] },
     { id: 'maternal', title: 'Mothers and children', topics: [c.T.indicators], findings: [
-      { type: 'figs', caption: 'Maternal and child health, KDHS 2022 county fact sheet (survey estimates)', rows: kd(/antenatal|deliver|birth|immunis|vaccin|stunt|wast|underweight|breast|contracept|family planning|fertility/i) },
+      { type: 'figs', home: c.T.indicators, caption: 'Maternal and child health, KDHS 2022 county fact sheet (survey estimates)', rows: kd(/antenatal|deliver|birth|immunis|vaccin|stunt|wast|underweight|breast|contracept|family planning|fertility/i) },
       { type: 'figs', caption: 'Full immunisation of under-one children (administrative figures, county statistical abstract)', rows: imm },
     ], interpretation: ['Administrative coverage divides children immunised by a target population and can exceed survey estimates.'] },
     { id: 'household', title: 'Household conditions and education', topics: [c.T.indicators, c.T.education], findings: [
-      { type: 'figs', caption: 'Water, sanitation, energy and education, KDHS 2022 county fact sheet (survey estimates)', rows: kd(/drinking water|sanitation|clean fuels|electricity|education|literate|internet|mobile|health insurance/i) },
+      { type: 'figs', home: c.T.indicators, caption: 'Water, sanitation, energy and education, KDHS 2022 county fact sheet (survey estimates)', rows: kd(/drinking water|sanitation|clean fuels|electricity|education|literate|internet|mobile|health insurance/i) },
     ], interpretation: [] },
   ];
 }
@@ -167,9 +167,9 @@ function reportD(slug) {
     { id: 'summary', title: 'Summary', topics: [c.T.agriculture, c.T.environment], findings: [
       { type: 'p', text: `Crop production, cage fish farming and water utility performance for ${c.m.name}, as the publishers print them. This report sets out evidence only: it estimates no returns, market sizes or project costs.` },
     ], interpretation: ['Lake Victoria capture-fish landings for the county are not held (the publisher’s file could not be retrieved with a valid certificate); see the data gaps.'] },
-    { id: 'crops', title: 'Crops', topics: [c.T.indicators, c.T.agriculture], findings: [{ type: 'figs', caption: 'Crop area and production as printed (official statistics)', rows: c.indRows((o) => o.domain === 'agriculture') }], interpretation: ['Area and production come from one publisher per year; year-to-year changes can reflect weather as well as farming practice.'] },
+    { id: 'crops', title: 'Crops', topics: [c.T.indicators, c.T.agriculture], findings: [{ type: 'figs', home: c.T.indicators, caption: 'Crop area and production as printed (official statistics)', rows: c.indRows((o) => o.domain === 'agriculture') }], interpretation: ['Area and production come from one publisher per year; year-to-year changes can reflect weather as well as farming practice.'] },
     { id: 'fish', title: 'Fish farming', topics: [c.T.indicators, c.T.agriculture], findings: [{ type: 'figs', caption: 'Cage culture on Lake Victoria (official statistics)', rows: c.indRows((o) => o.domain === 'fisheries') }], interpretation: [] },
-    { id: 'water', title: 'Water utility', topics: [c.T.indicators, c.T.environment], findings: [{ type: 'figs', caption: 'Water service: regulator and utility figures (claims, baselines and targets are labelled by kind)', rows: c.indRows((o) => o.domain === 'water utility' && o.kind !== 'proposed target') }], interpretation: ['Proposed tariff targets are not shown here; they are targets, not results.'] },
+    { id: 'water', title: 'Water utility', topics: [c.T.indicators, c.T.environment], findings: [{ type: 'figs', home: c.T.indicators, caption: 'Water service: regulator and utility figures (claims, baselines and targets are labelled by kind)', rows: c.indRows((o) => o.domain === 'water utility' && o.kind !== 'proposed target') }], interpretation: ['Proposed tariff targets are not shown here; they are targets, not results.'] },
   ];
 }
 
