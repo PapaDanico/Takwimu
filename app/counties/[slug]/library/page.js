@@ -47,6 +47,7 @@ export default function CountyLibrary({ params }) {
           <li>Licence and reuse are as recorded for each document; where no licence is stated, reuse is not assumed.</li>
           <li>Media reports, official claims, secondary copies and academic studies are marked <span className="tag warn">Secondary: not cited as fact</span>. They point to what to check, not to what is true.</li>
           <li>People are named by role only; contractor names are withheld.</li>
+          <li>Many document titles name own-source revenue (money the county raises itself, including hospital revenue): <Link href="/learn/#own-source-revenue">own-source revenue explained</Link>.</li>
         </ul>
         <TableWrap label={`${m.name}: library documents by evidence class`}>
           <table className="data">
