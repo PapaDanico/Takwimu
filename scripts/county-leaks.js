@@ -55,6 +55,14 @@ function sentinelsFor(slug, kinds, only = null) {
       const ds = cr.datasetName(slug, 'grants');
       d.records.forEach((x) => rec(ds, x.id, x));
       if (!only) add(d.meta.title, 'grants title');
+    } else if (kind === 'projects') {
+      const ds = cr.datasetName(slug, 'projects');
+      d.projects.forEach((x) => rec(ds, x.id, x));
+      if (!only) add(d.meta.title, 'projects title');
+    } else if (kind === 'governance') {
+      const ds = cr.datasetName(slug, 'governance');
+      d.ibp_cbts.editions.forEach((e) => e.items.forEach((x) => rec(ds, x.id, x)));
+      if (!only) add(d.meta.title, 'governance title');
     } else if (kind === 'gcp') {
       const ds = cr.datasetName(slug, 'gcp');
       d.observations.forEach((o) => rec(ds, o.id, o));

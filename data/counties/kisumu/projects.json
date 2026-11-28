@@ -1,0 +1,4188 @@
+{
+ "meta": {
+  "title": "Kisumu County: development project register from the CIDP 2023-2027 flagship table and the Controller of Budget highest-expenditure tables (held; not on pages)",
+  "county": "Kisumu",
+  "county_code": 42,
+  "schema_version": 1,
+  "compiled": "2026-11-28",
+  "status": "Provisional: awaiting editorial review",
+  "scope": "Flagship projects in the CIDP 2023-2027 (Table 42, status planned) and projects named in the Kisumu \"Development Projects with the Highest Expenditure\" tables of the Controller of Budget annual county budget implementation review reports for FY 2018/19 and FY 2021/22 to 2024/25, linked to coded Auditor-General findings where the same project is named. Not exhaustive: the tables list only the highest-spending projects.",
+  "rule": "Names, sectors, locations, amounts and percentages as printed, read by Claude from the rendered page images (the publisher text layer is OCR with errors). Contractors and suppliers are never named. Locations are kept as printed and not mapped to wards or constituencies (the printed sub-county names are not IEBC units). A status of completed-reported rests on the county treasury's own table, not on independent verification."
+ },
+ "documents": [
+  {
+   "doc_id": "cob-report-2018-19",
+   "fy": "2018/19",
+   "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19",
+   "pdf_pages": [
+    141
+   ]
+  },
+  {
+   "doc_id": "cob-report-2021-22",
+   "fy": "2021/22",
+   "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure",
+   "pdf_pages": [
+    203,
+    204
+   ]
+  },
+  {
+   "doc_id": "cob-report-2022-23",
+   "fy": "2022/23",
+   "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure",
+   "pdf_pages": [
+    259
+   ]
+  },
+  {
+   "doc_id": "cob-report-2023-24",
+   "fy": "2023/24",
+   "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure",
+   "pdf_pages": [
+    241
+   ]
+  },
+  {
+   "doc_id": "cob-report-2024-25",
+   "fy": "2024/25",
+   "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure",
+   "pdf_pages": [
+    247
+   ]
+  },
+  {
+   "doc_id": "KISUMU-CIDP-2023-27",
+   "fy": "2023-2027",
+   "table": "Table 42: Flagship Projects",
+   "pdf_pages": [
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "KSM-P-001",
+   "name": "Opening and murraming of Kandege - Kagayi Road",
+   "aliases": [
+    {
+     "name": "Opening and murraming of Kandege - Kagayi Road",
+     "doc_id": "cob-report-2018-19",
+     "fy": "2018/19",
+     "page": 141,
+     "row": 1
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Muhoroni -Koru ward",
+     "doc_id": "cob-report-2018-19",
+     "page": 141
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 5551827,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 5527539,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 99.6,
+     "unit": "percent",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-002",
+   "name": "Opening and improvement of Masogo-Omuga Access Road",
+   "aliases": [
+    {
+     "name": "Opening and improvement of Masogo-Omuga Access Road",
+     "doc_id": "cob-report-2018-19",
+     "fy": "2018/19",
+     "page": 141,
+     "row": 2
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Miwani Ward",
+     "doc_id": "cob-report-2018-19",
+     "page": 141
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 4642125,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 4640131,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100.0,
+     "unit": "percent",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-003",
+   "name": "Installation of high-speed internet connectivity service",
+   "aliases": [
+    {
+     "name": "Installation of high-speed internet connectivity service",
+     "doc_id": "cob-report-2018-19",
+     "fy": "2018/19",
+     "page": 141,
+     "row": 3
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "County HQ",
+     "doc_id": "cob-report-2018-19",
+     "page": 141
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 6533414,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 3197424,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 48.9,
+     "unit": "percent",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-004",
+   "name": "Supply and delivery of drilling materials and accessories",
+   "aliases": [
+    {
+     "name": "Supply and delivery of drilling materials and accessories",
+     "doc_id": "cob-report-2018-19",
+     "fy": "2018/19",
+     "page": 141,
+     "row": 4
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "County HQ",
+     "doc_id": "cob-report-2018-19",
+     "page": 141
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 26793810,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 26793810,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100.0,
+     "unit": "percent",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-005",
+   "name": "Supply and delivery of construction materials",
+   "aliases": [
+    {
+     "name": "Supply and delivery of construction materials",
+     "doc_id": "cob-report-2018-19",
+     "fy": "2018/19",
+     "page": 141,
+     "row": 5
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "County HQ",
+     "doc_id": "cob-report-2018-19",
+     "page": 141
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 4812500,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 4812500,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100.0,
+     "unit": "percent",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-006",
+   "name": "Desilting of Alewra Stream",
+   "aliases": [
+    {
+     "name": "Desilting of Alewra Stream",
+     "doc_id": "cob-report-2018-19",
+     "fy": "2018/19",
+     "page": 141,
+     "row": 6
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Nyalenda B Ward",
+     "doc_id": "cob-report-2018-19",
+     "page": 141
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 4119400,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 3288708,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 79.8,
+     "unit": "percent",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-007",
+   "name": "Proposed renovation works at Moi Stadium - Kisumu",
+   "aliases": [
+    {
+     "name": "Proposed renovation works at Moi Stadium - Kisumu",
+     "doc_id": "cob-report-2018-19",
+     "fy": "2018/19",
+     "page": 141,
+     "row": 7
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "County HQ",
+     "doc_id": "cob-report-2018-19",
+     "page": 141
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 4051323,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 3315099,
+     "unit": "KSh",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 81.8,
+     "unit": "percent",
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2018/19",
+     "doc_id": "cob-report-2018-19",
+     "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-008",
+   "name": "Construction of Ring Road Within Mamboleo Show Ground",
+   "aliases": [
+    {
+     "name": "Construction of Ring Road Within Mamboleo Show Ground",
+     "doc_id": "cob-report-2021-22",
+     "fy": "2021/22",
+     "page": 203,
+     "row": 1
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Roads",
+     "doc_id": "cob-report-2021-22",
+     "page": 203
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Mamboleo Show Ground",
+     "doc_id": "cob-report-2021-22",
+     "page": 203
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 21177170,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 203,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 25200832,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 203,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 21177170,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 203,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 203,
+     "implementation_pct_as_printed": 84.0,
+     "remark_as_printed": "Project Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Every row prints implementation status 84.0 with the remark \"Project Completed\"; 84.0 equals contract sum divided by budget on each row (to one decimal). Kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-009",
+   "name": "Construction & Renovation of Outer Perimeter Fence at Mamboleo Show Ground",
+   "aliases": [
+    {
+     "name": "Construction & Renovation of Outer Perimeter Fence at Mamboleo Show Ground",
+     "doc_id": "cob-report-2021-22",
+     "fy": "2021/22",
+     "page": 204,
+     "row": 2
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Lands& Housing",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Mamboleo Show Ground",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 17996040,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 21415288,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 17996040,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "implementation_pct_as_printed": 84.0,
+     "remark_as_printed": "Project Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Every row prints implementation status 84.0 with the remark \"Project Completed\"; 84.0 equals contract sum divided by budget on each row (to one decimal). Kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-010",
+   "name": "Supply, Installation, Testing &Commissioning Of Automated Asset Verification, Tagging & Management System",
+   "aliases": [
+    {
+     "name": "Supply, Installation, Testing &Commissioning Of Automated Asset Verification, Tagging & Management System",
+     "doc_id": "cob-report-2021-22",
+     "fy": "2021/22",
+     "page": 204,
+     "row": 3
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "HQ",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 11957960,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 14229972,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 11957960,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "implementation_pct_as_printed": 84.0,
+     "remark_as_printed": "Project Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Every row prints implementation status 84.0 with the remark \"Project Completed\"; 84.0 equals contract sum divided by budget on each row (to one decimal). Kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-011",
+   "name": "Proposed Paving of Katito Open Air Market and Drains",
+   "aliases": [
+    {
+     "name": "Proposed Paving of Katito Open Air Market and Drains",
+     "doc_id": "cob-report-2021-22",
+     "fy": "2021/22",
+     "page": 204,
+     "row": 4
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Trade",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Katito",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 7346492,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 8742326,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 7346492,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "implementation_pct_as_printed": 84.0,
+     "remark_as_printed": "Project Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Every row prints implementation status 84.0 with the remark \"Project Completed\"; 84.0 equals contract sum divided by budget on each row (to one decimal). Kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-012",
+   "name": "Construction of Kolewe Box Culvert",
+   "aliases": [
+    {
+     "name": "Construction of Kolewe Box Culvert",
+     "doc_id": "cob-report-2021-22",
+     "fy": "2021/22",
+     "page": 204,
+     "row": 5
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Roads",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kolowe",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 4992937,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 5941595,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 4992937,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "implementation_pct_as_printed": 84.0,
+     "remark_as_printed": "Project Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Every row prints implementation status 84.0 with the remark \"Project Completed\"; 84.0 equals contract sum divided by budget on each row (to one decimal). Kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-013",
+   "name": "Construction of Kombewa Market Ring Road",
+   "aliases": [
+    {
+     "name": "Construction of Kombewa Market Ring Road",
+     "doc_id": "cob-report-2021-22",
+     "fy": "2021/22",
+     "page": 204,
+     "row": 6
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Roads",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kombewa",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 4968222,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 5912184,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 4968222,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "implementation_pct_as_printed": 84.0,
+     "remark_as_printed": "Project Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Every row prints implementation status 84.0 with the remark \"Project Completed\"; 84.0 equals contract sum divided by budget on each row (to one decimal). Kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-014",
+   "name": "Construction Of Esuvaru Water Project",
+   "aliases": [
+    {
+     "name": "Construction Of Esuvaru Water Project",
+     "doc_id": "cob-report-2021-22",
+     "fy": "2021/22",
+     "page": 204,
+     "row": 7
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Water",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Esuvaru",
+     "doc_id": "cob-report-2021-22",
+     "page": 204
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 4851027,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 5772722,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 4851027,
+     "unit": "KSh",
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "table": "Table 3.114: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2021/22",
+     "doc_id": "cob-report-2021-22",
+     "page": 204,
+     "implementation_pct_as_printed": 84.0,
+     "remark_as_printed": "Project Complete"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Every row prints implementation status 84.0 with the remark \"Project Completed\"; 84.0 equals contract sum divided by budget on each row (to one decimal). Kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-NAMBA-KAPIYO",
+   "name": "Upgrading Of Namba Kapiyo Lolwe Biyumen Dpt Fin",
+   "aliases": [
+    {
+     "name": "Upgrading Of Namba Kapiyo Lolwe Biyumen Dpt Fin",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 1
+    },
+    {
+     "name": "Upgrading of Namba - Kapiyo Bitumen Road",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 2
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    },
+    {
+     "text": "Infrastructure, Energy and Public Works",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "County Wide",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    },
+    {
+     "text": "Seme",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 222183469.42,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 222183469.42,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 111619816.95,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "contract_sum",
+     "value": 222183469,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 28000000,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    },
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 12.6,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "The 2023/24 table prints the same contract sum (222,183,469) with location Seme; this table prints County Wide.",
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents.",
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "active",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-015",
+   "name": "Kochieng Tomato Processing Plant Dpt Fin",
+   "aliases": [
+    {
+     "name": "Kochieng Tomato Processing Plant Dpt Fin",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 2
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Nyando",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 14657363.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 14657363.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 12499192.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-GOVERNORS-RESIDENCE",
+   "name": "Construction Of Governor'S Residence Dpt Governance",
+   "aliases": [
+    {
+     "name": "Construction Of Governor'S Residence Dpt Governance",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 3
+    },
+    {
+     "name": "Construction of Governor's Residence",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 6
+    },
+    {
+     "name": "Construction of the official Governor's Residence",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 2
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Governance",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    },
+    {
+     "text": "Public Service, County Administration, Participatory Development and Office of the Governor",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    },
+    {
+     "text": "Public Service, County Administration and Public Participation",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    },
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 42510290.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 42510290.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 12436323.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "contract_sum",
+     "value": 14818170,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 14818170,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "contract_sum",
+     "value": 48483827,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 16642083,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 48483827,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    },
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 100.0,
+     "remark_as_printed": null
+    },
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": "Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents.",
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-016",
+   "name": "Rehabilitation Of Streetlihgts Dpt City",
+   "aliases": [
+    {
+     "name": "Rehabilitation Of Streetlihgts Dpt City",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 4
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Kisumu City",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Ksm Central",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 6978328.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 6978328.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 5933774.2,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-017",
+   "name": "Kasese Works Phase Ii(Drainage Dykes Lagoons) Dpt Water",
+   "aliases": [
+    {
+     "name": "Kasese Works Phase Ii(Drainage Dykes Lagoons) Dpt Water",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 5
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Water",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Ksm East",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 6306888.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 6306888.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 5335615.18,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-018",
+   "name": "Rae Kanyaika Acc Rd Improvement Dpt Roads",
+   "aliases": [
+    {
+     "name": "Rae Kanyaika Acc Rd Improvement Dpt Roads",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 6
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Roads",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Ksm East",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 4964087.1,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 4964087.1,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 4232113.95,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-019",
+   "name": "Construction Of Atoyiengo Bridge Dpt Roads",
+   "aliases": [
+    {
+     "name": "Construction Of Atoyiengo Bridge Dpt Roads",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 7
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Roads",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Nyakach",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 4996425.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 4996425.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 4214338.2,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-020",
+   "name": "Renovation Of County Secretarys Residence Dpt Fin",
+   "aliases": [
+    {
+     "name": "Renovation Of County Secretarys Residence Dpt Fin",
+     "doc_id": "cob-report-2022-23",
+     "fy": "2022/23",
+     "page": 259,
+     "row": 8
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Hqs",
+     "doc_id": "cob-report-2022-23",
+     "page": 259
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 3087668.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "approved_budget",
+     "value": 3087668.0,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 3833257.6,
+     "unit": "KSh",
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "table": "Table 3.115: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2022/23",
+     "doc_id": "cob-report-2022-23",
+     "page": 259,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Amount paid to date (3,833,257.60) exceeds the contract sum and budget (3,087,668.00) as printed.",
+    "Implementation status is printed as 100 on every row although amounts paid are below the contract sums on most rows. Amounts printed with cents."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-021",
+   "name": "Improvement Works at Kibuye Market",
+   "aliases": [
+    {
+     "name": "Improvement Works at Kibuye Market",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 1
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance, Economic Planning and ICT Services",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 127630708,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 127630708,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 100.0,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-022",
+   "name": "Rice plant installation at Nyangande Kanyagwal",
+   "aliases": [
+    {
+     "name": "Rice plant installation at Nyangande Kanyagwal",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 3
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance, Economic Planning and ICT Services",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Nyando",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 29980000,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 29980000,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 100.0,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-PAP-KONAM-ATC",
+   "name": "Completion of Pap Konam Agricultural Training Centre",
+   "aliases": [
+    {
+     "name": "Completion of Pap Konam Agricultural Training Centre",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 4
+    },
+    {
+     "name": "Construction of Pap Konam Agriculture Centre",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 3
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Agriculture, Irrigation, Livestock and Fisheries",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    },
+    {
+     "text": "Agriculture, Livestock, Food and Fisheries",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Seme",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    },
+    {
+     "text": "Seme",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 39869732,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 25458485,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "contract_sum",
+     "value": 14400000,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 14381021,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 14381021,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 63.9,
+     "remark_as_printed": null
+    },
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": "Completed"
+    }
+   ],
+   "finding_ids": [
+    "audit-kisumu-exec-2024-25-31"
+   ],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6).",
+    "The Auditor-General's 2024/25 County Executive report (audit-kisumu-exec-2024-25-31) prints a Phase I completion contract of 9,976,826 (paid 8,485,449 on 10 July 2025) for the same centre; the contracts may differ by phase. Both kept as printed."
+   ],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-023",
+   "name": "Construction of Kaloleni Community Centre and Fencing",
+   "aliases": [
+    {
+     "name": "Construction of Kaloleni Community Centre and Fencing",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 5
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance, Economic Planning and ICT Services",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 24650354,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 24650354,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 100.0,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-024",
+   "name": "Construction Works at Jomo Kenyatta Sports Ground",
+   "aliases": [
+    {
+     "name": "Construction Works at Jomo Kenyatta Sports Ground",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 7
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance, Economic Planning and ICT Services",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 111328291,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 13618667,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 12.2,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "active",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-025",
+   "name": "Construction of Boundary Wall, Gate Houses, and Cabro Paving at Moi Stadium",
+   "aliases": [
+    {
+     "name": "Construction of Boundary Wall, Gate Houses, and Cabro Paving at Moi Stadium",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 8
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance, Economic Planning and ICT Services",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu East",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 89957360,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 13000000,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 14.5,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "active",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-026",
+   "name": "Supply and Delivery of Drum Roller",
+   "aliases": [
+    {
+     "name": "Supply and Delivery of Drum Roller",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 9
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance, Economic Planning and ICT Services",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu East",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 11020000,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 11020000,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 100.0,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-027",
+   "name": "Construction Works at Oile Park",
+   "aliases": [
+    {
+     "name": "Construction Works at Oile Park",
+     "doc_id": "cob-report-2023-24",
+     "fy": "2023/24",
+     "page": 241,
+     "row": 10
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Finance, Economic Planning and ICT Services",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2023-24",
+     "page": 241
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 111756241,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_to_date",
+     "value": 6350339,
+     "unit": "KSh",
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "table": "Table 3.116: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2023/24",
+     "doc_id": "cob-report-2023-24",
+     "page": 241,
+     "implementation_pct_as_printed": 5.7,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "Implementation status equals amount paid divided by contract sum on each row (for example 28,000,000 / 222,183,469 = 12.6)."
+   ],
+   "status": "active",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-028",
+   "name": "Non-Motorised Transport Facility Phase II",
+   "aliases": [
+    {
+     "name": "Non-Motorised Transport Facility Phase II",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 1
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Infrastructure, Energy and Public Works",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 659065834,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 37248397,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 659065834,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": "Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-029",
+   "name": "Rehabilitation of City of Kisumu Offices",
+   "aliases": [
+    {
+     "name": "Rehabilitation of City of Kisumu Offices",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 4
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "City of Kisumu",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 14080000,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 13995784,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 13995784,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 99,
+     "remark_as_printed": "Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-030",
+   "name": "Expansion of Nyakach Water project",
+   "aliases": [
+    {
+     "name": "Expansion of Nyakach Water project",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 5
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "Water, Environment, Natural Resources and Climate Change",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Nyakach",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 13870425,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 13870425,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 13870425,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": "Completed"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "completed-reported",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-031",
+   "name": "Construction of Rotary Youth Innovative Centre",
+   "aliases": [
+    {
+     "name": "Construction of Rotary Youth Innovative Centre",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 6
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "City of Kisumu",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Market Milimani",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 273532691,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 14930651,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 248316033,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": "Expected completion 10 May, 2021"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [
+    "The printed expected completion date (10 May 2021) precedes the reporting year; kept as printed."
+   ],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-032",
+   "name": "Construction of Nyamasaria Satellite Bus Park",
+   "aliases": [
+    {
+     "name": "Construction of Nyamasaria Satellite Bus Park",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 7
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "City of Kisumu",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Nyamasaria",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 102600473,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 15000000,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 77611318,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": "Expected completion 30 May, 2023"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-033",
+   "name": "Proposed fire Station and Management Systems",
+   "aliases": [
+    {
+     "name": "Proposed fire Station and Management Systems",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 8
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "City of Kisumu",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Municipality",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 238887329,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 20000000,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 193735971,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 100,
+     "remark_as_printed": "Expected completion 4 April, 2023"
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-034",
+   "name": "Construction of Ultra-Modern Assembly",
+   "aliases": [
+    {
+     "name": "Construction of Ultra-Modern Assembly",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 9
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "County Assembly of Kisumu",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Mlimani",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 478356348,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 70836833,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 312133372,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 65,
+     "remark_as_printed": "Expected completion 31 December 2026"
+    }
+   ],
+   "finding_ids": [
+    "audit-kisumu-assembly-2024-25-02",
+    "audit-kisumu-assembly-2024-25-12"
+   ],
+   "notes": [
+    "The Auditor-General's 2024/25 County Assembly report (audit-kisumu-assembly-2024-25-12) prints the contract sum as 418,356,349 and six certificates; the amount paid in FY 2024/25 here (70,836,833) equals the work-in-progress additions in audit-kisumu-assembly-2024-25-02. Both contract sums kept as printed."
+   ],
+   "status": "active",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-035",
+   "name": "Completion of the Speaker's Residence",
+   "aliases": [
+    {
+     "name": "Completion of the Speaker's Residence",
+     "doc_id": "cob-report-2024-25",
+     "fy": "2024/25",
+     "page": 247,
+     "row": 10
+    }
+   ],
+   "sector_as_printed": [
+    {
+     "text": "County Assembly of Kisumu",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Mlimani",
+     "doc_id": "cob-report-2024-25",
+     "page": 247
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "contract_sum",
+     "value": 34098359,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "paid_in_fy",
+     "value": 2099049,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    },
+    {
+     "kind": "cumulative_expenditure",
+     "value": 33374727,
+     "unit": "KSh",
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "table": "Table 3.204: Kisumu County, List of Development Projects with the Highest Expenditure"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2024/25",
+     "doc_id": "cob-report-2024-25",
+     "page": 247,
+     "implementation_pct_as_printed": 98,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "active",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-CIDP-01",
+   "name": "Jaramogi Oginga Odinga Teaching and Referral Hospital Comprehensive Cancer Centre",
+   "aliases": [
+    {
+     "name": "Jaramogi Oginga Odinga Teaching and Referral Hospital Comprehensive Cancer Centre",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 237,
+     "row": 1
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 237
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 237,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "120",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Department of Medical Services, Public Health & Sanitation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-02",
+   "name": "New Kisumu County Referral Hospital Block",
+   "aliases": [
+    {
+     "name": "New Kisumu County Referral Hospital Block",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 237,
+     "row": 2
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central Sub County",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 237
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 237,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "15,000",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Department of Medical Services, Public Health & Sanitation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-03",
+   "name": "Promenade Road",
+   "aliases": [
+    {
+     "name": "Promenade Road",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 237,
+     "row": 3
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 237
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 237,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "50 B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-04",
+   "name": "Backfilling & Reclamation of land",
+   "aliases": [
+    {
+     "name": "Backfilling & Reclamation of land",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 237,
+     "row": 4
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 237
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 237,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "7.5 B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-05",
+   "name": "Upgrading of the existing golf-course Shoreline",
+   "aliases": [
+    {
+     "name": "Upgrading of the existing golf-course Shoreline",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 238,
+     "row": 5
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central Sub-County",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 238
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 238,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-06",
+   "name": "Dunga Waterfront reconstruction",
+   "aliases": [
+    {
+     "name": "Dunga Waterfront reconstruction",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 238,
+     "row": 6
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu East Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 238
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 238,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-07",
+   "name": "Delineation and Gazettment of Geographical Spheres of Operation",
+   "aliases": [
+    {
+     "name": "Delineation and Gazettment of Geographical Spheres of Operation",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 238,
+     "row": 7
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 238
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 238,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500 M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-08",
+   "name": "Viewing Decks",
+   "aliases": [
+    {
+     "name": "Viewing Decks",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 238,
+     "row": 8
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 238
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 238,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500 M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-09",
+   "name": "Public Parks and Beaches",
+   "aliases": [
+    {
+     "name": "Public Parks and Beaches",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 238,
+     "row": 9
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 238
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 238,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-10",
+   "name": "Automated Data portal",
+   "aliases": [
+    {
+     "name": "Automated Data portal",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 239,
+     "row": 10
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 239
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 239,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-11",
+   "name": "Sewage Pools",
+   "aliases": [
+    {
+     "name": "Sewage Pools",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 239,
+     "row": 11
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 239
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 239,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-12",
+   "name": "Dredging of lake shore",
+   "aliases": [
+    {
+     "name": "Dredging of lake shore",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 239,
+     "row": 12
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 239
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 239,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-13",
+   "name": "Fish Processing Industry",
+   "aliases": [
+    {
+     "name": "Fish Processing Industry",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 240,
+     "row": 13
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 240
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 240,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-14",
+   "name": "Strategic Environment Assessment",
+   "aliases": [
+    {
+     "name": "Strategic Environment Assessment",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 240,
+     "row": 14
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 240
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 240,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-15",
+   "name": "Construction of a Marina",
+   "aliases": [
+    {
+     "name": "Construction of a Marina",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 240,
+     "row": 15
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 240
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 240,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "2B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-16",
+   "name": "Lakefront Amphitheater",
+   "aliases": [
+    {
+     "name": "Lakefront Amphitheater",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 240,
+     "row": 16
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 240
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 240,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "1.5 B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-17",
+   "name": "Lakefront International conference center",
+   "aliases": [
+    {
+     "name": "Lakefront International conference center",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 240,
+     "row": 17
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu West Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 240
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 240,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "2B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-18",
+   "name": "Eco Tourism and Beatification",
+   "aliases": [
+    {
+     "name": "Eco Tourism and Beatification",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 241,
+     "row": 18
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 241
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 241,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "1.3B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-19",
+   "name": "River banks de-siltation",
+   "aliases": [
+    {
+     "name": "River banks de-siltation",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 241,
+     "row": 19
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 241
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 241,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-20",
+   "name": "MV Marwa",
+   "aliases": [
+    {
+     "name": "MV Marwa",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 241,
+     "row": 20
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central, West and Seme Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 241
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 241,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "2B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK/Partners",
+    "lead_agency_as_printed": "Kisumu Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-21",
+   "name": "Establishment of a 5 km phase 1 BRT corridor",
+   "aliases": [
+    {
+     "name": "Establishment of a 5 km phase 1 BRT corridor",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 241,
+     "row": 21
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Boys-Mamboleo corridor",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 241
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 241,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": null,
+    "estimated_cost_as_printed": "60",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Development Partners, Joint venture, PPP",
+    "lead_agency_as_printed": "KENHA, City of Kisumu, County government of Kisumu"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-22",
+   "name": "Modernize 2 major Markets within the City (Jubilee Complex master plan, Kibuye Market)",
+   "aliases": [
+    {
+     "name": "Modernize 2 major Markets within the City (Jubilee Complex master plan, Kibuye Market)",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 242,
+     "row": 22
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Jubilee, Kibuye",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 242
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 242,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "4.5B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Development Partners, Joint venture, PPP",
+    "lead_agency_as_printed": "City of Kisumu"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Related to the FY 2023/24 Controller of Budget row 'Improvement Works at Kibuye Market'; not merged.",
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-23",
+   "name": "Implementation of the Kisumu City Drainage Master Plan",
+   "aliases": [
+    {
+     "name": "Implementation of the Kisumu City Drainage Master Plan",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 242,
+     "row": 23
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 242,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "2.5B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Development Partners, Joint venture, PPP",
+    "lead_agency_as_printed": "City of Kisumu"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-24",
+   "name": "Development of integrated non-motorized transport network",
+   "aliases": [
+    {
+     "name": "Development of integrated non-motorized transport network",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 242,
+     "row": 24
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "City streets",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 242
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 242,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "2 years",
+    "estimated_cost_as_printed": "1B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Development Partners, Joint venture, PPP",
+    "lead_agency_as_printed": "City of Kisumu"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Related to the FY 2024/25 Controller of Budget row 'Non-Motorised Transport Facility Phase II'; not merged.",
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-25",
+   "name": "Open/improve road and public infrastructure in informal settlements",
+   "aliases": [
+    {
+     "name": "Open/improve road and public infrastructure in informal settlements",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 242,
+     "row": 25
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "City of Kisumu",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 242
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 242,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "2.5B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Development Partners, Joint venture, PPP",
+    "lead_agency_as_printed": "City of Kisumu"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-26",
+   "name": "Lake front development",
+   "aliases": [
+    {
+     "name": "Lake front development",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 243,
+     "row": 26
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Lakefront",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 243
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 243,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "3B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Development Partners, Joint venture, PPP",
+    "lead_agency_as_printed": "Lakefront Development Corporation"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-27",
+   "name": "Affordable Housing Programme",
+   "aliases": [
+    {
+     "name": "Affordable Housing Programme",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 243,
+     "row": 27
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu City Estates",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 243
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 243,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "4 Years",
+    "estimated_cost_as_printed": "3.2B",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Development Partners, Joint venture, PPP",
+    "lead_agency_as_printed": "National Government, CGK, City of Kisumu, Lapfund, other partners"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-28",
+   "name": "Moi Stadium Development",
+   "aliases": [
+    {
+     "name": "Moi Stadium Development",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 243,
+     "row": 28
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central Sub county",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 243
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 243,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "1.3 Billion",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK",
+    "lead_agency_as_printed": "Department of Sports, Culture, Gender and Youth Affairs"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Its described works (boundary wall, ticketing booths, cabro paving) match the FY 2023/24 Controller of Budget row 'Construction of Boundary Wall, Gate Houses, and Cabro Paving at Moi Stadium'; not merged.",
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-29",
+   "name": "GBV Survivors' Safe house",
+   "aliases": [
+    {
+     "name": "GBV Survivors' Safe house",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 243,
+     "row": 29
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu West Sub-County",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 243
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 243,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "2 years",
+    "estimated_cost_as_printed": "500 Million",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK",
+    "lead_agency_as_printed": "Department of Sports, Culture, Gender and Youth Affairs"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-30",
+   "name": "Development of sub-county Music and Film production Studio",
+   "aliases": [
+    {
+     "name": "Development of sub-county Music and Film production Studio",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 243,
+     "row": 30
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 243
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 243,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "4 years",
+    "estimated_cost_as_printed": "500Million",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK",
+    "lead_agency_as_printed": "Department of Sports, Culture, Gender and Youth Affairs"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-31",
+   "name": "Development of children recreational center",
+   "aliases": [
+    {
+     "name": "Development of children recreational center",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 243,
+     "row": 31
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Jaramogi Oginga Odinga sports ground",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 243
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 243,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "4years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK",
+    "lead_agency_as_printed": "Department of Sports, Culture, Gender and Youth Affairs"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-32",
+   "name": "Rehabilitation of Kanyakwar cultural center",
+   "aliases": [
+    {
+     "name": "Rehabilitation of Kanyakwar cultural center",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 244,
+     "row": 32
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 244
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 244,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "2years",
+    "estimated_cost_as_printed": "500M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK",
+    "lead_agency_as_printed": "Department of Sports, Culture, Gender and Youth Affairs"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-33",
+   "name": "Establishment of a Blue economy Centre",
+   "aliases": [
+    {
+     "name": "Establishment of a Blue economy Centre",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 244,
+     "row": 33
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "All sub counties",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 244
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 244,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "500 M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Partners",
+    "lead_agency_as_printed": "WECC & NR"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-34",
+   "name": "Construction of a modern fish bandas including a meeting hall at landing sites",
+   "aliases": [
+    {
+     "name": "Construction of a modern fish bandas including a meeting hall at landing sites",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 244,
+     "row": 34
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "All sub counties",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 244
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 244,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "5 years",
+    "estimated_cost_as_printed": "120 M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Partners",
+    "lead_agency_as_printed": "WECC & NR"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  },
+  {
+   "id": "KSM-P-CIDP-35",
+   "name": "Construction of county fisheries office",
+   "aliases": [
+    {
+     "name": "Construction of county fisheries office",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "fy": "2023-2027",
+     "page": 244,
+     "row": 35
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Central",
+     "doc_id": "KISUMU-CIDP-2023-27",
+     "page": 244
+    }
+   ],
+   "amounts": [],
+   "planned": {
+    "doc_id": "KISUMU-CIDP-2023-27",
+    "page": 244,
+    "table": "Table 42: Flagship Projects",
+    "time_frame_as_printed": "2023-2027",
+    "estimated_cost_as_printed": "100 M",
+    "cost_column_header": "Estimated cost (Ksh. M)",
+    "source_of_funds_as_printed": "CGK, Partners",
+    "lead_agency_as_printed": "WECC & NR"
+   },
+   "reported_status": [],
+   "finding_ids": [],
+   "notes": [
+    "Planned in the CIDP; the printed cost mixes plain figures under a \"Ksh. M\" header with B, M and Billion suffixes, so it is kept as printed and not converted."
+   ],
+   "status": "planned",
+   "status_basis": "Listed as a flagship project in the CIDP 2023-2027; no implementation evidence in this file."
+  }
+ ],
+ "gaps": [
+  "FY 2019/20 and FY 2020/21: the Controller of Budget Kisumu project tables are not read here (the 2019/20 report is not held; the 2020/21 report is in the source manifest but its Kisumu pages were not read in this pass).",
+  "CIDP III (2023-2027) sector programme tables beyond Table 42 (flagship projects) are not coded.",
+  "Annual Development Plans are not yet coded."
+ ]
+}
