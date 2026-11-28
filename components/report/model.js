@@ -7,6 +7,7 @@ import { masked, badge, idAt, original } from '../../lib/review-status';
 import geography from '../../data/siaya-geography.json';
 import library from '../../data/source-library.json';
 import registry from './reports.json';
+import { reportInputs, fileKey, badgeFor } from '../../lib/county-pages';
 
 // Every data file with itemised observations is read through lib/review-status.js masked(): a value rejected in
 // editorial review (or derived from a rejected input) is already null here, and fig() carries its review badge.
@@ -36,6 +37,18 @@ export const DATA = {
   'siaya-analysis-layers.json': layers, 'siaya-county-series.json': series, 'siaya-budget-departments.json': departments,
 };
 export { registry };
+
+// Registry counties (lib/county-registry.js): every public kind of a published county is a report input, keyed by its
+// path under data/ ("counties/kisumu/fiscal-ledger.json"). Only public kinds are read, so a held file never reaches a
+// report. Builders read only abstract records inside public_tables. Review badges come from lib/county-review.js.
+const COUNTY_FILES = {};
+// Kept whole so pointers match the file scripts/test-reports.js reads; builders use only public abstract records.
+reportInputs().forEach(({ key, slug, kind, data }) => { DATA[key] = data; COUNTY_FILES[key] = { slug, kind }; });
+export const countyFile = (slug, kind) => fileKey(slug, kind);
+// The review badge of a county value (null for a file that is not a registry county's): id is the record id the
+// county review uses (ledger and population: record id; audits: "opinion:<entity>:<fy>"; departments: "<id>:<column>").
+export const countyBadge = (file, id) => (COUNTY_FILES[file] ? badgeFor(COUNTY_FILES[file].slug, COUNTY_FILES[file].kind, id) : null);
+
 
 // JSON Pointer (RFC 6901): "/observations/3/value". Keys containing "/" (fiscal years) are escaped as "~1".
 const esc = (k) => String(k).replace(/~/g, '~0').replace(/\//g, '~1');
@@ -141,6 +154,12 @@ governance.sources.forEach((d) => addSrc(d.source_id, d, 'siaya-governance.json'
 geography.sources.forEach((d) => addSrc(d.id, d, 'siaya-geography.json'));
 series.sources.forEach((d) => addSrc(d.source_id, d, 'siaya-county-series.json'));
 departments.sources.forEach((d) => addSrc(d.source_id, d, 'siaya-budget-departments.json'));
+Object.entries(COUNTY_FILES).forEach(([file, { slug }]) => {
+  const d = DATA[file];
+  if (d.sources && !Array.isArray(d.sources)) Object.entries(d.sources).forEach(([id, x]) => addSrc(id, x, file));
+  if (Array.isArray(d.sources)) d.sources.forEach((x) => addSrc(x.source_id || x.id, x, file));
+  if (Array.isArray(d.documents)) d.documents.forEach((x) => addSrc(x.doc_id, x, file));
+});
 export const source = (id) => SRC[id] || null;
 // Documents with a record in the Siaya source library (/counties/siaya/sources/#doc-<id>), the canonical home of a
 // document's version, digest and licence on the web.

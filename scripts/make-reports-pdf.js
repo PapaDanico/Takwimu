@@ -12,9 +12,13 @@ const registry = require('../components/report/reports.json');
 const { SITE_URL } = require('../lib/site-url');
 
 const root = path.join(__dirname, '..');
-const dist = path.resolve(process.argv[2] || path.join(root, 'dist'));
+// Optional --county <slug>: print only that county's reports (a registry county), or 'siaya' for the Siaya reports.
+const ci = process.argv.indexOf('--county');
+const ONLY = ci > 0 ? process.argv[ci + 1] : null;
+const dist = path.resolve(process.argv[2] && !process.argv[2].startsWith('--') ? process.argv[2] : path.join(root, 'dist'));
 const outDir = path.join(root, 'public', 'reports');
-const missing = registry.reports.filter((r) => !fs.existsSync(path.join(dist, 'reports', r.slug, 'print', 'index.html')));
+const chosen = registry.reports.filter((r) => !ONLY || (r.county || 'siaya') === ONLY);
+const missing = chosen.filter((r) => !fs.existsSync(path.join(dist, 'reports', r.slug, 'print', 'index.html')));
 if (missing.length) { console.error(`Build first: missing ${missing.map((r) => `dist/reports/${r.slug}/print/`).join(', ')}`); process.exit(1); }
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -48,7 +52,7 @@ async function render(page, port, r) {
 withPrintPage(dist, { viewport: { width: 688, height: 1000 } }, async ({ page, port }) => {
   let code = 0;
   fs.mkdirSync(outDir, { recursive: true });
-  for (const r of registry.reports) {
+  for (const r of chosen) {
     const res = await render(page, port, r);
     console.log(`Wrote ${path.relative(root, res.out)}: ${res.pages} pages, ${res.size}, snapshot ${res.snapshot}${res.draft ? ', DRAFT' : ''}.`);
     if (!/\(A4\)/.test(res.size)) { console.error(`FAIL: ${r.slug} is not A4.`); code = 1; }

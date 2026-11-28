@@ -8,6 +8,7 @@ import { badge } from '../../lib/review-status';
 import { CATEGORY as AUDIT_CATEGORY } from '../../lib/audits';
 import { latestOpinion, smallCountSentence } from './rules';
 import { MOVED_ANCHORS } from '../../lib/analysis-topics';
+import { countyReport, countyGaps } from './build-county';
 
 const L = DATA['siaya-fiscal-ledger.json'];
 const ECON = DATA['siaya-economy.json'];
@@ -643,8 +644,9 @@ export function reviewState(figs) {
 export function buildReport(slug) {
   const meta = registry.reports.find((r) => r.slug === slug);
   if (!meta) return null;
-  const sections = BUILDERS[meta.letter]();
-  const gaps = gapsOf(meta.inputs);
+  // A registry county's report (meta.county) is built by components/report/build-county.js.
+  const sections = meta.county ? countyReport(meta) : BUILDERS[meta.letter]();
+  const gaps = meta.county ? countyGaps(meta) : gapsOf(meta.inputs);
   const figs = figsOf(sections);
   const ids = [...new Set(figs.map((f) => f.source).filter(Boolean))].sort();
   const bibliography = ids.filter((id) => source(id)).map((id) => source(id));
@@ -652,7 +654,7 @@ export function buildReport(slug) {
   const periods = figs.map((f) => String(f.period || '')).map((p) => (p.match(/(19|20)\d{2}/g) || [])).flat().map(Number).sort((a, b) => a - b);
   return {
     meta, sections, gaps, figs, bibliography, described,
-    dictionary: meta.letter === 'A' ? dictionary() : [],
+    dictionary: meta.letter === 'A' && !meta.county ? dictionary() : [],
     edition: registry.edition,
     date: dataDate(meta.inputs),
     referencePeriod: periods.length ? `${periods[0]} to ${periods[periods.length - 1]} (earliest and latest years in the figures shown)` : 'Not stated',
