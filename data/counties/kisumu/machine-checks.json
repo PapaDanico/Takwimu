@@ -14,7 +14,7 @@
   "checked_on": "2026-11-28",
   "counts": {
    "agree": 3262,
-   "not checkable": 4350,
+   "not checkable": 4384,
    "disagree": 7
   }
  },
@@ -11565,6 +11565,244 @@
   {
    "dataset": "kisumu-findings",
    "id": "audit-kisumu-exec-2020-21-30",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-01",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-02",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-03",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-04",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-05",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-06",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-07",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-08",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-09",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-10",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-11",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-12",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-13",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-14",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-15",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-16",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-17",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-18",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-19",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-20",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-21",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-22",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-23",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-24",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-25",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-26",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-27",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-28",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-29",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-30",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-31",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-32",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-33",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-findings",
+   "id": "audit-kisumu-exec-2018-19-34",
    "result": "not checkable",
    "method": null,
    "reason": "Not a single number (text, a list of amounts or a series)."

@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7619,
+   "total": 7653,
    "approved": 0,
-   "pending": 7619,
+   "pending": 7653,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6385
+   "needs_page_check": 6419
   },
-  "total": 7619
+  "total": 7653
  },
  "entries": [
   {
@@ -56191,6 +56191,1672 @@
     "source_sha256": "9c8e1c2439fcf9eecc2eb3e60a01526327e99dd766dc4cc78255f9d035021c1d",
     "pages_checked": [
      50
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-01",
+   "label": "county_executive, FY 2018/19: Statement balances differ from the IFMIS reports for receipts, payments, cash, receivables and payables",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Statement balances differ from the IFMIS reports for receipts, payments, cash, receivables and payables",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 13,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Variance Between the Financial Statements and the Integrated Financial Management Information Systems (IFMIS)",
+   "note": "Digits garbled in the text layer were read from the page image. Management attributed the differences to no reconciliation since 2013/14 and double posting (PDF page 14). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-01"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     13
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-02",
+   "label": "county_executive, FY 2018/19: Fifteen expenditure lines differ from the ledger schedules",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Fifteen expenditure lines differ from the ledger schedules",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 14,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Variances between Statement of Receipts and Payments and Supporting Schedules",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-02"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     14
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-03",
+   "label": "county_executive, FY 2018/19: Cash flow statement does not agree with the balance sheet, the surplus or the prior-year audited statements; casting error",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Cash flow statement does not agree with the balance sheet, the surplus or the prior-year audited statements; casting error",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 14,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in the Statement of Cash Flows",
+   "note": "Digits garbled in the text layer were read from the page image. Continues on PDF page 15. The casting error is printed as 21,843,565 here and 21,843,566 in paragraph 1.4. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-03"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     14
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-04",
+   "label": "county_executive, FY 2018/19: Casting error in cash; fund balances differ from the note; prior year adjustment unsupported",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Casting error in cash; fund balances differ from the note; prior year adjustment unsupported",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 15,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in the Statement of Assets and Liabilities",
+   "note": "Digits garbled in the text layer were read from the page image. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-04"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     15
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-05",
+   "label": "county_executive, FY 2018/19: Comparatives, exchequer receipts and asset totals do not agree with notes and annexes",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Comparatives, exchequer receipts and asset totals do not agree with notes and annexes",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 15,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in the Statement of Receipts and Payments",
+   "note": "Digits garbled in the text layer were read from the page image. Continues on PDF page 16. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-05"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     15
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-06",
+   "label": "county_executive, FY 2018/19: Appropriation statement and programme budget execution differ",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Appropriation statement and programme budget execution differ",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Variance Between Statement of Appropriation and Budget Execution by Programmes and Sub-Programmes",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-06"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-07",
+   "label": "county_executive, FY 2018/19: Compensation of employees differs from the payroll",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Compensation of employees differs from the payroll",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Variance Between Compensation of Employees Amounts in the Financial Statement and IPPD Payroll",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-07"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-08",
+   "label": "county_executive, FY 2018/19: Transfers to the County Assembly left out of exchequer receipts",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Transfers to the County Assembly left out of exchequer receipts",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Disclosure of County Assembly Receipts",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-08"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-09",
+   "label": "county_executive, FY 2018/19: 33 bank accounts unreconciled; four accounts undisclosed; three fund accounts emptied without records",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "33 bank accounts unreconciled; four accounts undisclosed; three fund accounts emptied without records",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Reconciliations of Cash and Bank Balances",
+   "note": "Continues on PDF page 17. Account numbers are not reproduced here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-09"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-10",
+   "label": "county_executive, FY 2018/19: Unbudgeted transfers, including to an imprest account, two companies and health facilities without accountability",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Unbudgeted transfers, including to an imprest account, two companies and health facilities without accountability",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Transfers to Other Government Units",
+   "note": "Companies not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-10"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-11",
+   "label": "county_executive, FY 2018/19: Health insurance receipts not transferred to the county health revenue account",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Health insurance receipts not transferred to the county health revenue account",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unaccounted for Health Appropriations-in-Aid",
+   "note": "Continues on PDF page 18. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-11"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-12",
+   "label": "county_executive, FY 2018/19: Fingerlings paid for but 63,000 of 153,000 not delivered",
+   "kind": "audit finding (projects)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Fingerlings paid for but 63,000 of 153,000 not delivered",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payments for Goods not Delivered",
+   "note": "Supplier not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-12"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-13",
+   "label": "county_executive, FY 2018/19: Borehole equipping paid above the certified work",
+   "kind": "audit finding (projects)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Borehole equipping paid above the certified work",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Payment for Works Not Done",
+   "note": "Company not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-13"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-14",
+   "label": "county_executive, FY 2018/19: Land bought by direct procurement without a government valuation",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Land bought by direct procurement without a government valuation",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Purchase of Land",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-14"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-15",
+   "label": "county_executive, FY 2018/19: Receipts 20% below budget; expenditure 33% below budget",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Receipts 20% below budget; expenditure 33% below budget",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budget Control and Performance Analysis",
+   "note": "Digits garbled in the text layer were read from the page image. The printed expenditure budget of 18,530,935,379 is inconsistent with the printed under-expenditure, which equals 11,139,973,171 - 7,505,936,398; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-15"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-16",
+   "label": "county_executive, FY 2018/19: Imprest balance without annexure; 2014/15 health transfers carried as imprest; multiple imprests",
+   "kind": "audit finding (imprest)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Imprest balance without annexure; 2014/15 health transfers carried as imprest; multiple imprests",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Outstanding Imprests",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-16"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-17",
+   "label": "county_executive, FY 2018/19: Pending bills not supported by the annexes; bills committed after 31 May",
+   "kind": "audit finding (pending_bills)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Pending bills not supported by the annexes; bills committed after 31 May",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Pending Bills",
+   "note": "Continues on PDF page 20. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-17"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-18",
+   "label": "county_executive, FY 2018/19: Departments, the city board and a water company did not prepare separate financial statements",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Departments, the city board and a water company did not prepare separate financial statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with Annual Reporting by Accounting Officers",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-18"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-19",
+   "label": "county_executive, FY 2018/19: Emergency spending without an operational Emergency Fund",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Emergency spending without an operational Emergency Fund",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Operationalize Emergency Fund",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-19"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-20",
+   "label": "county_executive, FY 2018/19: Wage bill at 38.5% of receipts; 49 officers below one-third net pay; pension deductions not remitted",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Wage bill at 38.5% of receipts; 49 officers below one-third net pay; pension deductions not remitted",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 20,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Non-Compliance with Expenditure Threshold Regulations and Employment Laws",
+   "note": "Continues on PDF page 21. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-20"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     20
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-21",
+   "label": "county_executive, FY 2018/19: Heavy-duty vehicle bought before the requisition, above the engine limit, bid documents not published online",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Heavy-duty vehicle bought before the requisition, above the engine limit, bid documents not published online",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Purchase of Heavy Duty Vehicle",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-21"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-22",
+   "label": "county_executive, FY 2018/19: Stadium consultancy varied from 13.6 million to 89.9 million after a revaluation; highest-scoring bidder passed over; one-off payment",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Stadium consultancy varied from 13.6 million to 89.9 million after a revaluation; highest-scoring bidder passed over; one-off payment",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 21,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Procurement of Consultancy Services",
+   "note": "Sub-items i to vii continue on PDF page 22. Consultants not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-22"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     21
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-23",
+   "label": "county_executive, FY 2018/19: Branding contract by restricted tender with one bidder, approved after evaluation, to a firm not prequalified",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Branding contract by restricted tender with one bidder, approved after evaluation, to a firm not prequalified",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 22,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Procurement of Advertising, Media and Branding Services",
+   "note": "Continues on PDF page 23. Firm not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-23"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     22
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-24",
+   "label": "county_executive, FY 2018/19: Gravel bought by quotation above the limit; stock wasting in store",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Gravel bought by quotation above the limit; stock wasting in store",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Procurement of Gravel",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-24"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-25",
+   "label": "county_executive, FY 2018/19: Valuation roll contract varied by 18%, above the 15% limit; roll not tabled",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Valuation roll contract varied by 18%, above the 15% limit; roll not tabled",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Procurement of Consultancy Services",
+   "note": "Digits garbled in the text layer were read from the page image. Contract plus variation (117,275,200) less paid (78,560,000) is 38,715,200, not the printed balance of 62,495,200; kept as printed. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-25"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-26",
+   "label": "county_executive, FY 2018/19: Computers bought by quotation above the limit",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Computers bought by quotation above the limit",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 23,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Irregular Procurement of Desk Top Computers",
+   "note": "Digits garbled in the text layer were read from the page image. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-26"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     23
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-27",
+   "label": "county_executive, FY 2018/19: Vehicle insurance awarded to a supplier not prequalified; policy not provided",
+   "kind": "audit finding (procurement)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Vehicle insurance awarded to a supplier not prequalified; policy not provided",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Use of Goods and Services - Irregular Procurement of Insurance for Motor Vehicles",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-27"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-28",
+   "label": "county_executive, FY 2018/19: Medical cover for 2,572 of 3,320 employees",
+   "kind": "audit finding (payroll)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Medical cover for 2,572 of 3,320 employees",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Discriminatory Medical Scheme Cover by the National Hospital Insurance Fund",
+   "note": "The report prints 748 in figures and \"seven hundred and eight\" in words for employees not covered; 3,320 - 2,572 = 748. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-28"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-29",
+   "label": "county_executive, FY 2018/19: Medical equipment lease allocation without an intergovernmental agreement",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Medical equipment lease allocation without an intergovernmental agreement",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Leasing of Medical Equipment",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-29"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-30",
+   "label": "county_executive, FY 2018/19: Returned exchequer issues held in three accounts, not remitted",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Returned exchequer issues held in three accounts, not remitted",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 24,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Failure to Remit Returned CRF Issues to County Revenue Fund",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-30"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     24
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-31",
+   "label": "county_executive, FY 2018/19: Cash books not balanced, checked or kept in order; no board of survey",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Cash books not balanced, checked or kept in order; no board of survey",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 25,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Poor Cash Management",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-31"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     25
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-32",
+   "label": "county_executive, FY 2018/19: No audit committee",
+   "kind": "audit finding (governance)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "No audit committee",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 26,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Audit Committee",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-32"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     26
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-33",
+   "label": "county_executive, FY 2018/19: Asset register additions far below spending on assets",
+   "kind": "audit finding (assets)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Asset register additions far below spending on assets",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 26,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccurate Fixed Assets Register",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-33"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     26
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-exec-2018-19-34",
+   "label": "county_executive, FY 2018/19: Five revenue systems not integrated; some agriculture revenue on manual receipts",
+   "kind": "audit finding (ict)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Five revenue systems not integrated; some agriculture revenue on manual receipts",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2018/19",
+   "scope": "county_executive",
+   "source": [
+    {
+     "id": "audit-kisumu-exec-2018-19",
+     "title": "Report of the Auditor-General on County Executive of Kisumu for the Year Ended 30 June 2019",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/10230452-e228-4cbb-bef3-be2e137b644c/content",
+     "sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095"
+    }
+   ],
+   "pdf_page": 26,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Integration of Revenue Collection Systems",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-exec-2018-19-34"
+    ],
+    "source_document_id": "audit-kisumu-exec-2018-19",
+    "source_sha256": "a8dd9a6b1066cfebf4a7904163eccfa09ef201c0ee37788c725e662b017a9095",
+    "pages_checked": [
+     26
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
