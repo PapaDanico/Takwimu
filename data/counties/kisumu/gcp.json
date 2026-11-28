@@ -1,16 +1,16 @@
 {
  "meta": {
-  "title": "Kisumu County: Gross County Product, KNBS GCP 2025 and GCP 2024 editions (held; not on pages)",
+  "title": "Kisumu County: Gross County Product, KNBS GCP 2025 and GCP 2024 editions (published on /counties/kisumu/economy/)",
   "county": "Kisumu",
   "county_code": 42,
   "retrieved": "2026-11-21",
   "schema_version": "1.0",
-  "rule": "Two vintages kept side by side, never averaged. Values as printed in the KNBS tables (KSh million or per cent), read from the text layer except where noted; each observation mirrors the Siaya observation in the same table and column of the same PDF. Provisional until a reviewer approves it. Held: not on pages.",
+  "rule": "Two vintages kept side by side, never averaged. Values as printed in the KNBS tables (KSh million or per cent), read from the text layer except where noted; each observation mirrors the Siaya observation in the same table and column of the same PDF. Provisional until a reviewer approves it.",
   "definitions": {
    "gcp_total": "Gross County Product, KSh million, as printed in the main GCP table",
    "gcp_annex_total": "GCP column printed in the activity annex (can differ from the main table by rounding)",
    "gva_by_activity": "Gross value added by economic activity (KNBS grouping of ISIC sections), current prices; FISIM is a negative adjustment, so the 18 activities plus FISIM sum to GCP",
-   "share_of_county_gva_total": "Siaya’s percentage of the sum of all 47 counties’ GVA, as printed",
+   "share_of_county_gva_total": "Kisumu’s percentage of the sum of all 47 counties’ GVA, as printed",
    "real_growth_avg": "Average annual growth of GCP at constant 2016 prices over the period, as printed in a chart",
    "price_basis": "current = current prices; constant_2016 = constant 2016 prices",
    "provisional": "true where the edition marks the year with * (Provisional). Every GCP 2025 table title carries + (Revised).",
