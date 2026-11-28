@@ -13,8 +13,9 @@ export function generateMetadata({ params }) {
   return pageMeta(`/counties/${params.slug}/sources/`, { title: `${m.name}: sources`, description: `Every document cited on the ${m.name} County pages: publisher, publication date, period, link, licence and SHA-256 hash where held.` });
 }
 
-const USED = { ledger: 'Fiscal reconciliation', audits: 'Audit opinions', people: 'Population', indicators: 'Indicators', wards: 'Wards and sub-counties' };
-const HREF = { ledger: 'ledger', audits: 'audits', people: 'people', indicators: 'indicators', wards: 'wards', health: 'health', education: 'education', economy: 'economy', governance: 'governance' };
+// Page keys a source is used on (lib/county-pages.js sources): the label is the page title, the route its key.
+const USED = { ...cp.PAGE_TITLES, people: 'Population', wards: 'Wards and constituencies' };
+const HREF = (u) => u;
 
 export default function CountySources({ params }) {
   const { slug } = params;
@@ -38,7 +39,7 @@ export default function CountySources({ params }) {
                   <th scope="row">{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.period ? <><br /><small>{s.period}</small></> : null}</th>
                   <td>{s.publisher || 'Not stated'}</td>
                   <td>{s.published || 'Not stated'}</td>
-                  <td>{s.used_on.map((u, i) => <span key={u}>{i ? ', ' : ''}<Link href={`/counties/${slug}/${HREF[u]}/`}>{USED[u]}</Link></span>)}</td>
+                  <td>{s.used_on.map((u, i) => <span key={u}>{i ? ', ' : ''}<Link href={`/counties/${slug}/${HREF(u)}/`}>{USED[u] || u}</Link></span>)}</td>
                   <td><small>{s.licence || 'Licence not stated: cite and link.'}</small><br /><small className="hash">SHA-256: {s.sha256 ? <code>{s.sha256}</code> : 'not held'}</small></td>
                 </tr>
               ))}
