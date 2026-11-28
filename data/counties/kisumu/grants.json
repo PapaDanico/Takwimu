@@ -1,6 +1,6 @@
 {
  "meta": {
-  "title": "Kisumu County: conditional grants and additional allocations by year, FY 2018/19 and 2021/22 to 2024/25 (held; not on pages)",
+  "title": "Kisumu County: conditional grants and additional allocations by year, FY 2018/19 and 2021/22 to 2024/25 (published on /counties/kisumu/grants/)",
   "county": "Kisumu",
   "county_code": 42,
   "unit": "KSh (shillings); receipts_pct in per cent as printed",
@@ -14,7 +14,7 @@
   ],
   "extracted": "2026-11-28",
   "status": "Provisional: awaiting editorial review",
-  "held": true
+  "held": false
  },
  "records": [
   {
