@@ -52,7 +52,8 @@ export default function SiteHeader() {
             <span className="brand-compact"><span className="brand-symbol"><img src="/logo.png" alt="" width="34" height="34" /></span><span className="brand-name">Takwimu Kenya</span></span>
           </Link>
           <nav className="nav" aria-label="Primary">
-            {NAV.map(({ href, label }) => (
+            {/* The logo links home, so the desktop header has no separate Home link (owner, 28 Nov 2026); the mobile bottom bar keeps it. */}
+            {NAV.filter(({ href }) => href !== '/').map(({ href, label }) => (
               <Link key={href} href={href} aria-current={isCurrent(href) ? 'page' : undefined}>{label}</Link>
             ))}
           </nav>

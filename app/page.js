@@ -14,7 +14,10 @@ export default function Home() {
         <h1 id="hero-h">Kenya&apos;s 47 counties, in plain numbers you can check</h1>
         <p className="lead">Budgets, spending, own revenue, unpaid bills, audit opinions and population for every county, with the source, date and confidence beside each figure. Where two official reports disagree, you see both.</p>
         <p className="coverage"><b>{PUBLISHED.length} of {COUNTIES.length} counties published so far.</b> More are added as each meets the same evidence standard.</p>
-        <p className="hero-cta"><Link className="btn" href="/counties/siaya/">See Siaya County <span aria-hidden="true">→</span></Link></p>
+        <div className="hero-find">
+          <h2 className="mini" id="pick-h">Find your county</h2>
+          <CountyFinder compact />
+        </div>
         <div className="hero-grid">
           <KenyaMap />
           <div>
@@ -25,11 +28,6 @@ export default function Home() {
             <p><Link className="btn ghost" href="/counties/">Browse all 47 counties</Link></p>
           </div>
         </div>
-      </section>
-      <section className="card" aria-labelledby="pick-h">
-        <h2 id="pick-h">Find your county</h2>
-        <p className="lead">Choose a county on the map above, or type its name below. Each county page shows what is published and what is still being checked.</p>
-        <CountyFinder compact />
       </section>
       <section className="card" aria-labelledby="how-h">
         <h2 id="how-h">How it works</h2>
