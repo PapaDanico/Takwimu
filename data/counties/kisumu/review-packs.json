@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 7540,
+   "total": 7550,
    "approved": 0,
-   "pending": 7540,
+   "pending": 7550,
    "disputed": 74,
    "rejected": 0,
-   "needs_page_check": 6306
+   "needs_page_check": 6316
   },
-  "total": 7540
+  "total": 7550
  },
  "entries": [
   {
@@ -52320,6 +52320,496 @@
     "source_sha256": "66531fcf3159903efa16a49967906fc7e977d5e0d410052f4c4680b0d70f5875",
     "pages_checked": [
      45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2021-22-01",
+   "label": "county_revenue_fund, FY 2021/22: Revenue Fund balance differs from the balance in the County Executive statements",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue Fund balance differs from the balance in the County Executive statements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2021-22",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/0b308878-5161-4779-911e-5e5e158f6d87/content",
+     "sha256": "ace636e7a5d540b61330a0b4ff8ceb97cb1a0263b38bd634e86eececac0fab29"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Fund Balance",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2021-22-01"
+    ],
+    "source_document_id": "audit-kisumu-crf-2021-22",
+    "source_sha256": "ace636e7a5d540b61330a0b4ff8ceb97cb1a0263b38bd634e86eececac0fab29",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-crf-2021-22-02",
+   "label": "county_revenue_fund, FY 2021/22: 19% of the equitable share received between late May and mid-June",
+   "kind": "audit finding (transfers)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "19% of the equitable share received between late May and mid-June",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "county_revenue_fund",
+   "source": [
+    {
+     "id": "audit-kisumu-crf-2021-22",
+     "title": "Report of the Auditor-General on County Revenue Fund for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/0b308878-5161-4779-911e-5e5e158f6d87/content",
+     "sha256": "ace636e7a5d540b61330a0b4ff8ceb97cb1a0263b38bd634e86eececac0fab29"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Delay of Exchequer Releases",
+   "note": "Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-crf-2021-22-02"
+    ],
+    "source_document_id": "audit-kisumu-crf-2021-22",
+    "source_sha256": "ace636e7a5d540b61330a0b4ff8ceb97cb1a0263b38bd634e86eececac0fab29",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-01",
+   "label": "receiver_of_revenue, FY 2021/22: Comparatives, notes and balances in the revenue statements do not agree; arrears without ageing",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Comparatives, notes and balances in the revenue statements do not agree; arrears without ageing",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 16,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Inaccuracies in the Financial Statements",
+   "note": "Read from the page image (text layer clipped at the left margin). Sub-items i-vii; the paragraph continues on PDF page 18 (printed page 3). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-01"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     16
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-02",
+   "label": "receiver_of_revenue, FY 2021/22: Five revenue streams differ between the statements and the general ledger",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Five revenue streams differ between the statements and the general ledger",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Variances between General Ledger and Financial Statements",
+   "note": "Read from the page image (text layer clipped at the left margin). The printed market-fees variance (11,403,556) does not equal the difference of its own columns (59,712,919 - 48,403,556 = 11,309,363) and repeats digits of the ledger column; kept as printed. The paragraph prints own-source revenue as 1,199,145,028; paragraph 6 prints 1,199,145,037. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-02"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-03",
+   "label": "receiver_of_revenue, FY 2021/22: Revenue from nine streams without supporting documents; trade licence receipts not matched to platform disbursements",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Revenue from nine streams without supporting documents; trade licence receipts not matched to platform disbursements",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 18,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Revenue",
+   "note": "Read from the page image (text layer clipped at the left margin). The paragraph continues on PDF page 17 (printed page 4). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-03"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     18
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-04",
+   "label": "receiver_of_revenue, FY 2021/22: Bank balance without reconciliations or cash books",
+   "kind": "audit finding (cash_and_bank)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Bank balance without reconciliations or cash books",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Bank Balances",
+   "note": "Read from the page image (text layer clipped at the left margin). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-04"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-05",
+   "label": "receiver_of_revenue, FY 2021/22: Receipts outside the Revenue Fund without breakdown, partly double counted",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Receipts outside the Revenue Fund without breakdown, partly double counted",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Unsupported Other Receipts Balances",
+   "note": "Read from the page image (text layer clipped at the left margin). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-05"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-06",
+   "label": "receiver_of_revenue, FY 2021/22: Own-source revenue 39.55% below budget; motorcycle parking fee budgeted but not collected",
+   "kind": "audit finding (budget_control)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Own-source revenue 39.55% below budget; motorcycle parking fee budgeted but not collected",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 17,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Budgetary Control and Performance",
+   "note": "Read from the page image (text layer clipped at the left margin). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-06"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     17
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-07",
+   "label": "receiver_of_revenue, FY 2021/22: Fee waivers without evidence of Treasury authority for five beneficiaries",
+   "kind": "audit finding (revenue)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "Fee waivers without evidence of Treasury authority for five beneficiaries",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Waiver and Variations of Fees",
+   "note": "Read from the page image (text layer clipped at the left margin). Beneficiaries are not named here. Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-07"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     19
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-findings",
+   "record_id": "audit-kisumu-ror-2021-22-08",
+   "label": "receiver_of_revenue, FY 2021/22: No trial balance provided",
+   "kind": "audit finding (financial_reporting)",
+   "state": "Provisional: awaiting editorial review",
+   "value": "No trial balance provided",
+   "unit": "finding (text, with amounts as printed)",
+   "period": "FY 2021/22",
+   "scope": "receiver_of_revenue",
+   "source": [
+    {
+     "id": "audit-kisumu-ror-2021-22",
+     "title": "Report of the Auditor-General on Receiver of Revenue - Revenue Statements for the Year Ended 30 June 2022, County Government of Kisumu",
+     "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/b8573dc8-10ef-42c7-8e41-571c6eeed4b4/content",
+     "sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6"
+    }
+   ],
+   "pdf_page": 19,
+   "printed_page": null,
+   "read": "OCR text layer (Parliament library copy)",
+   "printed_text": "Lack of Trial Balance",
+   "note": "Read from the page image (text layer clipped at the left margin). Read from the report text layer (Parliament library OCR); page is the PDF page. Heading as printed, with OCR letter errors corrected.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Not a single number (text, a list of amounts or a series)."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-findings",
+    "record_ids": [
+     "audit-kisumu-ror-2021-22-08"
+    ],
+    "source_document_id": "audit-kisumu-ror-2021-22",
+    "source_sha256": "3a0f60838a60e0e246ba488abbaa1da0b25a4df15b0f331c9b34319e73d507d6",
+    "pages_checked": [
+     19
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
