@@ -1,6 +1,6 @@
 {
  "meta": {
-  "title": "Kisumu County: budget, exchequer, expenditure and absorption by department, FY 2021/22 to 2024/25 (held; not on pages)",
+  "title": "Kisumu County: budget, exchequer, expenditure and absorption by department, FY 2021/22 to 2024/25 (published on /counties/kisumu/departments/)",
   "county": "Kisumu",
   "county_code": 42,
   "unit": "KSh million; *_pct columns in per cent as printed",
@@ -13,7 +13,7 @@
   ],
   "extracted": "2026-11-28",
   "status": "Provisional: awaiting editorial review",
-  "held": true
+  "held": false
  },
  "columns": {
   "budget_rec": "Budget allocation, recurrent",
