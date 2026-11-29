@@ -56,3 +56,26 @@ Noted on the page, kept as printed with a cell note: Agriculture, Livestock and 
 CoB FY 2020/21 annual report (SHA-256 498e5e00..., matching the ledger source record), pp.182-183, 14 departments and the total, 145 cells, read from the page image at 150 dpi. The text layer is OCR and was not used for values. Column sums agree with the printed totals within 0.02, and every printed ratio recomputes. The totals agree with ledger K121, K122, K130 and K131 (p.181) and K132 and K133 (p.180). Machine check: 130 agree, 0 disagree, 15 not checkable (values under three significant digits).
 
 Read differently from the publisher's OCR: Business, Cooperatives & Marketing, development budget. The page shows 161.26; the text layer gives "151.25". The column total and the printed 17.4% absorption confirm 161.26, and the machine check's second reading found 161.26 on the page.
+
+## FY 2017/18 department table (Table 3.51), added 29 Nov 2026
+
+CoB FY 2017/18 annual report (SHA-256 78589c57..., matching the ledger source record), pp.141-142, 14 departments and the total, read from the page image (150 dpi, the suspect cells again at 400 dpi). The table prints figures that cannot be right as they stand, mostly lost decimal points that the report's own ratios expose. Twelve cells are kept as text with status "doubtful" and no value; each note quotes the printed text and what the printed ratios imply. None of the implied readings is used as a value. They are:
+
+| Department | Column | Printed | What the printed ratios imply |
+|---|---|---|---|
+| Office of the Governor & County Administration | expenditure, recurrent | 3562 | 356.2 |
+| Finance and Planning | budget, recurrent | 6570 | 657.0 |
+| Agriculture, Livestock & Fisheries | expenditure, development | 517 | about 51.1 |
+| Education, Youth, Gender, Culture & Sports | budget, recurrent | 3545 | about 353.9 |
+| Roads, Transport and Public Works | budget, development | 4397 | 439.7 |
+| Roads, Transport and Public Works | exchequer, development | 2426 | about 239 |
+| Health Services | expenditure, development | 20 | 2.0 |
+| City of Kisumu | budget, recurrent | 6698 | about 669.2 |
+| City of Kisumu | exchequer, recurrent | 6698 | about 669.2 |
+| City of Kisumu | expenditure, development | 708 | about 70.0 |
+| Total | budget, development | 2,8257 | about 2,824 (ledger K063: 2.84 billion) |
+| Total | expenditure, recurrent | 5,2649 | about 5,757 (ledger K072: 5.76 billion) |
+
+Every amount column holds a doubtful cell, so no column sum is checked for this year. Every ratio that can be recomputed from printed amounts agrees. Machine check of the printed cells: 109 agree, 0 disagree, 12 not checkable.
+
+Two disagreements with the report's own summary pages are kept side by side, not reconciled (`ledger_comparisons`, agrees: false): the recurrent budget total is 6,389.65 million in Table 3.51 against 6.38 billion on p.136 (K062), and recurrent absorption is 90.1% in Table 3.51 against 90.3% on p.139 (K074).

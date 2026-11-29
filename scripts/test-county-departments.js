@@ -53,7 +53,10 @@ slugs.forEach((slug) => {
     ok(tots.length === 1, tag(`${fy}: needs exactly one total row`));
     if (tots.length !== 1) return;
     const tot = tots[0]; const deps = rows.filter((r) => !r.is_total);
+    rows.forEach((r) => Object.entries(r.cells).filter(([, x]) => x.status === 'doubtful').forEach(([k, x]) => ok(x.value === null && /^Printed "[^"]+"\. /.test(x.note || '') && r.confidence === 1, tag(`${fy} ${r.department} ${k}: a doubtful cell needs value null, a note quoting the printed text and confidence 1`))));
     AMT.forEach((c) => {
+      // A column holding a doubtful cell is not summed (generator and test agree): no check entry may exist for it.
+      if (rows.some((r) => r.cells[c].status === 'doubtful')) { ok(!checkKey.has(`${fy}|sum of departments, ${c}`), tag(`${fy} ${c}: sum check recorded over a doubtful cell`)); return; }
       const s = Math.round(deps.reduce((a, r) => a + (r.cells[c].value || 0), 0) * 100) / 100;
       const k = checkKey.get(`${fy}|sum of departments, ${c}`);
       ok(k && Math.abs(k.computed - s) < 0.005 && k.printed === tot.cells[c].value, tag(`${fy} sum check ${c} does not recompute`));
@@ -84,10 +87,14 @@ slugs.forEach((slug) => {
     const led = counties.has(slug, 'ledger') ? Object.fromEntries(counties.load(slug, 'ledger').observations.map((o) => [o.id, o])) : {};
     lc.forEach((c) => {
       const o = led[c.ledger_id];
-      ok(o && o.fy === fy && o.value === c.ledger_value && o.pdf_page === c.ledger_pdf_page, tag(`${fy} ledger comparison ${c.measure}: ledger ${c.ledger_id} differs from the record`));
+      ok(o && o.fy === fy && o.value === c.ledger_value && o.unit === c.ledger_unit && o.pdf_page === c.ledger_pdf_page, tag(`${fy} ledger comparison ${c.measure}: ledger ${c.ledger_id} differs from the record`));
       ok(c.department_table_total === tot.cells[c.measure].value, tag(`${fy} ledger comparison ${c.measure}: total differs from the record`));
       ok(c.independent === (c.ledger_pdf_page !== tot.pdf_page), tag(`${fy} ledger comparison ${c.measure}: independent flag`));
-      ok(c.agrees === Math.abs(c.ledger_value - c.department_table_total) < 0.006, tag(`${fy} ledger comparison ${c.measure}: agrees flag`));
+      // Ledger values in KSh billion are compared at the ledger's printed precision.
+      const scale = c.ledger_unit === 'KSh billion' ? 1000 : 1;
+      const dec = (String(c.ledger_value).split('.')[1] || '').length;
+      const tol = Math.max(0.006 / scale, 0.5 * 10 ** -dec);
+      ok(c.agrees === (Math.abs(c.department_table_total / scale - c.ledger_value) <= tol + 1e-9), tag(`${fy} ledger comparison ${c.measure}: agrees flag`));
     });
   });
   const rv = path.join(counties.ROOT, 'data', 'reviews.json');

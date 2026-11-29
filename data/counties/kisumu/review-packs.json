@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 8569,
+   "total": 8690,
    "approved": 0,
-   "pending": 8569,
+   "pending": 8690,
    "disputed": 74,
    "rejected": 0,
    "needs_page_check": 6543
   },
-  "total": 8569
+  "total": 8690
  },
  "entries": [
   {
@@ -17285,6 +17285,5935 @@
     "source_sha256": "490fc60f65121f5937bcb211f61028172d6a122da8c840135604505e569f55cc",
     "pages_checked": [
      25
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:budget_rec",
+   "label": "office of the Governor & County Administration, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 428.11,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "428.11",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:budget_dev",
+   "label": "office of the Governor & County Administration, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 83.52,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "83.52",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:exchequer_rec",
+   "label": "office of the Governor & County Administration, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 428.11,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "428.11",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:exchequer_dev",
+   "label": "office of the Governor & County Administration, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 25.89,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "25.89",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:expenditure_dev",
+   "label": "office of the Governor & County Administration, Expenditure, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 9.22,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "9.22",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:exp_to_exchequer_rec_pct",
+   "label": "office of the Governor & County Administration, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 83.2,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "83.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:exp_to_exchequer_dev_pct",
+   "label": "office of the Governor & County Administration, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 35.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "35.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:absorption_rec_pct",
+   "label": "office of the Governor & County Administration, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 83.2,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "83.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-office-of-the-governor-county-administration:absorption_dev_pct",
+   "label": "office of the Governor & County Administration, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 11,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "office of the Governor & County Administration",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-office-of-the-governor-county-administration:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:budget_dev",
+   "label": "Finance and Planning, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 978.34,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "978.34",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:exchequer_rec",
+   "label": "Finance and Planning, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 650.44,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "650.44",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:exchequer_dev",
+   "label": "Finance and Planning, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 422.12,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "422.12",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:expenditure_rec",
+   "label": "Finance and Planning, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 628.98,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "628.98",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:expenditure_dev",
+   "label": "Finance and Planning, Expenditure, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 458.53,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "458.53",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:exp_to_exchequer_rec_pct",
+   "label": "Finance and Planning, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 96.7,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "96.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:exp_to_exchequer_dev_pct",
+   "label": "Finance and Planning, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 108.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "108.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:absorption_rec_pct",
+   "label": "Finance and Planning, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 95.7,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "95.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-finance-and-planning:absorption_dev_pct",
+   "label": "Finance and Planning, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 46.9,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Finance and Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "46.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-finance-and-planning:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:budget_rec",
+   "label": "Agriculture, Livestock & Fisheries, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 276.58,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "276.58",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:budget_dev",
+   "label": "Agriculture, Livestock & Fisheries, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 134.92,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "134.92",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:exchequer_rec",
+   "label": "Agriculture, Livestock & Fisheries, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 276.58,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "276.58",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:exchequer_dev",
+   "label": "Agriculture, Livestock & Fisheries, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 38.9,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "38.90",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:expenditure_rec",
+   "label": "Agriculture, Livestock & Fisheries, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 153.5,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "153.50",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:exp_to_exchequer_rec_pct",
+   "label": "Agriculture, Livestock & Fisheries, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 55.5,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "55.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:exp_to_exchequer_dev_pct",
+   "label": "Agriculture, Livestock & Fisheries, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 131.3,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "131.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:absorption_rec_pct",
+   "label": "Agriculture, Livestock & Fisheries, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 55.5,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "55.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-agriculture-livestock-fisheries:absorption_dev_pct",
+   "label": "Agriculture, Livestock & Fisheries, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 37.9,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Agriculture, Livestock & Fisheries",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "37.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-agriculture-livestock-fisheries:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:budget_dev",
+   "label": "Education, Youth, Gender, Culture &Sports, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 140.51,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "140.51",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:exchequer_rec",
+   "label": "Education, Youth, Gender, Culture &Sports, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 352.28,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "352.28",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:exchequer_dev",
+   "label": "Education, Youth, Gender, Culture &Sports, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 44.9,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "44.90",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:expenditure_rec",
+   "label": "Education, Youth, Gender, Culture &Sports, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 309.33,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "309.33",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:expenditure_dev",
+   "label": "Education, Youth, Gender, Culture &Sports, Expenditure, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 45.48,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "45.48",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:exp_to_exchequer_rec_pct",
+   "label": "Education, Youth, Gender, Culture &Sports, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 87.8,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "87.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:exp_to_exchequer_dev_pct",
+   "label": "Education, Youth, Gender, Culture &Sports, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 101.3,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "101.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:absorption_rec_pct",
+   "label": "Education, Youth, Gender, Culture &Sports, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 87.4,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "87.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-education-youth-gender-culture-sports:absorption_dev_pct",
+   "label": "Education, Youth, Gender, Culture &Sports, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 32.4,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Education, Youth, Gender, Culture &Sports",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "32.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-education-youth-gender-culture-sports:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:budget_rec",
+   "label": "Tourism, Trade and Heritage, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 41.33,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "41.33",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:budget_dev",
+   "label": "Tourism, Trade and Heritage, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 148.5,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "148.50",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:exchequer_rec",
+   "label": "Tourism, Trade and Heritage, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 41.33,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "41.33",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:exchequer_dev",
+   "label": "Tourism, Trade and Heritage, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 16.91,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "16.91",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:expenditure_rec",
+   "label": "Tourism, Trade and Heritage, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 19.68,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "19.68",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:expenditure_dev",
+   "label": "Tourism, Trade and Heritage, Expenditure, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3.14,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "3.14",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:exp_to_exchequer_rec_pct",
+   "label": "Tourism, Trade and Heritage, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 47.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "47.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:exp_to_exchequer_dev_pct",
+   "label": "Tourism, Trade and Heritage, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 18.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "18.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:absorption_rec_pct",
+   "label": "Tourism, Trade and Heritage, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 47.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "47.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-tourism-trade-and-heritage:absorption_dev_pct",
+   "label": "Tourism, Trade and Heritage, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2.1,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Tourism, Trade and Heritage",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-tourism-trade-and-heritage:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-lands-housing-and-physical-planning:budget_rec",
+   "label": "Lands, Housing and Physical Planning, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 26.7,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Lands, Housing and Physical Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "26.70",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-lands-housing-and-physical-planning:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-lands-housing-and-physical-planning:budget_dev",
+   "label": "Lands, Housing and Physical Planning, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 169.13,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Lands, Housing and Physical Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "169.13",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-lands-housing-and-physical-planning:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-lands-housing-and-physical-planning:exchequer_rec",
+   "label": "Lands, Housing and Physical Planning, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 26.41,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Lands, Housing and Physical Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "26.41",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-lands-housing-and-physical-planning:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-lands-housing-and-physical-planning:expenditure_rec",
+   "label": "Lands, Housing and Physical Planning, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 14.75,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Lands, Housing and Physical Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "14.75",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-lands-housing-and-physical-planning:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-lands-housing-and-physical-planning:exp_to_exchequer_rec_pct",
+   "label": "Lands, Housing and Physical Planning, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 55.9,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Lands, Housing and Physical Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm6",
+    "matched": "55.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-lands-housing-and-physical-planning:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-lands-housing-and-physical-planning:absorption_rec_pct",
+   "label": "Lands, Housing and Physical Planning, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 55.3,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Lands, Housing and Physical Planning",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm6",
+    "matched": "55.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-lands-housing-and-physical-planning:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:budget_rec",
+   "label": "Roads, Transport and Public Works, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 175.85,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "175.85",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:exchequer_rec",
+   "label": "Roads, Transport and Public Works, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 175.86,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": "As printed: exchequer issues (175.86) exceed the recurrent budget (175.85) by 0.01 million.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "175.86",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:expenditure_rec",
+   "label": "Roads, Transport and Public Works, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 103.32,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "103.32",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:expenditure_dev",
+   "label": "Roads, Transport and Public Works, Expenditure, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 9.32,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "9.32",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:exp_to_exchequer_rec_pct",
+   "label": "Roads, Transport and Public Works, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 58.8,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "58.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:exp_to_exchequer_dev_pct",
+   "label": "Roads, Transport and Public Works, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3.9,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:absorption_rec_pct",
+   "label": "Roads, Transport and Public Works, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 58.8,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "58.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-roads-transport-and-public-works:absorption_dev_pct",
+   "label": "Roads, Transport and Public Works, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2.1,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Roads, Transport and Public Works",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-roads-transport-and-public-works:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:budget_rec",
+   "label": "Health Services, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2740.95,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "2,740.95",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:budget_dev",
+   "label": "Health Services, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 145.53,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "145.53",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:exchequer_rec",
+   "label": "Health Services, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2734.28,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "2,734.28",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:exchequer_dev",
+   "label": "Health Services, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 22.75,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "22.75",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:expenditure_rec",
+   "label": "Health Services, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2681.48,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "2,681.48",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:exp_to_exchequer_rec_pct",
+   "label": "Health Services, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 98.1,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "98.1",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:exp_to_exchequer_dev_pct",
+   "label": "Health Services, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 8.8,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:absorption_rec_pct",
+   "label": "Health Services, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 97.8,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "97.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-health-services:absorption_dev_pct",
+   "label": "Health Services, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 1.4,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Health Services",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-health-services:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:budget_rec",
+   "label": "Water, Environment & Natural Resources, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 160.11,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "160.11",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:budget_dev",
+   "label": "Water, Environment & Natural Resources, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 140.81,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "140.81",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:exchequer_rec",
+   "label": "Water, Environment & Natural Resources, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 160.11,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "160.11",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:exchequer_dev",
+   "label": "Water, Environment & Natural Resources, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 36.53,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "36.53",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:expenditure_rec",
+   "label": "Water, Environment & Natural Resources, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 96.99,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "96.99",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:expenditure_dev",
+   "label": "Water, Environment & Natural Resources, Expenditure, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 5.6,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:exp_to_exchequer_rec_pct",
+   "label": "Water, Environment & Natural Resources, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 60.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "60.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:exp_to_exchequer_dev_pct",
+   "label": "Water, Environment & Natural Resources, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15.3,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "15.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:absorption_rec_pct",
+   "label": "Water, Environment & Natural Resources, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 60.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "60.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-water-environment-natural-resources:absorption_dev_pct",
+   "label": "Water, Environment & Natural Resources, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Water, Environment & Natural Resources",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-water-environment-natural-resources:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:budget_rec",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100.89,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.89",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:budget_dev",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 263.46,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "263.46",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exchequer_rec",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100.89,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.89",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exchequer_dev",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 10.8,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "10.80",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:expenditure_rec",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 62.92,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "62.92",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:expenditure_dev",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Expenditure, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 14.93,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "14.93",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exp_to_exchequer_rec_pct",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 62.4,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "62.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exp_to_exchequer_dev_pct",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 138.2,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "138.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:absorption_rec_pct",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 62.4,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "62.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:absorption_dev_pct",
+   "label": "Industrialization, Enterprise Development, Energy and Mining, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 5.7,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Industrialization, Enterprise Development, Energy and Mining",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-communication-information-technology:budget_rec",
+   "label": "Communication & Information Technology, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 66.75,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Communication & Information Technology",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "66.75",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-communication-information-technology:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-communication-information-technology:budget_dev",
+   "label": "Communication & Information Technology, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 34.51,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Communication & Information Technology",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "34.51",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-communication-information-technology:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-communication-information-technology:exchequer_rec",
+   "label": "Communication & Information Technology, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 66.75,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Communication & Information Technology",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "66.75",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-communication-information-technology:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-communication-information-technology:exchequer_dev",
+   "label": "Communication & Information Technology, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 80,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Communication & Information Technology",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": "As printed; no printed ratio tests it (development expenditure is a dash).",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-communication-information-technology:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-communication-information-technology:expenditure_rec",
+   "label": "Communication & Information Technology, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 31.68,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Communication & Information Technology",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "31.68",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-communication-information-technology:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-communication-information-technology:exp_to_exchequer_rec_pct",
+   "label": "Communication & Information Technology, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 47.5,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Communication & Information Technology",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "47.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-communication-information-technology:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-communication-information-technology:absorption_rec_pct",
+   "label": "Communication & Information Technology, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 47.5,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Communication & Information Technology",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "47.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-communication-information-technology:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-assembly:budget_rec",
+   "label": "County Assembly, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 656.62,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "County Assembly",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "656.62",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-assembly:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-assembly:exchequer_rec",
+   "label": "County Assembly, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 602.52,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "County Assembly",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "602.52",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-assembly:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-assembly:expenditure_rec",
+   "label": "County Assembly, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 602.51,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "County Assembly",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "602.51",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-assembly:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-assembly:exp_to_exchequer_rec_pct",
+   "label": "County Assembly, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "County Assembly",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "100",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-assembly:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-assembly:absorption_rec_pct",
+   "label": "County Assembly, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 91.8,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "County Assembly",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "91.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-assembly:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-city-of-kisumu:budget_dev",
+   "label": "City of Kisumu, Budget allocation, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 146.78,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "City of Kisumu",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "146.78",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-city-of-kisumu:budget_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-city-of-kisumu:exchequer_dev",
+   "label": "City of Kisumu, Exchequer issues, development, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 146.78,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "City of Kisumu",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "146.78",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-city-of-kisumu:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-city-of-kisumu:expenditure_rec",
+   "label": "City of Kisumu, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 663.82,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "City of Kisumu",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "663.82",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-city-of-kisumu:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-city-of-kisumu:exp_to_exchequer_rec_pct",
+   "label": "City of Kisumu, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 99.2,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "City of Kisumu",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "99.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-city-of-kisumu:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-city-of-kisumu:exp_to_exchequer_dev_pct",
+   "label": "City of Kisumu, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 47.7,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "City of Kisumu",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "47.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-city-of-kisumu:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-city-of-kisumu:absorption_rec_pct",
+   "label": "City of Kisumu, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 99.2,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "City of Kisumu",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "99.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-city-of-kisumu:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-city-of-kisumu:absorption_dev_pct",
+   "label": "City of Kisumu, Absorption rate, development (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 47.7,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "City of Kisumu",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "47.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-city-of-kisumu:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-public-service-board:budget_rec",
+   "label": "County Public Service Board, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 35.64,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "County Public Service Board",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "35.64",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-public-service-board:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-public-service-board:exchequer_rec",
+   "label": "County Public Service Board, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 42.19,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "County Public Service Board",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": "As printed: exchequer issues (42.19) exceed the recurrent budget (35.64).",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "42.19",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-public-service-board:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-public-service-board:expenditure_rec",
+   "label": "County Public Service Board, Expenditure, recurrent, FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 33.35,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "County Public Service Board",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "33.35",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-public-service-board:expenditure_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-public-service-board:exp_to_exchequer_rec_pct",
+   "label": "County Public Service Board, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 79,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "County Public Service Board",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-public-service-board:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-county-public-service-board:absorption_rec_pct",
+   "label": "County Public Service Board, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department value",
+   "state": "Provisional: awaiting editorial review",
+   "value": 93.6,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "County Public Service Board",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "93.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-county-public-service-board:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:budget_rec",
+   "label": "Total, Budget allocation, recurrent, FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 6389.65,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "6,389.65",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:budget_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:exchequer_rec",
+   "label": "Total, Exchequer issues, recurrent, FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 6326.83,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "6,326.83",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:exchequer_rec"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:exchequer_dev",
+   "label": "Total, Exchequer issues, development, FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 1015.66,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "1,015.66",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:exchequer_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:expenditure_dev",
+   "label": "Total, Expenditure, development, FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 669.36,
+   "unit": "KSh million",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "669.36",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:expenditure_dev"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:exp_to_exchequer_rec_pct",
+   "label": "Total, Expenditure to exchequer issues, recurrent (%), FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 91,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:exp_to_exchequer_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:exp_to_exchequer_dev_pct",
+   "label": "Total, Expenditure to exchequer issues, development (%), FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 65.9,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "65.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:exp_to_exchequer_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:absorption_rec_pct",
+   "label": "Total, Absorption rate, recurrent (%), FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 90.1,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "90.1",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:absorption_rec_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-departments",
+   "record_id": "kisumu-dept-2017-18-total:absorption_dev_pct",
+   "label": "Total, Absorption rate, development (%), FY 2017/18",
+   "kind": "department table total",
+   "state": "Provisional: awaiting editorial review",
+   "value": 23.7,
+   "unit": "%",
+   "period": "FY 2017/18",
+   "scope": "Total",
+   "source": [
+    {
+     "id": "cob-report-2017-18",
+     "title": "Annual County Governments Budget Implementation Review Report FY 2017/18",
+     "url": "https://libraryir.parliament.go.ke/items/29651287-6c3d-4dd9-b07a-cbeed4aa11d7",
+     "sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1"
+    }
+   ],
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read": "page image (read by Claude; not yet compared by a person)",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "23.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-departments",
+    "record_ids": [
+     "kisumu-dept-2017-18-total:absorption_dev_pct"
+    ],
+    "source_document_id": "cob-report-2017-18",
+    "source_sha256": "78589c5708b28d04a3ae90b152dfaecf35001da11ee7457503f113f3f09832f1",
+    "pages_checked": [
+     142
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,

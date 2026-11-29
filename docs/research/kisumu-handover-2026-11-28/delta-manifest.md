@@ -185,7 +185,7 @@ Conclusion: the `licence_check_needed` flags for KNBS GCP, the Siaya abstract 20
   - New test: no two values in a table may share row and column unless `age_group`, `sub_county` or `ward` tells them apart.
 - Release 19 evidence (28 Nov 2026, merged as main 7f18bbc), all held:
   - `findings`: 104 coded Auditor-General findings, from the County Executive 2023/24 (48) and 2022/23 (56) reports.
-  - `departments`: CoB budget, exchequer, expenditure and absorption by department, FY 2018/19 (Table 3.49) and FY 2020/21 (Table 3.96), both added 29 Nov 2026, and FY 2021/22-2024/25; 88 rows read from page images. FY 2014/15-2017/18 and 2019/20 not yet read.
+  - `departments`: CoB budget, exchequer, expenditure and absorption by department, FY 2017/18 (Table 3.51, 12 cells doubtful as printed), FY 2018/19 (Table 3.49) and FY 2020/21 (Table 3.96), all added 29 Nov 2026, and FY 2021/22-2024/25; 103 rows read from page images. FY 2014/15-2016/17 and 2019/20 not yet read.
     - Every department column sums to its printed total, and all 24 totals agree with `counties-cob.json`.
     - One source inconsistency is kept: in 2021/22 the Office of the Governor's recurrent absorption is printed as 38.3%, but its own amounts give 81.4%.
 - After Release 19 (next PR):
