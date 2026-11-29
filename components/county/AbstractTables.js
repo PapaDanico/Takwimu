@@ -15,7 +15,7 @@ export default function AbstractTables({ tables, headingLevel = 'h2' }) {
     return (
       <section key={t.id} className="card" aria-labelledby={`t-${t.id}`}>
         <H id={`t-${t.id}`}>{t.title.replace(/^Table [\d.]+:\s*/, '')}</H>
-        <p className="lead">{t.title.match(/^Table [\d.]+/) ? `${t.title.match(/^Table [\d.]+/)[0]} of the abstract, as printed. ` : ''}{t.n} values; {t.kind}.{npc ? ` ${npc === t.n ? 'All values were' : `${npc} values were`} read from the PDF text layer and are marked "Needs page check" (not yet compared with the page image).` : ''}</p>
+        <p className="lead">{t.title.match(/^Table [\d.]+/) ? `${t.title.match(/^Table [\d.]+/)[0]} of the abstract, as printed. ` : ''}{t.n} values; {t.kind}.{npc && npc < t.n ? ` ${npc} of them are marked "Needs page check".` : ''}</p>
         <TableWrap label={t.title}>
           <table className="data">
             <caption className="sr-only">{t.title}, as printed</caption>

@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import OsrNote from '../../../components/OsrNote';
 import { notFound } from 'next/navigation';
 import ExploreHead from '../../../components/ExploreHead';
 import { ColumnChart, LineChart } from '../../../components/Charts';
@@ -104,7 +103,7 @@ function OwnRevenue({ story }) {
     <>
       <section className="card story" aria-labelledby="s1">
         <h2 id="s1">The short version</h2>
-        <p>Together, the 47 counties collected KSh {bn(o.actual)} billion of their own revenue in FY {o.latest}, against combined targets of KSh {bn(o.target)} billion: about {n0(o.share)} per cent of target. In FY {o.prev} they collected KSh {bn(o.actualPrev)} billion, about {n0(o.sharePrev)} per cent of that year&apos;s targets.</p>
+        <p>Together, the 47 counties collected KSh {bn(o.actual)} billion of their <Link href="/learn/#own-source-revenue">own revenue</Link> in FY {o.latest}, against combined targets of KSh {bn(o.target)} billion: about {n0(o.share)} per cent of target. In FY {o.prev} they collected KSh {bn(o.actualPrev)} billion, about {n0(o.sharePrev)} per cent of that year&apos;s targets.</p>
         <p>Own revenue is a small part of county money: it equals about {n0((o.actual / o.budget) * 100)} per cent of the counties&apos; combined approved budgets of KSh {bn(o.budget)} billion. Most of the rest comes from the national government&apos;s equitable share.</p>
         <p>Collection is concentrated. Nairobi City alone collected about {n0(o.nairobiShare)} per cent of the total, and the five largest collectors together about {n0((o.top5 / o.actual) * 100)} per cent. About {n0(o.fif)} per cent of the total came from Facility Improvement Financing (<Link href="/learn/#fif">FIF</Link>, money health facilities collect) and appropriations-in-aid rather than ordinary revenue such as rates, fees and licences.</p>
         <p>Of the {o.perf.n} counties with a readable figure, {o.atTarget} collected their full target or more; the typical county collected {n0(o.perf.median)} per cent. Targets are set by each county, so the share says as much about the target as about collection.</p>
@@ -144,7 +143,6 @@ export default function StoryPage({ params }) {
       <ExploreHead trail={[{ href: '/', label: 'Home' }, { href: '/stories/', label: 'Data stories' }]} current={story.title} title={story.title} sub={story.blurb} />
       <Provisional dataset={bannerDataset(story)} />
       <Body story={story} />
-      {story.slug === 'own-source-revenue' ? <OsrNote /> : null}
     </main>
   );
 }
