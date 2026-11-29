@@ -64,6 +64,9 @@ const srv = http.createServer((req, res) => {
     const rc = pg.locator('main .provisional .review-counts');
     check(await rc.count() === 1 && /Editorial review of [\d,]+ values?: \d[\d,]* approved, [\d,]+ pending, \d[\d,]* rejected/.test(await rc.first().innerText()), `${hub}: shows the review counts once`);
     // One hub template (owner review item 9, R26): every county hub lists its pages by the same themes.
+    // One hub body (owner review R27): a registry county hub follows Siaya's order, with no repeated page list.
+    if (hub === '/counties/kisumu/') { const h = await pg.locator('main h2[id]').allInnerTexts();
+      check(/^Where Kisumu is$/.test(h[0]) && h[1] === 'Key figures' && h.indexOf('Audit opinions') > h.indexOf('Key figures') && h.indexOf('Years held') > h.indexOf('Audit opinions') && !h.includes('What is published') && !h.includes('How to read these pages'), `${hub}: hub body in Siaya's order (where, key figures, pending bills, audit, years held), no repeated page list`); }
     if (hub !== '/method/') check(await pg.locator('main nav.hub-groups').count() === 1 && await pg.locator('main nav.hub-groups h2', { hasText: 'Money' }).count() === 1 && await pg.locator('main nav.hub-groups h2', { hasText: 'Evidence' }).count() === 1, `${hub}: pages grouped by theme (Money ... Evidence), one template`);
   }
   for (const [slug, charts] of Object.entries(TOPICS)) {
