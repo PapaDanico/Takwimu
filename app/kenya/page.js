@@ -1,5 +1,4 @@
 import ExploreHead from '../../components/ExploreHead';
-import OsrNote from '../../components/OsrNote';
 import StatStrip from '../../components/StatStrip';
 import { Suspense } from 'react';
 import TrendsView from '../../components/TrendsView';
@@ -108,7 +107,7 @@ export default function KenyaPage() {
 
       <section className="card" id="counties" aria-labelledby="counties-h">
         <h2 id="counties-h">All 47 counties together</h2>
-        <p className="lead">The printed totals of the Controller of Budget&apos;s county tables, FY {prev} and FY {latest}, read by OCR. To see each county, use <Link href="/compare/">Compare counties</Link>.</p>
+        <p className="lead">The printed totals of the Controller of Budget&apos;s county tables, FY {prev} and FY {latest}, read by OCR. To see each county, use <Link href="/compare/">Compare counties</Link>. Own-source revenue is as the Controller of Budget counts it; <Link href="/learn/#own-source-revenue">other publishers count it differently</Link>.</p>
         <div style={{ marginTop: 14 }}><StatStrip label="County totals" items={countyItems} /></div>
         <p className="src">Source: <a href={cobSource(latest).url}>{cobSource(latest).title}</a> and <a href={cobSource(prev).url}>the FY {prev} report</a>, chapter 2 tables. Earlier years (from FY {COB_YEARS[0]}) are in the trend explorer. Nominal shillings; the two years are not adjusted for prices here (see the <Link href="/kenya/?i=counties-total-expenditure-total&amp;basis=real#trends">trend explorer</Link> for real terms).</p>
       </section>
@@ -213,7 +212,6 @@ export default function KenyaPage() {
         </TableWrap>
         </More>
       </section>
-      <OsrNote />
     </main>
   );
 }

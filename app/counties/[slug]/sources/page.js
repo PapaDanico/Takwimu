@@ -34,6 +34,7 @@ export default function CountySources({ params }) {
             <li>Rows are KNBS sub-counties (including Kadibo, which has no IEBC constituency), wards, categories or groups, as printed. A sub-county total is never shared out to wards.</li>
             <li>A cell the abstract does not print is shown as not printed, never as zero. Totals are the abstract&rsquo;s own; nothing is added up on this site.</li>
             <li>Each value carries its PDF and printed page, how it was read and its confidence, and is labelled provisional until a reviewer approves it.</li>
+            <li>&ldquo;Needs page check&rdquo; marks a value read from the PDF text layer and not yet compared with the page image. Most abstract tables were read this way, so most of their values carry the mark.</li>
           </ul>
         </section>
       ) : null}

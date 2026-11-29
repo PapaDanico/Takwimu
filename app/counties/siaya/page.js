@@ -4,6 +4,7 @@ import KenyaMap from '../../../components/KenyaMap';
 import PageToc from '../../../components/PageToc';
 import { Provisional } from '../../../components/ObsTable';
 import { SIAYA_GROUPS } from '../../../lib/siaya-nav';
+import HubGroups from '../../../components/county/HubGroups';
 import { b1 } from '../../../lib/layers';
 import { pageMeta } from '../../../lib/page-meta';
 
@@ -66,20 +67,14 @@ export default function Home() {
         <h1>Siaya County finances at a glance</h1>
         <p className="page-sub">
           Revenue, spending, unpaid bills and audit in one view, with every figure traced to the
-          document it came from.
+          document it came from. Terms such as <Link href="/learn/#own-source-revenue">own-source revenue</Link> and
+          absorption are explained on <Link href="/learn/">Learn</Link>.
         </p>
-        <nav aria-label="Siaya County pages" className="hub-groups">
-          {SIAYA_GROUPS.map((g) => (
-            <div key={g.label}>
-              <h2 className="mini">{g.label}</h2>
-              <ul>{g.links.map(([h, t]) => <li key={h}><Link href={h}>{t}</Link></li>)}</ul>
-            </div>
-          ))}
-        </nav>
+        <HubGroups name="Siaya" groups={SIAYA_GROUPS} />
         <p className="asof"><a href="/reports/siaya-fiscal-brief.pdf" download>Download the fiscal brief (PDF, three A4 pages)</a></p>
         <Provisional dataset={['history', 'siaya-audits', 'siaya-fiscal-ledger']} full />
       </header>
-      <PageToc items={[['where-h', 'Where Siaya is'], ['position', 'County position'], ['key-h', 'Key figures'], ['obl', 'Pending bills, arrears and stalled projects'], ['aud', 'Audit'], ['tenh', 'Ten years'], ['inyh', `FY ${IY.fy} in-year reports`], ['learnh', 'Budget terms'], ['where', 'Sub-counties']]} />
+      <PageToc items={[['where-h', 'Where Siaya is'], ['position', 'County position'], ['key-h', 'Key figures'], ['obl', 'Pending bills, arrears and stalled projects'], ['aud', 'Audit'], ['tenh', 'Ten years'], ['inyh', `FY ${IY.fy} in-year reports`], ['where', 'Sub-counties']]} />
       <section className="card" aria-labelledby="where-h">
         <h2 id="where-h">Where Siaya is</h2>
         <KenyaMap focus="siaya" ariaLabel="Map of Kenya with Siaya County highlighted" />
@@ -182,11 +177,6 @@ export default function Home() {
           <br />
           Notes: {IY.note} The two reports disagree on the Assembly&apos;s opening unpaid bills, and their revenue-arrears totals cover different things; both values are shown and explained in the <Link href="/data/#conflicts">conflict register</Link>.
         </div>
-      </section>
-
-      <section className="card" id="learn" aria-labelledby="learnh">
-        <h2 id="learnh">What do these budget terms mean?</h2>
-        <p className="lead">Own-source revenue, the share of budget spent (absorption rate), pending bills and audit opinion are explained in plain English on <Link href="/learn/">Learn</Link>, including <Link href="/learn/#own-source-revenue">why own-source revenue totals differ</Link> between the Controller of Budget, the county and the Auditor-General.</p>
       </section>
 
       <section className="card" aria-labelledby="where">

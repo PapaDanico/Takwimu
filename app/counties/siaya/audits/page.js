@@ -1,5 +1,4 @@
 import { Provisional } from '../../../../components/ObsTable';
-import OsrNote from '../../../../components/OsrNote';
 import PageToc from '../../../../components/PageToc';
 import Reviewed from '../../../../components/Reviewed';
 import Link from 'next/link';
@@ -44,6 +43,7 @@ export default function SiayaAudits() {
           <li id="oag-unavailable"><b>The Auditor-General&rsquo;s website was unavailable on 21 Nov 2026</b> (oagkenya.go.ke returned &ldquo;Under Maintenance&rdquo;). The reports used here are the copies tabled in Parliament and held in the Parliament library; each link opens that copy.</li>
           <li>The County Executive and the County Assembly are audited separately and are shown separately. For FY 2013/14 the first audit covered the whole county government over 16 months.</li>
           <li>Opinions are quoted as printed. Titles of findings are short neutral summaries; amounts are as printed, with the report&rsquo;s own label, and are never added together.</li>
+          <li>Several findings concern own-source revenue (money the county raises itself); what it includes, and why publishers&rsquo; totals differ, is <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</li>
         </ul>
       </section>
 
@@ -128,7 +128,6 @@ export default function SiayaAudits() {
         <ul className="how">{a.caveats.map((c) => <li key={c}>{c}</li>)}</ul>
         <p className="src">Sources: {a.documents.length} documents from the Parliament library, each linked beside its opinion and findings. Every finding is in the <Link href="/datasets/?q=siaya-audit-findings">dataset catalogue</Link> and in <a href="/data/siaya-audits.json">siaya-audits.json</a>. See also the <Link href="/counties/siaya/ledger/">fiscal reconciliation</Link> and the <Link href="/counties/siaya/">Siaya County hub</Link>.</p>
       </section>
-      <OsrNote />
     </main>
   );
 }

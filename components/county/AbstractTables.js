@@ -3,6 +3,42 @@
 // Every cell carries data-obs for the release guard; "Needs page check" marks cells read from the text layer only.
 import TableWrap from '../TableWrap';
 import CountyCite from './Cite';
+import FoldTables from '../FoldTables';
+
+// Key figures (owner review item 10): for each table, the county total the abstract itself prints for the latest year,
+// when it prints one (a row labelled exactly "Total" and a column that is the year or "<year>: Total"). Nothing is
+// added up here; a table with no printed county total is not summarised. A withheld value is never shown.
+const shortTitle = (t) => t.title.replace(/^Table [\d.]+:\s*/, '');
+export function keyFigures(tables) {
+  return tables.map((t) => {
+    const r = t.rows.find((x) => /^\s*total\s*$/i.test(t.rowLabel[x]));
+    const last = Math.max(...t.cols.map((x) => Number((x.match(/^\d{4}/) || [0])[0])));
+    // Only the table's latest year: an earlier year is never presented as the latest figure.
+    const c = t.cols.find((x) => new RegExp(`^${last}(\\s*:\\s*total)?$`, 'i').test(x.trim()));
+    const v = r && c ? t.cell[`${r}\u0000${c}`] : null;
+    if (!v || v.v == null || (v.review && v.review.hide)) return null;
+    return { id: t.id, title: shortTitle(t), table: (t.title.match(/^Table [\d.]+/) || [''])[0], year: c.split(':')[0].trim(), v, unit: t.unit, pages: t.pages };
+  }).filter(Boolean);
+}
+export function KeyFigures({ tables, name }) {
+  const k = keyFigures(tables);
+  if (!k.length) return null;
+  return (
+    <section className="card" aria-labelledby="key-figures">
+      <h2 id="key-figures">Key figures</h2>
+      <p className="lead">The {name} County total each table prints for its latest year, as printed. Each links to its table, where the source, page and confidence are given.</p>
+      <TableWrap label={`${name}: key figures from the statistical abstract`}>
+        <table className="data">
+          <caption className="sr-only">{name} County totals printed in the statistical abstract, latest year of each table</caption>
+          <thead><tr><th scope="col">Table</th><th scope="col">Year</th><th scope="col">Total, as printed</th><th scope="col">Unit and page</th></tr></thead>
+          <tbody>{k.map((x) => (
+            <tr key={x.id}><th scope="row"><a href={`#t-${x.id}`}>{x.title}</a>{x.table ? <><br /><small>{x.table}</small></> : null}</th><td>{x.year}</td><td data-obs={x.v.review.key}>{x.v.v}{x.v.needs_page_check ? <> <span className="tag warn" data-needs-page-check>Needs page check</span></> : null}</td><td><small>{x.unit || 'as printed'}; PDF p. {x.pages.join(', ')}</small></td></tr>
+          ))}</tbody>
+        </table>
+      </TableWrap>
+    </section>
+  );
+}
 
 export default function AbstractTables({ tables, headingLevel = 'h2' }) {
   const H = headingLevel;
@@ -10,12 +46,14 @@ export default function AbstractTables({ tables, headingLevel = 'h2' }) {
   const seen = {};
   tables.forEach((t) => t.notes.forEach((n) => { seen[n] = (seen[n] || 0) + 1; }));
   const shared = Object.keys(seen).filter((n) => seen[n] > 1);
-  return [...tables.map((t) => {
+  return [<FoldTables key="fold" />, ...tables.map((t) => {
     const npc = Object.values(t.cell).filter((c) => c.needs_page_check).length;
     return (
       <section key={t.id} className="card" aria-labelledby={`t-${t.id}`}>
         <H id={`t-${t.id}`}>{t.title.replace(/^Table [\d.]+:\s*/, '')}</H>
-        <p className="lead">{t.title.match(/^Table [\d.]+/) ? `${t.title.match(/^Table [\d.]+/)[0]} of the abstract, as printed. ` : ''}{t.n} values; {t.kind}.{npc ? ` ${npc === t.n ? 'All values were' : `${npc} values were`} read from the PDF text layer and are marked "Needs page check" (not yet compared with the page image).` : ''}</p>
+        <p className="lead">{t.title.match(/^Table [\d.]+/) ? `${t.title.match(/^Table [\d.]+/)[0]} of the abstract, as printed. ` : ''}{t.n} values; {t.kind}.{npc && npc < t.n ? ` ${npc} of them are marked "Needs page check".` : ''}</p>
+        <details className="fold-table" open>
+        <summary>Table: {t.rows.length} rows by {t.cols.length} {t.cols.length === 1 ? 'column' : 'columns'}</summary>
         <TableWrap label={t.title}>
           <table className="data">
             <caption className="sr-only">{t.title}, as printed</caption>
@@ -30,6 +68,7 @@ export default function AbstractTables({ tables, headingLevel = 'h2' }) {
             ))}</tbody>
           </table>
         </TableWrap>
+        </details>
         <p className="how"><CountyCite title={t.src_title} url={t.src_url} published={t.published} period={t.cols.length ? `${t.cols[0].split(':')[0]} to ${t.cols[t.cols.length - 1].split(':')[0]}` : 'as printed'} unit={t.unit} confidence={t.confidence} pdf={t.pages.join(', ')} printed={t.printed.join(', ') || null} table={t.title.match(/^Table [\d.]+/) ? t.title.match(/^Table [\d.]+/)[0] : null} read={t.read} />{npc ? <> <span className="tag warn">Needs page check</span></> : null}</p>
         {t.notes.filter((n) => !shared.includes(n)).length ? <ul className="how">{t.notes.filter((n) => !shared.includes(n)).map((n) => <li key={n}><small>{n}</small></li>)}</ul> : null}
       </section>
