@@ -7,2192 +7,2192 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 ## `kisumu-GCP2025-gcp_total-all-2020-current`: gcp_total, 2020 (GCP2025, current)
 
 - Stored value: 246965 (KSh million); period 2020; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 33 (printed p. 19); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "246,965"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2020-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2020-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2021-current`: gcp_total, 2021 (GCP2025, current)
 
 - Stored value: 271383 (KSh million); period 2021; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 33 (printed p. 19); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "271,383"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2021-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2021-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2022-current`: gcp_total, 2022 (GCP2025, current)
 
 - Stored value: 309513 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 33 (printed p. 19); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "309,513"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2023-current`: gcp_total, 2023 (GCP2025, current)
 
 - Stored value: 341154 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 33 (printed p. 19); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "341,154"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2024-current`: gcp_total, 2024 (GCP2025, current)
 
 - Stored value: 370851 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 33 (printed p. 19); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "370,851"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[33],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2020-constant_2016`: gcp_total, 2020 (GCP2025, constant_2016)
 
 - Stored value: 209058 (KSh million); period 2020; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 45 (printed p. 31); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "209,058"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2020-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2020-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2021-constant_2016`: gcp_total, 2021 (GCP2025, constant_2016)
 
 - Stored value: 218506 (KSh million); period 2021; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 45 (printed p. 31); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "218,506"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2021-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2021-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2022-constant_2016`: gcp_total, 2022 (GCP2025, constant_2016)
 
 - Stored value: 229783 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 45 (printed p. 31); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "229,783"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2022-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2022-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2023-constant_2016`: gcp_total, 2023 (GCP2025, constant_2016)
 
 - Stored value: 240024 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 45 (printed p. 31); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "240,024"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2023-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2023-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_total-all-2024-constant_2016`: gcp_total, 2024 (GCP2025, constant_2016)
 
 - Stored value: 255113 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 45 (printed p. 31); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "255,113"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2024-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_total-all-2024-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[45],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-share_of_county_gva_total-all-2020-current`: share_of_county_gva_total, 2020 (GCP2025, current)
 
 - Stored value: 2.5 (percent); period 2020; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 35 (printed p. 21); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2020-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2020-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-share_of_county_gva_total-all-2021-current`: share_of_county_gva_total, 2021 (GCP2025, current)
 
 - Stored value: 2.5 (percent); period 2021; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 35 (printed p. 21); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2021-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2021-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-share_of_county_gva_total-all-2022-current`: share_of_county_gva_total, 2022 (GCP2025, current)
 
 - Stored value: 2.5 (percent); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 35 (printed p. 21); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-share_of_county_gva_total-all-2023-current`: share_of_county_gva_total, 2023 (GCP2025, current)
 
 - Stored value: 2.5 (percent); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 35 (printed p. 21); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-share_of_county_gva_total-all-2024-current`: share_of_county_gva_total, 2024 (GCP2025, current)
 
 - Stored value: 2.5 (percent); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 35 (printed p. 21); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-share_of_county_gva_total-all-2020-2024-current`: share_of_county_gva_total, 2020-2024 (GCP2025, current)
 
 - Stored value: 2.5 (percent); period 2020-2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 35 (printed p. 21); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: Five-year average as printed; the period includes provisional 2024.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2020-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-share_of_county_gva_total-all-2020-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2019-current`: gcp_total, 2019 (GCP2024, current)
 
 - Stored value: 235001 (KSh million); period 2019; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 28; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "235,001"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2019-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2019-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2020-current`: gcp_total, 2020 (GCP2024, current)
 
 - Stored value: 247324 (KSh million); period 2020; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 28; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "247324"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2020-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2020-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2021-current`: gcp_total, 2021 (GCP2024, current)
 
 - Stored value: 271351 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 28; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "271,351"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2022-current`: gcp_total, 2022 (GCP2024, current)
 
 - Stored value: 310090 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 28; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "310,090"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2023-current`: gcp_total, 2023 (GCP2024, current)
 
 - Stored value: 343264 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 28; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "343,264"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[28],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2019-constant_2016`: gcp_total, 2019 (GCP2024, constant_2016)
 
 - Stored value: 204819 (KSh million); period 2019; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 41 (printed p. 27); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "204,819"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2019-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2019-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2020-constant_2016`: gcp_total, 2020 (GCP2024, constant_2016)
 
 - Stored value: 209365 (KSh million); period 2020; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 41 (printed p. 27); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "209,365"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2020-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2020-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2021-constant_2016`: gcp_total, 2021 (GCP2024, constant_2016)
 
 - Stored value: 218435 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 41 (printed p. 27); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "218,435"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2021-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2021-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2022-constant_2016`: gcp_total, 2022 (GCP2024, constant_2016)
 
 - Stored value: 230429 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 41 (printed p. 27); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "230,429"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2022-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2022-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_total-all-2023-constant_2016`: gcp_total, 2023 (GCP2024, constant_2016)
 
 - Stored value: 241337 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 41 (printed p. 27); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "241,337"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2023-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_total-all-2023-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[41],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-share_of_county_gva_total-all-2019-current`: share_of_county_gva_total, 2019 (GCP2024, current)
 
 - Stored value: 2.5 (percent); period 2019; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 29 (printed p. 15); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2019-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2019-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-share_of_county_gva_total-all-2020-current`: share_of_county_gva_total, 2020 (GCP2024, current)
 
 - Stored value: 2.5 (percent); period 2020; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 29 (printed p. 15); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2020-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2020-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-share_of_county_gva_total-all-2021-current`: share_of_county_gva_total, 2021 (GCP2024, current)
 
 - Stored value: 2.5 (percent); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 29 (printed p. 15); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-share_of_county_gva_total-all-2022-current`: share_of_county_gva_total, 2022 (GCP2024, current)
 
 - Stored value: 2.5 (percent); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 29 (printed p. 15); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-share_of_county_gva_total-all-2023-current`: share_of_county_gva_total, 2023 (GCP2024, current)
 
 - Stored value: 2.5 (percent); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 29 (printed p. 15); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-share_of_county_gva_total-all-2019-2023-current`: share_of_county_gva_total, 2019-2023 (GCP2024, current)
 
 - Stored value: 2.5 (percent); period 2019-2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 29 (printed p. 15); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: Five-year average as printed.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2019-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-share_of_county_gva_total-all-2019-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[29],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2024-current`: gva_by_activity, Agriculture, forestry and fishing, 2024 (GCP2025, current)
 
 - Stored value: 58886 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "58,886"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-mining_quarrying-2024-current`: gva_by_activity, Mining and quarrying, 2024 (GCP2025, current)
 
 - Stored value: 2928 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,928"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-mining_quarrying-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-mining_quarrying-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-manufacturing-2024-current`: gva_by_activity, Manufacturing, 2024 (GCP2025, current)
 
 - Stored value: 41477 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "41,477"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-manufacturing-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-manufacturing-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-electricity_supply-2024-current`: gva_by_activity, Electricity supply, 2024 (GCP2025, current)
 
 - Stored value: 8568 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "8,568"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-electricity_supply-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-electricity_supply-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-water_supply_waste-2024-current`: gva_by_activity, Water supply; waste collection, 2024 (GCP2025, current)
 
 - Stored value: 2386 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,386"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-water_supply_waste-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-water_supply_waste-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-construction-2024-current`: gva_by_activity, Construction, 2024 (GCP2025, current)
 
 - Stored value: 25891 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "25,891"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-construction-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-construction-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2024-current`: gva_by_activity, Wholesale and retail trade; repair of motor vehicles, 2024 (GCP2025, current)
 
 - Stored value: 26453 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "26,453"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-transport_storage-2024-current`: gva_by_activity, Transport and storage, 2024 (GCP2025, current)
 
 - Stored value: 64446 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "64,446"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-transport_storage-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-transport_storage-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-accommodation_food-2024-current`: gva_by_activity, Accommodation and food service activities, 2024 (GCP2025, current)
 
 - Stored value: 9386 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "9,386"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-accommodation_food-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-accommodation_food-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-information_communication-2024-current`: gva_by_activity, Information and communication, 2024 (GCP2025, current)
 
 - Stored value: 6284 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,284"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-information_communication-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-information_communication-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-financial_insurance-2024-current`: gva_by_activity, Financial and insurance activities, 2024 (GCP2025, current)
 
 - Stored value: 19364 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "19,364"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-financial_insurance-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-financial_insurance-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-real_estate-2024-current`: gva_by_activity, Real estate activities, 2024 (GCP2025, current)
 
 - Stored value: 42883 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "42,883"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-real_estate-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-real_estate-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-professional_technical-2024-current`: gva_by_activity, Professional and technical services, 2024 (GCP2025, current)
 
 - Stored value: 7081 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,081"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-professional_technical-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-professional_technical-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-administrative_support-2024-current`: gva_by_activity, Administrative support services, 2024 (GCP2025, current)
 
 - Stored value: 4983 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,983"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-administrative_support-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-administrative_support-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-public_administration_defence-2024-current`: gva_by_activity, Public administration and defence, 2024 (GCP2025, current)
 
 - Stored value: 22238 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "22,238"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-public_administration_defence-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-public_administration_defence-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-education-2024-current`: gva_by_activity, Education, 2024 (GCP2025, current)
 
 - Stored value: 19302 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "19,302"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-education-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-education-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-human_health_social_work-2024-current`: gva_by_activity, Human health and social work activities, 2024 (GCP2025, current)
 
 - Stored value: 6485 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,485"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-human_health_social_work-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-human_health_social_work-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-other_service_activities-2024-current`: gva_by_activity, Other service activities, 2024 (GCP2025, current)
 
 - Stored value: 8587 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "8,587"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-other_service_activities-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-other_service_activities-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-fisim-2024-current`: gva_by_activity, Financial services indirectly measured (FISIM, deducted), 2024 (GCP2025, current)
 
 - Stored value: -6778 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,778"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-fisim-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-fisim-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_annex_total-all-2024-current`: gcp_annex_total, 2024 (GCP2025, current)
 
 - Stored value: 370851 (KSh million); period 2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 54 (printed p. 40); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The GCP column of the annex, printed beside the activity values.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "370,851"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_annex_total-all-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_annex_total-all-2024-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current`: gva_by_activity, Agriculture, forestry and fishing, 2023 (GCP2025, current)
 
 - Stored value: 53623 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "53,623"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-mining_quarrying-2023-current`: gva_by_activity, Mining and quarrying, 2023 (GCP2025, current)
 
 - Stored value: 2746 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,746"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-mining_quarrying-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-mining_quarrying-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-manufacturing-2023-current`: gva_by_activity, Manufacturing, 2023 (GCP2025, current)
 
 - Stored value: 38864 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "38,864"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-manufacturing-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-manufacturing-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-electricity_supply-2023-current`: gva_by_activity, Electricity supply, 2023 (GCP2025, current)
 
 - Stored value: 8611 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "8611"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-electricity_supply-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-electricity_supply-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-water_supply_waste-2023-current`: gva_by_activity, Water supply; waste collection, 2023 (GCP2025, current)
 
 - Stored value: 2368 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,368"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-water_supply_waste-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-water_supply_waste-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-construction-2023-current`: gva_by_activity, Construction, 2023 (GCP2025, current)
 
 - Stored value: 25427 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "25,427"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-construction-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-construction-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2023-current`: gva_by_activity, Wholesale and retail trade; repair of motor vehicles, 2023 (GCP2025, current)
 
 - Stored value: 25338 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "25,338"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-transport_storage-2023-current`: gva_by_activity, Transport and storage, 2023 (GCP2025, current)
 
 - Stored value: 61919 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "61,919"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-transport_storage-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-transport_storage-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-accommodation_food-2023-current`: gva_by_activity, Accommodation and food service activities, 2023 (GCP2025, current)
 
 - Stored value: 7123 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,123"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-accommodation_food-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-accommodation_food-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-information_communication-2023-current`: gva_by_activity, Information and communication, 2023 (GCP2025, current)
 
 - Stored value: 5747 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,747"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-information_communication-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-information_communication-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-financial_insurance-2023-current`: gva_by_activity, Financial and insurance activities, 2023 (GCP2025, current)
 
 - Stored value: 17916 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "17,916"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-financial_insurance-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-financial_insurance-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-real_estate-2023-current`: gva_by_activity, Real estate activities, 2023 (GCP2025, current)
 
 - Stored value: 39920 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "39,920"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-real_estate-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-real_estate-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-professional_technical-2023-current`: gva_by_activity, Professional and technical services, 2023 (GCP2025, current)
 
 - Stored value: 6341 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,341"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-professional_technical-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-professional_technical-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-administrative_support-2023-current`: gva_by_activity, Administrative support services, 2023 (GCP2025, current)
 
 - Stored value: 4461 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,461"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-administrative_support-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-administrative_support-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-public_administration_defence-2023-current`: gva_by_activity, Public administration and defence, 2023 (GCP2025, current)
 
 - Stored value: 15954 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "15,954"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-public_administration_defence-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-public_administration_defence-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-education-2023-current`: gva_by_activity, Education, 2023 (GCP2025, current)
 
 - Stored value: 17793 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "17,793"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-education-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-education-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-human_health_social_work-2023-current`: gva_by_activity, Human health and social work activities, 2023 (GCP2025, current)
 
 - Stored value: 5863 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,863"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-human_health_social_work-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-human_health_social_work-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-other_service_activities-2023-current`: gva_by_activity, Other service activities, 2023 (GCP2025, current)
 
 - Stored value: 7943 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,943"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-other_service_activities-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-other_service_activities-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-fisim-2023-current`: gva_by_activity, Financial services indirectly measured (FISIM, deducted), 2023 (GCP2025, current)
 
 - Stored value: -6804 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,804"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-fisim-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-fisim-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_annex_total-all-2023-current`: gcp_annex_total, 2023 (GCP2025, current)
 
 - Stored value: 341154 (KSh million); period 2023; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 56 (printed p. 42); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The GCP column of the annex, printed beside the activity values.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "341,154"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_annex_total-all-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_annex_total-all-2023-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[56],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current`: gva_by_activity, Agriculture, forestry and fishing, 2022 (GCP2025, current)
 
 - Stored value: 49528 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "49,528"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-mining_quarrying-2022-current`: gva_by_activity, Mining and quarrying, 2022 (GCP2025, current)
 
 - Stored value: 2938 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,938"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-mining_quarrying-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-mining_quarrying-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-manufacturing-2022-current`: gva_by_activity, Manufacturing, 2022 (GCP2025, current)
 
 - Stored value: 35694 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "35,694"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-manufacturing-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-manufacturing-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-electricity_supply-2022-current`: gva_by_activity, Electricity supply, 2022 (GCP2025, current)
 
 - Stored value: 5690 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,690"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-electricity_supply-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-electricity_supply-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-water_supply_waste-2022-current`: gva_by_activity, Water supply; waste collection, 2022 (GCP2025, current)
 
 - Stored value: 2228 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,228"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-water_supply_waste-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-water_supply_waste-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-construction-2022-current`: gva_by_activity, Construction, 2022 (GCP2025, current)
 
 - Stored value: 24044 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "24,044"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-construction-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-construction-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2022-current`: gva_by_activity, Wholesale and retail trade; repair of motor vehicles, 2022 (GCP2025, current)
 
 - Stored value: 22528 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "22528"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-transport_storage-2022-current`: gva_by_activity, Transport and storage, 2022 (GCP2025, current)
 
 - Stored value: 56540 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "56,540"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-transport_storage-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-transport_storage-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-accommodation_food-2022-current`: gva_by_activity, Accommodation and food service activities, 2022 (GCP2025, current)
 
 - Stored value: 5379 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,379"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-accommodation_food-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-accommodation_food-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-information_communication-2022-current`: gva_by_activity, Information and communication, 2022 (GCP2025, current)
 
 - Stored value: 5293 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,293"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-information_communication-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-information_communication-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-financial_insurance-2022-current`: gva_by_activity, Financial and insurance activities, 2022 (GCP2025, current)
 
 - Stored value: 14975 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,975"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-financial_insurance-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-financial_insurance-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-real_estate-2022-current`: gva_by_activity, Real estate activities, 2022 (GCP2025, current)
 
 - Stored value: 36081 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "36,081"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-real_estate-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-real_estate-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-professional_technical-2022-current`: gva_by_activity, Professional and technical services, 2022 (GCP2025, current)
 
 - Stored value: 5745 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,745"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-professional_technical-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-professional_technical-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-administrative_support-2022-current`: gva_by_activity, Administrative support services, 2022 (GCP2025, current)
 
 - Stored value: 3777 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "3,777"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-administrative_support-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-administrative_support-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-public_administration_defence-2022-current`: gva_by_activity, Public administration and defence, 2022 (GCP2025, current)
 
 - Stored value: 14850 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,850"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-public_administration_defence-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-public_administration_defence-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-education-2022-current`: gva_by_activity, Education, 2022 (GCP2025, current)
 
 - Stored value: 16761 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "16,761"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-education-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-education-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-human_health_social_work-2022-current`: gva_by_activity, Human health and social work activities, 2022 (GCP2025, current)
 
 - Stored value: 5589 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,589"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-human_health_social_work-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-human_health_social_work-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-other_service_activities-2022-current`: gva_by_activity, Other service activities, 2022 (GCP2025, current)
 
 - Stored value: 7330 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,330"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-other_service_activities-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-other_service_activities-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gva_by_activity-fisim-2022-current`: gva_by_activity, Financial services indirectly measured (FISIM, deducted), 2022 (GCP2025, current)
 
 - Stored value: -5457 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,457"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-fisim-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gva_by_activity-fisim-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-gcp_annex_total-all-2022-current`: gcp_annex_total, 2022 (GCP2025, current)
 
 - Stored value: 309513 (KSh million); period 2022; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 58 (printed p. 44); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The GCP column of the annex, printed beside the activity values.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "309,513"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_annex_total-all-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-gcp_annex_total-all-2022-current"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current`: gva_by_activity, Agriculture, forestry and fishing, 2023 (GCP2024, current)
 
 - Stored value: 52525 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "52525"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-mining_quarrying-2023-current`: gva_by_activity, Mining and quarrying, 2023 (GCP2024, current)
 
 - Stored value: 2549 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2549"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-mining_quarrying-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-mining_quarrying-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-manufacturing-2023-current`: gva_by_activity, Manufacturing, 2023 (GCP2024, current)
 
 - Stored value: 39534 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "39534"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-manufacturing-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-manufacturing-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-electricity_supply-2023-current`: gva_by_activity, Electricity supply, 2023 (GCP2024, current)
 
 - Stored value: 7620 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7620"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-electricity_supply-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-electricity_supply-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-water_supply_waste-2023-current`: gva_by_activity, Water supply; waste collection, 2023 (GCP2024, current)
 
 - Stored value: 2257 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,257"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-water_supply_waste-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-water_supply_waste-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-construction-2023-current`: gva_by_activity, Construction, 2023 (GCP2024, current)
 
 - Stored value: 25308 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "25,308"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-construction-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-construction-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2023-current`: gva_by_activity, Wholesale and retail trade; repair of motor vehicles, 2023 (GCP2024, current)
 
 - Stored value: 24669 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "24,669"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-transport_storage-2023-current`: gva_by_activity, Transport and storage, 2023 (GCP2024, current)
 
 - Stored value: 65481 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "65,481"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-transport_storage-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-transport_storage-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-accommodation_food-2023-current`: gva_by_activity, Accommodation and food service activities, 2023 (GCP2024, current)
 
 - Stored value: 7036 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,036"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-accommodation_food-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-accommodation_food-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-information_communication-2023-current`: gva_by_activity, Information and communication, 2023 (GCP2024, current)
 
 - Stored value: 5650 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 50; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,650"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-information_communication-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-information_communication-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[50],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-financial_insurance-2023-current`: gva_by_activity, Financial and insurance activities, 2023 (GCP2024, current)
 
 - Stored value: 17649 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "17,649"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-financial_insurance-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-financial_insurance-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-real_estate-2023-current`: gva_by_activity, Real estate activities, 2023 (GCP2024, current)
 
 - Stored value: 39929 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "39,929"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-real_estate-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-real_estate-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-professional_technical-2023-current`: gva_by_activity, Professional and technical services, 2023 (GCP2024, current)
 
 - Stored value: 6280 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,280"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-professional_technical-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-professional_technical-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-administrative_support-2023-current`: gva_by_activity, Administrative support services, 2023 (GCP2024, current)
 
 - Stored value: 4471 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4471"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-administrative_support-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-administrative_support-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-public_administration_defence-2023-current`: gva_by_activity, Public administration and defence, 2023 (GCP2024, current)
 
 - Stored value: 17405 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "17,405"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-public_administration_defence-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-public_administration_defence-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-education-2023-current`: gva_by_activity, Education, 2023 (GCP2024, current)
 
 - Stored value: 17761 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "17,761"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-education-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-education-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-human_health_social_work-2023-current`: gva_by_activity, Human health and social work activities, 2023 (GCP2024, current)
 
 - Stored value: 6043 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,043"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-human_health_social_work-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-human_health_social_work-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-other_service_activities-2023-current`: gva_by_activity, Other service activities, 2023 (GCP2024, current)
 
 - Stored value: 7900 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,900"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-other_service_activities-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-other_service_activities-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-fisim-2023-current`: gva_by_activity, Financial services indirectly measured (FISIM, deducted), 2023 (GCP2024, current)
 
 - Stored value: -6804 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,804"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-fisim-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-fisim-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_annex_total-all-2023-current`: gcp_annex_total, 2023 (GCP2024, current)
 
 - Stored value: 343264 (KSh million); period 2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 51 (printed p. 37); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The GCP column of the annex, printed beside the activity values.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "343,264"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_annex_total-all-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_annex_total-all-2023-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[51],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current`: gva_by_activity, Agriculture, forestry and fishing, 2022 (GCP2024, current)
 
 - Stored value: 49528 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "49,528"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-mining_quarrying-2022-current`: gva_by_activity, Mining and quarrying, 2022 (GCP2024, current)
 
 - Stored value: 2938 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,938"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-mining_quarrying-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-mining_quarrying-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-manufacturing-2022-current`: gva_by_activity, Manufacturing, 2022 (GCP2024, current)
 
 - Stored value: 35694 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "35,694"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-manufacturing-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-manufacturing-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-electricity_supply-2022-current`: gva_by_activity, Electricity supply, 2022 (GCP2024, current)
 
 - Stored value: 5775 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,775"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-electricity_supply-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-electricity_supply-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-water_supply_waste-2022-current`: gva_by_activity, Water supply; waste collection, 2022 (GCP2024, current)
 
 - Stored value: 2228 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,228"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-water_supply_waste-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-water_supply_waste-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-construction-2022-current`: gva_by_activity, Construction, 2022 (GCP2024, current)
 
 - Stored value: 24044 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "24,044"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-construction-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-construction-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2022-current`: gva_by_activity, Wholesale and retail trade; repair of motor vehicles, 2022 (GCP2024, current)
 
 - Stored value: 22528 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-300dpi-psm6), found "22,528"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-transport_storage-2022-current`: gva_by_activity, Transport and storage, 2022 (GCP2024, current)
 
 - Stored value: 56980 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "56,980"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-transport_storage-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-transport_storage-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-accommodation_food-2022-current`: gva_by_activity, Accommodation and food service activities, 2022 (GCP2024, current)
 
 - Stored value: 5379 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,379"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-accommodation_food-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-accommodation_food-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-information_communication-2022-current`: gva_by_activity, Information and communication, 2022 (GCP2024, current)
 
 - Stored value: 5293 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 54; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,293"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-information_communication-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-information_communication-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[54],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-financial_insurance-2022-current`: gva_by_activity, Financial and insurance activities, 2022 (GCP2024, current)
 
 - Stored value: 15027 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "15,027"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-financial_insurance-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-financial_insurance-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-real_estate-2022-current`: gva_by_activity, Real estate activities, 2022 (GCP2024, current)
 
 - Stored value: 36081 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "36,081"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-real_estate-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-real_estate-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-professional_technical-2022-current`: gva_by_activity, Professional and technical services, 2022 (GCP2024, current)
 
 - Stored value: 5745 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-300dpi-psm6), found "5,745"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-professional_technical-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-professional_technical-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-administrative_support-2022-current`: gva_by_activity, Administrative support services, 2022 (GCP2024, current)
 
 - Stored value: 3777 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-300dpi-psm6), found "3,777"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-administrative_support-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-administrative_support-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-public_administration_defence-2022-current`: gva_by_activity, Public administration and defence, 2022 (GCP2024, current)
 
 - Stored value: 14850 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,850"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-public_administration_defence-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-public_administration_defence-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-education-2022-current`: gva_by_activity, Education, 2022 (GCP2024, current)
 
 - Stored value: 16761 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "16,761"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-education-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-education-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-human_health_social_work-2022-current`: gva_by_activity, Human health and social work activities, 2022 (GCP2024, current)
 
 - Stored value: 5589 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,589"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-human_health_social_work-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-human_health_social_work-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-other_service_activities-2022-current`: gva_by_activity, Other service activities, 2022 (GCP2024, current)
 
 - Stored value: 7330 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,330"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-other_service_activities-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-other_service_activities-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-fisim-2022-current`: gva_by_activity, Financial services indirectly measured (FISIM, deducted), 2022 (GCP2024, current)
 
 - Stored value: -5457 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,457"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-fisim-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-fisim-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_annex_total-all-2022-current`: gcp_annex_total, 2022 (GCP2024, current)
 
 - Stored value: 310090 (KSh million); period 2022; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 55 (printed p. 41); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The GCP column of the annex, printed beside the activity values.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "310,090"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_annex_total-all-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_annex_total-all-2022-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[55],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2021-current`: gva_by_activity, Agriculture, forestry and fishing, 2021 (GCP2024, current)
 
 - Stored value: 39205 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "39,205"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-mining_quarrying-2021-current`: gva_by_activity, Mining and quarrying, 2021 (GCP2024, current)
 
 - Stored value: 2271 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-300dpi-psm6), found "2,271"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-mining_quarrying-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-mining_quarrying-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-manufacturing-2021-current`: gva_by_activity, Manufacturing, 2021 (GCP2024, current)
 
 - Stored value: 31288 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "31,288"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-manufacturing-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-manufacturing-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-electricity_supply-2021-current`: gva_by_activity, Electricity supply, 2021 (GCP2024, current)
 
 - Stored value: 6574 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,574"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-electricity_supply-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-electricity_supply-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-water_supply_waste-2021-current`: gva_by_activity, Water supply; waste collection, 2021 (GCP2024, current)
 
 - Stored value: 2099 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,099"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-water_supply_waste-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-water_supply_waste-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-construction-2021-current`: gva_by_activity, Construction, 2021 (GCP2024, current)
 
 - Stored value: 21410 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "21,410"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-construction-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-construction-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2021-current`: gva_by_activity, Wholesale and retail trade; repair of motor vehicles, 2021 (GCP2024, current)
 
 - Stored value: 20397 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "20,397"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-transport_storage-2021-current`: gva_by_activity, Transport and storage, 2021 (GCP2024, current)
 
 - Stored value: 46321 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "46,321"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-transport_storage-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-transport_storage-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-accommodation_food-2021-current`: gva_by_activity, Accommodation and food service activities, 2021 (GCP2024, current)
 
 - Stored value: 4930 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,930"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-accommodation_food-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-accommodation_food-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-information_communication-2021-current`: gva_by_activity, Information and communication, 2021 (GCP2024, current)
 
 - Stored value: 4837 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 58; read by PDF text layer
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,837"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-information_communication-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-information_communication-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[58],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-financial_insurance-2021-current`: gva_by_activity, Financial and insurance activities, 2021 (GCP2024, current)
 
 - Stored value: 12978 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "12,978"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-financial_insurance-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-financial_insurance-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-real_estate-2021-current`: gva_by_activity, Real estate activities, 2021 (GCP2024, current)
 
 - Stored value: 33908 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "33,908"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-real_estate-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-real_estate-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-professional_technical-2021-current`: gva_by_activity, Professional and technical services, 2021 (GCP2024, current)
 
 - Stored value: 5462 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,462"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-professional_technical-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-professional_technical-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-administrative_support-2021-current`: gva_by_activity, Administrative support services, 2021 (GCP2024, current)
 
 - Stored value: 3055 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "3,055"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-administrative_support-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-administrative_support-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-public_administration_defence-2021-current`: gva_by_activity, Public administration and defence, 2021 (GCP2024, current)
 
 - Stored value: 13241 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,241"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-public_administration_defence-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-public_administration_defence-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-education-2021-current`: gva_by_activity, Education, 2021 (GCP2024, current)
 
 - Stored value: 16053 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "16,053"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-education-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-education-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-human_health_social_work-2021-current`: gva_by_activity, Human health and social work activities, 2021 (GCP2024, current)
 
 - Stored value: 5744 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-300dpi-psm6), found "5,744"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-human_health_social_work-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-human_health_social_work-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-other_service_activities-2021-current`: gva_by_activity, Other service activities, 2021 (GCP2024, current)
 
 - Stored value: 6718 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-300dpi-psm6), found "6718"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-other_service_activities-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-other_service_activities-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gva_by_activity-fisim-2021-current`: gva_by_activity, Financial services indirectly measured (FISIM, deducted), 2021 (GCP2024, current)
 
 - Stored value: -5140 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The annex spans two facing pages; the county name is printed only on the left page. This row was matched to SIAYA by its vertical position (same y coordinate in the text layer), and its GCP column equals the Table 5 total.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5140"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-fisim-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gva_by_activity-fisim-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-gcp_annex_total-all-2021-current`: gcp_annex_total, 2021 (GCP2024, current)
 
 - Stored value: 271351 (KSh million); period 2021; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 59 (printed p. 45); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: The GCP column of the annex, printed beside the activity values.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "271,351"
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_annex_total-all-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-gcp_annex_total-all-2021-current"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[59],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2025-real_growth_avg-all-2020-2024-constant_2016`: real_growth_avg, 2020-2024 (GCP2025, constant_2016)
 
 - Stored value: 4.5 (percent per year); period 2020-2024; scope county
-- Source: KNBS-01-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2025: Tracking the Progress and Diversity of County Economies <https://repository.knbs.or.ke/server/api/core/bitstreams/72010f40-cf27-43cc-a5bd-318a9665a62f/content>; SHA-256 `412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c`
 - Page: PDF p. 46 (printed p. 32); read by OCR of a chart label
 - As printed or read: (no string stored)
 - Note: Bar label in a chart drawn as vector outlines (no text layer). Tesseract 5.3.4 on the page rendered at 500 dpi, cropped and rotated 90 degrees, reads "Kisumu 4.5" on one bar row (beside Siaya 4.6 and Mombasa 4.6); confirmed by eye on the rendered page. The national comparator printed in the text is 4.5%. KNBS does not print the formula.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-real_growth_avg-all-2020-2024-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":null,"pages_checked":[46],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2025-real_growth_avg-all-2020-2024-constant_2016"],"source_document_id":"KNBS-01-PDF","source_sha256":"412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c","pages_checked":[46],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `kisumu-GCP2024-real_growth_avg-all-2019-2023-constant_2016`: real_growth_avg, 2019-2023 (GCP2024, constant_2016)
 
 - Stored value: 4.3 (percent per year); period 2019-2023; scope county
-- Source: KNBS-02-PDF; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Gross County Product 2024: Insights into the economic pulse of the counties <https://repository.knbs.or.ke/server/api/core/bitstreams/a7057585-8e4b-4d07-8c64-418f701710fa/content>; SHA-256 `fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8`
 - Page: PDF p. 42 (printed p. 28); read by PDF text layer
 - As printed or read: (no string stored)
 - Note: Bar label in a chart. The text layer holds the labels; the value 4.3 sits at x 270-280 pt, directly over the county name Kisumu at x 269-279 pt. The national comparator printed in the text is 4.6%. KNBS does not print the formula.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-real_growth_avg-all-2019-2023-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":null,"pages_checked":[42],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-gcp","record_ids":["kisumu-GCP2024-real_growth_avg-all-2019-2023-constant_2016"],"source_document_id":"KNBS-02-PDF","source_sha256":"fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8","pages_checked":[42],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```

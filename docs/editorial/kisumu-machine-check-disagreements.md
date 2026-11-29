@@ -21,3 +21,15 @@ Found while checking the last row, on the same page (Table 1.4.21, outpatient ut
 - The table's "Total" row is the sum of the sub-county rates (10.57 in 2019), not a county rate. The note on each total row says so.
 
 Also seen on p.143 of the CoB FY 2018/19 report: Table 3.49 is a department table for FY 2018/19. It is not yet in `departments.json` (FY 2021/22-2024/25), and is a candidate for extending the department series.
+
+## Run of 29 Nov 2026: GCP, CBTS and projects
+
+The source hashes for the GCP and IBP CBTS sources were not visible to the check before this run. `lib/county-review.js` now also reads the `sources` blocks of `gcp.json` and `governance.json`, and falls back to the source library. This is a fix to the lookup, not to the data. The run used the stored copies of the KNBS GCP 2025 and 2024 reports, the IBP CBTS 2021 county summaries, the CBTS 2022 Kisumu summary and the CIDP III. It found no new disagreements.
+
+| Dataset | Agree | Disagree | Not checkable | Why not checkable |
+|---|---|---|---|---|
+| kisumu-gcp | 140 | 0 | 14 | Values with fewer than three significant digits (growth rates and shares) are too short to match safely |
+| kisumu-governance | 0 | 0 | 22 | 7 scores or ranks of one or two digits; 15 text items (document availability, quotes) |
+| kisumu-projects | 116 | 0 | 35 | The 35 CIDP III planned projects store their cost as printed (text), not as a number |
+
+The 36 values not checkable here (14 GCP, 22 CBTS) were read from the text layer and checked against the rendered page when they were entered. They remain Provisional until an editor reviews them.

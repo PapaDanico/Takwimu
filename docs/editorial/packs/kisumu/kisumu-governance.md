@@ -7,35 +7,35 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 ## `cbts2021-index`: Transparency index, CBTS 2021
 
 - Stored value: 23 (points out of 100); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 35; read by PDF text layer, checked against the rendered page
 - As printed or read: "has a transparency index of 23/100 points in CBTS 2021"
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-index"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-index"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-documents-count`: Key budget documents publicly available, CBTS 2021
 
 - Stored value: 2 (documents); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 35; read by PDF text layer, checked against the rendered page
 - As printed or read: "Kisumu county published 2 out of 10 key budget documents"
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-documents-count"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-documents-count"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-documents-list`: Documents by status (Table 1, CBTS 2021 column), CBTS 2021
 
 - Stored value: (none) (text); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 35; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Table 1 on this page shows rows 1 to 7 only; rows 8 to 10 are not printed, so three documents have no status here.
@@ -44,13 +44,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-documents-list"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-documents-list"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-comprehensiveness`: Comprehensiveness score by document (Table 1, CBTS 2021 column), CBTS 2021
 
 - Stored value: (none) (points out of 100); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 35; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
@@ -58,13 +58,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-comprehensiveness"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-comprehensiveness"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-comprehensiveness-2020`: Comprehensiveness score by document as reprinted for CBTS 2020 (Table 1, CBTS 2020 column), CBTS 2021
 
 - Stored value: (none) (points out of 100); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 35; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Earlier-round scores printed in this edition; kept in this block and marked as reprinted.
@@ -73,13 +73,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-comprehensiveness-2020"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-comprehensiveness-2020"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-share-available-series`: Proportion of budget documents publicly available, as charted in this edition (Figure 1), CBTS 2021
 
 - Stored value: (none) (percent); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 35; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Bar labels as printed. The axis title reads "out of 10" but the labels are percentages (2 of 10 = 20).
@@ -88,13 +88,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-share-available-series"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-share-available-series"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[35],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-participation`: Public participation information in evaluated documents, CBTS 2021
 
 - Stored value: (none) (points out of 100); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 36; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: No Kisumu participation score is printed. The text layer of this page carries a hidden line ("40/100 points ... 60/100 points") that is not visible on the rendered page and appears on many county pages; it is not used. The visible text says Kisumu published only one of the three documents evaluated for participation and that it lacked participation information.
@@ -103,13 +103,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-participation"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-participation"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-observation-documents`: Observation on document publication, CBTS 2021
 
 - Stored value: Kisumu county stopped publishing the County Fiscal Strategy Paper and the Annual Development Plan in the current survey, which it previously published in the CBTS 2020. (text); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 36; read by PDF text layer, checked against the rendered page
 - As printed or read: "Kisumu county stopped publishing the County Fiscal Strategy Paper and the Annual Development Plan in the current survey, which it previously published in the CBTS 2020."
 - Other sources, same measure and period: none
@@ -117,13 +117,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-observation-documents"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-observation-documents"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-county-response`: County response to draft survey results, CBTS 2021
 
 - Stored value: Ten Counties provided feedback on the availability component, of which Kisumu county was not one, but it published one more budget document online upon the call. (text); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 36; read by PDF text layer, checked against the rendered page
 - As printed or read: "Ten Counties provided feedback on the availability component, of which Kisumu county was not one, but it published one more budget document online upon the call."
 - Other sources, same measure and period: none
@@ -131,13 +131,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-county-response"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-county-response"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2021-recommendation-feedback`: Survey recommendation on participation feedback, CBTS 2021
 
 - Stored value: provide a section with feedback on the priorities provided by the public during the public engagement forums in the published budget documents (text); period 2021; scope county
-- Source: IBP-CBTS-2021; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: County Budget Transparency Survey 2021: county summaries <https://internationalbudget.org/wp-content/uploads/CBTS-2021-County-Summaries-FINAL.pdf>; SHA-256 `78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a`
 - Page: PDF p. 36; read by PDF text layer, checked against the rendered page
 - As printed or read: "provide a section with feedback on the priorities provided by the public during the public engagement forums in the published budget documents"
 - Other sources, same measure and period: none
@@ -145,56 +145,56 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-recommendation-feedback"],"source_document_id":"IBP-CBTS-2021","source_sha256":null,"pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2021-recommendation-feedback"],"source_document_id":"IBP-CBTS-2021","source_sha256":"78c791c3959279633e8158d37b1ccc2ff9376485c88e17bbf8d65eeba2a1498a","pages_checked":[36],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-index`: Transparency index, CBTS 2022
 
 - Stored value: 26 (points out of 100); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-index"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-index"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-national-average`: National average transparency index (all counties), CBTS 2022
 
 - Stored value: 41 (points out of 100); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-national-average"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-national-average"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-rank`: Kisumu rank among counties, CBTS 2022
 
 - Stored value: 37 (rank); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Printed as '37th'; the denominator 47 is the number of counties, not printed on the page.
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-rank"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-rank"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-index-earlier-rounds`: Transparency index for earlier rounds, as reprinted in this edition, CBTS 2022
 
 - Stored value: (none) (points out of 100); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Retrospective figures reprinted by the 2022 edition; the 2021 figure matches the 2021 edition (23).
@@ -203,27 +203,27 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-index-earlier-rounds"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-index-earlier-rounds"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-documents-count`: Key budget documents publicly available, CBTS 2022
 
 - Stored value: 3 (documents); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: "Kisumu county published 3 out of 10 key budget documents in CBTS 2022."
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-documents-count"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-documents-count"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-documents-list`: Documents by status (availability grid, CBTS 2022 column), CBTS 2022
 
 - Stored value: (none) (text); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Read from the coloured markers on the rendered page (no text in the grid).
@@ -232,13 +232,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-documents-list"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-documents-list"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-documents-grid-earlier-rounds`: Availability grid for earlier rounds, as reprinted in this edition, CBTS 2022
 
 - Stored value: (none) (text); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Read from the coloured markers on the rendered page.
@@ -247,13 +247,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-documents-grid-earlier-rounds"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-documents-grid-earlier-rounds"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-comprehensiveness`: Comprehensiveness score by document (CBTS 2022 column), CBTS 2022
 
 - Stored value: (none) (points out of 100); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: (no string stored)
 - Note: Values in coloured circles; confirmed against the text layer positions.
@@ -262,27 +262,27 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-comprehensiveness"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-comprehensiveness"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-participation-score`: Information on public participation in its documents, CBTS 2022
 
 - Stored value: 0 (points out of 100); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 1; read by PDF text layer, checked against the rendered page
 - As printed or read: "Kisumu county scored 0 out of 100 points on the level of information provided on public participation in its' documents."
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; No stored copy of the source document (no SHA-256).
+- Machine cross-check: not checkable; Fewer than three significant digits: too short to match safely on a page.
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-participation-score"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-participation-score"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[1],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-participation-finding`: Public participation finding, CBTS 2022
 
 - Stored value: Kisumu county provided no information on public participation in County Fiscal Strategy Paper, Annual Development Plan, and approved Programme Based Budget, which were evaluated. (text); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 2; read by PDF text layer, checked against the rendered page
 - As printed or read: "Kisumu county provided no information on public participation in County Fiscal Strategy Paper, Annual Development Plan, and approved Programme Based Budget, which were evaluated."
 - Other sources, same measure and period: none
@@ -290,13 +290,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-participation-finding"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[2],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-participation-finding"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[2],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-observation-documents`: Observation on document publication, CBTS 2022
 
 - Stored value: the county did not publish the County Budget Review Outlook Paper, which it had published in CBTS 2021 (text); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 2; read by PDF text layer, checked against the rendered page
 - As printed or read: "the county did not publish the County Budget Review Outlook Paper, which it had published in CBTS 2021"
 - Other sources, same measure and period: none
@@ -304,13 +304,13 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-observation-documents"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[2],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-observation-documents"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[2],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```
 
 ## `cbts2022-recommendation-feedback`: Survey recommendation on participation feedback, CBTS 2022
 
 - Stored value: Kisumu County should provide the section with feedback on public participation with justifications. (text); period 2022; scope county
-- Source: IBP-CBTS-2022-KISUMU; SHA-256 none (no stored copy: cannot be approved, stop condition (b))
+- Source: Kenya's County Budget Transparency Survey 2022: Kisumu County Summary <https://internationalbudget.org/wp-content/uploads/Kisumu-County.pdf>; SHA-256 `2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298`
 - Page: PDF p. 2; read by PDF text layer, checked against the rendered page
 - As printed or read: "Kisumu County should provide the section with feedback on public participation with justifications."
 - Other sources, same measure and period: none
@@ -318,5 +318,5 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Current state: Provisional: awaiting editorial review
 
 ```json
-{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-recommendation-feedback"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":null,"pages_checked":[2],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
+{"id":"REV-YYYY-NNN","dataset":"kisumu-governance","record_ids":["cbts2022-recommendation-feedback"],"source_document_id":"IBP-CBTS-2022-KISUMU","source_sha256":"2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298","pages_checked":[2],"reviewer_role":"","reviewer_is_not_extractor":true,"decision":"","rationale":"","date":"","supersedes":[]}
 ```

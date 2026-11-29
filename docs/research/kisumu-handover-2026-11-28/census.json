@@ -2128,10 +2128,10 @@
   "data/counties/kisumu/governance.json": "c2053bff80e1e7aa57d743b22f31155750b1d36f5d5a557b5d58431bf06d76c0",
   "data/counties/kisumu/grants.json": "badee7cddb4c63790933eff9a2add9819b027a0e73c909bdaf6b6d154af099ec",
   "data/counties/kisumu/indicators.json": "e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234",
-  "data/counties/kisumu/machine-checks.json": "533b85bffb2357f3b9bdd310758e0735168d8b35f68a44ac72c8c9b8680504ae",
+  "data/counties/kisumu/machine-checks.json": "e868475af29ed989027944a7b00145f4769f504d3b81ab2b1f7a8ba0f2bfed16",
   "data/counties/kisumu/population.json": "45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6",
   "data/counties/kisumu/projects.json": "290695471a55a70dbc957971147769de2cc3188b232be00de5cd834daeb5e5d6",
-  "data/counties/kisumu/review-packs.json": "421f1eb4e7718a319db555344249e5f7ebb7df1cc1ed1c47ca1987e3c26976f9",
+  "data/counties/kisumu/review-packs.json": "9ef10a3764b5f9b578561e3e4494e95d19460b113d04c8dc1cc9392709a26485",
   "data/counties/kisumu/source-library.json": "1e349d72d8c1c8ea126f97c1e58a5b16b136faabfdb5e3e2a304c9d98fc7e711",
   "data/counties/kisumu/wards-geo.json": "c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6",
   "data/county.json": "d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5",
@@ -2181,9 +2181,9 @@
  "machine_checks": {
   "kisumu": {
    "actual_counts": {
-    "agree": 3423,
+    "agree": 3679,
     "disagree": 11,
-    "not checkable": 4849
+    "not checkable": 4593
    },
    "checks": 8283,
    "disagreements": [
@@ -2399,9 +2399,9 @@
    ],
    "file": "data/counties/kisumu/machine-checks.json",
    "meta_counts": {
-    "agree": 3423,
+    "agree": 3679,
     "disagree": 11,
-    "not checkable": 4849
+    "not checkable": 4593
    }
   },
   "siaya": {
@@ -3944,11 +3944,17 @@
  "rule": "Mechanical counts from the data files as held, enumerated with lib/review-status.js and lib/county-registry.js. No value was changed. Tiers marked \"inferred\" come from TIER_RULES in scripts/census.js, not from a recorded field.",
  "sources": {
   "cited_hashes_not_in_manifest": {
-   "cited_distinct_hashes": 138,
+   "cited_distinct_hashes": 139,
    "in_kisumu_register_only": 45,
    "in_library_only": 32,
    "in_manifest": 56,
    "in_neither": [
+    {
+     "cited_as": [
+      "kisumu-governance:IBP-CBTS-2022-KISUMU"
+     ],
+     "sha256": "2bc3d24dac6329641faff018b526f7b73ed1e7eb8df5d19314b1662299a8d298"
+    },
     {
      "cited_as": [
       "kisumu-indicators:KIWASCO-WEB-STORY-2026-11-28"
@@ -4319,9 +4325,9 @@
     "secondary-ngo": 86,
     "unclassified": 82
    },
-   "cited_sources_without_hash": 10,
+   "cited_sources_without_hash": 8,
    "confidence_inherited": 409,
-   "distinct_source_hashes": 138,
+   "distinct_source_hashes": 139,
    "distinct_source_ids": 165,
    "first_period": "2003-04",
    "kinds": {
@@ -4390,10 +4396,10 @@
     "confidence": 12966,
     "page": 458,
     "period": 141,
-    "publication_date": 498,
-    "publication_date_not_stated": 1002,
+    "publication_date": 476,
+    "publication_date_not_stated": 1014,
     "source": 42,
-    "source_unresolved": 62,
+    "source_unresolved": 40,
     "unit": 109
    },
    "missing_any": 13080,
@@ -4432,9 +4438,9 @@
     "secondary-ngo": 15,
     "unclassified": 39
    },
-   "cited_sources_without_hash": 3,
+   "cited_sources_without_hash": 1,
    "confidence_inherited": 0,
-   "distinct_source_hashes": 65,
+   "distinct_source_hashes": 67,
    "distinct_source_ids": 73,
    "first_period": "2013",
    "kinds": {
@@ -4479,10 +4485,10 @@
     "confidence": 7952,
     "page": 10,
     "period": 1,
-    "publication_date": 455,
-    "publication_date_not_stated": 595,
+    "publication_date": 433,
+    "publication_date_not_stated": 607,
     "source": 0,
-    "source_unresolved": 57,
+    "source_unresolved": 35,
     "unit": 0
    },
    "missing_any": 7952,

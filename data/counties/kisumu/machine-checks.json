@@ -11,10 +11,10 @@
    "parts": "A stored total that the source prints only as its parts (recurrent and development pending bills; male and female counts; the Executive and Assembly payables tables) agrees when each part is found on the page by the same method and the parts add up to the stored value at its precision."
   },
   "match_rule": "agree: the stored value appears among the numbers read on the page, in the stored unit or scaled to shillings, thousands, millions or billions, to the precision printed or to the precision stored, whichever is coarser (9223.35 KSh million agrees with a printed 9,223,350,139); numbers with fewer than three significant digits are not used, and a value printed only that way (\"Kshs.2.4 billion\") is not checkable.",
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-11-29",
   "counts": {
-   "agree": 3423,
-   "not checkable": 4849,
+   "agree": 3679,
+   "not checkable": 4593,
    "disagree": 11
   }
  },
@@ -11970,1094 +11970,1794 @@
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2020-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "246,965"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "271,383"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "309,513"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "341,154"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "370,851"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2020-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 45,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "209,058"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2021-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 45,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "218,506"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2022-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 45,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "229,783"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2023-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 45,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "240,024"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_total-all-2024-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 45,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "255,113"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-share_of_county_gva_total-all-2020-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-share_of_county_gva_total-all-2021-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-share_of_county_gva_total-all-2022-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-share_of_county_gva_total-all-2023-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-share_of_county_gva_total-all-2024-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-share_of_county_gva_total-all-2020-2024-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2019-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 28,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "235,001"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2020-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 28,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "247324"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 28,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "271,351"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 28,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "310,090"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 28,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "343,264"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2019-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "204,819"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2020-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "209,365"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2021-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "218,435"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2022-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "230,429"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_total-all-2023-constant_2016",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "241,337"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-share_of_county_gva_total-all-2019-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-share_of_county_gva_total-all-2020-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-share_of_county_gva_total-all-2021-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-share_of_county_gva_total-all-2022-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-share_of_county_gva_total-all-2023-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-share_of_county_gva_total-all-2019-2023-current",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "58,886"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,928"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "41,477"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "8,568"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,386"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-construction-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "25,891"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "26,453"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "64,446"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "9,386"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-information_communication-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,284"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "19,364"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-real_estate-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "42,883"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,081"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,983"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "22,238"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-education-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "19,302"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,485"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "8,587"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-fisim-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,778"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_annex_total-all-2024-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "370,851"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "53,623"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,746"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "38,864"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "8611"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,368"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-construction-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "25,427"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "25,338"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "61,919"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,123"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-information_communication-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,747"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "17,916"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-real_estate-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "39,920"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,341"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,461"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "15,954"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-education-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "17,793"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,863"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,943"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-fisim-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,804"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_annex_total-all-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 56,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "341,154"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "49,528"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,938"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "35,694"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,690"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,228"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-construction-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "24,044"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "22528"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "56,540"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,379"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-information_communication-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,293"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,975"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-real_estate-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "36,081"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,745"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,777"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,850"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-education-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "16,761"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,589"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,330"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gva_by_activity-fisim-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,457"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-gcp_annex_total-all-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-01-PDF",
+   "source_sha256": "412af7c153b065b0e94cd74124274b12fade03554ccccad6ee50789b23661c2c",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "309,513"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "52525"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2549"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "39534"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7620"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,257"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-construction-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "25,308"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "24,669"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "65,481"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,036"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-information_communication-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 50,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,650"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "17,649"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-real_estate-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "39,929"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,280"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4471"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "17,405"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-education-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "17,761"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,043"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,900"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-fisim-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,804"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_annex_total-all-2023-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 51,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "343,264"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "49,528"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,938"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "35,694"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,775"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,228"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-construction-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "24,044"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "22,528"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "56,980"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,379"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-information_communication-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 54,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,293"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "15,027"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-real_estate-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "36,081"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,745"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,777"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,850"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-education-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "16,761"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,589"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,330"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-fisim-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,457"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_annex_total-all-2022-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "310,090"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "39,205"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,271"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "31,288"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,574"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,099"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-construction-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "21,410"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "20,397"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "46,321"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,930"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-information_communication-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 58,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,837"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "12,978"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-real_estate-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "33,908"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,462"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,055"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,241"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-education-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "16,053"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,744"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6718"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gva_by_activity-fisim-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5140"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-gcp_annex_total-all-2021-current",
-   "result": "not checkable",
-   "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "source_id": "KNBS-02-PDF",
+   "source_sha256": "fe2dff51a6976cbc60d9aeb35b03c8d3fdc4b927de967bb9ba554c5efe4f8ad8",
+   "pdf_page": 59,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "271,351"
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2025-real_growth_avg-all-2020-2024-constant_2016",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-gcp",
    "id": "kisumu-GCP2024-real_growth_avg-all-2019-2023-constant_2016",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
    "id": "cbts2021-index",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
    "id": "cbts2021-documents-count",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
@@ -13120,21 +13820,21 @@
    "id": "cbts2022-index",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
    "id": "cbts2022-national-average",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
    "id": "cbts2022-rank",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
@@ -13148,7 +13848,7 @@
    "id": "cbts2022-documents-count",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
@@ -13176,7 +13876,7 @@
    "id": "cbts2022-participation-score",
    "result": "not checkable",
    "method": null,
-   "reason": "No stored copy of the source document (no SHA-256)."
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-governance",
@@ -13202,814 +13902,1394 @@
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-001:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,551,827"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-001:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,527,539"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-001:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "99.6"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-002:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,642,125"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-002:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,640,131"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-002:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "99.6"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-003:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,533,414"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-003:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,197,424"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-003:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "48.9"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-004:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "26,793,810"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-004:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "26,793,810"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-004:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "99.6"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-005:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,812,500"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-005:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,812,500"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-005:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "99.6"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-006:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,119,400"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-006:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,288,708"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-006:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "79.8"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-007:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,051,323"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-007:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,315,099"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-007:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2018-19",
+   "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
+   "pdf_page": 141,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "81.8"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-008:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 203,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "21,177,170"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-008:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 203,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "25,200,832"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-008:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 203,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "21,177,170"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-009:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "17,996,040"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-009:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "21,415,288"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-009:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "17,996,040"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-010:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "11,957,960"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-010:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,229,972"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-010:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "11,957,960"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-011:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,346,492"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-011:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "8,742,326"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-011:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "7,346,492"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-012:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,992,937"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-012:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,941,595"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-012:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,992,937"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-013:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,968,222"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-013:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,912,184"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-013:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,968,222"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-014:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,851,027"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-014:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,772,722"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-014:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2021-22",
+   "source_sha256": "e62e1a599503907bea4d7e144d96b3ffcbe810557d542bcf0fd4c224b109feb0",
+   "pdf_page": 204,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,851,027"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-NAMBA-KAPIYO:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "222,183,469.42"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-NAMBA-KAPIYO:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "222,183,469.42"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-NAMBA-KAPIYO:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "111,619,816.95"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-NAMBA-KAPIYO:amount:3",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "222,183,469"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-NAMBA-KAPIYO:amount:4",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "28,000,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-015:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,657,363.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-015:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,657,363.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-015:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "12,499,192.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "42,510,290.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "42,510,290.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "12,436,323.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:3",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,818,170"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:4",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,818,170"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:5",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "48,483,827"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:6",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "16,642,083"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-GOVERNORS-RESIDENCE:amount:7",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "48,483,827"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-016:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,978,328.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-016:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,978,328.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-016:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,933,774.20"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-017:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,306,888.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-017:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,306,888.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-017:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "5,335,615.18"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-018:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,964,087.10"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-018:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,964,087.10"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-018:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,232,113.95"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-019:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,996,425.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-019:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,996,425.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-019:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "4,214,338.20"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-020:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,087,668.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-020:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,087,668.00"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-020:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2022-23",
+   "source_sha256": "385285d52418d94b8f72379a51dfacbbd4d11f8926840049269fa388dd47d9da",
+   "pdf_page": 259,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "3,833,257.60"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-021:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "127,630,708"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-021:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "127,630,708"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-022:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "29,980,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-022:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "29,980,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-PAP-KONAM-ATC:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "39,869,732"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-PAP-KONAM-ATC:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "25,458,485"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-PAP-KONAM-ATC:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,400,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-PAP-KONAM-ATC:amount:3",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,381,021"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-PAP-KONAM-ATC:amount:4",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,381,021"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-023:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "24,650,354"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-023:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "24,650,354"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-024:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "111,328,291"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-024:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,618,667"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-025:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "89,957,360"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-025:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,000,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-026:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "11,020,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-026:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "11,020,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-027:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "111,756,241"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-027:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2023-24",
+   "source_sha256": "7a9690d049576fa1346a54da71f52c1742cdb01e154b99139cd1d445cbd6102f",
+   "pdf_page": 241,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "6,350,339"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-028:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "659,065,834"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-028:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "37,248,397"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-028:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "659,065,834"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-029:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,080,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-029:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,995,784"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-029:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,995,784"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-030:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,870,425"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-030:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,870,425"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-030:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "13,870,425"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-031:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "273,532,691"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-031:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "14,930,651"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-031:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "248,316,033"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-032:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "102,600,473"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-032:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "15,000,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-032:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "77,611,318"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-033:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "238,887,329"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-033:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "20,000,000"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-033:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "193,735,971"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-034:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "478,356,348"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-034:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "70,836,833"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-034:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "312,133,372"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-035:amount:0",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "34,098,359"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-035:amount:1",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "2,099,049"
   },
   {
    "dataset": "kisumu-projects",
    "id": "KSM-P-035:amount:2",
-   "result": "not checkable",
-   "method": null,
-   "reason": "The stored copy was not available to the check."
+   "source_id": "cob-report-2024-25",
+   "source_sha256": "b69858e28e2c59de961f39e749e9885462e5608e9db2291b807040cc59a35f5c",
+   "pdf_page": 247,
+   "original_method": "not recorded (page has a text layer; taken as text layer)",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-11-29",
+   "result": "agree",
+   "matched": "33,374,727"
   },
   {
    "dataset": "kisumu-projects",
