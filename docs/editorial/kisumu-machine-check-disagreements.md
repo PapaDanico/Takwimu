@@ -1,6 +1,6 @@
 # Kisumu: machine-check disagreements, read on the page image (28 Nov 2026)
 
-`data/counties/kisumu/machine-checks.json` lists eleven values (seven from the first real run; four grants cells added after Release 23, when the CoB FY 2018/19 PDF was checked against the published grants) where the machine's second reading did not find the stored number on the page. The machine check is not editorial review and approves nothing (see its rule). Each value below was read by eye on the rendered page of the same file (SHA-256 as in the machine-check record). No value was changed.
+`data/counties/kisumu/machine-checks.json` lists nineteen values (seven from the first real run; four grants cells added after Release 23, when the CoB FY 2018/19 PDF was checked against the published grants; eight FY 2018/19 department total cells added 29 Nov 2026, in the last section) where the machine's second reading did not find the stored number on the page. The machine check is not editorial review and approves nothing (see its rule). Each value below was read by eye on the rendered page of the same file (SHA-256 as in the machine-check record). No value was changed.
 
 | Record | Source, PDF page | Stored | Printed on the page | Outcome |
 |---|---|---|---|---|
@@ -20,4 +20,39 @@ Found while checking the last row, on the same page (Table 1.4.21, outpatient ut
 - Kisumu Central 2023 is printed "377". The same row prints 2.22-3.63 in earlier years and other sub-counties print 0.8-1.56, so this is probably 3.77 with the decimal point lost. It is kept as printed, with confidence 1 and a note.
 - The table's "Total" row is the sum of the sub-county rates (10.57 in 2019), not a county rate. The note on each total row says so.
 
-Also seen on p.143 of the CoB FY 2018/19 report: Table 3.49 is a department table for FY 2018/19. It is not yet in `departments.json` (FY 2021/22-2024/25), and is a candidate for extending the department series.
+Also seen on p.143 of the CoB FY 2018/19 report: Table 3.49 is a department table for FY 2018/19. It was added to `departments.json` on 29 Nov 2026 (see below).
+
+## Run of 29 Nov 2026: GCP, CBTS and projects
+
+The source hashes for the GCP and IBP CBTS sources were not visible to the check before this run. `lib/county-review.js` now also reads the `sources` blocks of `gcp.json` and `governance.json`, and falls back to the source library. This is a fix to the lookup, not to the data. The run used the stored copies of the KNBS GCP 2025 and 2024 reports, the IBP CBTS 2021 county summaries, the CBTS 2022 Kisumu summary and the CIDP III. It found no new disagreements.
+
+| Dataset | Agree | Disagree | Not checkable | Why not checkable |
+|---|---|---|---|---|
+| kisumu-gcp | 140 | 0 | 14 | Values with fewer than three significant digits (growth rates and shares) are too short to match safely |
+| kisumu-governance | 0 | 0 | 22 | 7 scores or ranks of one or two digits; 15 text items (document availability, quotes) |
+| kisumu-projects | 116 | 0 | 35 | The 35 CIDP III planned projects store their cost as printed (text), not as a number |
+
+The 36 values not checkable here (14 GCP, 22 CBTS) were read from the text layer and checked against the rendered page when they were entered. They remain Provisional until an editor reviews them.
+
+## FY 2018/19 department table (Table 3.49), added 29 Nov 2026
+
+All 165 cells were read from the rendered page image (pp.142-143 at 170 dpi; one cell at 400 dpi). Six column sums agree with the printed totals within rounding, and every printed ratio recomputes from the printed amounts. The machine check gave 127 agree, 8 disagree and 6 not checkable (percentages under three significant digits, four of them printed without a decimal). All 8 disagreements are on the shaded bold total row on p.143, the same row type that defeated the second reading for ledger K089 and K090 above. Read by eye on the page:
+
+| Record | Stored | Printed on the page | Outcome |
+|---|---|---|---|
+| kisumu-dept-2018-19-total: budget_rec | 7246 | 7,246 | Matches |
+| kisumu-dept-2018-19-total: budget_dev | 4629 | 4,629 | Matches |
+| kisumu-dept-2018-19-total: exchequer_rec | 7153 | 7,153 | Matches |
+| kisumu-dept-2018-19-total: exchequer_dev | 3211 | 3,211 | Matches |
+| kisumu-dept-2018-19-total: exp_to_exchequer_rec_pct | 79.7 | 79.7 | Matches |
+| kisumu-dept-2018-19-total: exp_to_exchequer_dev_pct | 83.3 | 83.3 | Matches |
+| kisumu-dept-2018-19-total: absorption_rec_pct | 78.7 | 78.7 | Matches |
+| kisumu-dept-2018-19-total: absorption_dev_pct | 57.8 | 57.8 | Matches |
+
+Noted on the page, kept as printed with a cell note: Agriculture, Livestock and Fisheries' recurrent exchequer issues (271.85) exceed its recurrent budget (271.77).
+
+## FY 2020/21 department table (Table 3.96), added 29 Nov 2026
+
+CoB FY 2020/21 annual report (SHA-256 498e5e00..., matching the ledger source record), pp.182-183, 14 departments and the total, 145 cells, read from the page image at 150 dpi. The text layer is OCR and was not used for values. Column sums agree with the printed totals within 0.02, and every printed ratio recomputes. The totals agree with ledger K121, K122, K130 and K131 (p.181) and K132 and K133 (p.180). Machine check: 130 agree, 0 disagree, 15 not checkable (values under three significant digits).
+
+Read differently from the publisher's OCR: Business, Cooperatives & Marketing, development budget. The page shows 161.26; the text layer gives "151.25". The column total and the printed 17.4% absorption confirm 161.26, and the machine check's second reading found 161.26 on the page.

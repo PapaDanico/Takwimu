@@ -11,7 +11,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "5,551,827"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -25,7 +25,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "5,527,539"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -39,7 +39,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "99.6"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -53,7 +53,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "4,642,125"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -67,7 +67,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "4,640,131"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -81,7 +81,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "99.6"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -95,7 +95,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "6,533,414"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -109,7 +109,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "3,197,424"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -123,7 +123,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "48.9"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -137,7 +137,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "26,793,810"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -151,7 +151,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "26,793,810"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -165,7 +165,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "99.6"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -179,7 +179,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "4,812,500"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -193,7 +193,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "4,812,500"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -207,7 +207,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "99.6"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -221,7 +221,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "4,119,400"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -235,7 +235,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "3,288,708"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -249,7 +249,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "79.8"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -263,7 +263,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "4,051,323"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -277,7 +277,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "3,315,099"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -291,7 +291,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 141; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "81.8"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -305,7 +305,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 203; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "21,177,170"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -319,7 +319,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 203; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "25,200,832"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -333,7 +333,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 203; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "21,177,170"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -347,7 +347,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "17,996,040"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -361,7 +361,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "21,415,288"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -375,7 +375,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "17,996,040"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -389,7 +389,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "11,957,960"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -403,7 +403,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,229,972"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -417,7 +417,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "11,957,960"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -431,7 +431,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,346,492"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -445,7 +445,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "8,742,326"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -459,7 +459,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "7,346,492"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -473,7 +473,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,992,937"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -487,7 +487,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,941,595"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -501,7 +501,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,992,937"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -515,7 +515,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,968,222"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -529,7 +529,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,912,184"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -543,7 +543,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,968,222"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -557,7 +557,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,851,027"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -571,7 +571,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-300dpi-psm6), found "5,772,722"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -585,7 +585,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 204; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,851,027"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -599,7 +599,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "222,183,469.42"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -613,7 +613,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "222,183,469.42"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -627,7 +627,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "111,619,816.95"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -641,7 +641,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "222,183,469"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -655,7 +655,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "28,000,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -669,7 +669,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,657,363.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -683,7 +683,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,657,363.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -697,7 +697,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "12,499,192.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -711,7 +711,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "42,510,290.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -725,7 +725,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "42,510,290.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -739,7 +739,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "12,436,323.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -753,7 +753,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,818,170"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -767,7 +767,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,818,170"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -781,7 +781,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "48,483,827"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -795,7 +795,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "16,642,083"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -809,7 +809,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "48,483,827"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -823,7 +823,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,978,328.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -837,7 +837,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,978,328.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -851,7 +851,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,933,774.20"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -865,7 +865,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,306,888.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -879,7 +879,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,306,888.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -893,7 +893,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "5,335,615.18"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -907,7 +907,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,964,087.10"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -921,7 +921,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,964,087.10"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -935,7 +935,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,232,113.95"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -949,7 +949,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,996,425.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -963,7 +963,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,996,425.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -977,7 +977,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "4,214,338.20"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -991,7 +991,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "3,087,668.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1005,7 +1005,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "3,087,668.00"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1019,7 +1019,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 259; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "3,833,257.60"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1033,7 +1033,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "127,630,708"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1047,7 +1047,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "127,630,708"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1061,7 +1061,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "29,980,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1075,7 +1075,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "29,980,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1089,7 +1089,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "39,869,732"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1103,7 +1103,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "25,458,485"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1117,7 +1117,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,400,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1131,7 +1131,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,381,021"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1145,7 +1145,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,381,021"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1159,7 +1159,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "24,650,354"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1173,7 +1173,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "24,650,354"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1187,7 +1187,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm4), found "111,328,291"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1201,7 +1201,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,618,667"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1215,7 +1215,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "89,957,360"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1229,7 +1229,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,000,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1243,7 +1243,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "11,020,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1257,7 +1257,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "11,020,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1271,7 +1271,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "111,756,241"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1285,7 +1285,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 241; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "6,350,339"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1299,7 +1299,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "659,065,834"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1313,7 +1313,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "37,248,397"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1327,7 +1327,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "659,065,834"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1341,7 +1341,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,080,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1355,7 +1355,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,995,784"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1369,7 +1369,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,995,784"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1383,7 +1383,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,870,425"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1397,7 +1397,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,870,425"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1411,7 +1411,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "13,870,425"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1425,7 +1425,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "273,532,691"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1439,7 +1439,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "14,930,651"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1453,7 +1453,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "248,316,033"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1467,7 +1467,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "102,600,473"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1481,7 +1481,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "15,000,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1495,7 +1495,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "77,611,318"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1509,7 +1509,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "238,887,329"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1523,7 +1523,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "20,000,000"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1537,7 +1537,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "193,735,971"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1551,7 +1551,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "478,356,348"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1565,7 +1565,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "70,836,833"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1579,7 +1579,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "312,133,372"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1593,7 +1593,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "34,098,359"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1607,7 +1607,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "2,099,049"
 - Current state: Provisional: awaiting editorial review
 
 ```json
@@ -1621,7 +1621,7 @@ Each value lists what was stored, where it was read, the text as printed (or as 
 - Page: PDF p. 247; read by page image
 - As printed or read: (no string stored)
 - Other sources, same measure and period: none
-- Machine cross-check: not checkable; The stored copy was not available to the check.
+- Machine cross-check: agree (tesseract-600dpi-psm6), found "33,374,727"
 - Current state: Provisional: awaiting editorial review
 
 ```json

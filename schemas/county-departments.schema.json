@@ -48,6 +48,18 @@
         }
       }
     },
+    "ledger_comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["fy", "measure", "department_table_total", "ledger_value", "ledger_id", "ledger_pdf_page", "independent", "agrees"], "additionalProperties": false,
+        "properties": {
+          "fy": { "$ref": "#/$defs/fy" }, "measure": { "type": "string" },
+          "department_table_total": { "type": "number" }, "ledger_value": { "type": "number" },
+          "ledger_id": { "type": "string" }, "ledger_pdf_page": { "type": "integer" },
+          "independent": { "type": "boolean" }, "agrees": { "type": "boolean" }
+        }
+      }
+    },
     "gaps": {
       "type": "array",
       "items": {
