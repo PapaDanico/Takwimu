@@ -101,3 +101,22 @@ CoB FY 2015/16 annual report (SHA-256 24cdd9e5..., matching the ledger source re
 | kisumu-dept-2015-16-total: exp_to_exchequer_rec_pct | 82.3 | 82.3 | Matches |
 | kisumu-dept-2015-16-total: absorption_rec_pct | 82.3 | 82.3 | Matches |
 | kisumu-dept-2015-16-total: absorption_dev_pct | 45.3 | 45.3 | Matches |
+
+## FY 2014/15 department table (Table 21), added 29 Nov 2026
+
+CoB FY 2014/15 annual report (SHA-256 7e215374..., matching the ledger source record), pp.135-136, 13 departments and the total, read from the page image at 150 dpi. The table prints zeros as 0.00 (kept as zero). All six column sums equal the printed totals exactly. Machine check: 107 agree, 0 disagree, 32 not checkable (zeros and short values).
+
+One printed ratio does not recompute: Finance and Economic Planning, development expenditure to exchequer issues, is printed 84.5%, the same figure as its development absorption rate; the printed amounts give 96.9%. Kept as printed with a note.
+
+Department table against the same report's summary pages (`ledger_comparisons`, kept side by side, not reconciled): the budget and expenditure totals agree with ledger K002, K003, K010 and K011, but the absorption rates differ: the table's totals give 86.7% recurrent and 47.2% development, the summary on p.134 prints 86.6% (K012) and 47.4% (K013).
+
+## Department series: the four summary-page disagreements in one place
+
+| FY | Measure | Department table | Summary page (ledger) |
+|---|---|---|---|
+| 2014/15 | absorption, recurrent | 86.7% | 86.6% (K012, p.134) |
+| 2014/15 | absorption, development | 47.2% | 47.4% (K013, p.134) |
+| 2017/18 | budget, recurrent | 6,389.65 million | 6.38 billion (K062, p.136) |
+| 2017/18 | absorption, recurrent | 90.1% | 90.3% (K074, p.139) |
+
+Neither figure is preferred; both stay published with their page references until an editor reviews them.
