@@ -5,6 +5,8 @@ import KenyaMap from '../KenyaMap';
 import WardMap from '../WardMap';
 import CountyProvisional from './CountyProvisional';
 import CountyNav from './CountyNav';
+import HubGroups from './HubGroups';
+import PageToc from '../PageToc';
 import CountyCite, { ValueFlags } from './Cite';
 import { fmtNum } from '../../lib/format';
 import * as cp from '../../lib/county-pages';
@@ -56,6 +58,9 @@ export default function CountyHub({ slug }) {
         sub={`${m.name} County's budget, spending, own-source revenue, pending bills, audit opinions, population${ind ? ' and social and economic indicators' : ''}, each figure as its official source printed it, with the page it was read from. Where sources differ, both values are shown side by side.`}
         path={`/counties/${slug}/`} shareText={`${m.name} County on Takwimu Kenya`} />
 
+      <HubGroups name={m.name} groups={cp.navGroups(slug)} />
+      {m.pages.includes('brief') ? <p className="asof"><a href={`/reports/${slug}-fiscal-brief.pdf`} download>Download the fiscal brief (PDF, three A4 pages)</a></p> : null}
+      <PageToc items={[['hub-read', 'How to read these pages'], ['hub-latest', 'Latest year held'], ['hub-what', 'What is published'], ...(THEMES[slug] ? [['hub-themes', THEMES[slug].title]] : []), ['hub-not', 'Not yet here'], ['hub-loc', `Where ${m.name} is`]]} />
       <section className="card gold" aria-labelledby="hub-read">
         <h2 id="hub-read">How to read these pages</h2>
         <CountyProvisional counts={counts} datasets={cp.datasets(slug)} full />
@@ -69,7 +74,6 @@ export default function CountyHub({ slug }) {
         </ul>
       </section>
 
-      <nav aria-label={`${m.name} County pages`}><ul className="toc">{cp.nav(slug).slice(1).map(([h, t]) => <li key={h}><Link href={h}>{t}</Link></li>)}</ul></nav>
 
       <section className="card" aria-labelledby="hub-latest">
         <h2 id="hub-latest">Latest year held, every source</h2>

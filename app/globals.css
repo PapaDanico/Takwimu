@@ -718,6 +718,10 @@ details.tableview summary { display: list-item; padding-block: var(--space-1); }
 /* Home: the one main action under the hero intro. */
 .hero-find { margin: var(--space-4) 0 var(--space-2); }
 .hero-find .mini { margin-bottom: var(--space-2); }
+/* The heading names the finder, so its own label is for screen readers only (one visible "find" prompt). */
+.hero-find .finder-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* On phones the county search is the one primary action in view: the header's error link becomes an outline button. */
+@media (max-width: 640px) { .report { background: transparent; color: var(--accent); border: 1px solid var(--accent); } .report:hover { background: var(--accent-soft); } }
 /* Kenya dashboard (live review, 27 Nov 2026): a sticky section menu under the site header, one scrolling row of pills,
    and long detail collapsed into <details class="tableview more">, closed on load and opened for print. */
 .secnav { position: sticky; top: 70px; z-index: 30; padding: var(--space-2) var(--space-3); border: 1px solid var(--rule); border-radius: var(--r-lg); background: color-mix(in srgb, var(--surface) 94%, transparent); backdrop-filter: blur(8px); box-shadow: var(--shadow-card); }
