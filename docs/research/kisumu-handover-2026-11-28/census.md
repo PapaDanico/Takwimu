@@ -9,8 +9,8 @@ Rules: "provisional" is every value with no review record in force (values the d
 | Scope | Values | Provisional | Approved | Rejected | Disputed | Missing any metadata | Distinct source hashes | Nulls with reason | Nulls without reason |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Siaya review scope (16 datasets) | 4122 | 4122 | 0 | 0 | 235 | 466 | 91 | 185 | 57 |
-| Kisumu (published) | 8569 | 8569 | 0 | 0 | 74 | 8238 | 67 | 0 | 10 |
-| All itemised values | 17353 | 17353 | 0 | 0 | 309 | 13366 | 139 | 934 | 67 |
+| Kisumu (published) | 9257 | 9257 | 0 | 0 | 74 | 8926 | 68 | 0 | 10 |
+| All itemised values | 18041 | 18041 | 0 | 0 | 309 | 14054 | 140 | 934 | 67 |
 
 ## 2. Datasets
 
@@ -49,16 +49,16 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | data/counties/kisumu/audit-findings.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2013-2024 | findings 398, same_items 0, gaps 0 |
 | data/counties/kisumu/conflicts.json | conflict register |  | conflicts 38 |
 | data/counties/kisumu/constituencies-geo.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  | features 7 |
-| data/counties/kisumu/departments.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2018-2024 | records 88, checks 368, comparisons 24, ledger_comparisons 12, gaps 2 |
+| data/counties/kisumu/departments.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2014-2024 | records 162, checks 644, comparisons 24, ledger_comparisons 40, gaps 1 |
 | data/counties/kisumu/gcp.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2019-2024 | sources 2, sectors 19, observations 154, revisions 52, gaps 5 |
 | data/counties/kisumu/geography.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2022-2022 | sources 5, constituencies 7, knbs_sub_counties 8, wards 35, crosswalk 35 |
 | data/counties/kisumu/governance.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2021-2022 | sources 2, gaps 3, caveats 3 |
 | data/counties/kisumu/grants.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2018-2024 | records 90, checks 46, gaps 2 |
 | data/counties/kisumu/indicators.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2013-2029 | sources 9, observations 190, conflicts 4, gaps 4 |
-| data/counties/kisumu/machine-checks.json | machine cross-check results |  | checks 8569 |
+| data/counties/kisumu/machine-checks.json | machine cross-check results |  | checks 9257 |
 | data/counties/kisumu/projects.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2018-2024 | documents 6, projects 73, gaps 3 |
-| data/counties/kisumu/review-packs.json | review packs (preparation, not review) | 2013-2029 | entries 8569 |
-| data/counties/kisumu/source-library.json | source register |  | documents 464 |
+| data/counties/kisumu/review-packs.json | review packs (preparation, not review) | 2013-2029 | entries 9257 |
+| data/counties/kisumu/source-library.json | source register |  | documents 465 |
 | data/counties/kisumu/wards-geo.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  | features 35 |
 | data/county.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  |  |
 | data/cpi.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2010-2025 |  |
@@ -101,8 +101,8 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | CLAUDE.md | data/counties-cob.json (47 counties, FY 2021/22-2024/25 | 47, 2021/22, 2024/25 | yes | data/counties-cob.json years |
 | CLAUDE.md | Series must go back 10 years | 10 | yes | data/history.json years, data/cpi.json fiscal_year |
 | CLAUDE.md | Kisumu (042) published | 42, published | yes | lib/county-registry.js |
-| kisumu-coverage.md (current status) | register holds 458 records (171 distinct files, 11 duplicates) | 458, 171, 11 | yes | docs/research/kisumu-2026-11-27/kisumu-sources.json |
-| kisumu-coverage.md (current status) | the generated section is current | current | yes | docs/research/kisumu-2026-11-27/kisumu-coverage.md after "## Current status (generated)" |
+| kisumu-coverage.md (current status) | register holds 459 records (172 distinct files, 11 duplicates) | 459, 172, 11 | yes | docs/research/kisumu-2026-11-27/kisumu-sources.json |
+| kisumu-coverage.md (current status) | the generated section is current | written by this run | yes | docs/research/kisumu-2026-11-27/kisumu-coverage.md after "## Current status (generated)" |
 
 ## 4. Source registers
 
@@ -110,8 +110,8 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | --- | --- |
 | source_library | 253 |
 | source_manifest | 125 |
-| kisumu_register | 458 |
-| kisumu_register_meta_total | 458 |
+| kisumu_register | 459 |
+| kisumu_register_meta_total | 459 |
 | downloads_tsv_rows | 179 |
 | downloads_tsv_http200 | 177 |
 | gap_file_rows_with_hash | 53 |
@@ -121,7 +121,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 - source_library_downloaded_without_hash: 0
 - source_manifest_downloaded_without_hash: 0
 - kisumu_held_without_hash_or_download: 1 (KIWASCO-WEB-2026-11-28)
-- kisumu_held_with_hash_but_no_downloads_row: 4 (KIWASCO-ANNUAL-REPORT-2017, KIWASCO-ANNUAL-REPORT-2019, KIWASCO-TARIFF-PROPOSAL-2026, PBO-COUNTY-FACT-SHEETS-2024)
+- kisumu_held_with_hash_but_no_downloads_row: 5 (COB-COB-REPORT-2019-20, KIWASCO-ANNUAL-REPORT-2017, KIWASCO-ANNUAL-REPORT-2019, KIWASCO-TARIFF-PROPOSAL-2026, PBO-COUNTY-FACT-SHEETS-2024)
 
 ### 4.2 Files with no record
 
@@ -150,7 +150,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 
 ### 4.4 Hashes cited by values
 
-139 distinct document hashes are cited by values: 56 in data/source-manifest.json, 32 only in data/source-library.json, 45 only in the Kisumu register, 3 in none of the three:
+140 distinct document hashes are cited by values: 56 in data/source-manifest.json, 32 only in data/source-library.json, 46 only in the Kisumu register, 3 in none of the three:
 
 - 2bc3d24dac632964: kisumu-governance:IBP-CBTS-2022-KISUMU
 - 44dedfa1d408c04b: kisumu-indicators:KIWASCO-WEB-STORY-2026-11-28
@@ -173,7 +173,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | --- | --- |
 | failed -> failed | 2 |
 | held -> held, no file hash recorded | 1 |
-| held -> held | 189 |
+| held -> held | 190 |
 | link-only -> held (per downloads.tsv) | 2 |
 | link-only -> link-only | 247 |
 | manual-download -> held (per downloads.tsv) | 1 |
@@ -192,12 +192,12 @@ Records whose status has changed since the register line was written:
 
 ### 4.7 kisumu-coverage.md against the register now
 
-- Register size stated: 448; actual: 458.
+- Register size stated: 448; actual: 459.
 - Says "Nothing here is in the repo": yes (the file and the Kisumu data layer are now in the repo).
 
 | URL named in kisumu-coverage.md | Register records | Download log | Good download now |
 | --- | --- | --- | --- |
-| https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/ |  |  | no |
+| https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/ | COB-COB-REPORT-2019-20: held (downloaded 29 Nov 2026 from the public cob.go.ke download link) |  | no |
 | https://internationalbudget.org/wp-content/uploads/Kenya-County-Budget-Transparency-Survey-2022-web.pdf | IBP-CBTS-2022: manual-download (HTTP 403 to curl) | ibp-cbts-2022 HTTP 403 HTML document; ibp-cbts-2022 HTTP 200 PDF | yes |
 | https://nsdcc.go.ke/wp-content/uploads/2024/07/County-Posters_2022.pdf |  | nsdcc-county-posters-2022 HTTP 200 PDF | yes |
 | https://www.kisumu.go.ke/wp-content/uploads/KISUMU-ADP-2026-2027.pdf | COUNTY-ADP-2026-2027: failed; COUNTY-ADP-2026-2027-RETRY: failed | county-adp-2026-2027 HTTP 200 data; county-adp-2026-2027-retry HTTP 200 data | no |
@@ -299,11 +299,20 @@ data/machine-checks.json: 4122 checks; agree 2435, disagree 80, not checkable 16
 
 ### kisumu
 
-data/counties/kisumu/machine-checks.json: 8569 checks; agree 3936, disagree 19, not checkable 4614.
+data/counties/kisumu/machine-checks.json: 9257 checks; agree 4541, disagree 28, not checkable 4688.
 
 | Dataset | Id | Value | Unit | Source | PDF page | First reading (method; as printed) | Second reading (method; result) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | kisumu-abstract | csa24-t1-4-21-kisumu-west-2019 | 1.81 | as printed (see table title) | KNBS-CSA-KISUMU-2024 | 127 | PDF text layer; 1.81 | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 1.81 (as printed (see table title)) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:absorption_dev_pct | 45.3 | % | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 45.3 (%) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:absorption_rec_pct | 82.3 | % | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 82.3 (%) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:budget_dev | 4033.67 | KSh million | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 4033.67 (KSh million) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:budget_rec | 5603.95 | KSh million | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 5603.95 (KSh million) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:exchequer_dev | 1904.56 | KSh million | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 1904.56 (KSh million) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:exchequer_rec | 5599.3 | KSh million | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 5599.3 (KSh million) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:exp_to_exchequer_rec_pct | 82.3 | % | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 82.3 (%) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:expenditure_dev | 1828.67 | KSh million | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 1828.67 (KSh million) in any scale. |
+| kisumu-departments | kisumu-dept-2015-16-total:expenditure_rec | 4611.47 | KSh million | cob-report-2015-16 | 146 | not recorded (page has no text layer; taken as OCR); (not recorded) | tesseract-600dpi-psm4+more; The second method read the page but did not find 4611.47 (KSh million) in any scale. |
 | kisumu-departments | kisumu-dept-2018-19-total:absorption_dev_pct | 57.8 | % | cob-report-2018-19 | 143 | not recorded (page has a text layer; taken as text layer); (not recorded) | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 57.8 (%) in any scale. |
 | kisumu-departments | kisumu-dept-2018-19-total:absorption_rec_pct | 78.7 | % | cob-report-2018-19 | 143 | not recorded (page has a text layer; taken as text layer); (not recorded) | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 78.7 (%) in any scale. |
 | kisumu-departments | kisumu-dept-2018-19-total:budget_dev | 4629 | KSh million | cob-report-2018-19 | 143 | not recorded (page has a text layer; taken as text layer); (not recorded) | tesseract-600dpi-psm6+psm4+more; The second method read the page but did not find 4629 (KSh million) in any scale. |
@@ -337,18 +346,18 @@ data/counties/kisumu/machine-checks.json: 8569 checks; agree 3936, disagree 19, 
 - data/counties/kisumu/audits.json: 14ae1130ef8241dcb7f4fce1a1b6e77d21b9b6efd7e19c6cd82582c857e64f2f
 - data/counties/kisumu/conflicts.json: b49f7faf3bc31234f6fd9f7bb1d6e828c8d548533659ebf74d6ce1cb4bd5502c
 - data/counties/kisumu/constituencies-geo.json: 1dd5d40740e3438e91ef9d2c0ce61e4e7105398c04b283e8c4ac3f85acbc7496
-- data/counties/kisumu/departments.json: 0cf3adf63be1751a1d16d52928ed7eebb60c9bc29259e1f39b0727bc5b0cb714
-- data/counties/kisumu/fiscal-ledger.json: 7e44267ad9ee8cdd38c878e0ff6d22ea664652ffda39be0c3a1292dd4c2fe590
+- data/counties/kisumu/departments.json: dd702e1167eee65aba8e860e0bad3393ed26075fce9e640b8648cf1f934cb78e
+- data/counties/kisumu/fiscal-ledger.json: 1be742ae470951850b9e49c7cd59b16c2fb032807b04e003c16c738c19d2a6a5
 - data/counties/kisumu/gcp.json: cfc8d83d907ed946abe568accc92a6bebcbceed0ebb9357c284cee66b0c899a8
 - data/counties/kisumu/geography.json: 43ea031c26cbd3cc1f54d523f9400223bcdf0d2c51c804e0cb73baa8f9bcc552
 - data/counties/kisumu/governance.json: c2053bff80e1e7aa57d743b22f31155750b1d36f5d5a557b5d58431bf06d76c0
 - data/counties/kisumu/grants.json: badee7cddb4c63790933eff9a2add9819b027a0e73c909bdaf6b6d154af099ec
 - data/counties/kisumu/indicators.json: e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234
-- data/counties/kisumu/machine-checks.json: 4b5dcca747c021ed4177aa91e15537ba1965c2080a80e0f12f366177841831c8
+- data/counties/kisumu/machine-checks.json: 3451747d068352b75f2d450e76c50b4f56e1042ddf81ce5098ac323ab598be14
 - data/counties/kisumu/population.json: 45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6
 - data/counties/kisumu/projects.json: 290695471a55a70dbc957971147769de2cc3188b232be00de5cd834daeb5e5d6
-- data/counties/kisumu/review-packs.json: 5ad3f5aa9a87b79c6ff7666ae505c619acba98cd47670cc7ed606a7f1916179d
-- data/counties/kisumu/source-library.json: 1e349d72d8c1c8ea126f97c1e58a5b16b136faabfdb5e3e2a304c9d98fc7e711
+- data/counties/kisumu/review-packs.json: ca28df0207eeabb60865d2e2387f518fa7ac77e2df445d5304fe4e445da9df55
+- data/counties/kisumu/source-library.json: 3a2e1267d24846270a05fd996417798ec3d6c585dccfc1358a406012b741001a
 - data/counties/kisumu/wards-geo.json: c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6
 - data/county.json: d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5
 - data/cpi.json: 3c91c889abaecd66ab7ad17e96ad2aa81a31f943a585484e6b257e361c4924e1
@@ -391,5 +400,5 @@ data/counties/kisumu/machine-checks.json: 8569 checks; agree 3936, disagree 19, 
 - docs/research/gaps-2026-11-27/D-knbs-files.tsv: 35f02715cd789622aa3c71eab3aabf7865f5f5d39344f03c79b6137360f85c8d
 - docs/research/gaps-2026-11-27/E-files.tsv: c8cd18a86e31846e8c8fbbf49574c814daaa3905f401262d7fa9d7e16edf659c
 - docs/research/kisumu-2026-11-27/downloads.tsv: 6f202aec02ad58f5fffb34aa3824b47ad71c5046dd3f212efc5203ec2dd5df8e
-- docs/research/kisumu-2026-11-27/kisumu-coverage.md: 9da471b32f25f59750d971f42c7a39a61ce6074c6ff48def96767c65a54ca949
-- docs/research/kisumu-2026-11-27/kisumu-sources.json: 293a8e6bff2fb8c0b601c361eeebfd04b22e2c3dbe6f2494f45ef9fd39495136
+- docs/research/kisumu-2026-11-27/kisumu-coverage.md: 9ca72672e1f785bebcd7f2231fe5fdb1f6fe0473b332f069147145fa45e2d2fc
+- docs/research/kisumu-2026-11-27/kisumu-sources.json: 9061ab114785bf81adde14b3b2f0bf32e0c4598dc2cd61461e68599bba5e5959
