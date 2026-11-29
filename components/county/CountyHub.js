@@ -106,7 +106,6 @@ export default function CountyHub({ slug }) {
     ...(m.pages.includes('environment') ? [['Water and environment', <>Station rainfall only; no county average</>]] : []),
     ...(m.pages.includes('social') ? [['Social protection and community services', <>Books borrowed 2023 not in the record set</>]] : []),
     ...(m.pages.includes('safety') ? [['Road safety and communications', <>Counts only; no rates</>]] : []),
-    ...(m.pages.includes('departments') ? [['Budget by department', <>Department tables FY 2014/15-2017/18 and 2019/20 not yet read</>]] : []),
     ...(m.pages.includes('grants') ? [['Grants and partners', <>Grant tables for FY 2014/15 to 2017/18, 2019/20 and 2020/21 not yet read</>]] : []),
     ...(m.pages.includes('projects') ? [['Projects', <>Annual development plans and FY 2019/20 and 2020/21 project tables not yet read</>]] : []),
     ...(m.pages.includes('findings') ? [['Audit findings', <>Reports not yet coded are listed, not estimated</>]] : []),

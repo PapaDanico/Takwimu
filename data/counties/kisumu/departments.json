@@ -1,11 +1,16 @@
 {
  "meta": {
-  "title": "Kisumu County: budget, exchequer, expenditure and absorption by department, FY 2018/19 and FY 2020/21 to 2024/25 (published on /counties/kisumu/departments/)",
+  "title": "Kisumu County: budget, exchequer, expenditure and absorption by department, FY 2014/15 to 2024/25 (published on /counties/kisumu/departments/)",
   "county": "Kisumu",
   "county_code": 42,
   "unit": "KSh million; *_pct columns in per cent as printed",
-  "rule": "One record per department row of the Controller of Budget table, cells as printed. Every cell was read by Claude from the rendered page image (the publisher text layer is OCR with errors and was not used for values). \"-\" printed is kept as null with status \"dash\", never zero. Department names and groupings change between years and are kept as printed; no row is mapped across years. Ratios are the report's own; checks recompute them from the printed amounts but never replace them. 2024/25 prints a revised budget and whole-number percentages; the FY 2018/19 table (added 29 Nov 2026) prints its total row in whole millions, so its column sums are compared within 0.5 million; FY 2020/21 was added the same day. Before FY 2021/22 data/counties-cob.json has no Kisumu row, so the totals are compared with the fiscal ledger in ledger_comparisons (ledger rows taken from the same total row are marked independent: false). Every value is provisional until a reviewer approves it.",
+  "rule": "One record per department row of the Controller of Budget table, cells as printed. Every cell was read by Claude from the rendered page image (the publisher text layer is OCR with errors and was not used for values). \"-\" printed is kept as null with status \"dash\", never zero. Department names and groupings change between years and are kept as printed; no row is mapped across years. Ratios are the report's own; checks recompute them from the printed amounts but never replace them. 2024/25 prints a revised budget and whole-number percentages; the FY 2018/19 table (added 29 Nov 2026) prints its total row in whole millions, so its column sums are compared within 0.5 million; FY 2020/21, 2017/18, 2016/17, 2015/16 (a scanned report, read from the page image) 2014/15 and 2019/20 were added the same day; FY 2014/15 prints zeros as 0.00, kept as zero. FY 2019/20 comes from the CoB report downloaded from cob.go.ke (not a Parliament library copy); its printed development expenditure-to-exchequer ratios mostly do not recompute from its printed amounts, and each such cell carries a note with the computed figure. A printed figure that cannot be right as it stands (for example a lost decimal point that the report's own ratios expose) is kept as text with status \"doubtful\" and no value; its note gives the printed text and what the printed ratios imply. Column sums are not checked where a doubtful cell sits. Before FY 2021/22 data/counties-cob.json has no Kisumu row, so the totals are compared with the fiscal ledger in ledger_comparisons (ledger rows taken from the same total row are marked independent: false). Every value is provisional until a reviewer approves it.",
   "source_ids": [
+   "COB-COB-REPORT-2019-20",
+   "cob-report-2014-15",
+   "cob-report-2015-16",
+   "cob-report-2016-17",
+   "cob-report-2017-18",
    "cob-report-2018-19",
    "cob-report-2020-21",
    "cob-report-2021-22",
@@ -30,9 +35,29 @@
   "absorption_dev_pct": "Absorption rate, development (%)"
  },
  "headers_by_year": {
+  "2014/15": {
+   "budget": "BUDGET ALLOCATION (Kshs. Million)",
+   "exchequer": "EXCHEQUER ISSUES (Kshs.Million)"
+  },
+  "2015/16": {
+   "budget": "Budget Allocation (Kshs.Million)",
+   "exchequer": "Exchequer Issues (Kshs.Million)"
+  },
+  "2016/17": {
+   "budget": "Annual Supplementary Budget Allocation (Kshs.Million)",
+   "exchequer": "Exchequer Issues in FY 2016/17 (Kshs.Million)"
+  },
+  "2017/18": {
+   "budget": "FY 2017/18 Budget Allocation (Kshs. Million)",
+   "exchequer": "Exchequer Issues in FY 2017/18 (Kshs. Million)"
+  },
   "2018/19": {
    "budget": "Budget Allocation (Kshs. Million)",
    "exchequer": "Exchequer Issues (Kshs. Million)"
+  },
+  "2019/20": {
+   "budget": "Budget Allocation (Kshs.Million)",
+   "exchequer": "Exchequer Issues (Kshs.Million)"
   },
   "2020/21": {
    "budget": "Budget Allocation (Kshs. Millions",
@@ -56,6 +81,3221 @@
   }
  },
  "records": [
+  {
+   "id": "kisumu-dept-2014-15-office-of-the-governor-and-county-administration",
+   "fy": "2014/15",
+   "department": "Office of the Governor and County Administration",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 135,
+   "printed_page": 113,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 375.57,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 100.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 375.57,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 2740.32,
+     "status": "printed",
+     "note": "As printed: recurrent expenditure (2,740.32) is 729.6% of the recurrent budget (375.57); the report narrative attributes this to below-the-line IFMIS item codes used to pay personnel emoluments."
+    },
+    "expenditure_dev": {
+     "value": 87.14,
+     "status": "printed",
+     "note": "As printed: development expenditure (87.14) against development exchequer issues printed 0.00."
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 729.6,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "blank",
+     "note": "Left empty on the page (exchequer issues printed 0.00)."
+    },
+    "absorption_rec_pct": {
+     "value": 729.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 87.1,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-finance-and-economic-planning",
+   "fy": "2014/15",
+   "department": "Finance and Economic Planning",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 135,
+   "printed_page": 113,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 856.42,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 1267.87,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 756.42,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 1106.37,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 526.17,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 1071.56,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 69.6,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 84.5,
+     "status": "printed",
+     "note": "As printed (84.5%), the same figure as the development absorption rate; the printed amounts give 96.9% (1,071.56 / 1,106.37). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 61.4,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 84.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-education-gender-youth-culture-sports",
+   "fy": "2014/15",
+   "department": "Education, Gender, Youth, Culture & Sports",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 135,
+   "printed_page": 113,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 94.36,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 320.94,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 94.35,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 161.7,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 62.72,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 98.21,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 66.5,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 60.7,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 66.5,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 30.6,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-health-services",
+   "fy": "2014/15",
+   "department": "Health services",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 135,
+   "printed_page": 113,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 1981.2,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 145.9,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 1981.19,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 59.8,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 504.43,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 25.5,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 25.5,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 0.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-city-of-kisumu",
+   "fy": "2014/15",
+   "department": "City of Kisumu",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 135,
+   "printed_page": 113,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 757.58,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 757.58,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 101.46,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 13.4,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 13.4,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 0.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-transport-and-infrastructure",
+   "fy": "2014/15",
+   "department": "Transport and Infrastructure",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 109.21,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 670.1,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 109.21,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 82.7,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 22.66,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 12.92,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 20.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 15.7,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 20.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 1.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-county-assembly",
+   "fy": "2014/15",
+   "department": "County Assembly",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 371.34,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 371.23,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 295.83,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 79.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 0.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 79.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 0.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-lands-housing-physical-planning",
+   "fy": "2014/15",
+   "department": "Lands, Housing & Physical planning",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 28.59,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 100.85,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 28.59,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 5.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 6.67,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 27.0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 23.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 540.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 23.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 26.8,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-tourism-trade-heritage",
+   "fy": "2014/15",
+   "department": "Tourism, Trade & Heritage",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 64.71,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 67.16,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 64.7,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 39.7,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 15.63,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 24.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 0.5,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 24.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 0.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-water-environment-and-natural-resources",
+   "fy": "2014/15",
+   "department": "Water, Environment and Natural Resources",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 86.83,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 111.8,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 86.78,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 43.8,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 24.75,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 3.39,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 28.5,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 7.7,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 28.5,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 3.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-agriculture-livestock-and-fisheries",
+   "fy": "2014/15",
+   "department": "Agriculture, Livestock and Fisheries",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 298.22,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 10.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 297.25,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 0.8,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 90.2,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 15.0,
+     "status": "printed",
+     "note": "As printed: development expenditure (15.00) exceeds the development budget (10.00) and exchequer issues (0.8), giving the printed 150.0% and 1875%."
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 30.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 1875,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 30.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 150.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-industrialization-enterprise-development",
+   "fy": "2014/15",
+   "department": "Industrialization & Enterprise Development",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 40.74,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 12.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 40.74,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 2.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 7.81,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0.94,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 19.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 47.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 19.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 7.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-energy-mining",
+   "fy": "2014/15",
+   "department": "Energy & Mining",
+   "is_total": false,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 24.21,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 44.4,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 24.21,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 3.5,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 12.51,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 30.0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 51.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 857.1,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 51.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 67.6,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2014-15-total",
+   "fy": "2014/15",
+   "department": "Total",
+   "is_total": true,
+   "source_id": "cob-report-2014-15",
+   "table": "Table 21: Kisumu County, FY 2014/15 Budget and Expenditure by Department",
+   "pdf_page": 136,
+   "printed_page": 114,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 5088.98,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 2851.02,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 4987.82,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 1505.37,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 4411.16,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 1346.36,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 88.4,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 89.4,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 86.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 47.2,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-office-of-the-governor-county-administration",
+   "fy": "2015/16",
+   "department": "Office of the Governor & County Administration",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 391.16,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 235.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 391.16,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 110.81,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 1990.5,
+     "status": "printed",
+     "note": "As printed: recurrent expenditure (1,990.50) is about five times the recurrent budget (391.16), giving the printed 508.9%; the report narrative attributes this to staff costs charged against this vote."
+    },
+    "expenditure_dev": {
+     "value": 217.63,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 508.9,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 196.4,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 508.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 92.6,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-finance-and-planning",
+   "fy": "2015/16",
+   "department": "Finance and Planning",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 793.68,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 1477.26,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 783.87,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 1052.42,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 610.08,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 1076.93,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 77.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 102.3,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 76.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 72.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-agriculture-livestock-fisheries",
+   "fy": "2015/16",
+   "department": "Agriculture, Livestock & Fisheries",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 280.46,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 180.01,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 286.26,
+     "status": "printed",
+     "note": "As printed: exchequer issues (286.26) exceed the recurrent budget (280.46)."
+    },
+    "exchequer_dev": {
+     "value": 89.2,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 156.1,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 31.61,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 54.5,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 35.4,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 55.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 17.6,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-education-gender-culture-sports",
+   "fy": "2015/16",
+   "department": "Education, Gender, Culture & Sports",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 145.3,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 371.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 145.29,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 163.8,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 105.65,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 166.73,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 72.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 101.8,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 72.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 44.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-health-services",
+   "fy": "2015/16",
+   "department": "Health Services",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 2122.99,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 241.71,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 2122.99,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 75.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 802.12,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 74.83,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 37.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 99.8,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 37.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 30.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-tourism-trade-heritage",
+   "fy": "2015/16",
+   "department": "Tourism, Trade & Heritage",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 68.05,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 130.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 68.05,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 43.5,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 17.13,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 47.07,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 25.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 108.2,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 25.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 36.2,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-lands-housing-physical-planning",
+   "fy": "2015/16",
+   "department": "Lands, Housing & Physical Planning",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 27.38,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 252.3,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 27.12,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 10.5,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 3.16,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0.02,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 11.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 0.2,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 11.5,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 0.01,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-roads-transport-public-works",
+   "fy": "2015/16",
+   "department": "Roads, Transport & Public Works",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 113.9,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 484.37,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 113.78,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 109.2,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 97.73,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 74.58,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 85.9,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 68.3,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 85.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 15.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-industrialization-enterprise-development-mining-and-energy",
+   "fy": "2015/16",
+   "department": "Industrialization, Enterprise Development, Mining and Energy",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 78.28,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 232.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 78.28,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 107.5,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 27.86,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 29.03,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 35.6,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 27.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 35.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 12.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-water-environment-natural-resources",
+   "fy": "2015/16",
+   "department": "Water, Environment & Natural Resources",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 107.12,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 210.02,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 107.12,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 62.63,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 54.66,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 43.12,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 51.0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 68.8,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 51.0,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 20.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-communication-information-technology",
+   "fy": "2015/16",
+   "department": "Communication & Information Technology",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 65.91,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 130.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 65.91,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 40.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 24.3,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 49.34,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 36.9,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 123.3,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 36.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 38.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-county-public-service-board",
+   "fy": "2015/16",
+   "department": "County Public Service Board",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 58.96,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 0,
+     "status": "printed",
+     "note": "Printed as 0 (not a dash) in this year; the ratio columns print a dash."
+    },
+    "exchequer_rec": {
+     "value": 58.78,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 44.97,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 76.5,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 76.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-city-of-kisumu",
+   "fy": "2015/16",
+   "department": "City of Kisumu",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 816.86,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 90.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 816.86,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 40.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 205.82,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 17.77,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 25.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 44.4,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 25.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 19.7,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-county-assembly",
+   "fy": "2015/16",
+   "department": "County Assembly",
+   "is_total": false,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 533.9,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 0,
+     "status": "printed",
+     "note": "Printed as 0 (not a dash) in this year; the ratio columns print a dash."
+    },
+    "exchequer_rec": {
+     "value": 533.82,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 471.39,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 88.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 88.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2015-16-total",
+   "fy": "2015/16",
+   "department": "Total",
+   "is_total": true,
+   "source_id": "cob-report-2015-16",
+   "table": "Table 3.51: Kisumu County, FY 2015/16 Budget Performance by Department",
+   "pdf_page": 146,
+   "printed_page": 124,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 5603.95,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 4033.67,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 5599.3,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 1904.56,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 4611.47,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 1828.67,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 82.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 96.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 82.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 45.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-office-of-the-governor-and-county-administration",
+   "fy": "2016/17",
+   "department": "Office of the Governor and County Administration",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 147,
+   "printed_page": 125,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 417.85,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 127.5,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 417.84,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 105.06,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 663.61,
+     "status": "printed",
+     "note": "As printed: recurrent expenditure (663.61) exceeds the recurrent budget (417.85), giving the printed 158.8%; the report narrative repeats 158.8%."
+    },
+    "expenditure_dev": {
+     "value": 127.12,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 158.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 121,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 158.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 99.7,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-finance-and-economic-planning",
+   "fy": "2016/17",
+   "department": "Finance and Economic Planning",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 815.62,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 1499.99,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 809.02,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 872.33,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 569.74,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 1003.55,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 70.4,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 115,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 69.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 66.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-agriculture-livestock-and-fisheries",
+   "fy": "2016/17",
+   "department": "Agriculture, Livestock and Fisheries",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 267.5,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 138.54,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 267.5,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 69.51,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 237.15,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 112.72,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 88.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 162.2,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 88.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 81.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-education-youth-culture-and-social-services",
+   "fy": "2016/17",
+   "department": "Education, Youth, Culture and Social Services",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 378.45,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 47.8,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 353.44,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 87.13,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 354.24,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 79.03,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 100.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 165.3,
+     "status": "printed",
+     "note": "As printed (165.3%), the same figure as the absorption rate in the next column; the printed amounts give 90.7% (79.03 / 87.13). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 93.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 165.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-tourism-trade-and-heritage",
+   "fy": "2016/17",
+   "department": "Tourism, Trade and Heritage",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 73.76,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 79.11,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 73.75,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 65.4,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 50.11,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 59.61,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 67.9,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 91.1,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 67.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 75.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-lands-housing-and-physical-planning",
+   "fy": "2016/17",
+   "department": "Lands, Housing and Physical Planning",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 30.04,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 156.39,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 30.04,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 45,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 16.54,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 74.92,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 55.1,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 166.5,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 55.1,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 47.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-roads-transport-and-public-works",
+   "fy": "2016/17",
+   "department": "Roads, Transport and Public Works",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 119.35,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 628.63,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 119.34,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 153.11,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 107.8,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 204.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 90.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 133.4,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 90.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 32.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-health-services",
+   "fy": "2016/17",
+   "department": "Health Services",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 2388.4,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 96.45,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 2317.57,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 179.66,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 1616.55,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 98.58,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 69.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 54.9,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 67.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 102.2,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-water-environment-natural-resources",
+   "fy": "2016/17",
+   "department": "Water, Environment & Natural Resources",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 152.38,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 118.03,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 152.38,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 133.85,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 128.16,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 76.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 84.1,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 57.4,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 84.1,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 65.1,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-industrialization-enterprise-development-energy-and-mining",
+   "fy": "2016/17",
+   "department": "Industrialization, Enterprise Development, Energy and Mining",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 110.93,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 135.98,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 115.42,
+     "status": "printed",
+     "note": "As printed: exchequer issues (115.42) exceed the recurrent budget (110.93)."
+    },
+    "exchequer_dev": {
+     "value": 92.45,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 89.07,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 57.68,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 77.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 62.4,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 80.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 42.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-communication-information-and-technology",
+   "fy": "2016/17",
+   "department": "Communication, Information and Technology",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 65.11,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 119.82,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 65.11,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 15,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 22.93,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 85.4,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 35.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 569.3,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 35.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 71.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-county-assembly",
+   "fy": "2016/17",
+   "department": "County Assembly",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 654.62,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exchequer_rec": {
+     "value": 654.62,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "expenditure_rec": {
+     "value": 433.59,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 66.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 66.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-city-of-kisumu",
+   "fy": "2016/17",
+   "department": "City of Kisumu",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 709.46,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 16.35,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 737.36,
+     "status": "printed",
+     "note": "As printed: exchequer issues (737.36) exceed the recurrent budget (709.46)."
+    },
+    "exchequer_dev": {
+     "value": 89.88,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 524.86,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 2.86,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 71.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 3.2,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 74,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 17.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-county-public-service-board",
+   "fy": "2016/17",
+   "department": "County Public Service Board",
+   "is_total": false,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 47.15,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exchequer_rec": {
+     "value": 47.15,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "expenditure_rec": {
+     "value": 40.93,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 86.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 86.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2016-17-total",
+   "fy": "2016/17",
+   "department": "Total",
+   "is_total": true,
+   "source_id": "cob-report-2016-17",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2016/17",
+   "pdf_page": 148,
+   "printed_page": 126,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 6230.62,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 3164.59,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 6160.54,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 1908.38,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 4855.28,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 1982.57,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 78.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 103.9,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 77.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 62.6,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-office-of-the-governor-county-administration",
+   "fy": "2017/18",
+   "department": "office of the Governor & County Administration",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": 428.11,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 83.52,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 428.11,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 25.89,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"3562\". The decimal point appears lost: the printed ratios (83.2% of 428.11) imply 356.2."
+    },
+    "expenditure_dev": {
+     "value": 9.22,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 83.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 35.6,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 83.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 11,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-finance-and-planning",
+   "fy": "2017/18",
+   "department": "Finance and Planning",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"6570\". The decimal point appears lost: the printed absorption rate (95.7% = 628.98 / budget) implies 657.0."
+    },
+    "budget_dev": {
+     "value": 978.34,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 650.44,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 422.12,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 628.98,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 458.53,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 96.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 108.6,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 95.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 46.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-agriculture-livestock-fisheries",
+   "fy": "2017/18",
+   "department": "Agriculture, Livestock & Fisheries",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": 276.58,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 134.92,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 276.58,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 38.9,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 153.5,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"517\". Not a lost decimal point alone: the printed ratios (131.3% of 38.90; 37.9% of 134.92) imply about 51.1, not 51.7."
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 55.5,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 131.3,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 55.5,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 37.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-education-youth-gender-culture-sports",
+   "fy": "2017/18",
+   "department": "Education, Youth, Gender, Culture &Sports",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"3545\". The printed absorption rate (87.4% = 309.33 / budget) implies about 353.9; \"3545\" read as 354.5 would give 87.3%."
+    },
+    "budget_dev": {
+     "value": 140.51,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 352.28,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 44.9,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 309.33,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 45.48,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 87.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 101.3,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 87.4,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 32.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-tourism-trade-and-heritage",
+   "fy": "2017/18",
+   "department": "Tourism, Trade and Heritage",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 41.33,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 148.5,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 41.33,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 16.91,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 19.68,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 3.14,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 47.6,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 18.6,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 47.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 2.1,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-lands-housing-and-physical-planning",
+   "fy": "2017/18",
+   "department": "Lands, Housing and Physical Planning",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 26.7,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 169.13,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 26.41,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "expenditure_rec": {
+     "value": 14.75,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 55.9,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "blank",
+     "note": "Left empty on the page (no dash)."
+    },
+    "absorption_rec_pct": {
+     "value": 55.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-roads-transport-and-public-works",
+   "fy": "2017/18",
+   "department": "Roads, Transport and Public Works",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": 175.85,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"4397\". The decimal point appears lost: the printed absorption rate (2.1% = 9.32 / budget) is consistent with 439.7."
+    },
+    "exchequer_rec": {
+     "value": 175.86,
+     "status": "printed",
+     "note": "As printed: exchequer issues (175.86) exceed the recurrent budget (175.85) by 0.01 million."
+    },
+    "exchequer_dev": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"2426\". The printed ratio (3.9% = 9.32 / exchequer) implies about 239; \"2426\" read as 242.6 would give 3.8%."
+    },
+    "expenditure_rec": {
+     "value": 103.32,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 9.32,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 58.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 3.9,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 58.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 2.1,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-health-services",
+   "fy": "2017/18",
+   "department": "Health Services",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": 2740.95,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 145.53,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 2734.28,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 22.75,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 2681.48,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"20\". The printed ratios (8.8% of 22.75; 1.4% of 145.53) imply 2.0, not 20."
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 98.1,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 8.8,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 97.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 1.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-water-environment-natural-resources",
+   "fy": "2017/18",
+   "department": "Water, Environment & Natural Resources",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 141,
+   "printed_page": 120,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 160.11,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 140.81,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 160.11,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 36.53,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 96.99,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 5.6,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 60.6,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 15.3,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 60.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-industrialization-enterprise-development-energy-and-mining",
+   "fy": "2017/18",
+   "department": "Industrialization, Enterprise Development, Energy and Mining",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 100.89,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 263.46,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 100.89,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 10.8,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 62.92,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 14.93,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 62.4,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 138.2,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 62.4,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 5.7,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-communication-information-technology",
+   "fy": "2017/18",
+   "department": "Communication & Information Technology",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 66.75,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 34.51,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 66.75,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 80,
+     "status": "printed",
+     "note": "As printed; no printed ratio tests it (development expenditure is a dash)."
+    },
+    "expenditure_rec": {
+     "value": 31.68,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 47.5,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 47.5,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-county-assembly",
+   "fy": "2017/18",
+   "department": "County Assembly",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 656.62,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exchequer_rec": {
+     "value": 602.52,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "expenditure_rec": {
+     "value": 602.51,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 100,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 91.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-city-of-kisumu",
+   "fy": "2017/18",
+   "department": "City of Kisumu",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"6698\". The decimal point appears lost: the printed ratios (99.2% = 663.82 / budget) imply about 669.2."
+    },
+    "budget_dev": {
+     "value": 146.78,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"6698\". The decimal point appears lost: the printed ratio (99.2% = 663.82 / exchequer) implies about 669.2."
+    },
+    "exchequer_dev": {
+     "value": 146.78,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 663.82,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"708\". The printed ratios (47.7% of 146.78) imply about 70.0; \"708\" read as 70.8 would give 48.2%."
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 99.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 47.7,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 99.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 47.7,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-county-public-service-board",
+   "fy": "2017/18",
+   "department": "County Public Service Board",
+   "is_total": false,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 35.64,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exchequer_rec": {
+     "value": 42.19,
+     "status": "printed",
+     "note": "As printed: exchequer issues (42.19) exceed the recurrent budget (35.64)."
+    },
+    "exchequer_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "expenditure_rec": {
+     "value": 33.35,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 79,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 93.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2017-18-total",
+   "fy": "2017/18",
+   "department": "Total",
+   "is_total": true,
+   "source_id": "cob-report-2017-18",
+   "table": "Table 3.51: Kisumu County, Budget Performance by Department in FY 2017/18",
+   "pdf_page": 142,
+   "printed_page": 121,
+   "read_method": "image",
+   "confidence": 1,
+   "cells": {
+    "budget_rec": {
+     "value": 6389.65,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"2,8257\". Appears to be 2,825.7 with a misplaced separator: the printed absorption rate (23.7% = 669.36 / budget) implies about 2,824, and ledger K063 (p.136) gives 2.84 billion."
+    },
+    "exchequer_rec": {
+     "value": 6326.83,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 1015.66,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": null,
+     "status": "doubtful",
+     "note": "Printed \"5,2649\". Garbled: the printed ratios (91% of 6,326.83; 90.1% of 6,389.65) imply about 5,757, and ledger K072 (p.139) gives 5.76 billion."
+    },
+    "expenditure_dev": {
+     "value": 669.36,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 91,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 65.9,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 90.1,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 23.7,
+     "status": "printed"
+    }
+   }
+  },
   {
    "id": "kisumu-dept-2018-19-agriculture-livestock-and-fisheries",
    "fy": "2018/19",
@@ -867,6 +4107,829 @@
     },
     "absorption_dev_pct": {
      "value": 57.8,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-office-of-the-governor-and-county-administration",
+   "fy": "2019/20",
+   "department": "Office of the Governor and County Administration",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 517.67,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 34.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 506.4,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 7.18,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 439.68,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 86.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 84.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-finance-and-economic-planning",
+   "fy": "2019/20",
+   "department": "Finance and Economic Planning",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 1570.45,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 1731.35,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 1007.8,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 783.86,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 1149.6,
+     "status": "printed",
+     "note": "As printed: recurrent expenditure (1,149.60) exceeds exchequer issues (1,007.80), giving the printed 114.1%."
+    },
+    "expenditure_dev": {
+     "value": 1560.67,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 114.1,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 200.8,
+     "status": "printed",
+     "note": "As printed (200.8%); the printed amounts give 199.1% (1,560.67 / 783.86). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 73.2,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 90.2,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-agriculture-livestock-and-fisheries",
+   "fy": "2019/20",
+   "department": "Agriculture, Livestock and Fisheries",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 237.73,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 167.36,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 227.37,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 152.85,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 220.14,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 116.03,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 96.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 78.9,
+     "status": "printed",
+     "note": "As printed (78.9%); the printed amounts give 75.9% (116.03 / 152.85). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 94.6,
+     "status": "printed",
+     "note": "As printed (94.6%); the printed amounts give 92.6% (220.14 / 237.73). Source inconsistency kept; not corrected."
+    },
+    "absorption_dev_pct": {
+     "value": 69.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-education-human-resource-development-ict",
+   "fy": "2019/20",
+   "department": "Education, Human Resource Development & ICT",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 401.59,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 225.64,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 195.93,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 75.03,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 172.49,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 88.84,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 88.0,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 143.7,
+     "status": "printed",
+     "note": "As printed (143.7%); the printed amounts give 118.4% (88.84 / 75.03). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 43.0,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 39.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-tourism-culture-arts-and-sports",
+   "fy": "2019/20",
+   "department": "Tourism, Culture, Arts and Sports",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 104.56,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 35.5,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 100.62,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 1.5,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 58.15,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 4.11,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 57.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 407.3,
+     "status": "printed",
+     "note": "As printed (407.3%); the printed amounts give 274% (4.11 / 1.50). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 55.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 11.6,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-physical-planning-lands-housing-urban-devel",
+   "fy": "2019/20",
+   "department": "Physical Planning, Lands, Housing & Urban Devel.",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 25.45,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 90.23,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 18.93,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 47.38,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 21.82,
+     "status": "printed",
+     "note": "As printed: recurrent expenditure (21.82) exceeds exchequer issues (18.93), giving the printed 115.3%."
+    },
+    "expenditure_dev": {
+     "value": 47.38,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 115.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 100.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 85.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 52.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-public-works-roads-and-transport",
+   "fy": "2019/20",
+   "department": "Public Works, Roads and Transport",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 176.53,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 455.91,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 168.72,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 261.04,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 114.23,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 193.87,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 67.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 78.0,
+     "status": "printed",
+     "note": "As printed (78%); the printed amounts give 74.3% (193.87 / 261.04). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 64.7,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 42.5,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-health-services",
+   "fy": "2019/20",
+   "department": "Health Services",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 3569.18,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 234.55,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 3310.59,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 129.12,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 3180.19,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 125.32,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 96.1,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 116.6,
+     "status": "printed",
+     "note": "As printed (116.6%); the printed amounts give 97.1% (125.32 / 129.12). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 89.1,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 53.4,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-water-environment-and-natural-resources",
+   "fy": "2019/20",
+   "department": "Water, Environment and Natural Resources",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 78.15,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 228.44,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 61.04,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 19.98,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 46.56,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 117.22,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 76.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 586.7,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 59.6,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 51.3,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-business-co-operatives-and-markets",
+   "fy": "2019/20",
+   "department": "Business, Co-Operatives and Markets",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 31.47,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 156.75,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 28.46,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 52.41,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 19.33,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 45.7,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 67.9,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 191.4,
+     "status": "printed",
+     "note": "As printed (191.4%); the printed amounts give 87.2% (45.70 / 52.41). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 61.4,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 29.2,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-energy-and-industry",
+   "fy": "2019/20",
+   "department": "Energy and Industry",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 51.41,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 71.3,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 51.39,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 3.99,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 25.13,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 9.89,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 48.9,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 436.8,
+     "status": "printed",
+     "note": "As printed (436.8%); the printed amounts give 247.9% (9.89 / 3.99). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 48.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 13.9,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-county-assembly",
+   "fy": "2019/20",
+   "department": "County Assembly",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 696.92,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 20.0,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 696.87,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 12.2,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 695.59,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 12.2,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 99.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 100.0,
+     "status": "printed"
+    },
+    "absorption_rec_pct": {
+     "value": 99.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 61.0,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-city-of-kisumu",
+   "fy": "2019/20",
+   "department": "City of Kisumu",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 620.5,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 635.73,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 620.5,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 593.45,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 566.63,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 58.53,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 91.3,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 10.2,
+     "status": "printed",
+     "note": "As printed (10.2%); the printed amounts give 9.9% (58.53 / 593.45). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 91.3,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 9.2,
+     "status": "printed"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-county-public-service-board",
+   "fy": "2019/20",
+   "department": "County Public Service Board",
+   "is_total": false,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 3,
+   "cells": {
+    "budget_rec": {
+     "value": 47.58,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exchequer_rec": {
+     "value": 44.48,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "expenditure_rec": {
+     "value": 31.31,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": null,
+     "status": "dash"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 70.4,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": null,
+     "status": "dash"
+    },
+    "absorption_rec_pct": {
+     "value": 65.8,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": null,
+     "status": "dash"
+    }
+   }
+  },
+  {
+   "id": "kisumu-dept-2019-20-total",
+   "fy": "2019/20",
+   "department": "Total",
+   "is_total": true,
+   "source_id": "COB-COB-REPORT-2019-20",
+   "table": "Table 3-84: Kisumu County, Budget Performance by Department for FY 2019/20",
+   "pdf_page": 171,
+   "printed_page": 152,
+   "read_method": "image",
+   "confidence": 2,
+   "cells": {
+    "budget_rec": {
+     "value": 8129.21,
+     "status": "printed"
+    },
+    "budget_dev": {
+     "value": 4086.75,
+     "status": "printed"
+    },
+    "exchequer_rec": {
+     "value": 7039.11,
+     "status": "printed"
+    },
+    "exchequer_dev": {
+     "value": 2140.0,
+     "status": "printed"
+    },
+    "expenditure_rec": {
+     "value": 6740.83,
+     "status": "printed"
+    },
+    "expenditure_dev": {
+     "value": 2379.77,
+     "status": "printed"
+    },
+    "exp_to_exchequer_rec_pct": {
+     "value": 95.8,
+     "status": "printed"
+    },
+    "exp_to_exchequer_dev_pct": {
+     "value": 117.8,
+     "status": "printed",
+     "note": "As printed (117.8%); the printed amounts give 111.2% (2,379.77 / 2,140.00). Source inconsistency kept; not corrected."
+    },
+    "absorption_rec_pct": {
+     "value": 82.9,
+     "status": "printed"
+    },
+    "absorption_dev_pct": {
+     "value": 58.2,
      "status": "printed"
     }
    }
@@ -4821,6 +8884,1504 @@
  ],
  "checks": [
   {
+   "fy": "2014/15",
+   "check": "sum of departments, budget_rec",
+   "computed": 5088.98,
+   "printed": 5088.98,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "sum of departments, budget_dev",
+   "computed": 2851.02,
+   "printed": 2851.02,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "sum of departments, exchequer_rec",
+   "computed": 4987.82,
+   "printed": 4987.82,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "sum of departments, exchequer_dev",
+   "computed": 1505.37,
+   "printed": 1505.37,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "sum of departments, expenditure_rec",
+   "computed": 4411.16,
+   "printed": 4411.16,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "sum of departments, expenditure_dev",
+   "computed": 1346.36,
+   "printed": 1346.36,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Office of the Governor and County Administration: exp_to_exchequer_rec_pct",
+   "computed": 729.6,
+   "printed": 729.6,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Office of the Governor and County Administration: absorption_rec_pct",
+   "computed": 729.6,
+   "printed": 729.6,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Office of the Governor and County Administration: absorption_dev_pct",
+   "computed": 87.1,
+   "printed": 87.1,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Finance and Economic Planning: exp_to_exchequer_rec_pct",
+   "computed": 69.6,
+   "printed": 69.6,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Finance and Economic Planning: exp_to_exchequer_dev_pct",
+   "computed": 96.9,
+   "printed": 84.5,
+   "agrees": false
+  },
+  {
+   "fy": "2014/15",
+   "check": "Finance and Economic Planning: absorption_rec_pct",
+   "computed": 61.4,
+   "printed": 61.4,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Finance and Economic Planning: absorption_dev_pct",
+   "computed": 84.5,
+   "printed": 84.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Education, Gender, Youth, Culture & Sports: exp_to_exchequer_rec_pct",
+   "computed": 66.5,
+   "printed": 66.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Education, Gender, Youth, Culture & Sports: exp_to_exchequer_dev_pct",
+   "computed": 60.7,
+   "printed": 60.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Education, Gender, Youth, Culture & Sports: absorption_rec_pct",
+   "computed": 66.5,
+   "printed": 66.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Education, Gender, Youth, Culture & Sports: absorption_dev_pct",
+   "computed": 30.6,
+   "printed": 30.6,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Health services: exp_to_exchequer_rec_pct",
+   "computed": 25.5,
+   "printed": 25.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Health services: absorption_rec_pct",
+   "computed": 25.5,
+   "printed": 25.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "City of Kisumu: exp_to_exchequer_rec_pct",
+   "computed": 13.4,
+   "printed": 13.4,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "City of Kisumu: absorption_rec_pct",
+   "computed": 13.4,
+   "printed": 13.4,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Transport and Infrastructure: exp_to_exchequer_rec_pct",
+   "computed": 20.7,
+   "printed": 20.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Transport and Infrastructure: exp_to_exchequer_dev_pct",
+   "computed": 15.6,
+   "printed": 15.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Transport and Infrastructure: absorption_rec_pct",
+   "computed": 20.7,
+   "printed": 20.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Transport and Infrastructure: absorption_dev_pct",
+   "computed": 1.9,
+   "printed": 1.9,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "County Assembly: exp_to_exchequer_rec_pct",
+   "computed": 79.7,
+   "printed": 79.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "County Assembly: absorption_rec_pct",
+   "computed": 79.7,
+   "printed": 79.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Lands, Housing & Physical planning: exp_to_exchequer_rec_pct",
+   "computed": 23.3,
+   "printed": 23.3,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Lands, Housing & Physical planning: exp_to_exchequer_dev_pct",
+   "computed": 540.0,
+   "printed": 540.0,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Lands, Housing & Physical planning: absorption_rec_pct",
+   "computed": 23.3,
+   "printed": 23.3,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Lands, Housing & Physical planning: absorption_dev_pct",
+   "computed": 26.8,
+   "printed": 26.8,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Tourism, Trade & Heritage: exp_to_exchequer_rec_pct",
+   "computed": 24.2,
+   "printed": 24.2,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Tourism, Trade & Heritage: exp_to_exchequer_dev_pct",
+   "computed": 0.5,
+   "printed": 0.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Tourism, Trade & Heritage: absorption_rec_pct",
+   "computed": 24.2,
+   "printed": 24.2,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Tourism, Trade & Heritage: absorption_dev_pct",
+   "computed": 0.3,
+   "printed": 0.3,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Water, Environment and Natural Resources: exp_to_exchequer_rec_pct",
+   "computed": 28.5,
+   "printed": 28.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Water, Environment and Natural Resources: exp_to_exchequer_dev_pct",
+   "computed": 7.7,
+   "printed": 7.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Water, Environment and Natural Resources: absorption_rec_pct",
+   "computed": 28.5,
+   "printed": 28.5,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Water, Environment and Natural Resources: absorption_dev_pct",
+   "computed": 3.0,
+   "printed": 3.0,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Agriculture, Livestock and Fisheries: exp_to_exchequer_rec_pct",
+   "computed": 30.3,
+   "printed": 30.3,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Agriculture, Livestock and Fisheries: exp_to_exchequer_dev_pct",
+   "computed": 1875.0,
+   "printed": 1875,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Agriculture, Livestock and Fisheries: absorption_rec_pct",
+   "computed": 30.2,
+   "printed": 30.2,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Agriculture, Livestock and Fisheries: absorption_dev_pct",
+   "computed": 150.0,
+   "printed": 150.0,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Industrialization & Enterprise Development: exp_to_exchequer_rec_pct",
+   "computed": 19.2,
+   "printed": 19.2,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Industrialization & Enterprise Development: exp_to_exchequer_dev_pct",
+   "computed": 47.0,
+   "printed": 47.0,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Industrialization & Enterprise Development: absorption_rec_pct",
+   "computed": 19.2,
+   "printed": 19.2,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Industrialization & Enterprise Development: absorption_dev_pct",
+   "computed": 7.8,
+   "printed": 7.9,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Energy & Mining: exp_to_exchequer_rec_pct",
+   "computed": 51.7,
+   "printed": 51.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Energy & Mining: exp_to_exchequer_dev_pct",
+   "computed": 857.1,
+   "printed": 857.1,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Energy & Mining: absorption_rec_pct",
+   "computed": 51.7,
+   "printed": 51.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Energy & Mining: absorption_dev_pct",
+   "computed": 67.6,
+   "printed": 67.6,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Total: exp_to_exchequer_rec_pct",
+   "computed": 88.4,
+   "printed": 88.4,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Total: exp_to_exchequer_dev_pct",
+   "computed": 89.4,
+   "printed": 89.4,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Total: absorption_rec_pct",
+   "computed": 86.7,
+   "printed": 86.7,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "check": "Total: absorption_dev_pct",
+   "computed": 47.2,
+   "printed": 47.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "sum of departments, budget_rec",
+   "computed": 5603.95,
+   "printed": 5603.95,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "sum of departments, budget_dev",
+   "computed": 4033.67,
+   "printed": 4033.67,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "sum of departments, exchequer_rec",
+   "computed": 5599.29,
+   "printed": 5599.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "sum of departments, exchequer_dev",
+   "computed": 1904.56,
+   "printed": 1904.56,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "sum of departments, expenditure_rec",
+   "computed": 4611.47,
+   "printed": 4611.47,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "sum of departments, expenditure_dev",
+   "computed": 1828.66,
+   "printed": 1828.67,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Office of the Governor & County Administration: exp_to_exchequer_rec_pct",
+   "computed": 508.9,
+   "printed": 508.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Office of the Governor & County Administration: exp_to_exchequer_dev_pct",
+   "computed": 196.4,
+   "printed": 196.4,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Office of the Governor & County Administration: absorption_rec_pct",
+   "computed": 508.9,
+   "printed": 508.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Office of the Governor & County Administration: absorption_dev_pct",
+   "computed": 92.6,
+   "printed": 92.6,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Finance and Planning: exp_to_exchequer_rec_pct",
+   "computed": 77.8,
+   "printed": 77.8,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Finance and Planning: exp_to_exchequer_dev_pct",
+   "computed": 102.3,
+   "printed": 102.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Finance and Planning: absorption_rec_pct",
+   "computed": 76.9,
+   "printed": 76.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Finance and Planning: absorption_dev_pct",
+   "computed": 72.9,
+   "printed": 72.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Agriculture, Livestock & Fisheries: exp_to_exchequer_rec_pct",
+   "computed": 54.5,
+   "printed": 54.5,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Agriculture, Livestock & Fisheries: exp_to_exchequer_dev_pct",
+   "computed": 35.4,
+   "printed": 35.4,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Agriculture, Livestock & Fisheries: absorption_rec_pct",
+   "computed": 55.7,
+   "printed": 55.7,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Agriculture, Livestock & Fisheries: absorption_dev_pct",
+   "computed": 17.6,
+   "printed": 17.6,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Education, Gender, Culture & Sports: exp_to_exchequer_rec_pct",
+   "computed": 72.7,
+   "printed": 72.7,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Education, Gender, Culture & Sports: exp_to_exchequer_dev_pct",
+   "computed": 101.8,
+   "printed": 101.8,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Education, Gender, Culture & Sports: absorption_rec_pct",
+   "computed": 72.7,
+   "printed": 72.7,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Education, Gender, Culture & Sports: absorption_dev_pct",
+   "computed": 44.9,
+   "printed": 44.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Health Services: exp_to_exchequer_rec_pct",
+   "computed": 37.8,
+   "printed": 37.8,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Health Services: exp_to_exchequer_dev_pct",
+   "computed": 99.8,
+   "printed": 99.8,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Health Services: absorption_rec_pct",
+   "computed": 37.8,
+   "printed": 37.8,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Health Services: absorption_dev_pct",
+   "computed": 31.0,
+   "printed": 30.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Tourism, Trade & Heritage: exp_to_exchequer_rec_pct",
+   "computed": 25.2,
+   "printed": 25.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Tourism, Trade & Heritage: exp_to_exchequer_dev_pct",
+   "computed": 108.2,
+   "printed": 108.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Tourism, Trade & Heritage: absorption_rec_pct",
+   "computed": 25.2,
+   "printed": 25.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Tourism, Trade & Heritage: absorption_dev_pct",
+   "computed": 36.2,
+   "printed": 36.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Lands, Housing & Physical Planning: exp_to_exchequer_rec_pct",
+   "computed": 11.7,
+   "printed": 11.7,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Lands, Housing & Physical Planning: exp_to_exchequer_dev_pct",
+   "computed": 0.2,
+   "printed": 0.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Lands, Housing & Physical Planning: absorption_rec_pct",
+   "computed": 11.5,
+   "printed": 11.5,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Lands, Housing & Physical Planning: absorption_dev_pct",
+   "computed": 0.0,
+   "printed": 0.01,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Roads, Transport & Public Works: exp_to_exchequer_rec_pct",
+   "computed": 85.9,
+   "printed": 85.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Roads, Transport & Public Works: exp_to_exchequer_dev_pct",
+   "computed": 68.3,
+   "printed": 68.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Roads, Transport & Public Works: absorption_rec_pct",
+   "computed": 85.8,
+   "printed": 85.8,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Roads, Transport & Public Works: absorption_dev_pct",
+   "computed": 15.4,
+   "printed": 15.4,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Industrialization, Enterprise Development, Mining and Energy: exp_to_exchequer_rec_pct",
+   "computed": 35.6,
+   "printed": 35.6,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Industrialization, Enterprise Development, Mining and Energy: exp_to_exchequer_dev_pct",
+   "computed": 27.0,
+   "printed": 27.0,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Industrialization, Enterprise Development, Mining and Energy: absorption_rec_pct",
+   "computed": 35.6,
+   "printed": 35.6,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Industrialization, Enterprise Development, Mining and Energy: absorption_dev_pct",
+   "computed": 12.5,
+   "printed": 12.5,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Water, Environment & Natural Resources: exp_to_exchequer_rec_pct",
+   "computed": 51.0,
+   "printed": 51.0,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Water, Environment & Natural Resources: exp_to_exchequer_dev_pct",
+   "computed": 68.8,
+   "printed": 68.8,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Water, Environment & Natural Resources: absorption_rec_pct",
+   "computed": 51.0,
+   "printed": 51.0,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Water, Environment & Natural Resources: absorption_dev_pct",
+   "computed": 20.5,
+   "printed": 20.5,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Communication & Information Technology: exp_to_exchequer_rec_pct",
+   "computed": 36.9,
+   "printed": 36.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Communication & Information Technology: exp_to_exchequer_dev_pct",
+   "computed": 123.4,
+   "printed": 123.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Communication & Information Technology: absorption_rec_pct",
+   "computed": 36.9,
+   "printed": 36.9,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Communication & Information Technology: absorption_dev_pct",
+   "computed": 38.0,
+   "printed": 38.0,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "County Public Service Board: exp_to_exchequer_rec_pct",
+   "computed": 76.5,
+   "printed": 76.5,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "County Public Service Board: absorption_rec_pct",
+   "computed": 76.3,
+   "printed": 76.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "City of Kisumu: exp_to_exchequer_rec_pct",
+   "computed": 25.2,
+   "printed": 25.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "City of Kisumu: exp_to_exchequer_dev_pct",
+   "computed": 44.4,
+   "printed": 44.4,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "City of Kisumu: absorption_rec_pct",
+   "computed": 25.2,
+   "printed": 25.2,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "City of Kisumu: absorption_dev_pct",
+   "computed": 19.7,
+   "printed": 19.7,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "County Assembly: exp_to_exchequer_rec_pct",
+   "computed": 88.3,
+   "printed": 88.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "County Assembly: absorption_rec_pct",
+   "computed": 88.3,
+   "printed": 88.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Total: exp_to_exchequer_rec_pct",
+   "computed": 82.4,
+   "printed": 82.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Total: exp_to_exchequer_dev_pct",
+   "computed": 96.0,
+   "printed": 96.0,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Total: absorption_rec_pct",
+   "computed": 82.3,
+   "printed": 82.3,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "check": "Total: absorption_dev_pct",
+   "computed": 45.3,
+   "printed": 45.3,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "sum of departments, budget_rec",
+   "computed": 6230.62,
+   "printed": 6230.62,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "sum of departments, budget_dev",
+   "computed": 3164.59,
+   "printed": 3164.59,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "sum of departments, exchequer_rec",
+   "computed": 6160.54,
+   "printed": 6160.54,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "sum of departments, exchequer_dev",
+   "computed": 1908.38,
+   "printed": 1908.38,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "sum of departments, expenditure_rec",
+   "computed": 4855.28,
+   "printed": 4855.28,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "sum of departments, expenditure_dev",
+   "computed": 1982.57,
+   "printed": 1982.57,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Office of the Governor and County Administration: exp_to_exchequer_rec_pct",
+   "computed": 158.8,
+   "printed": 158.8,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Office of the Governor and County Administration: exp_to_exchequer_dev_pct",
+   "computed": 121.0,
+   "printed": 121,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Office of the Governor and County Administration: absorption_rec_pct",
+   "computed": 158.8,
+   "printed": 158.8,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Office of the Governor and County Administration: absorption_dev_pct",
+   "computed": 99.7,
+   "printed": 99.7,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Finance and Economic Planning: exp_to_exchequer_rec_pct",
+   "computed": 70.4,
+   "printed": 70.4,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Finance and Economic Planning: exp_to_exchequer_dev_pct",
+   "computed": 115.0,
+   "printed": 115,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Finance and Economic Planning: absorption_rec_pct",
+   "computed": 69.9,
+   "printed": 69.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Finance and Economic Planning: absorption_dev_pct",
+   "computed": 66.9,
+   "printed": 66.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Agriculture, Livestock and Fisheries: exp_to_exchequer_rec_pct",
+   "computed": 88.7,
+   "printed": 88.7,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Agriculture, Livestock and Fisheries: exp_to_exchequer_dev_pct",
+   "computed": 162.2,
+   "printed": 162.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Agriculture, Livestock and Fisheries: absorption_rec_pct",
+   "computed": 88.7,
+   "printed": 88.7,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Agriculture, Livestock and Fisheries: absorption_dev_pct",
+   "computed": 81.4,
+   "printed": 81.4,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Education, Youth, Culture and Social Services: exp_to_exchequer_rec_pct",
+   "computed": 100.2,
+   "printed": 100.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Education, Youth, Culture and Social Services: exp_to_exchequer_dev_pct",
+   "computed": 90.7,
+   "printed": 165.3,
+   "agrees": false
+  },
+  {
+   "fy": "2016/17",
+   "check": "Education, Youth, Culture and Social Services: absorption_rec_pct",
+   "computed": 93.6,
+   "printed": 93.6,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Education, Youth, Culture and Social Services: absorption_dev_pct",
+   "computed": 165.3,
+   "printed": 165.3,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Tourism, Trade and Heritage: exp_to_exchequer_rec_pct",
+   "computed": 67.9,
+   "printed": 67.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Tourism, Trade and Heritage: exp_to_exchequer_dev_pct",
+   "computed": 91.1,
+   "printed": 91.1,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Tourism, Trade and Heritage: absorption_rec_pct",
+   "computed": 67.9,
+   "printed": 67.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Tourism, Trade and Heritage: absorption_dev_pct",
+   "computed": 75.4,
+   "printed": 75.4,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Lands, Housing and Physical Planning: exp_to_exchequer_rec_pct",
+   "computed": 55.1,
+   "printed": 55.1,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Lands, Housing and Physical Planning: exp_to_exchequer_dev_pct",
+   "computed": 166.5,
+   "printed": 166.5,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Lands, Housing and Physical Planning: absorption_rec_pct",
+   "computed": 55.1,
+   "printed": 55.1,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Lands, Housing and Physical Planning: absorption_dev_pct",
+   "computed": 47.9,
+   "printed": 47.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Roads, Transport and Public Works: exp_to_exchequer_rec_pct",
+   "computed": 90.3,
+   "printed": 90.3,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Roads, Transport and Public Works: exp_to_exchequer_dev_pct",
+   "computed": 133.4,
+   "printed": 133.4,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Roads, Transport and Public Works: absorption_rec_pct",
+   "computed": 90.3,
+   "printed": 90.3,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Roads, Transport and Public Works: absorption_dev_pct",
+   "computed": 32.5,
+   "printed": 32.5,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Health Services: exp_to_exchequer_rec_pct",
+   "computed": 69.8,
+   "printed": 69.8,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Health Services: exp_to_exchequer_dev_pct",
+   "computed": 54.9,
+   "printed": 54.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Health Services: absorption_rec_pct",
+   "computed": 67.7,
+   "printed": 67.7,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Health Services: absorption_dev_pct",
+   "computed": 102.2,
+   "printed": 102.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Water, Environment & Natural Resources: exp_to_exchequer_rec_pct",
+   "computed": 84.1,
+   "printed": 84.1,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Water, Environment & Natural Resources: exp_to_exchequer_dev_pct",
+   "computed": 57.4,
+   "printed": 57.4,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Water, Environment & Natural Resources: absorption_rec_pct",
+   "computed": 84.1,
+   "printed": 84.1,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Water, Environment & Natural Resources: absorption_dev_pct",
+   "computed": 65.1,
+   "printed": 65.1,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: exp_to_exchequer_rec_pct",
+   "computed": 77.2,
+   "printed": 77.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: exp_to_exchequer_dev_pct",
+   "computed": 62.4,
+   "printed": 62.4,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: absorption_rec_pct",
+   "computed": 80.3,
+   "printed": 80.3,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: absorption_dev_pct",
+   "computed": 42.4,
+   "printed": 42.4,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Communication, Information and Technology: exp_to_exchequer_rec_pct",
+   "computed": 35.2,
+   "printed": 35.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Communication, Information and Technology: exp_to_exchequer_dev_pct",
+   "computed": 569.3,
+   "printed": 569.3,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Communication, Information and Technology: absorption_rec_pct",
+   "computed": 35.2,
+   "printed": 35.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Communication, Information and Technology: absorption_dev_pct",
+   "computed": 71.3,
+   "printed": 71.3,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "County Assembly: exp_to_exchequer_rec_pct",
+   "computed": 66.2,
+   "printed": 66.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "County Assembly: absorption_rec_pct",
+   "computed": 66.2,
+   "printed": 66.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "City of Kisumu: exp_to_exchequer_rec_pct",
+   "computed": 71.2,
+   "printed": 71.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "City of Kisumu: exp_to_exchequer_dev_pct",
+   "computed": 3.2,
+   "printed": 3.2,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "City of Kisumu: absorption_rec_pct",
+   "computed": 74.0,
+   "printed": 74,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "City of Kisumu: absorption_dev_pct",
+   "computed": 17.5,
+   "printed": 17.5,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "County Public Service Board: exp_to_exchequer_rec_pct",
+   "computed": 86.8,
+   "printed": 86.8,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "County Public Service Board: absorption_rec_pct",
+   "computed": 86.8,
+   "printed": 86.8,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Total: exp_to_exchequer_rec_pct",
+   "computed": 78.8,
+   "printed": 78.8,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Total: exp_to_exchequer_dev_pct",
+   "computed": 103.9,
+   "printed": 103.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Total: absorption_rec_pct",
+   "computed": 77.9,
+   "printed": 77.9,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "check": "Total: absorption_dev_pct",
+   "computed": 62.6,
+   "printed": 62.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "office of the Governor & County Administration: exp_to_exchequer_dev_pct",
+   "computed": 35.6,
+   "printed": 35.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "office of the Governor & County Administration: absorption_dev_pct",
+   "computed": 11.0,
+   "printed": 11,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Finance and Planning: exp_to_exchequer_rec_pct",
+   "computed": 96.7,
+   "printed": 96.7,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Finance and Planning: exp_to_exchequer_dev_pct",
+   "computed": 108.6,
+   "printed": 108.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Finance and Planning: absorption_dev_pct",
+   "computed": 46.9,
+   "printed": 46.9,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Agriculture, Livestock & Fisheries: exp_to_exchequer_rec_pct",
+   "computed": 55.5,
+   "printed": 55.5,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Agriculture, Livestock & Fisheries: absorption_rec_pct",
+   "computed": 55.5,
+   "printed": 55.5,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Education, Youth, Gender, Culture &Sports: exp_to_exchequer_rec_pct",
+   "computed": 87.8,
+   "printed": 87.8,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Education, Youth, Gender, Culture &Sports: exp_to_exchequer_dev_pct",
+   "computed": 101.3,
+   "printed": 101.3,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Education, Youth, Gender, Culture &Sports: absorption_dev_pct",
+   "computed": 32.4,
+   "printed": 32.4,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Tourism, Trade and Heritage: exp_to_exchequer_rec_pct",
+   "computed": 47.6,
+   "printed": 47.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Tourism, Trade and Heritage: exp_to_exchequer_dev_pct",
+   "computed": 18.6,
+   "printed": 18.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Tourism, Trade and Heritage: absorption_rec_pct",
+   "computed": 47.6,
+   "printed": 47.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Tourism, Trade and Heritage: absorption_dev_pct",
+   "computed": 2.1,
+   "printed": 2.1,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Lands, Housing and Physical Planning: exp_to_exchequer_rec_pct",
+   "computed": 55.9,
+   "printed": 55.9,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Lands, Housing and Physical Planning: absorption_rec_pct",
+   "computed": 55.2,
+   "printed": 55.3,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Roads, Transport and Public Works: exp_to_exchequer_rec_pct",
+   "computed": 58.8,
+   "printed": 58.8,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Roads, Transport and Public Works: absorption_rec_pct",
+   "computed": 58.8,
+   "printed": 58.8,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Health Services: exp_to_exchequer_rec_pct",
+   "computed": 98.1,
+   "printed": 98.1,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Health Services: absorption_rec_pct",
+   "computed": 97.8,
+   "printed": 97.8,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Water, Environment & Natural Resources: exp_to_exchequer_rec_pct",
+   "computed": 60.6,
+   "printed": 60.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Water, Environment & Natural Resources: exp_to_exchequer_dev_pct",
+   "computed": 15.3,
+   "printed": 15.3,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Water, Environment & Natural Resources: absorption_rec_pct",
+   "computed": 60.6,
+   "printed": 60.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Water, Environment & Natural Resources: absorption_dev_pct",
+   "computed": 4.0,
+   "printed": 4,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: exp_to_exchequer_rec_pct",
+   "computed": 62.4,
+   "printed": 62.4,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: exp_to_exchequer_dev_pct",
+   "computed": 138.2,
+   "printed": 138.2,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: absorption_rec_pct",
+   "computed": 62.4,
+   "printed": 62.4,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Industrialization, Enterprise Development, Energy and Mining: absorption_dev_pct",
+   "computed": 5.7,
+   "printed": 5.7,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Communication & Information Technology: exp_to_exchequer_rec_pct",
+   "computed": 47.5,
+   "printed": 47.5,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Communication & Information Technology: absorption_rec_pct",
+   "computed": 47.5,
+   "printed": 47.5,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "County Assembly: exp_to_exchequer_rec_pct",
+   "computed": 100.0,
+   "printed": 100,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "County Assembly: absorption_rec_pct",
+   "computed": 91.8,
+   "printed": 91.8,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "County Public Service Board: exp_to_exchequer_rec_pct",
+   "computed": 79.0,
+   "printed": 79,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "County Public Service Board: absorption_rec_pct",
+   "computed": 93.6,
+   "printed": 93.6,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "check": "Total: exp_to_exchequer_dev_pct",
+   "computed": 65.9,
+   "printed": 65.9,
+   "agrees": true
+  },
+  {
    "fy": "2018/19",
    "check": "sum of departments, budget_rec",
    "computed": 7246.42,
@@ -5252,6 +10813,440 @@
    "check": "Total: absorption_dev_pct",
    "computed": 57.8,
    "printed": 57.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "sum of departments, budget_rec",
+   "computed": 8129.19,
+   "printed": 8129.21,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "sum of departments, budget_dev",
+   "computed": 4086.76,
+   "printed": 4086.75,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "sum of departments, exchequer_rec",
+   "computed": 7039.1,
+   "printed": 7039.11,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "sum of departments, exchequer_dev",
+   "computed": 2139.99,
+   "printed": 2140.0,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "sum of departments, expenditure_rec",
+   "computed": 6740.85,
+   "printed": 6740.83,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "sum of departments, expenditure_dev",
+   "computed": 2379.76,
+   "printed": 2379.77,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Office of the Governor and County Administration: exp_to_exchequer_rec_pct",
+   "computed": 86.8,
+   "printed": 86.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Office of the Governor and County Administration: absorption_rec_pct",
+   "computed": 84.9,
+   "printed": 84.9,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Finance and Economic Planning: exp_to_exchequer_rec_pct",
+   "computed": 114.1,
+   "printed": 114.1,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Finance and Economic Planning: exp_to_exchequer_dev_pct",
+   "computed": 199.1,
+   "printed": 200.8,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Finance and Economic Planning: absorption_rec_pct",
+   "computed": 73.2,
+   "printed": 73.2,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Finance and Economic Planning: absorption_dev_pct",
+   "computed": 90.1,
+   "printed": 90.2,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Agriculture, Livestock and Fisheries: exp_to_exchequer_rec_pct",
+   "computed": 96.8,
+   "printed": 96.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Agriculture, Livestock and Fisheries: exp_to_exchequer_dev_pct",
+   "computed": 75.9,
+   "printed": 78.9,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Agriculture, Livestock and Fisheries: absorption_rec_pct",
+   "computed": 92.6,
+   "printed": 94.6,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Agriculture, Livestock and Fisheries: absorption_dev_pct",
+   "computed": 69.3,
+   "printed": 69.3,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Education, Human Resource Development & ICT: exp_to_exchequer_rec_pct",
+   "computed": 88.0,
+   "printed": 88.0,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Education, Human Resource Development & ICT: exp_to_exchequer_dev_pct",
+   "computed": 118.4,
+   "printed": 143.7,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Education, Human Resource Development & ICT: absorption_rec_pct",
+   "computed": 43.0,
+   "printed": 43.0,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Education, Human Resource Development & ICT: absorption_dev_pct",
+   "computed": 39.4,
+   "printed": 39.4,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Tourism, Culture, Arts and Sports: exp_to_exchequer_rec_pct",
+   "computed": 57.8,
+   "printed": 57.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Tourism, Culture, Arts and Sports: exp_to_exchequer_dev_pct",
+   "computed": 274.0,
+   "printed": 407.3,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Tourism, Culture, Arts and Sports: absorption_rec_pct",
+   "computed": 55.6,
+   "printed": 55.6,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Tourism, Culture, Arts and Sports: absorption_dev_pct",
+   "computed": 11.6,
+   "printed": 11.6,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Physical Planning, Lands, Housing & Urban Devel.: exp_to_exchequer_rec_pct",
+   "computed": 115.3,
+   "printed": 115.3,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Physical Planning, Lands, Housing & Urban Devel.: exp_to_exchequer_dev_pct",
+   "computed": 100.0,
+   "printed": 100.0,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Physical Planning, Lands, Housing & Urban Devel.: absorption_rec_pct",
+   "computed": 85.7,
+   "printed": 85.7,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Physical Planning, Lands, Housing & Urban Devel.: absorption_dev_pct",
+   "computed": 52.5,
+   "printed": 52.5,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Public Works, Roads and Transport: exp_to_exchequer_rec_pct",
+   "computed": 67.7,
+   "printed": 67.7,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Public Works, Roads and Transport: exp_to_exchequer_dev_pct",
+   "computed": 74.3,
+   "printed": 78.0,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Public Works, Roads and Transport: absorption_rec_pct",
+   "computed": 64.7,
+   "printed": 64.7,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Public Works, Roads and Transport: absorption_dev_pct",
+   "computed": 42.5,
+   "printed": 42.5,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Health Services: exp_to_exchequer_rec_pct",
+   "computed": 96.1,
+   "printed": 96.1,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Health Services: exp_to_exchequer_dev_pct",
+   "computed": 97.1,
+   "printed": 116.6,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Health Services: absorption_rec_pct",
+   "computed": 89.1,
+   "printed": 89.1,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Health Services: absorption_dev_pct",
+   "computed": 53.4,
+   "printed": 53.4,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Water, Environment and Natural Resources: exp_to_exchequer_rec_pct",
+   "computed": 76.3,
+   "printed": 76.3,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Water, Environment and Natural Resources: exp_to_exchequer_dev_pct",
+   "computed": 586.7,
+   "printed": 586.7,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Water, Environment and Natural Resources: absorption_rec_pct",
+   "computed": 59.6,
+   "printed": 59.6,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Water, Environment and Natural Resources: absorption_dev_pct",
+   "computed": 51.3,
+   "printed": 51.3,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Business, Co-Operatives and Markets: exp_to_exchequer_rec_pct",
+   "computed": 67.9,
+   "printed": 67.9,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Business, Co-Operatives and Markets: exp_to_exchequer_dev_pct",
+   "computed": 87.2,
+   "printed": 191.4,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Business, Co-Operatives and Markets: absorption_rec_pct",
+   "computed": 61.4,
+   "printed": 61.4,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Business, Co-Operatives and Markets: absorption_dev_pct",
+   "computed": 29.2,
+   "printed": 29.2,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Energy and Industry: exp_to_exchequer_rec_pct",
+   "computed": 48.9,
+   "printed": 48.9,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Energy and Industry: exp_to_exchequer_dev_pct",
+   "computed": 247.9,
+   "printed": 436.8,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Energy and Industry: absorption_rec_pct",
+   "computed": 48.9,
+   "printed": 48.9,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Energy and Industry: absorption_dev_pct",
+   "computed": 13.9,
+   "printed": 13.9,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "County Assembly: exp_to_exchequer_rec_pct",
+   "computed": 99.8,
+   "printed": 99.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "County Assembly: exp_to_exchequer_dev_pct",
+   "computed": 100.0,
+   "printed": 100.0,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "County Assembly: absorption_rec_pct",
+   "computed": 99.8,
+   "printed": 99.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "County Assembly: absorption_dev_pct",
+   "computed": 61.0,
+   "printed": 61.0,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "City of Kisumu: exp_to_exchequer_rec_pct",
+   "computed": 91.3,
+   "printed": 91.3,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "City of Kisumu: exp_to_exchequer_dev_pct",
+   "computed": 9.9,
+   "printed": 10.2,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "City of Kisumu: absorption_rec_pct",
+   "computed": 91.3,
+   "printed": 91.3,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "City of Kisumu: absorption_dev_pct",
+   "computed": 9.2,
+   "printed": 9.2,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "County Public Service Board: exp_to_exchequer_rec_pct",
+   "computed": 70.4,
+   "printed": 70.4,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "County Public Service Board: absorption_rec_pct",
+   "computed": 65.8,
+   "printed": 65.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Total: exp_to_exchequer_rec_pct",
+   "computed": 95.8,
+   "printed": 95.8,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Total: exp_to_exchequer_dev_pct",
+   "computed": 111.2,
+   "printed": 117.8,
+   "agrees": false
+  },
+  {
+   "fy": "2019/20",
+   "check": "Total: absorption_rec_pct",
+   "computed": 82.9,
+   "printed": 82.9,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "check": "Total: absorption_dev_pct",
+   "computed": 58.2,
+   "printed": 58.2,
    "agrees": true
   },
   {
@@ -7593,10 +13588,253 @@
  ],
  "ledger_comparisons": [
   {
+   "fy": "2014/15",
+   "measure": "budget_rec",
+   "department_table_total": 5088.98,
+   "ledger_value": 5.09,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K002",
+   "ledger_pdf_page": 133,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "measure": "budget_dev",
+   "department_table_total": 2851.02,
+   "ledger_value": 2.85,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K003",
+   "ledger_pdf_page": 133,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "measure": "expenditure_rec",
+   "department_table_total": 4411.16,
+   "ledger_value": 4.41,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K010",
+   "ledger_pdf_page": 134,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "measure": "expenditure_dev",
+   "department_table_total": 1346.36,
+   "ledger_value": 1.35,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K011",
+   "ledger_pdf_page": 134,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2014/15",
+   "measure": "absorption_rec_pct",
+   "department_table_total": 86.7,
+   "ledger_value": 86.6,
+   "ledger_unit": "%",
+   "ledger_id": "K012",
+   "ledger_pdf_page": 134,
+   "independent": true,
+   "agrees": false
+  },
+  {
+   "fy": "2014/15",
+   "measure": "absorption_dev_pct",
+   "department_table_total": 47.2,
+   "ledger_value": 47.4,
+   "ledger_unit": "%",
+   "ledger_id": "K013",
+   "ledger_pdf_page": 134,
+   "independent": true,
+   "agrees": false
+  },
+  {
+   "fy": "2015/16",
+   "measure": "budget_rec",
+   "department_table_total": 5603.95,
+   "ledger_value": 5.6,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K026",
+   "ledger_pdf_page": 141,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "measure": "budget_dev",
+   "department_table_total": 4033.67,
+   "ledger_value": 4.03,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K027",
+   "ledger_pdf_page": 141,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "measure": "expenditure_rec",
+   "department_table_total": 4611.47,
+   "ledger_value": 4.61,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K035",
+   "ledger_pdf_page": 143,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "measure": "expenditure_dev",
+   "department_table_total": 1828.67,
+   "ledger_value": 1.83,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K036",
+   "ledger_pdf_page": 143,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "measure": "absorption_rec_pct",
+   "department_table_total": 82.3,
+   "ledger_value": 82.3,
+   "ledger_unit": "%",
+   "ledger_id": "K037",
+   "ledger_pdf_page": 144,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2015/16",
+   "measure": "absorption_dev_pct",
+   "department_table_total": 45.3,
+   "ledger_value": 45.3,
+   "ledger_unit": "%",
+   "ledger_id": "K038",
+   "ledger_pdf_page": 144,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "measure": "budget_rec",
+   "department_table_total": 6230.62,
+   "ledger_value": 6230.62,
+   "ledger_unit": "KSh million",
+   "ledger_id": "K044",
+   "ledger_pdf_page": 148,
+   "independent": false,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "measure": "budget_dev",
+   "department_table_total": 3164.59,
+   "ledger_value": 3164.59,
+   "ledger_unit": "KSh million",
+   "ledger_id": "K045",
+   "ledger_pdf_page": 148,
+   "independent": false,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "measure": "expenditure_rec",
+   "department_table_total": 4855.28,
+   "ledger_value": 4855.28,
+   "ledger_unit": "KSh million",
+   "ledger_id": "K053",
+   "ledger_pdf_page": 148,
+   "independent": false,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "measure": "expenditure_dev",
+   "department_table_total": 1982.57,
+   "ledger_value": 1982.57,
+   "ledger_unit": "KSh million",
+   "ledger_id": "K054",
+   "ledger_pdf_page": 148,
+   "independent": false,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "measure": "absorption_rec_pct",
+   "department_table_total": 77.9,
+   "ledger_value": 77.9,
+   "ledger_unit": "%",
+   "ledger_id": "K055",
+   "ledger_pdf_page": 144,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2016/17",
+   "measure": "absorption_dev_pct",
+   "department_table_total": 62.6,
+   "ledger_value": 62.6,
+   "ledger_unit": "%",
+   "ledger_id": "K056",
+   "ledger_pdf_page": 144,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "measure": "budget_rec",
+   "department_table_total": 6389.65,
+   "ledger_value": 6.38,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K062",
+   "ledger_pdf_page": 136,
+   "independent": true,
+   "agrees": false
+  },
+  {
+   "fy": "2017/18",
+   "measure": "expenditure_dev",
+   "department_table_total": 669.36,
+   "ledger_value": 669.36,
+   "ledger_unit": "KSh million",
+   "ledger_id": "K073",
+   "ledger_pdf_page": 139,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2017/18",
+   "measure": "absorption_rec_pct",
+   "department_table_total": 90.1,
+   "ledger_value": 90.3,
+   "ledger_unit": "%",
+   "ledger_id": "K074",
+   "ledger_pdf_page": 139,
+   "independent": true,
+   "agrees": false
+  },
+  {
+   "fy": "2017/18",
+   "measure": "absorption_dev_pct",
+   "department_table_total": 23.7,
+   "ledger_value": 23.7,
+   "ledger_unit": "%",
+   "ledger_id": "K075",
+   "ledger_pdf_page": 139,
+   "independent": true,
+   "agrees": true
+  },
+  {
    "fy": "2018/19",
    "measure": "budget_rec",
    "department_table_total": 7246,
    "ledger_value": 7246,
+   "ledger_unit": "KSh million",
    "ledger_id": "K089",
    "ledger_pdf_page": 143,
    "independent": false,
@@ -7607,6 +13845,7 @@
    "measure": "budget_dev",
    "department_table_total": 4629,
    "ledger_value": 4629,
+   "ledger_unit": "KSh million",
    "ledger_id": "K090",
    "ledger_pdf_page": 143,
    "independent": false,
@@ -7617,6 +13856,7 @@
    "measure": "expenditure_rec",
    "department_table_total": 5703,
    "ledger_value": 5703,
+   "ledger_unit": "KSh million",
    "ledger_id": "K098",
    "ledger_pdf_page": 143,
    "independent": false,
@@ -7627,6 +13867,7 @@
    "measure": "expenditure_dev",
    "department_table_total": 2676,
    "ledger_value": 2676,
+   "ledger_unit": "KSh million",
    "ledger_id": "K099",
    "ledger_pdf_page": 143,
    "independent": false,
@@ -7637,6 +13878,7 @@
    "measure": "absorption_rec_pct",
    "department_table_total": 78.7,
    "ledger_value": 78.7,
+   "ledger_unit": "%",
    "ledger_id": "K100",
    "ledger_pdf_page": 140,
    "independent": true,
@@ -7647,8 +13889,75 @@
    "measure": "absorption_dev_pct",
    "department_table_total": 57.8,
    "ledger_value": 57.8,
+   "ledger_unit": "%",
    "ledger_id": "K101",
    "ledger_pdf_page": 140,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "measure": "budget_rec",
+   "department_table_total": 8129.21,
+   "ledger_value": 8129.207638,
+   "ledger_unit": "KSh million",
+   "ledger_id": "K113",
+   "ledger_pdf_page": 22,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "measure": "budget_dev",
+   "department_table_total": 4086.75,
+   "ledger_value": 4086.75073,
+   "ledger_unit": "KSh million",
+   "ledger_id": "K114",
+   "ledger_pdf_page": 22,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "measure": "expenditure_rec",
+   "department_table_total": 6740.83,
+   "ledger_value": 6.74,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K273",
+   "ledger_pdf_page": 58,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "measure": "expenditure_dev",
+   "department_table_total": 2379.77,
+   "ledger_value": 2.38,
+   "ledger_unit": "KSh billion",
+   "ledger_id": "K274",
+   "ledger_pdf_page": 58,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "measure": "absorption_rec_pct",
+   "department_table_total": 82.9,
+   "ledger_value": 82.9,
+   "ledger_unit": "%",
+   "ledger_id": "K276",
+   "ledger_pdf_page": 58,
+   "independent": true,
+   "agrees": true
+  },
+  {
+   "fy": "2019/20",
+   "measure": "absorption_dev_pct",
+   "department_table_total": 58.2,
+   "ledger_value": 58.2,
+   "ledger_unit": "%",
+   "ledger_id": "K275",
+   "ledger_pdf_page": 58,
    "independent": true,
    "agrees": true
   },
@@ -7657,6 +13966,7 @@
    "measure": "budget_rec",
    "department_table_total": 8025.44,
    "ledger_value": 8025.436366,
+   "ledger_unit": "KSh million",
    "ledger_id": "K121",
    "ledger_pdf_page": 181,
    "independent": true,
@@ -7667,6 +13977,7 @@
    "measure": "budget_dev",
    "department_table_total": 4754.92,
    "ledger_value": 4754.919385,
+   "ledger_unit": "KSh million",
    "ledger_id": "K122",
    "ledger_pdf_page": 181,
    "independent": true,
@@ -7677,6 +13988,7 @@
    "measure": "expenditure_rec",
    "department_table_total": 7322.45,
    "ledger_value": 7322.445166,
+   "ledger_unit": "KSh million",
    "ledger_id": "K130",
    "ledger_pdf_page": 181,
    "independent": true,
@@ -7687,6 +13999,7 @@
    "measure": "expenditure_dev",
    "department_table_total": 1930.92,
    "ledger_value": 1930.920241,
+   "ledger_unit": "KSh million",
    "ledger_id": "K131",
    "ledger_pdf_page": 181,
    "independent": true,
@@ -7697,6 +14010,7 @@
    "measure": "absorption_rec_pct",
    "department_table_total": 91.2,
    "ledger_value": 91.2,
+   "ledger_unit": "%",
    "ledger_id": "K132",
    "ledger_pdf_page": 180,
    "independent": true,
@@ -7707,6 +14021,7 @@
    "measure": "absorption_dev_pct",
    "department_table_total": 40.6,
    "ledger_value": 40.6,
+   "ledger_unit": "%",
    "ledger_id": "K133",
    "ledger_pdf_page": 180,
    "independent": true,
@@ -7714,11 +14029,6 @@
   }
  ],
  "gaps": [
-  {
-   "item": "Department tables FY 2014/15 to 2017/18 and 2019/20",
-   "status": "not yet read",
-   "reason": "The CoB annual reports FY 2014/15 to 2017/18 are cited in the ledger sources but their department tables have not been read yet; no CoB FY 2019/20 annual report is among the ledger sources. FY 2018/19 (Table 3.49) and FY 2020/21 (Table 3.96) are read."
-  },
   {
    "item": "Pending bills by department",
    "status": "not in source",

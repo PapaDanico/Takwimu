@@ -8,15 +8,15 @@
   "rules": "Downloads untrusted, one folder each, never executed; read with pdftotext/tesseract/zipfile. SHA-256 of file as received. No personal data; contractor names withheld; media are claims to verify.",
   "status_values": "held = downloaded here (or held in repo/prov and reused); link-only = URL recorded, not downloaded; manual-download = blocked to automated clients; missing = searched, not found; failed = server returned a broken file",
   "counts": {
-   "total": 458,
-   "held": 190,
+   "total": 459,
+   "held": 191,
    "link-only": 249,
    "manual-download": 7,
    "missing": 7,
    "failed": 2,
    "not": 3,
    "by_tier": {
-    "primary official": 293,
+    "primary official": 294,
     "civil-society secondary": 2,
     "official claim": 5,
     "official secondary research": 9,
@@ -28,7 +28,7 @@
     "official compilation": 1
    },
    "duplicate_records": 11,
-   "distinct_files": 166
+   "distinct_files": 172
   },
   "duplicates_rule": "duplicate_of names the first record (register order) holding the same SHA-256; the duplicate stays listed because its address differs (added 28 Nov 2026)."
  },
@@ -9508,6 +9508,27 @@
    "bytes": 3417652,
    "machine_readable": "text layer",
    "note": "Same edition as KISUMU-CSA-2024 (county-hosted copy d3f38c77...): same 255 pages, same creation date 2025-09-08, identical text layer; bytes differ (re-saved)."
+  },
+  {
+   "id": "COB-COB-REPORT-2019-20",
+   "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+   "publisher": "Office of the Controller of Budget",
+   "date": null,
+   "period": "FY 2019/20",
+   "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+   "licence": "Controller of Budget public report (cob.go.ke download); cite and link; redistribution not licensed.",
+   "tier": "primary official (independent fiscal monitoring)",
+   "figures": "approved budget (rec/dev), exchequer issues, expenditure, absorption by department; development projects with highest expenditure",
+   "datasets": [
+    "departments"
+   ],
+   "kisumu_location": "Kisumu section; Table 3-84 budget performance by department p.171 (printed p.152)",
+   "status": "held (downloaded 29 Nov 2026 from the public cob.go.ke download link)",
+   "download_path": "/tmp/claude-0/src/cob-old/cob-report-2019-20.pdf",
+   "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+   "bytes": 8343985,
+   "machine_readable": "text layer",
+   "note": "425 pages; PDF created 8 Oct 2020 (document metadata). Not the Senate review (COB-SENATE-COB-REVIEW-2019-20). All-county report."
   }
  ]
 }

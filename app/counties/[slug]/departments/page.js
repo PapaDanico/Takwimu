@@ -14,14 +14,18 @@ export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('departments');
 export function generateMetadata({ params }) {
   const m = cp.meta(params.slug);
-  return pageMeta(`/counties/${params.slug}/departments/`, { title: `${m.name}: budget by department`, description: `${m.name} County budget, exchequer issues, spending and absorption by department, FY 2018/19 and 2020/21 to 2024/25, from the Controller of Budget's annual reports, cell by cell as printed with page references and the report's own inconsistencies footnoted.` });
+  return pageMeta(`/counties/${params.slug}/departments/`, { title: `${m.name}: budget by department`, description: `${m.name} County budget, exchequer issues, spending and absorption by department, FY 2014/15 to 2024/25, from the Controller of Budget's annual reports, cell by cell as printed with page references and the report's own inconsistencies footnoted.` });
 }
 
 const SHORT = { budget_rec: 'Budget, recurrent', budget_dev: 'Budget, development', exchequer_rec: 'Exchequer, recurrent', exchequer_dev: 'Exchequer, development', expenditure_rec: 'Spent, recurrent', expenditure_dev: 'Spent, development', exp_to_exchequer_rec_pct: 'Spent / exchequer, recurrent %', exp_to_exchequer_dev_pct: 'Spent / exchequer, development %', absorption_rec_pct: 'Absorption, recurrent %', absorption_dev_pct: 'Absorption, development %' };
 
 function Cell({ k, c, mark }) {
   if (c.status === 'dash') return <td data-obs-dash="true"><span className="muted" title="Printed as a dash">&ndash;</span></td>;
-  if (c.value == null) return <td><span className="muted">Not printed</span></td>;
+  const sup = mark ? <sup><a href={`#n-${mark.id}`} aria-label={`Note ${mark.n}`}>{mark.n}</a></sup> : null;
+  // A figure printed but impossible as it stands (e.g. a lost decimal point the report's own ratios expose): no value,
+  // the note quotes the printed text and what the printed ratios imply.
+  if (c.status === 'doubtful') return <td data-obs-doubtful="true"><span className="muted" title="Printed figure doubtful: see note">Doubtful as printed</span>{sup}</td>;
+  if (c.value == null) return <td><span className="muted">Not printed</span>{sup}</td>;
   if (c.review && c.review.hide) return <td><span className="muted withheld">{c.review.label}</span></td>;
   return <td data-obs={c.key}>{/_pct$/.test(k) ? fmtNum(c.value) : fmtFixed(c.value, 2)}{mark ? <sup><a href={`#n-${mark.id}`} aria-label={`Note ${mark.n}`}>{mark.n}</a></sup> : null}</td>;
 }
