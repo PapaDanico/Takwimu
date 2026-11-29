@@ -120,3 +120,11 @@ Department table against the same report's summary pages (`ledger_comparisons`, 
 | 2017/18 | absorption, recurrent | 90.1% | 90.3% (K074, p.139) |
 
 Neither figure is preferred; both stay published with their page references until an editor reviews them.
+
+## FY 2019/20 department table (Table 3-84), added 29 Nov 2026
+
+The CoB FY 2019/20 annual report was not among the ledger sources and is not in the Parliament library (only the Senate's review of it is). It was downloaded on 29 Nov 2026 from the public cob.go.ke download link (no login or check; the page's reCAPTCHA belongs to its contact form). File: 425 pages, PDF created 8 Oct 2020, SHA-256 ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8. Because cob.go.ke publishes no checksum, the document is not added to data/source-manifest.json (its policy hashes only checksum-matched library copies); it is registered as COB-COB-REPORT-2019-20 in the Kisumu research register and the ledger's source registry, with that hash.
+
+Table 3-84, p.171 (printed p.152), 14 departments and the total, read from the page image at 150 dpi (the born-digital text layer agrees cell for cell). Column sums agree with the printed totals within 0.02. The totals agree with ledger K113 and K114 (county CBROP 2020) and K273-K276 (KIPPRA CFSP 2021), 6 of 6. Machine check: 134 agree, 0 disagree, 8 not checkable.
+
+Eleven printed development expenditure-to-exchequer ratios (including the total's 117.8%, computed 111.2%) and one recurrent absorption rate (Agriculture, 94.6% printed, 92.6% computed) do not recompute from the printed amounts. Each cell is kept as printed and carries a note with the computed figure.

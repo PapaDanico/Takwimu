@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Checks every department file in lib/county-registry.js (kind "departments", e.g. data/counties/kisumu/departments.json)
 // against schemas/county-departments.schema.json, and:
-// - meta.held matches the registry; county code; every source_id is a document in data/source-manifest.json with a sha256;
+// - meta.held matches the registry; county code; every source_id is a document in data/source-manifest.json (or the county research register) with a sha256;
 // - ids unique; one total row per year; a "dash" cell is null and a "printed" cell is a number (no zero written for a dash);
 // - checks recompute: departments sum to the printed total (amount columns), printed ratios against printed amounts;
 //   a disagreeing ratio must carry a cell note (source inconsistency kept, never corrected);
@@ -32,7 +32,13 @@ slugs.forEach((slug) => {
   ok(Boolean(d.meta.held) === !counties.isPublicKind(slug, 'departments'), tag(`meta.held must be ${!counties.isPublicKind(slug, 'departments')}`));
   ok(d.meta.county_code === counties.COUNTY_DATA[slug].code, tag('meta.county_code'));
   ok(/^Provisional/.test(d.meta.status), tag('status must stay Provisional'));
-  d.meta.source_ids.forEach((s) => ok(docs.has(s) && /^[0-9a-f]{64}$/.test(docs.get(s).sha256 || ''), tag(`source ${s} not in source-manifest with a sha256`)));
+  // As in test-fiscal-ledger: a source is a source-manifest document with a sha256, or (for a document from a site that
+  // publishes no checksum, which the manifest does not hash) an entry of the county research register with a sha256
+  // that the county ledger's source registry repeats.
+  const research = Object.fromEntries((JSON.parse(fs.readFileSync(path.join(counties.ROOT, counties.COUNTY_DATA[slug].research), 'utf8')).sources || []).map((r) => [r.id, r]));
+  const ledgerSources = counties.has(slug, 'ledger') ? counties.load(slug, 'ledger').sources : {};
+  const hashed = (x) => Boolean(x) && /^[0-9a-f]{64}$/.test(x.sha256 || '');
+  d.meta.source_ids.forEach((s) => ok(hashed(docs.get(s)) || (hashed(research[s]) && ledgerSources[s] && ledgerSources[s].sha256 === research[s].sha256), tag(`source ${s} not in source-manifest or the research register with a sha256`)));
   const ids = new Set();
   const byYear = {};
   d.records.forEach((r) => {
