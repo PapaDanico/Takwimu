@@ -58,7 +58,7 @@ export default function CountyHub({ slug }) {
 
       <section className="card gold" aria-labelledby="hub-read">
         <h2 id="hub-read">How to read these pages</h2>
-        <CountyProvisional counts={counts} datasets={cp.datasets(slug)} />
+        <CountyProvisional counts={counts} datasets={cp.datasets(slug)} full />
         <ul className="how">
           <li>Every value carries its source, publication date, period, unit, confidence (1 to 5) and the page it was read from. Until an independent reviewer has checked a value against its page, it stays provisional (the label above).</li>
           <li>Where two official documents give different figures for the same thing, both are shown side by side with their definitions; none is averaged, preferred or corrected here.</li>
@@ -115,7 +115,7 @@ export default function CountyHub({ slug }) {
               {m.pages.includes('environment') ? <tr><th scope="row"><Link href={`/counties/${slug}/environment/`}>Water and environment</Link></th><td>Rainfall, piped water connections, trees planted, forest cover and solid waste, 2019 to 2023</td><td>Station rainfall only; no county average</td></tr> : null}
               {m.pages.includes('social') ? <tr><th scope="row"><Link href={`/counties/${slug}/social/`}>Social protection and community services</Link></th><td>Safe homes, women and youth groups, cash transfers, libraries and social halls</td><td>Books borrowed 2023 not in the record set</td></tr> : null}
               {m.pages.includes('safety') ? <tr><th scope="row"><Link href={`/counties/${slug}/safety/`}>Road safety and communications</Link></th><td>Reported traffic accidents by category, media and courier operators, 2019 to 2023</td><td>Counts only; no rates</td></tr> : null}
-              {m.pages.includes('departments') ? <tr><th scope="row"><Link href={`/counties/${slug}/departments/`}>Budget by department</Link></th><td>Budget, exchequer issues, spending and absorption by department, FY 2021/22 to 2024/25, cell by cell</td><td>Department tables before FY 2021/22 not yet read</td></tr> : null}
+              {m.pages.includes('departments') ? <tr><th scope="row"><Link href={`/counties/${slug}/departments/`}>Budget by department</Link></th><td>Budget, exchequer issues, spending and absorption by department, FY 2018/19 and 2021/22 to 2024/25, cell by cell</td><td>Department tables FY 2014/15-2017/18, 2019/20 and 2020/21 not yet read</td></tr> : null}
               {m.pages.includes('grants') ? <tr><th scope="row"><Link href={`/counties/${slug}/grants/`}>Grants and partners</Link></th><td>Conditional grants and development-partner loans and grants by year, as printed, funders named only where the table names them</td><td>Grant tables for FY 2014/15 to 2017/18, 2019/20 and 2020/21 not yet read</td></tr> : null}
               {m.pages.includes('projects') ? <tr><th scope="row"><Link href={`/counties/${slug}/projects/`}>Projects</Link></th><td>Projects with the highest spending each year (Controller of Budget) and the county plan&rsquo;s flagship projects, 2023 to 2027, as printed; no contractor named</td><td>Annual development plans and FY 2019/20 and 2020/21 project tables not yet read</td></tr> : null}
               {m.pages.includes('findings') ? <tr><th scope="row"><Link href={`/counties/${slug}/findings/`}>Audit findings</Link></th><td>Auditor-General findings, one per report paragraph, coded by topic, with amounts as printed</td><td>Reports not yet coded are listed, not estimated</td></tr> : null}

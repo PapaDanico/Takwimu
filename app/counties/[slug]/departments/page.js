@@ -14,7 +14,7 @@ export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('departments');
 export function generateMetadata({ params }) {
   const m = cp.meta(params.slug);
-  return pageMeta(`/counties/${params.slug}/departments/`, { title: `${m.name}: budget by department`, description: `${m.name} County budget, exchequer issues, spending and absorption by department, FY 2021/22 to 2024/25, from the Controller of Budget's annual reports, cell by cell as printed with page references and the report's own inconsistencies footnoted.` });
+  return pageMeta(`/counties/${params.slug}/departments/`, { title: `${m.name}: budget by department`, description: `${m.name} County budget, exchequer issues, spending and absorption by department, FY 2018/19 and 2021/22 to 2024/25, from the Controller of Budget's annual reports, cell by cell as printed with page references and the report's own inconsistencies footnoted.` });
 }
 
 const SHORT = { budget_rec: 'Budget, recurrent', budget_dev: 'Budget, development', exchequer_rec: 'Exchequer, recurrent', exchequer_dev: 'Exchequer, development', expenditure_rec: 'Spent, recurrent', expenditure_dev: 'Spent, development', exp_to_exchequer_rec_pct: 'Spent / exchequer, recurrent %', exp_to_exchequer_dev_pct: 'Spent / exchequer, development %', absorption_rec_pct: 'Absorption, recurrent %', absorption_dev_pct: 'Absorption, development %' };
@@ -47,7 +47,7 @@ export default function CountyDepartments({ params }) {
 
       <section className="card gold" aria-labelledby="dep-read">
         <h2 id="dep-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[d.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[d.dataset]} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Each table is one year&rsquo;s department table from the Controller of Budget&rsquo;s annual county budget implementation review, cell by cell as printed (KSh million; percentages as printed). Every cell was read from the page image.</li>
           <li>Department names and groupings change between years and are kept as printed; a department is not followed across years, because a renamed or merged department may not cover the same work.</li>

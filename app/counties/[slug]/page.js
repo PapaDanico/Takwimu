@@ -20,7 +20,7 @@ export function generateMetadata({ params }) {
 
 const NEEDED = [
   'Approved budget and actual spending for ten fiscal years, from the Controller of Budget annual county reports',
-  'Own-source revenue and pending bills, with the definition each report uses',
+  'Revenue the county raises itself and its pending bills, with the definition each report uses',
   'Auditor-General opinions on the County Executive accounts for the same years',
   'Population and sub-county counts from the Kenya National Bureau of Statistics censuses',
   'County health and poverty indicators from the Demographic and Health Surveys and KNBS',
@@ -46,8 +46,6 @@ export default function CountyPending({ params }) {
         <h2 id="meanwhile-h">While you wait</h2>
         <ul className="steps">
           <li><Link href="/counties/siaya/">See an example of a published county page</Link></li>
-          <li><Link href="/learn/">Learn how county budgets, audits and statistics work</Link></li>
-          <li><Link href="/learn/#own-source-revenue">Why own-source revenue totals differ between reports</Link></li>
           <li><Link href="/method/">How we check every figure</Link></li>
           <li><Link href="/counties/">Back to all 47 counties</Link></li>
         </ul>

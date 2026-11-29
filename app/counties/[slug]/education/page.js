@@ -35,11 +35,10 @@ export default function CountyEducation({ params }) {
       <PageToc items={[['ed-map', 'ECDE enrolment by ward (map)'], ...ward.map((t) => [`t-${t.id}`, short(t)]), ...sub.map((t) => [`t-${t.id}`, short(t)])]} />
       <section className="card gold" aria-labelledby="ed-read">
         <h2 id="ed-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Early childhood development education (ECDE) is a county function; primary and secondary schools are national. The abstract gives ECDE by ward and the other levels by KNBS sub-county; each table keeps its own level.</li>
-          <li>Every table is reproduced row by row as printed in the Kisumu County Statistical Abstract 2024, with the department that supplied it in its source line. A cell the abstract does not print is shown as not printed, never as zero.</li>
-          <li>Rows are wards or KNBS sub-counties as printed (including Kadibo, which has no IEBC constituency). Totals are the abstract&rsquo;s own; nothing is added up here.</li>
+          <li>Tables are from the {cp.meta(slug).name} County Statistical Abstract 2024 (KNBS with the County Government), reproduced row by row as printed: <Link href={`/counties/${slug}/sources/#abstract-tables`}>how these tables are read</Link>.</li>
         </ul>
       </section>
 

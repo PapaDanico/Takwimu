@@ -43,7 +43,7 @@ export default function CountyFindings({ params }) {
 
       <section className="card gold" aria-labelledby="fi-read">
         <h2 id="fi-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[f.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[f.dataset]} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>A finding is the auditor&rsquo;s observation on the financial statements, on lawfulness or on internal controls. It is not a legal conclusion and not a verdict on any person. The audit opinion for each year is on the <Link href={`/counties/${slug}/audits/`}>audit opinions</Link> page.</li>
           <li>Titles are neutral summaries written by Takwimu; the report&rsquo;s own heading is shown beneath each one, and every finding links to its page in the report. Amounts are as printed, in shillings, with what each amount is.</li>
