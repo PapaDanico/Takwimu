@@ -1,6 +1,6 @@
 # Kisumu: machine-check disagreements, read on the page image (28 Nov 2026)
 
-`data/counties/kisumu/machine-checks.json` lists nineteen values (seven from the first real run; four grants cells added after Release 23, when the CoB FY 2018/19 PDF was checked against the published grants; eight FY 2018/19 department total cells added 29 Nov 2026, in the last section) where the machine's second reading did not find the stored number on the page. The machine check is not editorial review and approves nothing (see its rule). Each value below was read by eye on the rendered page of the same file (SHA-256 as in the machine-check record). No value was changed.
+`data/counties/kisumu/machine-checks.json` lists twenty-eight values (nine FY 2015/16 department total cells added 29 Nov 2026, in the last section; seven from the first real run; four grants cells added after Release 23, when the CoB FY 2018/19 PDF was checked against the published grants; eight FY 2018/19 department total cells added 29 Nov 2026, in the last section) where the machine's second reading did not find the stored number on the page. The machine check is not editorial review and approves nothing (see its rule). Each value below was read by eye on the rendered page of the same file (SHA-256 as in the machine-check record). No value was changed.
 
 | Record | Source, PDF page | Stored | Printed on the page | Outcome |
 |---|---|---|---|---|
@@ -85,3 +85,19 @@ Two disagreements with the report's own summary pages are kept side by side, not
 CoB FY 2016/17 annual report (SHA-256 a206f4fe..., matching the ledger source record), pp.147-148, 14 departments and the total, read from the page image at 150 dpi. All six column sums equal the printed totals exactly, and the totals agree with ledger K044, K045, K053 and K054 (p.148) and K055 and K056 (p.144). Machine check: 136 agree, 0 disagree, 4 not checkable.
 
 One printed ratio does not recompute: Education, Youth, Culture and Social Services, development expenditure to exchequer issues, is printed 165.3%, the same figure as its development absorption rate; the printed amounts give 90.7% (79.03 / 87.13). Kept as printed with a note.
+
+## FY 2015/16 department table (Table 3.51), added 29 Nov 2026
+
+CoB FY 2015/16 annual report (SHA-256 24cdd9e5..., matching the ledger source record; a scanned report with no text layer), p.146, 14 departments and the total, read from the page image at 150 dpi. Column sums agree with the printed totals within 0.01, every printed ratio recomputes, and the totals agree with ledger K026-K038 (6 of 6). Machine check (OCR second reading): 119 agree, 9 disagree, 18 not checkable. All 9 disagreements are on the shaded total row, read by eye on the page:
+
+| Record | Stored | Printed on the page | Outcome |
+|---|---|---|---|
+| kisumu-dept-2015-16-total: budget_rec | 5603.95 | 5,603.95 | Matches |
+| kisumu-dept-2015-16-total: budget_dev | 4033.67 | 4,033.67 | Matches |
+| kisumu-dept-2015-16-total: exchequer_rec | 5599.3 | 5,599.30 | Matches |
+| kisumu-dept-2015-16-total: exchequer_dev | 1904.56 | 1,904.56 | Matches |
+| kisumu-dept-2015-16-total: expenditure_rec | 4611.47 | 4,611.47 | Matches |
+| kisumu-dept-2015-16-total: expenditure_dev | 1828.67 | 1,828.67 | Matches |
+| kisumu-dept-2015-16-total: exp_to_exchequer_rec_pct | 82.3 | 82.3 | Matches |
+| kisumu-dept-2015-16-total: absorption_rec_pct | 82.3 | 82.3 | Matches |
+| kisumu-dept-2015-16-total: absorption_dev_pct | 45.3 | 45.3 | Matches |
