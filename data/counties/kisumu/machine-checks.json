@@ -14,7 +14,7 @@
   "checked_on": "2026-11-28",
   "counts": {
    "agree": 3423,
-   "not checkable": 4522,
+   "not checkable": 4849,
    "disagree": 11
   }
  },
@@ -11966,6 +11966,2295 @@
    "result": "not checkable",
    "method": null,
    "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2020-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2020-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2021-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2022-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2023-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_total-all-2024-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2020-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-share_of_county_gva_total-all-2020-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2019-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2020-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2019-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2020-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2021-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2022-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_total-all-2023-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2019-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2020-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-share_of_county_gva_total-all-2019-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-construction-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-information_communication-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-real_estate-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-education-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-fisim-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_annex_total-all-2024-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-construction-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-information_communication-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-real_estate-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-education-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-fisim-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_annex_total-all-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-agriculture_forestry_fishing-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-mining_quarrying-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-manufacturing-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-electricity_supply-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-water_supply_waste-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-construction-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-wholesale_retail_trade-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-transport_storage-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-accommodation_food-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-information_communication-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-financial_insurance-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-real_estate-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-professional_technical-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-administrative_support-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-public_administration_defence-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-education-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-human_health_social_work-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-other_service_activities-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gva_by_activity-fisim-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-gcp_annex_total-all-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-construction-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-information_communication-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-real_estate-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-education-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-fisim-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_annex_total-all-2023-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-construction-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-information_communication-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-real_estate-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-education-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-fisim-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_annex_total-all-2022-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-agriculture_forestry_fishing-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-mining_quarrying-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-manufacturing-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-electricity_supply-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-water_supply_waste-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-construction-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-wholesale_retail_trade-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-transport_storage-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-accommodation_food-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-information_communication-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-financial_insurance-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-real_estate-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-professional_technical-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-administrative_support-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-public_administration_defence-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-education-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-human_health_social_work-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-other_service_activities-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gva_by_activity-fisim-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-gcp_annex_total-all-2021-current",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2025-real_growth_avg-all-2020-2024-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-gcp",
+   "id": "kisumu-GCP2024-real_growth_avg-all-2019-2023-constant_2016",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-index",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-documents-count",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-documents-list",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-comprehensiveness",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-comprehensiveness-2020",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-share-available-series",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-participation",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-observation-documents",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-county-response",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2021-recommendation-feedback",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-index",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-national-average",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-rank",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-index-earlier-rounds",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-documents-count",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-documents-list",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-documents-grid-earlier-rounds",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-comprehensiveness",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-participation-score",
+   "result": "not checkable",
+   "method": null,
+   "reason": "No stored copy of the source document (no SHA-256)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-participation-finding",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-observation-documents",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-governance",
+   "id": "cbts2022-recommendation-feedback",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-001:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-001:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-001:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-002:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-002:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-002:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-003:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-003:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-003:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-004:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-004:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-004:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-005:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-005:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-005:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-006:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-006:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-006:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-007:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-007:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-007:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-008:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-008:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-008:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-009:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-009:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-009:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-010:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-010:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-010:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-011:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-011:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-011:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-012:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-012:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-012:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-013:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-013:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-013:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-014:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-014:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-014:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-NAMBA-KAPIYO:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-NAMBA-KAPIYO:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-NAMBA-KAPIYO:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-NAMBA-KAPIYO:amount:3",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-NAMBA-KAPIYO:amount:4",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-015:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-015:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-015:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:3",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:4",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:5",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:6",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-GOVERNORS-RESIDENCE:amount:7",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-016:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-016:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-016:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-017:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-017:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-017:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-018:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-018:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-018:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-019:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-019:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-019:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-020:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-020:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-020:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-021:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-021:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-022:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-022:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-PAP-KONAM-ATC:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-PAP-KONAM-ATC:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-PAP-KONAM-ATC:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-PAP-KONAM-ATC:amount:3",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-PAP-KONAM-ATC:amount:4",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-023:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-023:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-024:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-024:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-025:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-025:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-026:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-026:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-027:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-027:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-028:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-028:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-028:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-029:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-029:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-029:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-030:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-030:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-030:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-031:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-031:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-031:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-032:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-032:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-032:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-033:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-033:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-033:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-034:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-034:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-034:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-035:amount:0",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-035:amount:1",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-035:amount:2",
+   "result": "not checkable",
+   "method": null,
+   "reason": "The stored copy was not available to the check."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-01:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-02:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-03:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-04:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-05:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-06:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-07:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-08:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-09:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-10:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-11:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-12:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-13:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-14:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-15:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-16:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-17:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-18:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-19:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-20:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-21:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-22:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-23:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-24:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-25:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-26:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-27:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-28:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-29:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-30:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-31:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-32:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-33:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-34:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-projects",
+   "id": "KSM-P-CIDP-35:planned",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Not a single number (text, a list of amounts or a series)."
   },
   {
    "dataset": "kisumu-findings",
