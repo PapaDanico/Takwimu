@@ -43,7 +43,6 @@ export default function CountyHub({ slug }) {
   const counts = cp.counts(slug);
   const ind = m.pages.includes('indicators') ? cp.indicators(slug) : null;
   const geo = m.pages.includes('wards') ? cp.wards(slug) : null;
-  const census = p.points.find((x) => x.kind === 'census');
   const rows = HEADLINE.filter((k) => l.values[k]).map((k) => {
     const measure = l.measures.find((x) => x.key === k);
     const latest = [...l.values[k]].reverse().find((r) => r.byKind.some((v) => v.length));
@@ -52,6 +51,29 @@ export default function CountyHub({ slug }) {
   const gaps = l.completeness.reduce((s, r) => s + r.cells.filter((c) => c.missing).length, 0);
   const cells = l.completeness.reduce((s, r) => s + r.cells.length, 0);
   const auditGaps = a.gaps.filter((g) => g.status === 'missing').length;
+  // Gaps on each published page (the page list itself is the themed menu above; owner review R26.1).
+  const pageGaps = [
+    ['Fiscal reconciliation', <>{gaps} of {cells} measure-year cells hold no value; each gap has its reason</>],
+    ['Audit opinions', <>{auditGaps} entity-years with no primary report held, each listed on the page</>],
+    ['Population', <>{p.gaps.length} gaps, each listed on the page with its reason</>],
+    ...(geo ? [['Wards and constituencies', <>{m.pages.includes('health') ? 'One ward’s registered voters are not printed in the county statistical abstract' : 'No ward-level values yet'}</>]] : []),
+    ...(m.pages.includes('health') ? [['Health', <>Facility list (KMHFR) not yet added</>]] : []),
+    ...(m.pages.includes('economy') ? [['Economy and markets', <>No share of national GDP and no annual real growth published</>]] : []),
+    ...(m.pages.includes('governance') ? [['Governance and public services', <>No APRM county review published</>]] : []),
+    ...(m.pages.includes('agriculture') ? [['Agriculture and fisheries', <>Crop and fish production are not on this page; they are on the indicators page</>]] : []),
+    ...(m.pages.includes('environment') ? [['Water and environment', <>Station rainfall only; no county average</>]] : []),
+    ...(m.pages.includes('social') ? [['Social protection and community services', <>Books borrowed 2023 not in the record set</>]] : []),
+    ...(m.pages.includes('safety') ? [['Road safety and communications', <>Counts only; no rates</>]] : []),
+    ...(m.pages.includes('departments') ? [['Budget by department', <>Department tables FY 2014/15-2017/18 and 2019/20 not yet read</>]] : []),
+    ...(m.pages.includes('grants') ? [['Grants and partners', <>Grant tables for FY 2014/15 to 2017/18, 2019/20 and 2020/21 not yet read</>]] : []),
+    ...(m.pages.includes('projects') ? [['Projects', <>Annual development plans and FY 2019/20 and 2020/21 project tables not yet read</>]] : []),
+    ...(m.pages.includes('findings') ? [['Audit findings', <>Reports not yet coded are listed, not estimated</>]] : []),
+    ...(m.pages.includes('library') ? [['Research library', <>Documents blocked to automated clients or not public are listed with their status</>]] : []),
+    ...(m.pages.includes('analysis') ? [['Analysis', <>No all-county spending per person (population bases differ)</>]] : []),
+    ...(m.pages.includes('education') ? [['Education', <>Examination results and national school census not yet added</>]] : []),
+    ...(ind ? [['Social and economic indicators', <>{ind.gaps.length} listed</>]] : []),
+    ['Sources', <>Documents not yet obtained are listed on the pages where they would be used</>],
+  ];
   return (<>
     <main id="main" className="wrap page">
       <PageHead county={{ slug, name: m.name }} eyebrow={`County ${m.code3}`} title={`${m.name} County`}
@@ -60,7 +82,7 @@ export default function CountyHub({ slug }) {
 
       <HubGroups name={m.name} groups={cp.navGroups(slug)} />
       {m.pages.includes('brief') ? <p className="asof"><a href={`/reports/${slug}-fiscal-brief.pdf`} download>Download the fiscal brief (PDF, three A4 pages)</a></p> : null}
-      <PageToc items={[['hub-read', 'How to read these pages'], ['hub-latest', 'Latest year held'], ['hub-what', 'What is published'], ...(THEMES[slug] ? [['hub-themes', THEMES[slug].title]] : []), ['hub-not', 'Not yet here'], ['hub-loc', `Where ${m.name} is`]]} />
+      <PageToc items={[['hub-read', 'How to read these pages'], ['hub-latest', 'Latest year held'], ...(THEMES[slug] ? [['hub-themes', THEMES[slug].title]] : []), ['hub-not', 'Not yet here'], ['hub-loc', `Where ${m.name} is`]]} />
       <section className="card gold" aria-labelledby="hub-read">
         <h2 id="hub-read">How to read these pages</h2>
         <CountyProvisional counts={counts} datasets={cp.datasets(slug)} full />
@@ -101,38 +123,6 @@ export default function CountyHub({ slug }) {
         </TableWrap>
       </section>
 
-      <section className="card" aria-labelledby="hub-what">
-        <h2 id="hub-what">What is published</h2>
-        <TableWrap label={`${m.name}: what each page holds`}>
-          <table className="data" id="hub-what-table">
-            <caption className="sr-only">Each {m.name} page, what it holds and its gaps</caption>
-            <thead><tr><th scope="col">Page</th><th scope="col">Holds</th><th scope="col">Gaps</th></tr></thead>
-            <tbody>
-              <tr><th scope="row"><Link href={`/counties/${slug}/ledger/`}>Fiscal reconciliation</Link></th><td>{l.measures.reduce((s, x) => s + x.n, 0)} values for {l.measures.length} measures, FY {l.years[0]} to FY {l.years[l.years.length - 1]}; {l.cases.length} discrepancy cases; {cp.conflicts(slug).length} explained conflict cases</td><td>{gaps} of {cells} measure-year cells hold no value; each gap has its reason</td></tr>
-              <tr><th scope="row"><Link href={`/counties/${slug}/audits/`}>Audit opinions</Link></th><td>{a.opinions.length} Auditor-General opinions from {a.documents} documents, {a.opinions.filter((o) => o.tier === 'secondary').length} of them from secondary summaries (labelled)</td><td>{auditGaps} entity-years with no primary report held; audit findings not yet coded</td></tr>
-              <tr><th scope="row"><Link href={`/counties/${slug}/people/`}>Population</Link></th><td>{census ? <>2019 census count <b>{fmtNum(census.value)}</b> persons and {p.points.length - 1} KNBS projections, by sub-county for 2019</> : 'No census count held'}</td><td>{p.gaps.length} listed</td></tr>
-              {geo ? <tr><th scope="row"><Link href={`/counties/${slug}/wards/`}>Wards and constituencies</Link></th><td>{geo.g.constituencies.length} constituencies and {geo.g.wards.length} wards on a map with IEBC codes and registered voters; census population by KNBS sub-county</td><td>{m.pages.includes('health') ? 'Registered voters by ward (2013, 2017, 2022) from the county statistical abstract; one ward not printed' : 'No ward-level values yet'}</td></tr> : null}
-              {m.pages.includes('health') ? <tr><th scope="row"><Link href={`/counties/${slug}/health/`}>Health</Link></th><td>Eight health tables of the county statistical abstract, 2019 to 2023: community health promoters by ward, beds, cancer, HIV treatment, malaria cases and deaths, outpatient use</td><td>Facility list (KMHFR) not yet added</td></tr> : null}
-              {m.pages.includes('economy') ? <tr><th scope="row"><Link href={`/counties/${slug}/economy/`}>Economy and markets</Link></th><td>Gross County Product, KNBS GCP 2025 and 2024 editions side by side; weights and measures and market sheds, 2019 to 2023</td><td>No share of national GDP and no annual real growth published</td></tr> : null}
-              {m.pages.includes('governance') ? <tr><th scope="row"><Link href={`/counties/${slug}/governance/`}>Governance and public services</Link></th><td>Budget transparency survey (IBP Kenya CBTS 2021 and 2022); Huduma Centre customer flow by month, 2019 to 2023</td><td>No APRM county review published</td></tr> : null}
-              {m.pages.includes('agriculture') ? <tr><th scope="row"><Link href={`/counties/${slug}/agriculture/`}>Agriculture and fisheries</Link></th><td>Dairy coolers, beehives, irrigation, fishing boats, aquaculture and agro-processing, 2019 to 2023</td><td>Crop and fish production on the indicators page</td></tr> : null}
-              {m.pages.includes('environment') ? <tr><th scope="row"><Link href={`/counties/${slug}/environment/`}>Water and environment</Link></th><td>Rainfall, piped water connections, trees planted, forest cover and solid waste, 2019 to 2023</td><td>Station rainfall only; no county average</td></tr> : null}
-              {m.pages.includes('social') ? <tr><th scope="row"><Link href={`/counties/${slug}/social/`}>Social protection and community services</Link></th><td>Safe homes, women and youth groups, cash transfers, libraries and social halls</td><td>Books borrowed 2023 not in the record set</td></tr> : null}
-              {m.pages.includes('safety') ? <tr><th scope="row"><Link href={`/counties/${slug}/safety/`}>Road safety and communications</Link></th><td>Reported traffic accidents by category, media and courier operators, 2019 to 2023</td><td>Counts only; no rates</td></tr> : null}
-              {m.pages.includes('departments') ? <tr><th scope="row"><Link href={`/counties/${slug}/departments/`}>Budget by department</Link></th><td>Budget, exchequer issues, spending and absorption by department, FY 2018/19 and 2020/21 to 2024/25, cell by cell</td><td>Department tables FY 2014/15-2017/18 and 2019/20 not yet read</td></tr> : null}
-              {m.pages.includes('grants') ? <tr><th scope="row"><Link href={`/counties/${slug}/grants/`}>Grants and partners</Link></th><td>Conditional grants and development-partner loans and grants by year, as printed, funders named only where the table names them</td><td>Grant tables for FY 2014/15 to 2017/18, 2019/20 and 2020/21 not yet read</td></tr> : null}
-              {m.pages.includes('projects') ? <tr><th scope="row"><Link href={`/counties/${slug}/projects/`}>Projects</Link></th><td>Projects with the highest spending each year (Controller of Budget) and the county plan&rsquo;s flagship projects, 2023 to 2027, as printed; no contractor named</td><td>Annual development plans and FY 2019/20 and 2020/21 project tables not yet read</td></tr> : null}
-              {m.pages.includes('findings') ? <tr><th scope="row"><Link href={`/counties/${slug}/findings/`}>Audit findings</Link></th><td>Auditor-General findings, one per report paragraph, coded by topic, with amounts as printed</td><td>Reports not yet coded are listed, not estimated</td></tr> : null}
-              {m.pages.includes('library') ? <tr><th scope="row"><Link href={`/counties/${slug}/library/`}>Research library</Link></th><td>Every document gathered, grouped by what it can support; media, claims and academic studies are listed but never cited as fact</td><td>Documents blocked to automated clients or not public are listed with their status</td></tr> : null}
-              {m.pages.includes('analysis') ? <tr><th scope="row"><Link href={`/counties/${slug}/analysis/`}>Analysis</Link></th><td>Real spending per person, share of the budget spent, and the county beside Siaya and all 47 counties</td><td>No all-county spending per person (population bases differ)</td></tr> : null}
-              {m.pages.includes('education') ? <tr><th scope="row"><Link href={`/counties/${slug}/education/`}>Education</Link></th><td>Thirteen education tables of the county statistical abstract, 2019 to 2023: ECDE centres, enrolment, teachers and facilities by ward (with a ward map); primary, secondary, adult and special needs by sub-county</td><td>Examination results and national school census not yet added</td></tr> : null}
-              {ind ? <tr><th scope="row"><Link href={`/counties/${slug}/indicators/`}>Social and economic indicators</Link></th><td>{ind.domains.reduce((n, d) => n + d.rows.length, 0)} values: {ind.domains.map((d) => d.title.toLowerCase()).join(', ')}; {ind.conflicts.length} cases where publishers differ</td><td>{ind.gaps.length} listed</td></tr> : null}
-              <tr><th scope="row"><Link href={`/counties/${slug}/sources/`}>Sources</Link></th><td>{cp.sources(slug).length} documents cited, with links and SHA-256 hashes where held</td><td>Documents not yet obtained are listed on the pages where they would be used</td></tr>
-            </tbody>
-          </table>
-        </TableWrap>
-      </section>
-
       {THEMES[slug] ? (
         <section className="card" aria-labelledby="hub-themes">
           <h2 id="hub-themes">{THEMES[slug].title}</h2>
@@ -146,6 +136,8 @@ export default function CountyHub({ slug }) {
       <section className="card" aria-labelledby="hub-not">
         <h2 id="hub-not">Not yet here</h2>
         <p className="lead">{ind ? 'Health facility lists, urban services, climate, projects and development-partner programmes' : 'Health, education, agriculture and fisheries, water and sanitation, urban services, climate, wards, projects and development-partner programmes'} are being researched for {m.name}. They will be added one domain at a time, each to the same standard. Until then nothing is estimated in their place.</p>
+        <h3 id="hub-gaps">Gaps on the published pages</h3>
+        <ul className="how">{pageGaps.map(([t, g]) => <li key={t}><b>{t}:</b> {g}</li>)}</ul>
       </section>
 
       <section className="card" aria-labelledby="hub-loc">
