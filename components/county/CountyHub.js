@@ -11,8 +11,9 @@ import CountyCite, { ValueFlags } from './Cite';
 import { fmtNum } from '../../lib/format';
 import * as cp from '../../lib/county-pages';
 
-// Hub of a county from the registry (app/counties/[slug]/): what is published, the latest value of each core fiscal
-// measure from every source side by side, the gaps, and what is not yet here. Nothing is estimated or filled.
+// Hub of a county from the registry (app/counties/[slug]/), in the order of the Siaya hub (owner review R27): where the
+// county is, key figures and pending bills from every source side by side, the latest audit opinions, the years held, and
+// what is not yet here. Shared by every registry county; nothing is estimated or filled.
 const HEADLINE = ['budget_total', 'expenditure_total', 'osr_total_actual', 'pending_bills_close'];
 const amount = (o) => (o.unit === 'KSh billion' ? `KSh ${fmtNum(o.value, { dp: 2 })} billion` : `KSh ${fmtNum(o.value, { dp: 2 })} million`);
 
@@ -35,6 +36,42 @@ const THEMES = {
   },
 };
 
+function LatestTable({ id, label, caption, rows }) {
+  return (
+    <TableWrap label={label}>
+      <table className="data" id={id}>
+        <caption className="sr-only">{caption}</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col">Fiscal year</th><th scope="col">Values, as printed, by source</th></tr></thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r.measure.key}>
+              <th scope="row">{r.measure.label}</th>
+              <td>{r.fy ? `FY ${r.fy}` : 'No value held'}</td>
+              <td>{r.values.map((o) => (
+                <div key={o.id} className="lv" data-obs={o.review.key}>
+                  <b>{amount(o)}</b><ValueFlags label={o.state_label} needsCheck={o.needs_page_check} machine={o.machine} />
+                  {o.disputed ? <> <a className="tag warn" href={o.conflictHref}>Disputed: both values shown</a></> : null}
+                  <br /><CountyCite title={o.source} url={o.url} published={o.published} period={o.period} unit={o.unit} confidence={o.confidence} pdf={o.pdf_page} printed={o.printed_page} table={o.table} read={o.read} />
+                </div>
+              ))}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </TableWrap>
+  );
+}
+
+function Opinion({ o }) {
+  if (o.review && o.review.hide) return <span className="muted withheld" data-obs={o.review.key}>{o.review.label}</span>;
+  return (
+    <div className="lv" data-obs={o.review.key}>
+      <b>{o.opinion}</b><ValueFlags label={o.state_label} needsCheck={o.needs_page_check} machine={o.machine} tier={o.tier} />
+      <br /><CountyCite title={o.doc} url={o.url} published={o.report_date || 'not transcribed (see the audit page)'} period={o.period} unit="opinion (text)" confidence={o.confidence} pdf={o.page} read={o.read} />
+    </div>
+  );
+}
+
 export default function CountyHub({ slug }) {
   const m = cp.meta(slug);
   const l = cp.ledger(slug);
@@ -48,6 +85,11 @@ export default function CountyHub({ slug }) {
     const latest = [...l.values[k]].reverse().find((r) => r.byKind.some((v) => v.length));
     return { measure, fy: latest ? latest.fy : null, values: latest ? latest.byKind.flat() : [] };
   });
+  const key = rows.filter((r) => r.measure.key !== 'pending_bills_close');
+  const pend = rows.filter((r) => r.measure.key === 'pending_bills_close' && r.values.length);
+  // Latest opinion held for each audited body, in the registry's entity order.
+  const latestOps = a.entities.map((e) => ({ e, o: a.opinions.filter((o) => o.entity === e.key).sort((x, y) => x.fy.localeCompare(y.fy)).pop() })).filter((x) => x.o);
+  const years = l.completeness.filter((r) => HEADLINE.includes(r.key)).map((r) => ({ key: r.key, label: r.label, total: r.cells.length, held: r.cells.filter((c) => !c.missing).length, missing: r.cells.filter((c) => c.missing).map((c) => c.fy) }));
   const gaps = l.completeness.reduce((s, r) => s + r.cells.filter((c) => c.missing).length, 0);
   const cells = l.completeness.reduce((s, r) => s + r.cells.length, 0);
   const auditGaps = a.gaps.filter((g) => g.status === 'missing').length;
@@ -82,43 +124,50 @@ export default function CountyHub({ slug }) {
 
       <HubGroups name={m.name} groups={cp.navGroups(slug)} />
       {m.pages.includes('brief') ? <p className="asof"><a href={`/reports/${slug}-fiscal-brief.pdf`} download>Download the fiscal brief (PDF, three A4 pages)</a></p> : null}
-      <PageToc items={[['hub-read', 'How to read these pages'], ['hub-latest', 'Latest year held'], ...(THEMES[slug] ? [['hub-themes', THEMES[slug].title]] : []), ['hub-not', 'Not yet here'], ['hub-loc', `Where ${m.name} is`]]} />
-      <section className="card gold" aria-labelledby="hub-read">
-        <h2 id="hub-read">How to read these pages</h2>
-        <CountyProvisional counts={counts} datasets={cp.datasets(slug)} full />
-        <ul className="how">
-          <li>Every value carries its source, publication date, period, unit, confidence (1 to 5) and the page it was read from. Until an independent reviewer has checked a value against its page, it stays provisional (the label above).</li>
-          <li>Where two official documents give different figures for the same thing, both are shown side by side with their definitions; none is averaged, preferred or corrected here.</li>
-          <li>A missing value is listed as a gap with its reason, never filled and never shown as zero.</li>
-          <li>Values marked &ldquo;Needs page check&rdquo; were read by machine from a scan and have not yet been compared with the page image.</li>
-          <li>Own-source revenue is reported with and without hospital income (FIF) depending on the publisher: see <Link href="/learn/#own-source-revenue">own-source revenue, FIF and A-i-A explained</Link>.</li>
-          <li>No individual is named. Audit opinions are findings about financial statements, not verdicts on any person.</li>
-        </ul>
+      <CountyProvisional counts={counts} datasets={cp.datasets(slug)} full />
+      <PageToc items={[['hub-loc', `Where ${m.name} is`], ['hub-key', 'Key figures'], ...(pend.length ? [['hub-pend', 'Pending bills']] : []), ['hub-aud', 'Audit opinions'], ['hub-years', 'Years held'], ...(THEMES[slug] ? [['hub-themes', THEMES[slug].title]] : []), ['hub-not', 'Not yet here']]} />
+
+      <section className="card" aria-labelledby="hub-loc">
+        <h2 id="hub-loc">Where {m.name} is</h2>
+        <KenyaMap focus={slug} ariaLabel={`Map of Kenya with ${m.name} County highlighted`} />
+        {geo ? <><h3>{m.name}&rsquo;s constituencies</h3><WardMap geo={geo.consGeo} countyName={m.name} unit="constituency" mapId="hubmap" ariaLabel={`Outline of ${m.name} County and its ${geo.g.constituencies.length} IEBC constituencies`} /><p className="how">The {geo.g.wards.length} wards, the KNBS sub-counties and the figures for each are on the <Link href={`/counties/${slug}/wards/`}>wards and constituencies</Link> page.</p></> : null}
       </section>
 
+      <section className="card" aria-labelledby="hub-key">
+        <h2 id="hub-key">Key figures</h2>
+        <p className="lead">For each core measure, the latest fiscal year for which any value is held, with every source&rsquo;s value side by side; none is averaged or preferred. Publishers count <Link href="/learn/#own-source-revenue">own-source revenue</Link> differently. Every year is on the <Link href={`/counties/${slug}/ledger/`}>fiscal reconciliation</Link> page.</p>
+        <LatestTable id="hub-latest-table" label={`${m.name}: latest values of core fiscal measures`} caption="Latest fiscal year held for each core measure, every source&rsquo;s value as printed" rows={key} />
+      </section>
 
-      <section className="card" aria-labelledby="hub-latest">
-        <h2 id="hub-latest">Latest year held, every source</h2>
-        <p className="lead">For each core measure, the latest fiscal year for which any value is held, with every source&rsquo;s value side by side. The full ten-year record is on the <Link href={`/counties/${slug}/ledger/`}>fiscal reconciliation</Link> page.</p>
-        <TableWrap label={`${m.name}: latest values of core fiscal measures`}>
-          <table className="data" id="hub-latest-table">
-            <caption className="sr-only">Latest fiscal year held for each core measure, every source&rsquo;s value as printed</caption>
-            <thead><tr><th scope="col">Measure</th><th scope="col">Fiscal year</th><th scope="col">Values, as printed, by source</th></tr></thead>
-            <tbody>
-              {rows.map((r) => (
-                <tr key={r.measure.key}>
-                  <th scope="row">{r.measure.label}</th>
-                  <td>{r.fy ? `FY ${r.fy}` : 'No value held'}</td>
-                  <td>{r.values.map((o) => (
-                    <div key={o.id} className="lv" data-obs={o.review.key}>
-                      <b>{amount(o)}</b><ValueFlags label={o.state_label} needsCheck={o.needs_page_check} machine={o.machine} />
-                      {o.disputed ? <> <a className="tag warn" href={o.conflictHref}>Disputed: both values shown</a></> : null}
-                      <br /><CountyCite title={o.source} url={o.url} published={o.published} period={o.period} unit={o.unit} confidence={o.confidence} pdf={o.pdf_page} printed={o.printed_page} table={o.table} read={o.read} />
-                    </div>
-                  ))}</td>
-                </tr>
-              ))}
-            </tbody>
+      {pend.length ? (
+        <section className="card" aria-labelledby="hub-pend">
+          <h2 id="hub-pend">Pending bills</h2>
+          <p className="lead">Bills the county owed at the end of the latest year held, as each source prints them. Different documents can give different stocks for the same date; both are shown. The series by year is on <Link href={`/counties/${slug}/analysis/`}>analysis</Link> and every source on the <Link href={`/counties/${slug}/ledger/`}>fiscal reconciliation</Link> page.</p>
+          <LatestTable id="hub-pend-table" label={`${m.name}: pending bills, latest year held`} caption="Pending bills at the end of the latest fiscal year held, every source&rsquo;s value as printed" rows={pend} />
+        </section>
+      ) : null}
+
+      <section className="card" aria-labelledby="hub-aud">
+        <h2 id="hub-aud">Audit opinions</h2>
+        <p className="lead">The latest Auditor-General opinion held for each body audited, as printed. An opinion is the auditor&rsquo;s finding about the financial statements, not a verdict on any person. Every year is on <Link href={`/counties/${slug}/audits/`}>audit opinions</Link>{m.pages.includes('findings') ? <>, and the matters raised on <Link href={`/counties/${slug}/findings/`}>audit findings</Link></> : null}.</p>
+        <TableWrap label={`${m.name}: latest audit opinion by body`}>
+          <table className="data" id="hub-aud-table">
+            <caption className="sr-only">Latest Auditor-General opinion held for each audited body of {m.name} County, as printed</caption>
+            <thead><tr><th scope="col">Body audited</th><th scope="col">Fiscal year</th><th scope="col">Opinion, as printed</th></tr></thead>
+            <tbody>{latestOps.map(({ e, o }) => <tr key={e.key}><th scope="row">{e.label}</th><td>FY {o.fy}</td><td><Opinion o={o} /></td></tr>)}</tbody>
+          </table>
+        </TableWrap>
+        <p className="how">{auditGaps} entity-years have no primary report held; each is listed on the audit opinions page.</p>
+      </section>
+
+      <section className="card" aria-labelledby="hub-years">
+        <h2 id="hub-years">Years held</h2>
+        <p className="lead">How far back each core measure goes for {m.name}: fiscal years with at least one value, out of FY {l.years[0]} to FY {l.years[l.years.length - 1]}. A year with no value is a gap with its reason on the ledger, never filled.</p>
+        <TableWrap label={`${m.name}: years held by measure`}>
+          <table className="data" id="hub-years-table">
+            <caption className="sr-only">Fiscal years held for each core measure of {m.name} County, and the years with no value</caption>
+            <thead><tr><th scope="col">Measure</th><th scope="col">Years with a value</th><th scope="col">Years with no value</th></tr></thead>
+            <tbody>{years.map((y) => <tr key={y.key}><th scope="row">{y.label}</th><td>{y.held} of {y.total}</td><td>{y.missing.length ? y.missing.map((fy) => `FY ${fy}`).join(', ') : 'None'}</td></tr>)}</tbody>
           </table>
         </TableWrap>
       </section>
@@ -138,12 +187,6 @@ export default function CountyHub({ slug }) {
         <p className="lead">{ind ? 'Health facility lists, urban services, climate, projects and development-partner programmes' : 'Health, education, agriculture and fisheries, water and sanitation, urban services, climate, wards, projects and development-partner programmes'} are being researched for {m.name}. They will be added one domain at a time, each to the same standard. Until then nothing is estimated in their place.</p>
         <h3 id="hub-gaps">Gaps on the published pages</h3>
         <ul className="how">{pageGaps.map(([t, g]) => <li key={t}><b>{t}:</b> {g}</li>)}</ul>
-      </section>
-
-      <section className="card" aria-labelledby="hub-loc">
-        <h2 id="hub-loc">Where {m.name} is</h2>
-        <KenyaMap focus={slug} ariaLabel={`Map of Kenya with ${m.name} County highlighted`} />
-        {geo ? <><h3>{m.name}&rsquo;s constituencies</h3><WardMap geo={geo.consGeo} countyName={m.name} unit="constituency" mapId="hubmap" ariaLabel={`Outline of ${m.name} County and its ${geo.g.constituencies.length} IEBC constituencies`} /><p className="how">The {geo.g.wards.length} wards, the KNBS sub-counties and the figures for each are on the <Link href={`/counties/${slug}/wards/`}>wards and constituencies</Link> page.</p></> : null}
       </section>
     </main>
     <CountyNav name={m.name} links={cp.nav(slug)} current={`/counties/${slug}/`} />
