@@ -82,24 +82,27 @@ function reportA(slug) {
   const exp25 = c.cob('expenditure_total', '2024/25');
   const bud25 = c.cob('budget_total', '2024/25');
   const pov = c.indRows((o) => o.domain === 'poverty' && /headcount rate/.test(o.label));
-  const hh = c.indRows((o) => o.domain === 'household survey' && /drinking water|sanitation|clean fuels|electricity|internet|mobile/i.test(o.label));
+  const ops = opinionRows(c);
+  const lastOp = ops.length ? ops[ops.length - 1] : null;
   return [
     { id: 'summary', title: 'Summary', topics: [c.T.hub, c.T.analysis], findings: [
       { type: 'list', items: [
         ...(bud25 ? [['Budget, FY 2024/25 (Controller of Budget): ', bud25, '.']] : []),
         ...(exp25 ? [['Spending, FY 2024/25 (Controller of Budget): ', exp25, '.']] : []),
+        ...(lastOp ? [['Latest Auditor-General opinion held on the County Executive: ', lastOp.f, '.']] : []),
         ['No figure in this report has yet been approved by a reviewer. Conflicting figures are kept side by side on the county pages, never averaged.'],
       ] },
-    ], interpretation: ['This compendium gathers the published county evidence in one place; Reports B, C and D go deeper on public finance, services and the economy. It makes no recommendation about any named individual.'] },
+    ], interpretation: ['This compendium is a synthesis: one headline per topic, with the detail in Report B (public finance and audit), Report C (health and household conditions) and Report D (agriculture, fisheries and water). It makes no recommendation about any named individual.'] },
     { id: 'people', title: 'Population', topics: [c.T.people], findings: [
-      { type: 'figs', caption: 'Population: the 2019 census count and KNBS projections as printed in the county statistical abstract (projections are not counts)', rows: popRows(c) },
+      { type: 'figs', home: c.T.people, caption: 'Population: the 2019 census count and KNBS projections as printed in the county statistical abstract (projections are not counts)', rows: popRows(c) },
     ], interpretation: ['Projections after 2019 are KNBS figures, not counts; the next census will revise them.'] },
     { id: 'poverty', title: 'Poverty and household conditions', topics: [c.T.indicators], findings: [
-      { type: 'figs', caption: 'Poverty headcount rates (survey estimates without confidence intervals)', rows: pov },
-      { type: 'figs', caption: 'Household access to services, KDHS 2022 county fact sheet (survey estimates)', rows: hh },
+      { type: 'figs', home: c.T.indicators, caption: 'Poverty headcount rates (survey estimates without confidence intervals)', rows: pov },
+      { type: 'p', text: 'Household access to water, sanitation, energy and education (KDHS 2022) is in Report C (Household conditions and education).' },
     ], interpretation: ['Survey estimates carry sampling error that the fact sheets do not print; small differences between years or counties may not be real.'] },
-    { id: 'finance', title: 'Public finance', topics: [c.T.ledger, c.T.analysis], findings: [budgetChart(c)], interpretation: ['One publisher for every year, so the series compares like with like; other publishers’ figures for the same years are on the fiscal reconciliation page. Report B sets out absorption, departments, the 47-county comparison and the audit evidence.'] },
-    { id: 'audit', title: 'Audit opinions', topics: [c.T.audits], findings: [{ type: 'figs', caption: 'Auditor-General opinions on the County Executive', rows: opinionRows(c) }], interpretation: ['An audit opinion is the auditor’s finding about the financial statements, not a verdict on any person.'] },
+    { id: 'finance', title: 'Public finance and audit', topics: [c.T.ledger, c.T.analysis, c.T.audits], findings: [
+      { type: 'p', text: 'This synthesis gives the headline figures only (budget, spending and the latest audit opinion are in the summary). The budget and spending series, the share of the budget spent, departments, the 47-county comparison and every audit opinion and finding are in Report B (Fiscal Accountability); other publishers’ figures for the same years are on the fiscal reconciliation page.' },
+    ], interpretation: ['An audit opinion is the auditor’s finding about the financial statements, not a verdict on any person.'] },
   ];
 }
 
