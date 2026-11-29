@@ -4,7 +4,7 @@ import PageToc from '../../../../components/PageToc';
 import WardMap from '../../../../components/WardMap';
 import CountyNav from '../../../../components/county/CountyNav';
 import CountyProvisional from '../../../../components/county/CountyProvisional';
-import AbstractTables from '../../../../components/county/AbstractTables';
+import AbstractTables, { KeyFigures, keyFigures } from '../../../../components/county/AbstractTables';
 import { paramsFor } from '../../../../components/county/params';
 import { pageMeta } from '../../../../lib/page-meta';
 import * as cp from '../../../../lib/county-pages';
@@ -32,7 +32,7 @@ export default function CountyEducation({ params }) {
       <PageHead county={{ slug, name: m.name }} eyebrow="Education" title="Education"
         sub={`Early childhood centres, schools, learners and teachers in ${m.name} County, 2019 to 2023, from the county statistical abstract: each table as KNBS and the county printed it, with its page.`}
         path={base} shareText={`${m.name}: education statistics`} />
-      <PageToc items={[['ed-map', 'ECDE enrolment by ward (map)'], ...ward.map((t) => [`t-${t.id}`, short(t)]), ...sub.map((t) => [`t-${t.id}`, short(t)])]} />
+      <PageToc items={[...(keyFigures([...ward, ...sub]).length ? [['key-figures', 'Key figures']] : []), ['ed-map', 'ECDE enrolment by ward (map)'], ...ward.map((t) => [`t-${t.id}`, short(t)]), ...sub.map((t) => [`t-${t.id}`, short(t)])]} />
       <section className="card gold" aria-labelledby="ed-read">
         <h2 id="ed-read">How to read this page</h2>
         <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
@@ -41,6 +41,8 @@ export default function CountyEducation({ params }) {
           <li>Tables are from the {cp.meta(slug).name} County Statistical Abstract 2024 (KNBS with the County Government), reproduced row by row as printed: <Link href={`/counties/${slug}/sources/#abstract-tables`}>how these tables are read</Link>.</li>
         </ul>
       </section>
+
+      <KeyFigures tables={[...ward, ...sub]} name={m.name} />
 
       {enr ? (
         <section className="card" aria-labelledby="ed-map">
