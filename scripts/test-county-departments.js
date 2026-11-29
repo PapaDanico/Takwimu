@@ -57,7 +57,9 @@ slugs.forEach((slug) => {
       const s = Math.round(deps.reduce((a, r) => a + (r.cells[c].value || 0), 0) * 100) / 100;
       const k = checkKey.get(`${fy}|sum of departments, ${c}`);
       ok(k && Math.abs(k.computed - s) < 0.005 && k.printed === tot.cells[c].value, tag(`${fy} sum check ${c} does not recompute`));
-      ok(Math.abs(s - tot.cells[c].value) <= 0.02 * deps.length, tag(`${fy} ${c}: departments add to ${s}, printed total ${tot.cells[c].value}`));
+      // A total row printed in whole millions (FY 2018/19) is compared within rounding.
+      const wholeTotal = AMT.every((x) => tot.cells[x].value === null || Number.isInteger(tot.cells[x].value));
+      ok(Math.abs(s - tot.cells[c].value) <= (wholeTotal ? 0.5 + 0.005 * deps.length : 0.02 * deps.length), tag(`${fy} ${c}: departments add to ${s}, printed total ${tot.cells[c].value}`));
     });
     const intPct = rows.every((r) => RATIOS.every(([, , p]) => r.cells[p].value === null || Number.isInteger(r.cells[p].value)));
     rows.forEach((r) => RATIOS.forEach(([a, b, p]) => {
@@ -75,6 +77,17 @@ slugs.forEach((slug) => {
       ok((v ?? null) === c.counties_cob_value, tag(`${fy} comparison ${c.measure}: counties-cob value is ${v}`));
       ok(c.department_table_total === tot.cells[c.measure].value, tag(`${fy} comparison ${c.measure}: total differs from the record`));
       ok(c.agrees === (v != null && Math.abs(v - c.department_table_total) < 0.006), tag(`${fy} comparison ${c.measure}: agrees flag`));
+    });
+    // Years with no counties-cob row are compared with the fiscal ledger instead (ledger_comparisons).
+    const lc = (d.ledger_comparisons || []).filter((c) => c.fy === fy);
+    if (!k) ok(lc.length > 0, tag(`${fy}: no counties-cob row and no ledger comparison`));
+    const led = counties.has(slug, 'ledger') ? Object.fromEntries(counties.load(slug, 'ledger').observations.map((o) => [o.id, o])) : {};
+    lc.forEach((c) => {
+      const o = led[c.ledger_id];
+      ok(o && o.fy === fy && o.value === c.ledger_value && o.pdf_page === c.ledger_pdf_page, tag(`${fy} ledger comparison ${c.measure}: ledger ${c.ledger_id} differs from the record`));
+      ok(c.department_table_total === tot.cells[c.measure].value, tag(`${fy} ledger comparison ${c.measure}: total differs from the record`));
+      ok(c.independent === (c.ledger_pdf_page !== tot.pdf_page), tag(`${fy} ledger comparison ${c.measure}: independent flag`));
+      ok(c.agrees === Math.abs(c.ledger_value - c.department_table_total) < 0.006, tag(`${fy} ledger comparison ${c.measure}: agrees flag`));
     });
   });
   const rv = path.join(counties.ROOT, 'data', 'reviews.json');
