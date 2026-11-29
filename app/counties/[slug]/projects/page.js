@@ -38,7 +38,7 @@ export default function CountyProjects({ params }) {
 
       <section className="card gold" aria-labelledby="pr-read">
         <h2 id="pr-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[L.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[L.dataset]} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Names, locations, amounts and status are as each document prints them. A project the reports name differently from year to year is listed once, with the other names it appears under; nothing is added up across years.</li>
           <li>Status is what the Controller of Budget reports: &ldquo;reported completed&rdquo; means the report says so, not that anyone has inspected the work. Planned costs are kept as the plan prints them (its column is in KSh million, but some entries are written in billions or millions); they are not converted.</li>

@@ -59,12 +59,18 @@ const srv = http.createServer((req, res) => {
   // analysis (one page per topic since design review P1-2; the eleven charts are unchanged): spending = share spent, unspent, A3, B1, B2, B4;
   // pending bills = pending (2), B5; revenue = A2; per person = A1 (the ten-year spending chart is on Insights only, D05); departments: latest budget; health: + survey results moved from /profile/; wards: + sub-county populations.
   const TOPICS = { health: 2 + 1 + 1, education: 2, agriculture: 2, wards: 1, climate: 0, 'analysis/spending': 6, 'analysis/pending-bills': 3, 'analysis/revenue': 1, 'analysis/per-person': 1, 'analysis/audit-findings': 0, departments: 1, projects: 1, programmes: 1 };
+  for (const hub of ['/counties/siaya/', '/counties/kisumu/', '/method/']) {
+    await pg.goto(base + hub, { waitUntil: 'load' });
+    const rc = pg.locator('main .provisional .review-counts');
+    check(await rc.count() === 1 && /Editorial review of [\d,]+ values?: \d[\d,]* approved, [\d,]+ pending, \d[\d,]* rejected/.test(await rc.first().innerText()), `${hub}: shows the review counts once`);
+  }
   for (const [slug, charts] of Object.entries(TOPICS)) {
     const u = `/counties/siaya/${slug}/`;
     const r = await pg.goto(base + u, { waitUntil: 'load' });
     check(r.status() === 200 && (await pg.locator('main h1').count()) === 1, `${u} loads with one h1`);
     check(/Provisional: awaiting editorial review/i.test(await pg.locator('main .provisional').first().innerText()), `${u}: labelled "Provisional: awaiting editorial review"`);
-    if (slug !== 'wards') check(/Editorial review of [\d,]+ values?: \d[\d,]* approved, [\d,]+ pending, \d[\d,]* rejected/.test(await pg.locator('main .provisional .review-counts').first().innerText()), `${u}: shows review counts (approved, pending, rejected)`);
+    // Review counts are printed once, on the hub and /method/ (owner review, 28 Nov 2026); topic pages keep the label.
+    check(await pg.locator('main .provisional .review-counts').count() === 0, `${u}: review counts are left to the hub (label only)`);
     check(REVIEW_APPROVED > 0 || await pg.locator('main [data-review="approved"]').count() === 0, `${u}: no "Approved" tag without an approved review record`);
     const figs = pg.locator('main figure.chart');
     const n = await figs.count();

@@ -77,7 +77,7 @@ export default function Home() {
           ))}
         </nav>
         <p className="asof"><a href="/reports/siaya-fiscal-brief.pdf" download>Download the fiscal brief (PDF, three A4 pages)</a></p>
-        <Provisional dataset={['history', 'siaya-audits', 'siaya-fiscal-ledger']} />
+        <Provisional dataset={['history', 'siaya-audits', 'siaya-fiscal-ledger']} full />
       </header>
       <PageToc items={[['where-h', 'Where Siaya is'], ['position', 'County position'], ['key-h', 'Key figures'], ['obl', 'Pending bills, arrears and stalled projects'], ['aud', 'Audit'], ['tenh', 'Ten years'], ['inyh', `FY ${IY.fy} in-year reports`], ['learnh', 'Budget terms'], ['where', 'Sub-counties']]} />
       <section className="card" aria-labelledby="where-h">

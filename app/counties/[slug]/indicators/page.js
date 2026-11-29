@@ -29,7 +29,7 @@ export default function CountyIndicators({ params }) {
       <PageToc items={[...ind.domains.map((d) => [`ind-${d.key.replace(/\s+/g, '-')}`, d.title]), ['ind-conflicts', 'Where sources differ'], ['ind-gaps', 'Gaps']]} />
       <section className="card gold" aria-labelledby="ind-read">
         <h2 id="ind-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[ind.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[ind.dataset]} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Each value is shown as printed, with its kind. A survey estimate has a sampling error and a survey population; an official statistic counts something recorded; a publisher claim is what an organisation says about itself and has not been checked independently; a proposed target is a plan, not a result.</li>
           <li>Each value carries its denominator: persons, households, connections or land area are not interchangeable, and figures with different denominators are not compared here.</li>

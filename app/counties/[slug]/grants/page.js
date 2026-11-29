@@ -41,7 +41,7 @@ export default function CountyGrants({ params }) {
 
       <section className="card gold" aria-labelledby="gr-read">
         <h2 id="gr-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[g.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[g.dataset]} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Each table is one year&rsquo;s grant table from the Controller of Budget&rsquo;s annual county report, row by row as printed and read from the page image. Grant names change between years and are kept as printed; a grant is not followed across years.</li>
           <li>A funder is named only where the printed grant name names it ({g.named} of {g.total} rows). Where the table does not say who finances a programme, no funder is given, even if it is known to be externally financed.</li>
