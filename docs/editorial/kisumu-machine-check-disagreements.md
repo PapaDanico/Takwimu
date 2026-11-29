@@ -79,3 +79,9 @@ CoB FY 2017/18 annual report (SHA-256 78589c57..., matching the ledger source re
 Every amount column holds a doubtful cell, so no column sum is checked for this year. Every ratio that can be recomputed from printed amounts agrees. Machine check of the printed cells: 109 agree, 0 disagree, 12 not checkable.
 
 Two disagreements with the report's own summary pages are kept side by side, not reconciled (`ledger_comparisons`, agrees: false): the recurrent budget total is 6,389.65 million in Table 3.51 against 6.38 billion on p.136 (K062), and recurrent absorption is 90.1% in Table 3.51 against 90.3% on p.139 (K074).
+
+## FY 2016/17 department table (Table 3.51), added 29 Nov 2026
+
+CoB FY 2016/17 annual report (SHA-256 a206f4fe..., matching the ledger source record), pp.147-148, 14 departments and the total, read from the page image at 150 dpi. All six column sums equal the printed totals exactly, and the totals agree with ledger K044, K045, K053 and K054 (p.148) and K055 and K056 (p.144). Machine check: 136 agree, 0 disagree, 4 not checkable.
+
+One printed ratio does not recompute: Education, Youth, Culture and Social Services, development expenditure to exchequer issues, is printed 165.3%, the same figure as its development absorption rate; the printed amounts give 90.7% (79.03 / 87.13). Kept as printed with a note.
