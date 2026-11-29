@@ -16,7 +16,7 @@ export default function Home() {
         <p className="coverage"><b>{PUBLISHED.length} of {COUNTIES.length} counties published so far.</b> More are added as each meets the same evidence standard.</p>
         <div className="hero-find">
           <h2 className="mini" id="pick-h">Find your county</h2>
-          <CountyFinder compact />
+          <CountyFinder compact label="Find your county" />
         </div>
         <div className="hero-grid">
           <KenyaMap />

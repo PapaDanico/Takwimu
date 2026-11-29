@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import OsrNote from '../../../../components/OsrNote';
 import Abbrs from '../../../../components/Abbrs';
 import PageHead from '../../../../components/PageHead';
 import SourceLibrary from '../../../../components/SourceLibrary';
@@ -55,12 +54,11 @@ export default function SiayaSources() {
           <li>A record marked <b>discovered</b>, <b>inaccessible</b> or <b>blocked</b> is about our retrieval, not about the publisher. Many public websites are busy, under maintenance or protected against automated visits; we try again at each check.</li>
           <li>The SHA-256 fingerprint identifies the exact file we read. If a publisher later replaces a file, the fingerprint lets anyone see that the figures came from the earlier version.</li>
           <li>Coverage says whether a document is about Siaya alone, several counties including Siaya, or Kenya as a whole. Results pooled across counties, for example in a programme report, are never presented here as Siaya results.</li>
-          <li>Where documents disagree, both are kept. The FY 2024/25 own-source revenue figures from the county government and from the Controller of Budget are shown side by side in the <Link href="/data/#conflicts">conflict register</Link>, without a verdict.</li>
+          <li>Where documents disagree, both are kept. The FY 2024/25 <Link href="/learn/#own-source-revenue">own-source revenue</Link> figures from the county government and from the Controller of Budget are shown side by side in the <Link href="/data/#conflicts">conflict register</Link>, without a verdict.</li>
           <li>Takwimu does not republish these files. Licences are recorded as each publisher states them; where none is stated we say so and link to the original.</li>
         </ul>
         <p className="src">Download the whole library: <a href="/data/source-library.json" download>source-library.json</a> (schema in the project repository, <code>schemas/source-library.schema.json</code>). Method: {lib.meta.method} See also the <Link href="/data/">Data page</Link>, the <Link href="/method/">method notes</Link> and the <Link href="/counties/siaya/">Siaya County hub</Link>.</p>
       </section>
-      <OsrNote />
     </main>
   );
 }

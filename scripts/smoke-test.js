@@ -63,6 +63,8 @@ const srv = http.createServer((req, res) => {
     await pg.goto(base + hub, { waitUntil: 'load' });
     const rc = pg.locator('main .provisional .review-counts');
     check(await rc.count() === 1 && /Editorial review of [\d,]+ values?: \d[\d,]* approved, [\d,]+ pending, \d[\d,]* rejected/.test(await rc.first().innerText()), `${hub}: shows the review counts once`);
+    // One hub template (owner review item 9, R26): every county hub lists its pages by the same themes.
+    if (hub !== '/method/') check(await pg.locator('main nav.hub-groups').count() === 1 && await pg.locator('main nav.hub-groups h2', { hasText: 'Money' }).count() === 1 && await pg.locator('main nav.hub-groups h2', { hasText: 'Evidence' }).count() === 1, `${hub}: pages grouped by theme (Money ... Evidence), one template`);
   }
   for (const [slug, charts] of Object.entries(TOPICS)) {
     const u = `/counties/siaya/${slug}/`;

@@ -3,7 +3,7 @@ import PageHead from '../../../../components/PageHead';
 import PageToc from '../../../../components/PageToc';
 import CountyNav from '../../../../components/county/CountyNav';
 import CountyProvisional from '../../../../components/county/CountyProvisional';
-import AbstractTables from '../../../../components/county/AbstractTables';
+import AbstractTables, { KeyFigures, keyFigures } from '../../../../components/county/AbstractTables';
 import { paramsFor } from '../../../../components/county/params';
 import { pageMeta } from '../../../../lib/page-meta';
 import * as cp from '../../../../lib/county-pages';
@@ -25,7 +25,7 @@ export default function CountyHealth({ params }) {
       <PageHead county={{ slug, name: m.name }} eyebrow="Health" title="Health"
         sub={`Health services and disease in ${m.name} County, 2019 to 2023, from the county statistical abstract: each table as KNBS and the county printed it, with its page.`}
         path={base} shareText={`${m.name}: health statistics`} />
-      <PageToc items={tables.map((t) => [`t-${t.id}`, t.title.replace(/^Table [\d.]+:\s*/, '').replace(/ by Sub County.*| \d{4}-\d{4}$/, '')])} />
+      <PageToc items={[...(keyFigures(tables).length ? [['key-figures', 'Key figures']] : []), ...tables.map((t) => [`t-${t.id}`, t.title.replace(/^Table [\d.]+:\s*/, '').replace(/ by Sub County.*| \d{4}-\d{4}$/, '')])]} />
       <section className="card gold" aria-labelledby="h-read">
         <h2 id="h-read">How to read this page</h2>
         <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
@@ -35,6 +35,7 @@ export default function CountyHealth({ params }) {
           <li>Household-survey health indicators (KDHS 2022) are on the <Link href={`/counties/${slug}/indicators/`}>indicators</Link> page.</li>
         </ul>
       </section>
+      <KeyFigures tables={tables} name={m.name} />
       <AbstractTables tables={tables} />
     </main>
     <CountyNav name={m.name} links={cp.nav(slug)} current={base} />

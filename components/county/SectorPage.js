@@ -3,7 +3,7 @@ import PageHead from '../PageHead';
 import PageToc from '../PageToc';
 import CountyNav from './CountyNav';
 import CountyProvisional from './CountyProvisional';
-import AbstractTables from './AbstractTables';
+import AbstractTables, { KeyFigures, keyFigures } from './AbstractTables';
 import * as cp from '../../lib/county-pages';
 
 // A sector page built only from the county statistical abstract tables the registry makes public for that sector
@@ -18,7 +18,7 @@ export default function SectorPage({ slug, page, sector, title, sub, notes = [],
   return (<>
     <main id="main" className="wrap page">
       <PageHead county={{ slug, name: m.name }} eyebrow={title} title={title} sub={sub} path={base} shareText={`${m.name}: ${title.toLowerCase()}`} />
-      <PageToc items={[...beforeToc, ...tables.map((t) => [`t-${t.id}`, short(t)])]} />
+      <PageToc items={[...(keyFigures(tables).length ? [['key-figures', 'Key figures']] : []), ...beforeToc, ...tables.map((t) => [`t-${t.id}`, short(t)])]} />
       <section className="card gold" aria-labelledby="s-read">
         <h2 id="s-read">How to read this page</h2>
         <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
@@ -28,6 +28,7 @@ export default function SectorPage({ slug, page, sector, title, sub, notes = [],
           {also.length ? <li>Related figures: {also.map(([h, t], i) => <span key={h}>{i ? '; ' : ''}<Link href={h}>{t}</Link></span>)}.</li> : null}
         </ul>
       </section>
+      <KeyFigures tables={tables} name={m.name} />
       {before}
       {before && tableHead ? <h2 className="section-head" id="abstract-tables">{tableHead}</h2> : null}
       <AbstractTables tables={tables} />
