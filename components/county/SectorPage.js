@@ -21,10 +21,9 @@ export default function SectorPage({ slug, page, sector, title, sub, notes = [],
       <PageToc items={[...beforeToc, ...tables.map((t) => [`t-${t.id}`, short(t)])]} />
       <section className="card gold" aria-labelledby="s-read">
         <h2 id="s-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
         <ul className="how">
-          <li>Every table is reproduced row by row as printed in the Kisumu County Statistical Abstract 2024 (KNBS with the County Government), with the office that supplied it in its source line. A cell the abstract does not print is shown as not printed, never as zero, and totals are the abstract&rsquo;s own.</li>
-          <li>Rows are KNBS sub-counties (including Kadibo, which has no IEBC constituency), categories or groups as printed.</li>
+          <li>Tables are from the {cp.meta(slug).name} County Statistical Abstract 2024 (KNBS with the County Government), reproduced row by row as printed: <Link href={`/counties/${slug}/sources/#abstract-tables`}>how these tables are read</Link>.</li>
           {notes.map((n) => <li key={n}>{n}</li>)}
           {also.length ? <li>Related figures: {also.map(([h, t], i) => <span key={h}>{i ? '; ' : ''}<Link href={h}>{t}</Link></span>)}.</li> : null}
         </ul>

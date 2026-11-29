@@ -37,7 +37,7 @@ export default function Method() {
   return (
     <main id="main" className="wrap page">
       <PageHead eyebrow="Method" title="How Takwimu handles numbers" sub="What we publish, where it comes from, how we check it, and what we do when two sources disagree." path="/method/" shareText="How Takwimu Kenya handles numbers" />
-      <Provisional dataset={'history'} />
+      <Provisional dataset={'history'} full />
       <nav aria-label="Sections on this page"><ul className="toc">
         <li><a href="#sources">Sources</a></li><li><a href="#confidence">Confidence</a></li><li><a href="#checks">Checks</a></li><li><a href="#conflicts">Disagreements</a></li><li><a href="#review">Editorial review</a></li><li><a href="#corrections">Corrections</a></li><li><a href="#prices">Prices</a></li><li><a href="#years">Fiscal years</a></li><li><a href="#people">Named people</a></li><li><a href="#known-gaps">Gaps</a></li>
       </ul></nav>

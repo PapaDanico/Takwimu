@@ -44,7 +44,7 @@ export default function CountyAnalysis({ params }) {
 
       <section className="card gold" aria-labelledby="an-read">
         <h2 id="an-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>These are Takwimu calculations, not figures a publisher printed. Each shows its formula and the printed values it uses, with source, page and confidence; a calculation is never more certain than its least certain input.</li>
           <li>{m.name}&rsquo;s own spending series uses the Controller of Budget only, one publisher for every year, as on the <Link href={`/counties/${slug}/ledger/`}>fiscal reconciliation</Link> page, where other publishers&rsquo; figures are shown beside it. A year with no Controller of Budget figure, or with two that differ, is a gap.</li>
