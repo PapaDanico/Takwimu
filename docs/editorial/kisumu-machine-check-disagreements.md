@@ -50,3 +50,9 @@ All 165 cells were read from the rendered page image (pp.142-143 at 170 dpi; one
 | kisumu-dept-2018-19-total: absorption_dev_pct | 57.8 | 57.8 | Matches |
 
 Noted on the page, kept as printed with a cell note: Agriculture, Livestock and Fisheries' recurrent exchequer issues (271.85) exceed its recurrent budget (271.77).
+
+## FY 2020/21 department table (Table 3.96), added 29 Nov 2026
+
+CoB FY 2020/21 annual report (SHA-256 498e5e00..., matching the ledger source record), pp.182-183, 14 departments and the total, 145 cells, read from the page image at 150 dpi. The text layer is OCR and was not used for values. Column sums agree with the printed totals within 0.02, and every printed ratio recomputes. The totals agree with ledger K121, K122, K130 and K131 (p.181) and K132 and K133 (p.180). Machine check: 130 agree, 0 disagree, 15 not checkable (values under three significant digits).
+
+Read differently from the publisher's OCR: Business, Cooperatives & Marketing, development budget. The page shows 161.26; the text layer gives "151.25". The column total and the printed 17.4% absorption confirm 161.26, and the machine check's second reading found 161.26 on the page.
