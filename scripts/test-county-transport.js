@@ -5,7 +5,11 @@
 // - every source is the same document (same SHA-256) in the national source library or the county research register;
 // - ids unique; units come from meta.indicators; value_as_printed reads as the value ("-" reads as 0);
 //   percentages in 0..100, lengths and costs non-negative; project records name their project, county records do not;
-// - one value per edition, period, indicator and project; Class C paved + unpaved = total for each year (to 0.1 km);
+// - one value per source, period, indicator and dimension (project, sub-county, road row, agency, category);
+// - Class C paved + unpaved = total; Abstract Table 2.5.3 earth + gravel + bitumen = total per agency and year;
+//   Table 2.5.1 sub-county cells sum to the row total and rows to the sub-county total (to 0.15 km), unless the
+//   record's note says it does not sum; ".." cells are not recorded;
+// - every conflict lists at least two existing records;
 // - where two editions print the same period, indicator and project, both are kept (never averaged) and either agree
 //   or carry a note saying they differ;
 // - no review record cites the dataset.
@@ -54,18 +58,45 @@ slugs.forEach((slug) => {
     if (o.unit === '%') ok(o.value <= 100, tag(`${o.id}: percentage over 100`));
     ok(o.indicator.startsWith('project_') === Boolean(o.project), tag(`${o.id}: project records name a project; county records do not`));
     if (o.project) ok(Boolean(o.as_at), tag(`${o.id}: project records need as_at`));
-    const k = `${o.edition}|${o.period}|${o.indicator}|${o.project || ''}`;
+    ok(o.value_as_printed !== '..', tag(`${o.id}: ".." (not available) is a gap, not a value`));
+    const dim = [o.project, o.subcounty, o.row_index, o.agency, o.category].map((x) => (x === undefined ? '' : x)).join('/');
+    const k = `${o.source_id}|${o.period}|${o.indicator}|${dim}`;
     ok(!cell[k], tag(`two values for ${k}`)); cell[k] = o;
-    const k2 = `${o.period}|${o.indicator}|${o.project || ''}`;
+    const k2 = `${o.period}|${o.indicator}|${dim}`;
     (byKey[k2] = byKey[k2] || []).push(o);
   });
 
   // Class C: paved + unpaved = total, per edition and year.
   d.observations.filter((o) => o.indicator === 'class_c_total_km').forEach((t) => {
-    const p = cell[`${t.edition}|${t.period}|class_c_paved_km|`];
-    const u = cell[`${t.edition}|${t.period}|class_c_unpaved_km|`];
+    const p = cell[`${t.source_id}|${t.period}|class_c_paved_km|////`];
+    const u = cell[`${t.source_id}|${t.period}|class_c_unpaved_km|////`];
     ok(Boolean(p && u) && Math.abs(p.value + u.value - t.value) <= 0.15, tag(`${t.id}: paved + unpaved != total`));
   });
+
+  const near = (a, b) => Math.abs(a - b) <= 0.15;
+  const flagged = (o) => /does not sum/.test(o.note || '');
+  // Abstract Table 2.5.3: parts = total per agency and year (".." parts are absent).
+  d.observations.filter((o) => o.indicator === 'road_km_covered_total').forEach((t) => {
+    const parts = d.observations.filter((o) => o.period === t.period && o.agency === t.agency && /^road_km_covered_(earth|gravel|bitumen)$/.test(o.indicator));
+    ok(parts.length > 0 && (near(parts.reduce((a, o) => a + o.value, 0), t.value) || flagged(t)), tag(`${t.id}: earth + gravel + bitumen != total`));
+  });
+  // Abstract Table 2.5.1: rows and columns.
+  const rc = d.observations.filter((o) => o.indicator === 'road_km_by_class');
+  if (rc.length) {
+    const totalRow = Math.max(...rc.map((o) => o.row_index));
+    rc.filter((o) => o.subcounty === 'Total').forEach((t) => {
+      const parts = rc.filter((o) => o.row_index === t.row_index && o.subcounty !== 'Total');
+      ok(near(parts.reduce((a, o) => a + o.value, 0), t.value) || flagged(t) || t.row_index === totalRow, tag(`${t.id}: sub-county cells do not sum to the row total`));
+    });
+    rc.filter((o) => o.row_index === totalRow).forEach((t) => {
+      const parts = rc.filter((o) => o.subcounty === t.subcounty && o.row_index !== totalRow);
+      ok(near(parts.reduce((a, o) => a + o.value, 0), t.value) || flagged(t) || t.subcounty === 'Total', tag(`${t.id}: rows do not sum to the sub-county total`));
+    });
+    const grand = rc.find((o) => o.row_index === totalRow && o.subcounty === 'Total');
+    const cols = rc.filter((o) => o.row_index === totalRow && o.subcounty !== 'Total').reduce((a, o) => a + o.value, 0);
+    ok(Boolean(grand) && (near(cols, grand.value) || flagged(grand)), tag('Table 2.5.1 grand total differs from its sub-county totals and no note says so'));
+  }
+  (d.conflicts || []).forEach((c) => c.records.forEach((r) => ok(ids.has(r), tag(`conflict "${c.item}": unknown record ${r}`))));
 
   // The same period printed by two editions: keep both; they agree or a note says they differ.
   let overlaps = 0;

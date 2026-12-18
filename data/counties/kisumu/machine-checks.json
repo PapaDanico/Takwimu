@@ -13,9 +13,9 @@
   "match_rule": "agree: the stored value appears among the numbers read on the page, in the stored unit or scaled to shillings, thousands, millions or billions, to the precision printed or to the precision stored, whichever is coarser (9223.35 KSh million agrees with a printed 9,223,350,139); numbers with fewer than three significant digits are not used, and a value printed only that way (\"Kshs.2.4 billion\") is not checkable.",
   "checked_on": "2026-12-18",
   "counts": {
-   "agree": 4640,
-   "not checkable": 4808,
-   "disagree": 28
+   "agree": 4706,
+   "not checkable": 4852,
+   "disagree": 33
   }
  },
  "checks": [
@@ -26824,6 +26824,1166 @@
    "checked_on": "2026-12-18",
    "result": "not checkable",
    "reason": "The second method read no digits on the page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-kisumu-east",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-kisumu-central",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-kisumu-west",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-muhoroni",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-nyando",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-nyakach",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-kadibo",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r1-international-trunk-road-a-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "97.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-kisumu-east",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-kisumu-central",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-kisumu-west",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-seme",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-muhoroni",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-nyando",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "20.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-kadibo",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r2-national-trunk-roads-b-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "69.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r3-primary-roads-c-kisumu-east",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "17.3"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r3-primary-roads-c-kisumu-west",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "11.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r3-primary-roads-c-seme",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r3-primary-roads-c-muhoroni",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "61.1"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r3-primary-roads-c-nyando",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "19.5"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r3-primary-roads-c-nyakach",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r3-primary-roads-c-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "136.9"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r4-secondary-roads-d-e-kisumu-east",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r4-secondary-roads-d-e-kisumu-west",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "18.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r4-secondary-roads-d-e-muhoroni",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "25.2"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r4-secondary-roads-d-e-nyando",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "21.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r4-secondary-roads-d-e-nyakach",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "33.9"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r4-secondary-roads-d-e-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "105.9"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r5-urban-roads-kisumu-central",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "30.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r5-urban-roads-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "30.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r6-urban-roads-kisumu-east",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r6-urban-roads-kisumu-central",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "39.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r6-urban-roads-kisumu-west",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r6-urban-roads-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "53.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r7-urban-roads-kisumu-east",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "21.1"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r7-urban-roads-kisumu-central",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "70.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r7-urban-roads-kisumu-west",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r7-urban-roads-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "92.1"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r8-rural-roads-kisumu-east",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "11.9"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r8-rural-roads-kisumu-west",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6+psm4+more",
+   "checked_on": "2026-12-18",
+   "result": "disagree",
+   "reason": "The second method read the page but did not find 51.5 (km) in any scale."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r8-rural-roads-seme",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "68.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r8-rural-roads-muhoroni",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "10.9"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r8-rural-roads-nyando",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r8-rural-roads-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "152.2"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r9-other-urban-roads-kisumu-east",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r9-other-urban-roads-kisumu-central",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r9-other-urban-roads-kisumu-west",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r9-other-urban-roads-total",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-kisumu-east",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "80.2"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-kisumu-central",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "165.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-kisumu-west",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "95.3"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-seme",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-muhoroni",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "104.2"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-nyando",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "93.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-nyakach",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "110.0"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-kadibo",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-by-class-r10-total-total",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 175,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "748.0"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-earth-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-gravel-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-bitumen-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "162.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-total-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "166.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-earth-kura",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-gravel-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "89.1"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-bitumen-kura",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2019-road-km-covered-total-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "144.1"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-earth-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-gravel-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-bitumen-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "162.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-total-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "166.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-earth-kura",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-gravel-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "88.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-bitumen-kura",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-total-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "143.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-gravel-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "296.9"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2020-road-km-covered-total-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "296.9"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-earth-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-gravel-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-bitumen-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "162.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-total-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "166.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-earth-kura",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-gravel-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "88.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-bitumen-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "46.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-total-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "143.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-earth-kerra",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-gravel-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "227.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-bitumen-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6+psm4+more",
+   "checked_on": "2026-12-18",
+   "result": "disagree",
+   "reason": "The second method read the page but did not find 11.4 (km) in any scale."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2021-road-km-covered-total-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "244.2"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-earth-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-gravel-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-bitumen-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "162.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-total-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "166.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-earth-kura",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-gravel-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "88.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-bitumen-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "46.6"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-total-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "143.1"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-earth-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6+psm4+more",
+   "checked_on": "2026-12-18",
+   "result": "disagree",
+   "reason": "The second method read the page but did not find 51.9 (km) in any scale."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-gravel-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "306.4"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-bitumen-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6+psm4+more",
+   "checked_on": "2026-12-18",
+   "result": "disagree",
+   "reason": "The second method read the page but did not find 11.4 (km) in any scale."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2022-road-km-covered-total-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "369.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-earth-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-gravel-kenha",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-bitumen-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "162.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-total-kenha",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "166.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-earth-kura",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-gravel-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "91.7"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-bitumen-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "48.2"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-total-kura",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "149.0"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-earth-kerra",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-gravel-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "435.2"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-bitumen-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6+psm4+more",
+   "checked_on": "2026-12-18",
+   "result": "disagree",
+   "reason": "The second method read the page but did not find 11.4 (km) in any scale."
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-road-km-covered-total-kerra",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 177,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "454.8"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-psv-count-motorcycle-boda-bodas",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 178,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "7,000"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-psv-count-tricycle-tuk-tuk",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 178,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "3,200"
+  },
+  {
+   "dataset": "kisumu-transport",
+   "id": "kisumu-transport-csa2024-2023-psv-count-buses-and-mini-buses",
+   "source_id": "KNBS-CSA-KISUMU-2024",
+   "source_sha256": "96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4",
+   "pdf_page": 178,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "1,289"
   },
   {
    "dataset": "kisumu-projects",
