@@ -45,6 +45,8 @@ const COUNTY_FILES = {};
 // Kept whole so pointers match the file scripts/test-reports.js reads; builders use only public abstract records.
 reportInputs().forEach(({ key, slug, kind, data }) => { DATA[key] = data; COUNTY_FILES[key] = { slug, kind }; });
 export const countyFile = (slug, kind) => fileKey(slug, kind);
+// The registry county and kind behind a report input file, or null for a Siaya or national file.
+export const countyFileOf = (file) => COUNTY_FILES[file] || null;
 // The review badge of a county value (null for a file that is not a registry county's): id is the record id the
 // county review uses (ledger and population: record id; audits: "opinion:<entity>:<fy>"; departments: "<id>:<column>").
 export const countyBadge = (file, id) => (COUNTY_FILES[file] ? badgeFor(COUNTY_FILES[file].slug, COUNTY_FILES[file].kind, id) : null);

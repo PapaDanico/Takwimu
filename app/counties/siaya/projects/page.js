@@ -9,7 +9,7 @@ import geo from '../../../../data/siaya-geography.json';
 import { pageMeta } from '../../../../lib/page-meta';
 
 export const metadata = pageMeta('/counties/siaya/projects/', {
-  title: 'Development project register',
+  title: 'Siaya: development project register',
   description: 'Siaya County development projects named in county, Controller of Budget and Auditor-General reports: status from eight states with its source, what the county reported beside what the auditor found, and linked audit findings.',
 });
 

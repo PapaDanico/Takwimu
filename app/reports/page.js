@@ -35,7 +35,7 @@ export default function Publications() {
 
       <section className="card" aria-labelledby="evidence-h" id="evidence">
         <h2 id="evidence-h">Evidence reports</h2>
-        <p>Print-ready reports, each marked DRAFT until its figures are reviewed. Shared method, licence and how to read them are set out once in the <Link href="/reports/method/">reports appendix</Link>.</p>
+        <p>Print-ready reports, each marked DRAFT until its figures are reviewed. Shared method, licence and how to read them are set out once in the <Link href="/method/#reports">method page</Link>.</p>
         {[['Siaya', reports.filter((r) => !r.meta.county)], ['Kisumu', reports.filter((r) => r.meta.county === 'kisumu')]].filter(([, list]) => list.length).map(([name, list]) => (
           <div key={name}>
             <h3 id={`evidence-${name.toLowerCase()}`}>{name}: reports {list.map((r) => r.meta.letter).join(', ')}</h3>

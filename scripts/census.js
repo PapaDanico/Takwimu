@@ -59,7 +59,7 @@ function tierOfLabel(t) {
   if (/^media|secondary-news/.test(s)) return 'secondary-news';
   if (/^academic/.test(s)) return 'academic';
   if (/^primary|^official statistics|^official claim/.test(s)) return 'primary';
-  // Programme atlas grade (app/reports/method/page.js): A county document; B research publication; C funder or registry
+  // Programme atlas grade (app/method/page.js, #confidence-scales): A county document; B research publication; C funder or registry
   // record; D news item.
   if (s === 'a') return 'primary';
   if (s === 'b') return 'academic';

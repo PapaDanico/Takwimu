@@ -176,7 +176,7 @@ export default function KenyaPage() {
           <table className="data">
             <caption className="sr-only">IMF World Economic Outlook and World Bank WDI values for the same measure and year, with the reason they differ</caption>
             <thead><tr><th scope="col">Measure</th><th scope="col" className="num">IMF WEO</th><th scope="col" className="num">World Bank WDI</th><th scope="col">Why they differ</th></tr></thead>
-            <tbody>{IMF_WB.map((c) => <tr key={c.id}><th scope="row">{c.measure}<small style={{ display: 'block', fontWeight: 400 }}>{c.unit}</small></th><td className="num">{show(c.values[0].value, 2)}</td><td className="num">{show(c.values[1].value, 2)}</td><td><span className="tag warn">Definitional difference</span> {c.definitions} {c.hypothesis} <a href={`/data/#${c.id}`}>Case {c.id}</a>.</td></tr>)}</tbody>
+            <tbody>{IMF_WB.map((c) => <tr key={c.id}><th scope="row">{c.measure}<small style={{ display: 'block', fontWeight: 400 }}>{c.unit}</small></th><td className="num">{show(c.values[0].value, 2)}</td><td className="num">{show(c.values[1].value, 2)}</td><td><span className="tag warn">Definitional difference</span> {c.definitions} {c.hypothesis} <a href={`/datasets/#${c.id}`}>Case {c.id}</a>.</td></tr>)}</tbody>
           </table>
         </TableWrap>
         <p className="src">Source: IMF World Economic Outlook, {imfV0.vintage} (published {shortDate(imfV0.published)}), <a href="https://www.imf.org/en/Publications/WEO">imf.org</a>; link and cite only, © IMF (no copy of the IMF data is offered for download). World Bank, World Development Indicators, CC BY 4.0.</p>

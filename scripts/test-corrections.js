@@ -122,8 +122,8 @@ if (dist) {
   // wrong row, or in no row at all, fails.
   html.forEach(([f, h]) => placement(h).forEach((p) => { placed += 1; ok(p.ok, `${path.relative(root, f)}: ${p.msg}`); }));
   ok(placed >= notes.length, `only ${placed} footnote lines and marks were checked for placement`);
-  const data = page('data');
-  ed.registerSourceErrors().forEach((c) => ok(data && new RegExp(`id="${c.id}"[^>]*>[\\s\\S]{0,600}?data-register="source_error"`).test(data), `/data/: source-error case ${c.id} is not marked "Source error in original"`));
+  const data = page('datasets');
+  ed.registerSourceErrors().forEach((c) => ok(data && new RegExp(`id="${c.id}"[^>]*>[\\s\\S]{0,600}?data-register="source_error"`).test(data), `/datasets/: source-error case ${c.id} is not marked "Source error in original"`));
   const method = page('method');
   ok(method && /<section[^>]*id="corrections"/.test(method) && /href="\/data\/corrections\.json"/.test(method), '/method/ has no #corrections section linking corrections.json');
   const stub = page('corrections');

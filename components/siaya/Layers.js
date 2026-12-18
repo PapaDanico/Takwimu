@@ -107,7 +107,7 @@ export function PendingBurden() {
   return (
     <section className="card" aria-labelledby="an-b5">
       <h2 id="an-b5">Pending bills as a share of total revenue</h2>
-      <p className="lead"><Label /> The stock of unpaid bills at 30 June divided by the revenue received in the year, both from the Controller of Budget&rsquo;s report for that year. A report often prints more than one stock for the same date (the county chapter and the cross-county table, Executive only or with the Assembly), so each reading gives its own ratio; none is chosen. The stocks themselves are compared on the <Link href="/counties/siaya/ledger/#pending-2025">fiscal reconciliation</Link> page.</p>
+      <p className="lead"><Label /> The stock of unpaid bills at 30 June divided by the revenue received in the year (equitable share, grants and <Link href="/learn/#own-source-revenue">own-source revenue</Link>), both from the Controller of Budget&rsquo;s report for that year. A report often prints more than one stock for the same date (the county chapter and the cross-county table, Executive only or with the Assembly), so each reading gives its own ratio; none is chosen. The stocks themselves are compared on the <Link href="/counties/siaya/ledger/#pending-2025">fiscal reconciliation</Link> page.</p>
       <LineChart labels={d.years.map(fy)} unit="% of total revenue" yFormat="one" naText="Gap: no value" refLine={{ value: d.threshold.value, label: `${d.threshold.value}% limit (as the auditor applies it)` }}
         source={LAYER_SRC('the Controller of Budget report for each year (pending bills stock at 30 June and revenue received)')} ariaLabel="Siaya pending bills as a share of total revenue by fiscal year and reading, per cent, with the 20 per cent limit the Auditor-General applies" series={d.series} />
       <Threshold t={d.threshold} />
@@ -151,7 +151,7 @@ export function OsrSeries() {
             ))}</tbody>
           </table>
         </TableWrap>
-        <p className="how" id="osr-series-wide">Spreads above 10 per cent: {s.wide.map((c) => fy(c.fy)).join(', ')}. FY 2019/20 is conflict case <a href="/data/#osr-2019-20-audited-table">osr-2019-20-audited-table</a>; FY 2024/25 is mostly basis (the audited statement counts hospital fees received in cash; the accrual total is higher still). Hospital receipts (FIF) are <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</p>
+        <p className="how" id="osr-series-wide">Spreads above 10 per cent: {s.wide.map((c) => fy(c.fy)).join(', ')}. FY 2019/20 is conflict case <a href="/datasets/#osr-2019-20-audited-table">osr-2019-20-audited-table</a>; FY 2024/25 is mostly basis (the audited statement counts hospital fees received in cash; the accrual total is higher still). Hospital receipts (FIF) are <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</p>
         <p className="src">Gaps in these series are listed once in <Link href="/method/#known-gaps">known gaps</Link>. Every value, with its table, page and OCR readings, is in the <Link href="/datasets/?q=siaya-county-series">dataset catalogue</Link> and in <a href="/data/siaya-county-series.json">siaya-county-series.json</a>.</p>
       </section>
 

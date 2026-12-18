@@ -5,6 +5,7 @@ import ExploreHead from '../../components/ExploreHead';
 import PageToc from '../../components/PageToc';
 import DatasetCatalogue from '../../components/DatasetCatalogue';
 import SavedViews from '../../components/SavedViews';
+import SeriesProvenance, { SERIES_TOC } from '../../components/SeriesProvenance';
 import { catalogue, SECTORS, nat, STATUS_VOCABULARY } from '../../lib/explore';
 import { shortDate, fmtNum } from '../../lib/format';
 import { pageMeta } from '../../lib/page-meta';
@@ -41,7 +42,7 @@ export default function DatasetsPage() {
       <ExploreHead trail={[{ href: '/', label: 'Home' }]} current="Datasets" title="Datasets"
         sub={`${datasets.length} datasets, national and county, each with its source, unit, coverage, method and the date it was last updated. ${downloadable.length === datasets.length ? 'Every one downloads as CSV and JSON.' : `${downloadable.length} download as CSV and JSON. ${datasets.filter((d) => !d.files.csv).map((d) => d.source).filter((x, i, l) => l.indexOf(x) === i).join(' and ')} values are link and cite only: view and cite them here, and get them from the publisher at the link given.`}`} />
       <Abbrs list={['PCRA', 'FLLoCA', 'IATI', 'CBTS', 'GCP', 'FIF', 'A-i-A']} />
-      <PageToc items={[['find-h', 'Find a dataset'], ['list-h', 'Datasets'], ['status-h', 'What the status means'], ['saved-h', 'Saved views'], ['gaps-h', 'Not available']]} />
+      <PageToc items={[['find-h', 'Find a dataset'], ['list-h', 'Datasets'], ['status-h', 'What the status means'], ['saved-h', 'Saved views'], ['gaps-h', 'Not available'], ...SERIES_TOC]} />
       <Suspense fallback={<Loading />}>
         <DatasetCatalogue datasets={datasets} sectors={SECTORS} sources={sources} years={years} />
       </Suspense>
@@ -70,8 +71,9 @@ export default function DatasetsPage() {
           <li><b>2025 values.</b> Under-5 mortality, life expectancy and access to electricity have no 2025 value yet.</li>
           <li><b>Counties.</b> Four financial years (FY 2021/22 to 2024/25) are loaded for all 47 counties; earlier years are in preparation. Some columns are not printed in the older tables (for example own-source revenue with health facility revenue in FY 2022/23, and pending-bill subtotals in FY 2022/23); they are left empty with the reason.</li>
         </ul>
-        <p className="src">More on sources and checks: <Link href="/data/">Data</Link> and <Link href="/method/">Method</Link>. The full catalogue as JSON: <a href="/data/datasets/catalogue.json">catalogue.json</a>.</p>
+        <p className="src">How every figure is checked: <Link href="/method/">Method</Link>. The full catalogue as JSON: <a href="/data/datasets/catalogue.json">catalogue.json</a>.</p>
       </section>
+      <SeriesProvenance />
     </main>
   );
 }

@@ -26,7 +26,7 @@ export function KeyFigures({ tables, name }) {
   return (
     <section className="card" aria-labelledby="key-figures">
       <h2 id="key-figures">Key figures</h2>
-      <p className="lead">The {name} County total each table prints for its latest year, as printed. Each links to its table, where the source, page and confidence are given.</p>
+      <p className="lead">Latest-year county totals, as printed.</p>
       <TableWrap label={`${name}: key figures from the statistical abstract`}>
         <table className="data">
           <caption className="sr-only">{name} County totals printed in the statistical abstract, latest year of each table</caption>

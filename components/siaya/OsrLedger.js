@@ -132,7 +132,7 @@ export default function OsrLedger() {
             It is {share} per cent of the annual target; Table 2.1 of the same report prints that target as KSh 927.34 million (PDF p. 46). The budget financing counted about KSh {fmtNum(osr.target.value)} million of own-source revenue, and the report does not explain the difference.
             The second solid bar is the county treasury&apos;s own fourth-quarter report: KSh 236.50 million into the County Revenue Fund plus KSh 521.07 million collected and spent at source, mostly at health facilities, against a target of KSh 1,044 million. It is unaudited.
             The hatched bar is the county statement reported in the press. It does not match the county&apos;s own report, and what it counts is not established.
-            The three figures are shown side by side, not averaged, and we do not say which is right. See the <Link href="/data/#conflicts">conflict register</Link>, case osr-2024-25-county-statement.
+            The three figures are shown side by side, not averaged, and we do not say which is right. See the <Link href="/datasets/#conflicts">conflict register</Link>, case osr-2024-25-county-statement.
           </div>
         </figure>
         <div className="takeaway"><b>What this means:</b> a gap like this usually means the two figures count different things, such as cash collected against revenue billed, or different reporting dates. Check the definition before the number.</div>
@@ -147,7 +147,7 @@ export default function OsrLedger() {
         <h2 id="osr-mix-h">How own-source revenue is made up</h2>
         <p className="lead">Ordinary revenue and FIF (hospital and health facility receipts) in Siaya&apos;s own-source revenue; the terms are <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</p>
         <ul className="how">
-          <li>FY 2024/25: FIF is {OSR_MIX.cob2425.result}% of own-source revenue in the Controller of Budget&apos;s Table 2.1 and {OSR_MIX.cty2425.result}% in the county&apos;s Q4 report. The two documents differ by KSh {OSR_MIX.dFif.result} million in FIF and KSh {OSR_MIX.dOrd.result} million in ordinary revenue, so the gap between KSh 436.68 million and KSh 757.57 million lies in hospital and health facility receipts, not in ordinary revenue (case <a href="/data/#osr-2024-25-county-statement">osr-2024-25-county-statement</a>).</li>
+          <li>FY 2024/25: FIF is {OSR_MIX.cob2425.result}% of own-source revenue in the Controller of Budget&apos;s Table 2.1 and {OSR_MIX.cty2425.result}% in the county&apos;s Q4 report. The two documents differ by KSh {OSR_MIX.dFif.result} million in FIF and KSh {OSR_MIX.dOrd.result} million in ordinary revenue, so the gap between KSh 436.68 million and KSh 757.57 million lies in hospital and health facility receipts, not in ordinary revenue (case <a href="/datasets/#osr-2024-25-county-statement">osr-2024-25-county-statement</a>).</li>
           <li>FY 2023/24: FIF is {OSR_MIX.cob2324.result}% (Controller of Budget). Among counties with a printed value, Siaya&apos;s FIF share is position {OSR_MIX.rank2324.result} of {OSR_MIX.rank2324.flags && OSR_MIX.rank2324.flags.n_counties} in FY 2023/24 and {OSR_MIX.rank2425.result} of {OSR_MIX.rank2425.flags && OSR_MIX.rank2425.flags.n_counties} in FY 2024/25 (1 = highest share).</li>
         </ul>
         <p className="src">Calculated by Takwimu Kenya from published figures. Every input, page and the all-county table: <Link href="/counties/siaya/analysis/revenue/#an-a8">Siaya analysis, own-source revenue composition</Link>.</p>
