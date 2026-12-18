@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 9446,
+   "total": 9476,
    "approved": 0,
-   "pending": 9446,
+   "pending": 9476,
    "disputed": 74,
    "rejected": 0,
    "needs_page_check": 6543
   },
-  "total": 9446
+  "total": 9476
  },
  "entries": [
   {
@@ -119842,6 +119842,1476 @@
     "source_sha256": "7d8c1a0b35e2ca42b53dfa0b6979b4f37c57db61c60e142e727e7b3f29c19798",
     "pages_checked": [
      141
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-01:amount:0",
+   "label": "Supply of Moto grader, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 34997393,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Supply of Moto grader",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "34,997,393",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-01:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-01:amount:1",
+   "label": "Supply of Moto grader, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 34997393,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Supply of Moto grader",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "34,997,393",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-01:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-01:amount:2",
+   "label": "Supply of Moto grader, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Supply of Moto grader",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-01:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-02:amount:0",
+   "label": "Purchase of Land, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 32000000,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Purchase of Land",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "32,000,000",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-02:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-02:amount:1",
+   "label": "Purchase of Land, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 32000000,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Purchase of Land",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "32,000,000",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-02:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-02:amount:2",
+   "label": "Purchase of Land, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Purchase of Land",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-02:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-03:amount:0",
+   "label": "Preparation of Integrated Work plan, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15380556,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Preparation of Integrated Work plan",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "15,380,556",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-03:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-03:amount:1",
+   "label": "Preparation of Integrated Work plan, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15380556,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Preparation of Integrated Work plan",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "15,380,556",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-03:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-03:amount:2",
+   "label": "Preparation of Integrated Work plan, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Preparation of Integrated Work plan",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-03:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-04:amount:0",
+   "label": "Tarmacking of roads in Arina, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 11628574,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Tarmacking of roads in Arina",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "11,628,574",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-04:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-04:amount:1",
+   "label": "Tarmacking of roads in Arina, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 11628574,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Tarmacking of roads in Arina",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "11,628,574",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-04:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-04:amount:2",
+   "label": "Tarmacking of roads in Arina, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Tarmacking of roads in Arina",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-04:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-05:amount:0",
+   "label": "Construction of 4 High masts, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 9219870,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Construction of 4 High masts",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "9,219,870",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-05:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-05:amount:1",
+   "label": "Construction of 4 High masts, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 9219870,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Construction of 4 High masts",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "9,219,870",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-05:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-05:amount:2",
+   "label": "Construction of 4 High masts, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Construction of 4 High masts",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-05:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-06:amount:0",
+   "label": "Supply and delivery of Backhoe tractor, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 7600000,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Supply and delivery of Backhoe tractor",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "7,600,000",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-06:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-06:amount:1",
+   "label": "Supply and delivery of Backhoe tractor, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 7600000,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Supply and delivery of Backhoe tractor",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "7,600,000",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-06:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-06:amount:2",
+   "label": "Supply and delivery of Backhoe tractor, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Supply and delivery of Backhoe tractor",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-06:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-07:amount:0",
+   "label": "Rehabilitation of Kisumu Rural water supply, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 6897453,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Rehabilitation of Kisumu Rural water supply",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "6,897,453",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-07:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-07:amount:1",
+   "label": "Rehabilitation of Kisumu Rural water supply, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 6897453,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Rehabilitation of Kisumu Rural water supply",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "6,897,453",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-07:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-07:amount:2",
+   "label": "Rehabilitation of Kisumu Rural water supply, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Rehabilitation of Kisumu Rural water supply",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-07:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-08:amount:0",
+   "label": "Drainage, excavation and desilting of Car wash, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4960450,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Drainage, excavation and desilting of Car wash",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "4,960,450",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-08:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-08:amount:1",
+   "label": "Drainage, excavation and desilting of Car wash, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4960450,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Drainage, excavation and desilting of Car wash",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "4,960,450",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-08:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-08:amount:2",
+   "label": "Drainage, excavation and desilting of Car wash, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Drainage, excavation and desilting of Car wash",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-08:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-09:amount:0",
+   "label": "Desilting of Aywaya river, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3969984,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Desilting of Aywaya river",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "3,969,984",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-09:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-09:amount:1",
+   "label": "Desilting of Aywaya river, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3969984,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Desilting of Aywaya river",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "3,969,984",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-09:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-09:amount:2",
+   "label": "Desilting of Aywaya river, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Desilting of Aywaya river",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-09:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-10:amount:0",
+   "label": "Opening of drainage at Kaloleni, approved budget, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3990400,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Opening of drainage at Kaloleni",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "3,990,400",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-10:amount:0"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-10:amount:1",
+   "label": "Opening of drainage at Kaloleni, expenditure in fy, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 3990400,
+   "unit": "KSh",
+   "period": "FY 2019/20",
+   "scope": "Opening of drainage at Kaloleni",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "3,990,400",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-10:amount:1"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-projects",
+   "record_id": "KSM-P-1920-10:amount:2",
+   "label": "Opening of drainage at Kaloleni, absorption pct, FY 2019/20",
+   "kind": "project amount (Controller of Budget table)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 100,
+   "unit": "percent",
+   "period": "FY 2019/20",
+   "scope": "Opening of drainage at Kaloleni",
+   "source": [
+    {
+     "id": "COB-COB-REPORT-2019-20",
+     "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+     "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+     "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8"
+    }
+   ],
+   "pdf_page": 171,
+   "printed_page": null,
+   "read": "page image",
+   "printed_text": null,
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "100.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-projects",
+    "record_ids": [
+     "KSM-P-1920-10:amount:2"
+    ],
+    "source_document_id": "COB-COB-REPORT-2019-20",
+    "source_sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+    "pages_checked": [
+     171
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,

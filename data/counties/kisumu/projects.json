@@ -6,7 +6,7 @@
   "schema_version": 1,
   "compiled": "2026-11-28",
   "status": "Provisional: awaiting editorial review",
-  "scope": "Flagship projects in the CIDP 2023-2027 (Table 42, status planned) and projects named in the Kisumu \"Development Projects with the Highest Expenditure\" tables of the Controller of Budget annual county budget implementation review reports for FY 2018/19 and FY 2021/22 to 2024/25, linked to coded Auditor-General findings where the same project is named. Not exhaustive: the tables list only the highest-spending projects.",
+  "scope": "Flagship projects in the CIDP 2023-2027 (Table 42, status planned) and projects named in the Kisumu \"Development Projects with the Highest Expenditure\" tables of the Controller of Budget annual county budget implementation review reports for FY 2018/19, FY 2019/20 and FY 2021/22 to 2024/25, linked to coded Auditor-General findings where the same project is named. Not exhaustive: the tables list only the highest-spending projects.",
   "rule": "Names, sectors, locations, amounts and percentages as printed, read by Claude from the rendered page images (the publisher text layer is OCR with errors). Contractors and suppliers are never named. Locations are kept as printed and not mapped to wards or constituencies (the printed sub-county names are not IEBC units). A status of completed-reported rests on the county treasury's own table, not on independent verification."
  },
  "documents": [
@@ -16,6 +16,14 @@
    "table": "Table 3.48: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2018/19",
    "pdf_pages": [
     141
+   ]
+  },
+  {
+   "doc_id": "COB-COB-REPORT-2019-20",
+   "fy": "2019/20",
+   "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20",
+   "pdf_pages": [
+    171
    ]
   },
   {
@@ -500,6 +508,636 @@
      "fy": "2018/19",
      "doc_id": "cob-report-2018-19",
      "page": 141,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-01",
+   "name": "Supply of Moto grader",
+   "aliases": [
+    {
+     "name": "Supply of Moto grader",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 1
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "County HQ",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 34997393,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 34997393,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-02",
+   "name": "Purchase of Land",
+   "aliases": [
+    {
+     "name": "Purchase of Land",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 2
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu west",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 32000000,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 32000000,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-03",
+   "name": "Preparation of Integrated Work plan",
+   "aliases": [
+    {
+     "name": "Preparation of Integrated Work plan",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 3
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Ahero & Maseno",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 15380556,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 15380556,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-04",
+   "name": "Tarmacking of roads in Arina",
+   "aliases": [
+    {
+     "name": "Tarmacking of roads in Arina",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 4
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Arina",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 11628574,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 11628574,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-05",
+   "name": "Construction of 4 High masts",
+   "aliases": [
+    {
+     "name": "Construction of 4 High masts",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 5
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "County wide",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 9219870,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 9219870,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-06",
+   "name": "Supply and delivery of Backhoe tractor",
+   "aliases": [
+    {
+     "name": "Supply and delivery of Backhoe tractor",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 6
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "County HQ",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 7600000,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 7600000,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-07",
+   "name": "Rehabilitation of Kisumu Rural water supply",
+   "aliases": [
+    {
+     "name": "Rehabilitation of Kisumu Rural water supply",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 7
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kisumu Rural",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 6897453,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 6897453,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-08",
+   "name": "Drainage, excavation and desilting of Car wash",
+   "aliases": [
+    {
+     "name": "Drainage, excavation and desilting of Car wash",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 8
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Car wash",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 4960450,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 4960450,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-09",
+   "name": "Desilting of Aywaya river",
+   "aliases": [
+    {
+     "name": "Desilting of Aywaya river",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 9
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Obunga",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 3969984,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 3969984,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "implementation_pct_as_printed": null,
+     "remark_as_printed": null
+    }
+   ],
+   "finding_ids": [],
+   "notes": [],
+   "status": "unknown",
+   "status_basis": "The latest Controller of Budget table that lists the project (county treasury figures); not independently verified."
+  },
+  {
+   "id": "KSM-P-1920-10",
+   "name": "Opening of drainage at Kaloleni",
+   "aliases": [
+    {
+     "name": "Opening of drainage at Kaloleni",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "fy": "2019/20",
+     "page": 171,
+     "row": 10
+    }
+   ],
+   "sector_as_printed": [],
+   "location_as_printed": [
+    {
+     "text": "Kaloleni",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171
+    }
+   ],
+   "amounts": [
+    {
+     "kind": "approved_budget",
+     "value": 3990400,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "expenditure_in_fy",
+     "value": 3990400,
+     "unit": "KSh",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    },
+    {
+     "kind": "absorption_pct",
+     "value": 100,
+     "unit": "percent",
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
+     "table": "Table 3-83: Kisumu County, List of Development Projects with the Highest Expenditure in FY 2019/20"
+    }
+   ],
+   "reported_status": [
+    {
+     "fy": "2019/20",
+     "doc_id": "COB-COB-REPORT-2019-20",
+     "page": 171,
      "implementation_pct_as_printed": null,
      "remark_as_printed": null
     }
@@ -4181,7 +4819,7 @@
   }
  ],
  "gaps": [
-  "FY 2019/20 and FY 2020/21: the Controller of Budget Kisumu project tables are not read here (the 2019/20 report is not held; the 2020/21 report is in the source manifest but its Kisumu pages were not read in this pass).",
+  "FY 2020/21: the Controller of Budget report prints no Kisumu project table; it states \"County Treasury did not provide a schedule of development projects implemented in FY 2020/21\" (cob-report-2020-21, PDF p.182, section 3.18.8).",
   "CIDP III (2023-2027) sector programme tables beyond Table 42 (flagship projects) are not coded.",
   "Annual Development Plans are not yet coded."
  ]
