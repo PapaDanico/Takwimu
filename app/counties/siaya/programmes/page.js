@@ -14,7 +14,7 @@ import { pageMeta } from '../../../../lib/page-meta';
 const g = masked('siaya-programmes');
 
 export const metadata = pageMeta('/counties/siaya/programmes/', {
-  title: 'NGO and development partner atlas',
+  title: 'Siaya: NGO and development partner atlas',
   description: 'Development partner, NGO and donor programmes in Siaya since 2016: Siaya-specific programmes with county-booked amounts kept apart from multi-county and national programmes whose pooled amounts are never added to Siaya.',
 });
 

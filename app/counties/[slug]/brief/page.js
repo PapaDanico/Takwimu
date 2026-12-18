@@ -198,7 +198,7 @@ export default function CountyBrief({ params }) {
               <li><b>Review.</b> {counts.total ? `All ${fmtNum(counts.total)} ${m.name} values are` : 'All values are'} still waiting for editorial review; none has been approved.</li>
               <li><b>Conflicting figures</b> are shown side by side, never averaged: {host}{base}ledger/.</li>
               <li><b>Our calculations</b> (shares, spending per person, positions) show their formula and inputs: {host}{base}analysis/.</li>
-              <li><b>How to read our reports</b>, marks and review states: {host}/reports/method/.</li>
+              <li><b>How to read our reports</b>, marks and review states: {host}/method/#reports.</li>
             </ul>
           </section>
 

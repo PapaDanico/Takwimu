@@ -32,7 +32,7 @@ async function render(page, port, r) {
     const m = document.querySelector('main.rp');
     return { snapshot: m.dataset.snapshot, draft: m.dataset.draft === 'true' };
   });
-  // Site links (topic pages, /reports/method/) point at the published site in the PDF, not at this local server.
+  // Site links (topic pages, /method/) point at the published site in the PDF, not at this local server.
   await page.evaluate((site) => {
     document.querySelectorAll('main.rp a[href^="/"]').forEach((a) => a.setAttribute('href', site + a.getAttribute('href')));
   }, SITE_URL);

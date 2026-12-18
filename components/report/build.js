@@ -113,7 +113,7 @@ const layerRows = (pred) => each(LAYF, '/records', (r) => pred(r) && r.status ==
 const layerFy = (r) => (String(r.period).match(/\d{4}\/\d{2}/) || [''])[0];
 // One figure per fiscal year for a chart: the first record of the year that passes pred (null for a gap).
 const layerSeries = (pred) => FYS.map((fy) => { const hit = each(LAYF, '/records', (r) => r.status === 'value' && layerFy(r) === fy && pred(r))[0]; return hit ? layerFig(hit[0], hit[1]) : null; });
-const layerGaps = () => LAY.records.filter((r) => r.status === 'gap').map((r) => ({ topic: r.title, reason: r.gap_reason }));
+const layerGaps = () => LAY.records.filter((r) => r.status === 'gap').map((r) => ({ topic: r.title, reason: r.gap_reason, family: r.family }));
 // The Auditor-General's own ratio, shown beside a layer result (a finding title in data/siaya-audits.json).
 const oagRatioRows = (family) => {
   const ids = [...new Set(LAY.records.filter((r) => r.family === family).flatMap((r) => (r.beside || []).filter((b) => b.role === 'auditor_reported').map((b) => (b.record.match(/id=([^\]]+)/) || [])[1])).filter(Boolean))];
@@ -599,8 +599,9 @@ function reportE() {
 function dictionary() {
   const seen = new Set();
   const out = [];
-  const add = (label, unit, definition) => { if (seen.has(label)) return; seen.add(label); out.push({ label, unit: unit || '–', definition: definition || 'As printed in the source; no separate definition recorded.' }); };
-  Object.values(L.measures).forEach((m) => add(m.label, m.unit, m.definition));
+  const add = (label, unit, definition, home) => { if (seen.has(label)) return; seen.add(label); out.push({ label, home, unit: unit || '–', definition: definition || 'As printed in the source; no separate definition recorded.' }); };
+  // The fiscal measures' definitions are held on the ledger page; the web edition links there instead of repeating them.
+  Object.values(L.measures).forEach((m) => add(m.label, m.unit, m.definition, { href: '/counties/siaya/ledger/', label: 'Siaya fiscal reconciliation' }));
   ECON.sectors.forEach((s) => add(`Gross value added: ${s.label}`, 'KSh million', `KNBS Gross County Product, ISIC section ${s.isic_section}.`));
   HEALTH.observations.forEach((o) => add(o.label, o.unit, o.method));
   EDU.observations.forEach((o) => add(cap(o.indicator), o.unit, `${o.function === 'devolved' ? 'Devolved (county) function' : 'National function'}; ${o.value_type || 'value'} as printed.`));

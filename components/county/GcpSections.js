@@ -22,7 +22,6 @@ export default function GcpSections({ e, name }) {
         <li><b>Two editions, side by side.</b> KNBS&rsquo;s GCP 2025 and GCP 2024 reports overlap and revise each other; both are shown, neither replaces the other. Licence: {e.licence} (non-commercial reuse only, with attribution).</li>
         {s25 && s24 ? <li><b>No share of national GDP is published.</b> What KNBS publishes is {name}&rsquo;s share of the value added by all 47 counties together: <Reviewed b={s25.review}>{s25.value}%</Reviewed> for {s25.period} (<Cite c={s25.cite} />) and <Reviewed b={s24.review}>{s24.value}%</Reviewed> for {s24.period} (<Cite c={s24.cite} />).</li> : null}
         {g25 && g24 ? <li><b>Annual real growth is not published.</b> KNBS gives only an average for each five-year window, read from a chart: <Reviewed b={g25.review}>{g25.value}%</Reviewed> a year for {g25.period} (<Cite c={g25.cite} />) and <Reviewed b={g24.review}>{g24.value}%</Reviewed> for {g24.period} (<Cite c={g24.cite} />).</li> : null}
-        <li>These figures describe the county economy. They are not a judgement of the county government or of any person.</li>
       </ul>
     </section>
 
@@ -77,7 +76,8 @@ export default function GcpSections({ e, name }) {
 
     <section className="card" aria-labelledby="eco-gaps">
       <h2 id="eco-gaps">What is not published</h2>
-      <ul className="how">{e.gaps.map((g) => <li key={`${g.indicator}${g.vintage}${g.period}`}><b>{g.indicator.replace(/_/g, ' ')}, {g.period}{g.vintage !== 'both' ? ` (${e.EDITION[g.vintage]})` : ''}:</b> {g.reason}</li>)}</ul>
+      {e.gaps.length ? <ul className="how">{e.gaps.map((g) => <li key={`${g.indicator}${g.vintage}${g.period}`}><b>{g.indicator.replace(/_/g, ' ')}, {g.period}{g.vintage !== 'both' ? ` (${e.EDITION[g.vintage]})` : ''}:</b> {g.reason}</li>)}</ul> : null}
+      {e.editionGaps ? <p className="how">{e.editionGaps} limits of the KNBS editions apply to every county alike (no share of national GDP, activity values only for the latest years, no activity breakdown at constant prices): they are listed once, on <a href="/counties/siaya/economy/#eco-gaps">Siaya&rsquo;s economy page</a>.</p> : null}
       <p className="src">Reports: {e.sources.map((s, i) => <span key={s.vintage}>{i ? '; ' : ''}{s.publisher}, <a href={s.library_url}>{s.title}</a> (PDF created {s.pdf_created}, {s.licence})</span>)}.</p>
     </section>
   </>);

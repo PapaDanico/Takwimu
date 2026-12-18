@@ -41,7 +41,7 @@ const srv = http.createServer((req, res) => {
   const bad = [];
   pg.on('console', (m) => { if (/content security policy|refused to/i.test(m.text())) bad.push(m.text()); });
   pg.on('pageerror', (e) => bad.push(String(e)));
-  for (const u of ['/', '/counties/', '/counties/siaya/', '/counties/siaya/analysis/', ...ANALYSIS_TOPICS.map((t) => AN(t.slug)), '/counties/siaya/insights/', '/counties/siaya/people/', '/counties/siaya/economy/', '/counties/siaya/governance/', '/counties/siaya/audits/', '/counties/siaya/ledger/', '/counties/siaya/sources/', '/counties/kisumu/', '/learn/', '/faq/', '/method/', '/data/', '/terms/', '/privacy/', '/datasets/', '/kenya/', '/compare/', '/stories/', '/stories/county-budget-absorption/', '/stories/population-and-towns/', '/stories/own-source-revenue/', '/reports/', '/reports/method/', ...REPORT_SLUGS.map((x) => `/reports/${x}/`)]) {
+  for (const u of ['/', '/counties/', '/counties/siaya/', '/counties/siaya/analysis/', ...ANALYSIS_TOPICS.map((t) => AN(t.slug)), '/counties/siaya/insights/', '/counties/siaya/people/', '/counties/siaya/economy/', '/counties/siaya/governance/', '/counties/siaya/audits/', '/counties/siaya/ledger/', '/counties/siaya/sources/', '/counties/kisumu/', '/learn/', '/faq/', '/method/', '/terms/', '/privacy/', '/datasets/', '/kenya/', '/compare/', '/stories/', '/stories/county-budget-absorption/', '/stories/population-and-towns/', '/stories/own-source-revenue/', '/reports/', ...REPORT_SLUGS.map((x) => `/reports/${x}/`)]) {
     const r = await pg.goto(base + u, { waitUntil: 'load' });
     check(r.status() === 200, `${u} loads`);
     check((await pg.locator('main h1').count()) === 1, `${u} has one h1`);
@@ -153,7 +153,7 @@ const srv = http.createServer((req, res) => {
     check(await pg.locator('main a[href="/counties/siaya/wards/"]').count() >= 1, 'analysis: climate finance links to the ward map');
     await pg.goto(base + AN('revenue'), { waitUntil: 'load' });
     // Sweep D24: own-source revenue composition, Siaya by document and all 47 counties, linked to the OSR dispute case.
-    check(await pg.locator('#osr-parts tbody tr').count() === anJson.records.filter((r) => r.family === 'A8' && r.status === 'value' && r.calc.op === 'ratio_pct').length && /388\.63/.test(await pg.locator('#osr-parts').innerText()) && await pg.locator('#osr-dispute-parts a[href="/data/#osr-2024-25-county-statement"]').count() === 1, 'analysis: OSR composition table (FIF 388.63 for FY 2023/24) and the dispute explained part by part');
+    check(await pg.locator('#osr-parts tbody tr').count() === anJson.records.filter((r) => r.family === 'A8' && r.status === 'value' && r.calc.op === 'ratio_pct').length && /388\.63/.test(await pg.locator('#osr-parts').innerText()) && await pg.locator('#osr-dispute-parts a[href="/datasets/#osr-2024-25-county-statement"]').count() === 1, 'analysis: OSR composition table (FIF 388.63 for FY 2023/24) and the dispute explained part by part');
     // Project register: eight-state legend, reported beside audit-found, one verified project, filters, finding links.
     const pJson = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'siaya-projects.json'), 'utf8'));
     await pg.goto(base + '/counties/siaya/projects/', { waitUntil: 'load' });
@@ -436,8 +436,8 @@ const srv = http.createServer((req, res) => {
   await pg.goto(base + '/method/', { waitUntil: 'load' });
   const gapText = await pg.locator('#known-gaps').innerText();
   check(['FinAccess', 'Uwezo', 'NG-CDF', 'KNBS 2019 census'].every((g) => new RegExp(`Known gap: [^\\n]*${g}[^\\n]*\\n+[^\\n]*Retry quarterly`).test(gapText)), 'Method lists FinAccess, Uwezo, NG-CDF and KNBS census as known gaps, each with a reason and "Retry quarterly"');
-  await pg.goto(base + '/data/', { waitUntil: 'load' });
-  check(!/Known gap:/.test(await pg.locator('main').innerText()) && await pg.locator('main a[href="/method/#known-gaps"]').count() >= 1, 'Data page links the known gaps instead of repeating them');
+  await pg.goto(base + '/datasets/', { waitUntil: 'load' });
+  check(!/Known gap:/.test(await pg.locator('main').innerText()) && await pg.locator('main a[href="/method/#known-gaps"]').count() >= 1, 'Datasets page (with the folded Siaya series) links the known gaps instead of repeating them');
   const csv = await pg.request.get(base + '/data/history.csv');
   check(csv.ok() && (await csv.text()).startsWith('"indicator"'), 'history.csv served with header');
   const conf = await (await pg.request.get(base + '/data/conflicts.json')).json();

@@ -19,7 +19,7 @@
    "evidence": "cob-report-2022-23 (SHA-256 385285d5...), PDF p. 34 Table 2.4 Siaya row: 5,775.87 2,827.00 8,602.86 5,279.00 1,520.28 6,799.27 91.4 53.8 79.0; PDF pp. 582-583 Table 3.256 ends with the Tourism row and no total",
    "date": "2026-11-23",
    "affected_pages": [
-    "/data/",
+    "/datasets/",
     "/counties/siaya/"
    ],
    "was": "cited to PDF p. 583",
@@ -57,7 +57,7 @@
    "date": "2026-11-23",
    "affected_pages": [
     "/counties/siaya/ledger/",
-    "/data/"
+    "/datasets/"
    ],
    "was": "KSh 789.96 million",
    "note": "That figure was Samburu County's; Siaya's own key observations give 705.38."

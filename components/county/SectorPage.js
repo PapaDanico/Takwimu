@@ -23,7 +23,7 @@ export default function SectorPage({ slug, page, sector, title, sub, notes = [],
         <h2 id="s-read">How to read this page</h2>
         <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
         <ul className="how">
-          <li>Tables are from the {cp.meta(slug).name} County Statistical Abstract 2024 (KNBS with the County Government), reproduced row by row as printed: <Link href={`/counties/${slug}/sources/#abstract-tables`}>how these tables are read</Link>.</li>
+          <li><Link href={`/counties/${slug}/sources/#abstract-tables`}>How the statistical abstract tables are read</Link></li>
           {notes.map((n) => <li key={n}>{n}</li>)}
           {also.length ? <li>Related figures: {also.map(([h, t], i) => <span key={h}>{i ? '; ' : ''}<Link href={h}>{t}</Link></span>)}.</li> : null}
         </ul>

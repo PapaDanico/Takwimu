@@ -241,7 +241,7 @@ export default function SiayaBrief() {
               <li><b>Every figure</b> carries its source, period and unit here, and its page and confidence on the site. Confidence (1 to 5) grades source quality and extraction, not the chance a figure is right. Many figures were read from scanned PDFs.</li>
               <li><b>Conflicting figures</b> are shown side by side, never averaged; the conflict register explains each case: {SITE_URL.replace('https://', '')}/data/#conflicts.</li>
               <li><b>Our calculations</b> (shares on page 2) use one document per ratio. Formulas and inputs: {SITE_URL.replace('https://', '')}/counties/siaya/analysis/.</li>
-              <li><b>How to read our reports</b>, marks and review states: {SITE_URL.replace('https://', '')}/reports/method/.</li>
+              <li><b>How to read our reports</b>, marks and review states: {SITE_URL.replace('https://', '')}/method/#reports.</li>
             </ul>
           </section>
 

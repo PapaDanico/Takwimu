@@ -38,7 +38,7 @@ export default function CountyEducation({ params }) {
         <CountyProvisional counts={cp.counts(slug)} datasets={cp.datasets(slug)} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li>Early childhood development education (ECDE) is a county function; primary and secondary schools are national. The abstract gives ECDE by ward and the other levels by KNBS sub-county; each table keeps its own level.</li>
-          <li>Tables are from the {cp.meta(slug).name} County Statistical Abstract 2024 (KNBS with the County Government), reproduced row by row as printed: <Link href={`/counties/${slug}/sources/#abstract-tables`}>how these tables are read</Link>.</li>
+          <li><Link href={`/counties/${slug}/sources/#abstract-tables`}>How the statistical abstract tables are read</Link></li>
         </ul>
       </section>
 
