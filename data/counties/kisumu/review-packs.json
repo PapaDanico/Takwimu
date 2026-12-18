@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 9389,
+   "total": 9446,
    "approved": 0,
-   "pending": 9389,
+   "pending": 9446,
    "disputed": 74,
    "rejected": 0,
    "needs_page_check": 6543
   },
-  "total": 9389
+  "total": 9446
  },
  "entries": [
   {
@@ -116020,6 +116020,2799 @@
     "source_sha256": "93c826ddcf57075968f72814dc9e68cf1f141eec080bccfb7090c928d8d09720",
     "pages_checked": [
      55
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2023-class-c-paved-km",
+   "label": "Class C (rural) roads, paved, 2023 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 63.6,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "63.6",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "63.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2023-class-c-paved-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2023-class-c-unpaved-km",
+   "label": "Class C (rural) roads, unpaved, 2023 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 141.3,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "141.3",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "141.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2023-class-c-unpaved-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2023-class-c-total-km",
+   "label": "Class C (rural) roads, total, 2023 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 204.9,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "204.9",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "204.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2023-class-c-total-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2024-class-c-paved-km",
+   "label": "Class C (rural) roads, paved, 2024 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 67.6,
+   "unit": "km",
+   "period": "2024",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "67.6",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "67.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2024-class-c-paved-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2024-class-c-unpaved-km",
+   "label": "Class C (rural) roads, unpaved, 2024 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 137.3,
+   "unit": "km",
+   "period": "2024",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "137.3",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "137.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2024-class-c-unpaved-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2024-class-c-total-km",
+   "label": "Class C (rural) roads, total, 2024 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 204.9,
+   "unit": "km",
+   "period": "2024",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "204.9",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "204.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2024-class-c-total-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-class-c-paved-km",
+   "label": "Class C (rural) roads, paved, 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 67.2,
+   "unit": "km",
+   "period": "2025",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "67.2",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards. ES 2026 para 11.12: the national rise in 2025 is \"largely attributed to the findings of the 2025 Road Inventory and Condition Surveys (RICS), which identified and mapped previously unmapped roads\"; it is not a measure of new construction in the year.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "67.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-class-c-paved-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-class-c-unpaved-km",
+   "label": "Class C (rural) roads, unpaved, 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 251.4,
+   "unit": "km",
+   "period": "2025",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "251.4",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards. ES 2026 para 11.12: the national rise in 2025 is \"largely attributed to the findings of the 2025 Road Inventory and Condition Surveys (RICS), which identified and mapped previously unmapped roads\"; it is not a measure of new construction in the year.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "251.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-class-c-unpaved-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-class-c-total-km",
+   "label": "Class C (rural) roads, total, 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 318.6,
+   "unit": "km",
+   "period": "2025",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 313,
+   "printed_page": 274,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "318.6",
+   "note": "Table footnote: some roads are reclassified to a higher class after upgrading to bitumen standards. ES 2026 para 11.12: the national rise in 2025 is \"largely attributed to the findings of the 2025 Road Inventory and Condition Surveys (RICS), which identified and mapped previously unmapped roads\"; it is not a measure of new construction in the year.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "318.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-class-c-total-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     313
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2021-r2000-length-at-start-km",
+   "label": "Roads 2000 programme: total length at start of year, 2021 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 65.8,
+   "unit": "km",
+   "period": "2021",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "65.8",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "65.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2021-r2000-length-at-start-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2021-r2000-additional-km",
+   "label": "Roads 2000 programme: additional length, 2021 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 0,
+   "unit": "km",
+   "period": "2021",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "-",
+   "note": "Printed \"-\" (no additional length recorded); held as 0.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2021-r2000-additional-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2021-r2000-work-done-km",
+   "label": "Roads 2000 programme: work done, 2021 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 51.2,
+   "unit": "km",
+   "period": "2021",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "51.2",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "51.2",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2021-r2000-work-done-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2021-r2000-estimated-cost-ksh-m",
+   "label": "Roads 2000 programme: estimated project cost (whole project to completion), 2021 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2696.7,
+   "unit": "KSh million",
+   "period": "2021",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "2,696.7",
+   "note": "Table footnote: the estimated cost is for the whole project to completion.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "2,696.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2021-r2000-estimated-cost-ksh-m"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2022-r2000-length-at-start-km",
+   "label": "Roads 2000 programme: total length at start of year, 2022 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 40,
+   "unit": "km",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "40.0",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2022-r2000-length-at-start-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2022-r2000-additional-km",
+   "label": "Roads 2000 programme: additional length, 2022 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 25.4,
+   "unit": "km",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "25.4",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "25.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2022-r2000-additional-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2022-r2000-work-done-km",
+   "label": "Roads 2000 programme: work done, 2022 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 24.4,
+   "unit": "km",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "24.4",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "24.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2022-r2000-work-done-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2022-r2000-estimated-cost-ksh-m",
+   "label": "Roads 2000 programme: estimated project cost (whole project to completion), 2022 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 1726.8,
+   "unit": "KSh million",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "1,726.8",
+   "note": "Table footnote: the estimated cost is for the whole project to completion.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "1,726.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2022-r2000-estimated-cost-ksh-m"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-r2000-length-at-start-km",
+   "label": "Roads 2000 programme: total length at start of year, 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 41,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "41.0",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-r2000-length-at-start-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-r2000-additional-km",
+   "label": "Roads 2000 programme: additional length, 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 10,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "10.0",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-r2000-additional-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-r2000-work-done-km",
+   "label": "Roads 2000 programme: work done, 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 17.9,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "17.9",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "17.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-r2000-work-done-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-r2000-estimated-cost-ksh-m",
+   "label": "Roads 2000 programme: estimated project cost (whole project to completion), 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2619.4,
+   "unit": "KSh million",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 302,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "2,619.4",
+   "note": "Table footnote: the estimated cost is for the whole project to completion.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-300dpi-psm1",
+    "matched": "2,619.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-r2000-estimated-cost-ksh-m"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     302
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2022-r2000-length-at-start-km",
+   "label": "Roads 2000 programme: total length at start of year, 2022 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 40,
+   "unit": "km",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "40.0",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2022-r2000-length-at-start-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2022-r2000-additional-km",
+   "label": "Roads 2000 programme: additional length, 2022 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 25.4,
+   "unit": "km",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "25.4",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "25.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2022-r2000-additional-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2022-r2000-work-done-km",
+   "label": "Roads 2000 programme: work done, 2022 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 24.4,
+   "unit": "km",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "24.4",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "24.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2022-r2000-work-done-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2022-r2000-estimated-cost-ksh-m",
+   "label": "Roads 2000 programme: estimated project cost (whole project to completion), 2022 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 1726.8,
+   "unit": "KSh million",
+   "period": "2022",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "1,726.8",
+   "note": "Table footnote: the estimated cost is for the whole project to completion.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "1,726.8",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2022-r2000-estimated-cost-ksh-m"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2023-r2000-length-at-start-km",
+   "label": "Roads 2000 programme: total length at start of year, 2023 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 41,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "41.0",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2023-r2000-length-at-start-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2023-r2000-additional-km",
+   "label": "Roads 2000 programme: additional length, 2023 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 10,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "10.0",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2023-r2000-additional-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2023-r2000-work-done-km",
+   "label": "Roads 2000 programme: work done, 2023 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 17.9,
+   "unit": "km",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "17.9",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "17.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2023-r2000-work-done-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2023-r2000-estimated-cost-ksh-m",
+   "label": "Roads 2000 programme: estimated project cost (whole project to completion), 2023 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2619.4,
+   "unit": "KSh million",
+   "period": "2023",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "2,619.4",
+   "note": "Table footnote: the estimated cost is for the whole project to completion.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "2,619.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2023-r2000-estimated-cost-ksh-m"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-r2000-length-at-start-km",
+   "label": "Roads 2000 programme: total length at start of year, 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 33.1,
+   "unit": "km",
+   "period": "2024",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "33.1",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "33.1",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-r2000-length-at-start-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-r2000-additional-km",
+   "label": "Roads 2000 programme: additional length, 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 17.9,
+   "unit": "km",
+   "period": "2024",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "17.9",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "17.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-r2000-additional-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-r2000-work-done-km",
+   "label": "Roads 2000 programme: work done, 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 18.3,
+   "unit": "km",
+   "period": "2024",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "18.3",
+   "note": null,
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "18.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-r2000-work-done-km"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-r2000-estimated-cost-ksh-m",
+   "label": "Roads 2000 programme: estimated project cost (whole project to completion), 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2619.4,
+   "unit": "KSh million",
+   "period": "2024",
+   "scope": "county",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 325,
+   "printed_page": 285,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "2,619.4",
+   "note": "Table footnote: the estimated cost is for the whole project to completion. Printed the same as 2023 (2,619.4).",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "2,619.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-r2000-estimated-cost-ksh-m"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     325
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-length-km-kisumu-boys-mamboleo",
+   "label": "Major road project: length, Kisumu Boys – Mamboleo, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4.6,
+   "unit": "km",
+   "period": "2023",
+   "scope": "Kisumu Boys – Mamboleo",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "4.60",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-length-km-kisumu-boys-mamboleo"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-completion-pct-kisumu-boys-mamboleo",
+   "label": "Major road project: completion, Kisumu Boys – Mamboleo, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 96.6,
+   "unit": "%",
+   "period": "2023",
+   "scope": "Kisumu Boys – Mamboleo",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "96.6",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "96.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-completion-pct-kisumu-boys-mamboleo"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-cost-ksh-m-kisumu-boys-mamboleo",
+   "label": "Major road project: estimated project cost, Kisumu Boys – Mamboleo, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 1314.95,
+   "unit": "KSh million",
+   "period": "2023",
+   "scope": "Kisumu Boys – Mamboleo",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "1,314.95",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "1,314.95",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-cost-ksh-m-kisumu-boys-mamboleo"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-length-km-mamboleo-junction-miwani",
+   "label": "Major road project: length, Mamboleo Junction – Miwani, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 21,
+   "unit": "km",
+   "period": "2023",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "21.00",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-length-km-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-completion-pct-mamboleo-junction-miwani",
+   "label": "Major road project: completion, Mamboleo Junction – Miwani, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 11.5,
+   "unit": "%",
+   "period": "2023",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "11.5",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "11.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-completion-pct-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-cost-ksh-m-mamboleo-junction-miwani",
+   "label": "Major road project: estimated project cost, Mamboleo Junction – Miwani, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 5194.52,
+   "unit": "KSh million",
+   "period": "2023",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "5,194.52",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "5,194.52",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-cost-ksh-m-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-length-km-miwani-chemelil",
+   "label": "Major road project: length, Miwani – Chemelil, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 27.4,
+   "unit": "km",
+   "period": "2023",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "27.40",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "27.40",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-length-km-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-completion-pct-miwani-chemelil",
+   "label": "Major road project: completion, Miwani – Chemelil, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15.1,
+   "unit": "%",
+   "period": "2023",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "15.1",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "15.1",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-completion-pct-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2024-2023-project-cost-ksh-m-miwani-chemelil",
+   "label": "Major road project: estimated project cost, Miwani – Chemelil, December 2023 (Economic Survey 2024)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4964.72,
+   "unit": "KSh million",
+   "period": "2023",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2024",
+     "title": "Economic Survey 2024",
+     "url": "https://repository.knbs.or.ke/items/1f24f614-8f1e-41c8-a42f-eb2710b616ab",
+     "sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd"
+    }
+   ],
+   "pdf_page": 304,
+   "printed_page": 279,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "4,964.72",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "4,964.72",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2024-2023-project-cost-ksh-m-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2024",
+    "source_sha256": "0d07e095289c2227b5d6e03ebc3e152a1462b9c4e16a1f26c885c0ef4c5148cd",
+    "pages_checked": [
+     304
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-length-km-mamboleo-junction-miwani",
+   "label": "Major road project: length, Mamboleo Junction – Miwani, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 21,
+   "unit": "km",
+   "period": "2024",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 328,
+   "printed_page": 288,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "21.0",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-length-km-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     328
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-completion-pct-mamboleo-junction-miwani",
+   "label": "Major road project: completion, Mamboleo Junction – Miwani, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 13,
+   "unit": "%",
+   "period": "2024",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 328,
+   "printed_page": 288,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "13.0",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-completion-pct-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     328
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-cost-ksh-m-mamboleo-junction-miwani",
+   "label": "Major road project: estimated project cost, Mamboleo Junction – Miwani, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 5194.5,
+   "unit": "KSh million",
+   "period": "2024",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 328,
+   "printed_page": 288,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "5,194.5",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "5,194.5",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-cost-ksh-m-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     328
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-length-km-miwani-chemelil",
+   "label": "Major road project: length, Miwani – Chemelil, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 27.4,
+   "unit": "km",
+   "period": "2024",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 328,
+   "printed_page": 288,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "27.4",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "27.4",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-length-km-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     328
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-completion-pct-miwani-chemelil",
+   "label": "Major road project: completion, Miwani – Chemelil, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15.1,
+   "unit": "%",
+   "period": "2024",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 328,
+   "printed_page": 288,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "15.1",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "15.1",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-completion-pct-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     328
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-cost-ksh-m-miwani-chemelil",
+   "label": "Major road project: estimated project cost, Miwani – Chemelil, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4964.7,
+   "unit": "KSh million",
+   "period": "2024",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 328,
+   "printed_page": 288,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "4,964.7",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "4,964.7",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-cost-ksh-m-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     328
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-length-km-kisumu-boys-mamboleo",
+   "label": "Major road project: length, Kisumu Boys – Mamboleo, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4.6,
+   "unit": "km",
+   "period": "2024",
+   "scope": "Kisumu Boys – Mamboleo",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 329,
+   "printed_page": 289,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "4.6",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-length-km-kisumu-boys-mamboleo"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     329
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-completion-pct-kisumu-boys-mamboleo",
+   "label": "Major road project: completion, Kisumu Boys – Mamboleo, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 96.6,
+   "unit": "%",
+   "period": "2024",
+   "scope": "Kisumu Boys – Mamboleo",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 329,
+   "printed_page": 289,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "96.6",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "96.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-completion-pct-kisumu-boys-mamboleo"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     329
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2025-2024-project-cost-ksh-m-kisumu-boys-mamboleo",
+   "label": "Major road project: estimated project cost, Kisumu Boys – Mamboleo, December 2024 (Economic Survey 2025)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 1314.9,
+   "unit": "KSh million",
+   "period": "2024",
+   "scope": "Kisumu Boys – Mamboleo",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2025",
+     "title": "Economic Survey 2025",
+     "url": "https://repository.knbs.or.ke/items/1abaab04-f030-4976-9ddd-74ac86ee6a06",
+     "sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4"
+    }
+   ],
+   "pdf_page": 329,
+   "printed_page": 289,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "1,314.9",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "1,314.9",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2025-2024-project-cost-ksh-m-kisumu-boys-mamboleo"
+    ],
+    "source_document_id": "knbs-economic-survey-2025",
+    "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
+    "pages_checked": [
+     329
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-project-length-km-mamboleo-junction-miwani",
+   "label": "Major road project: length, Mamboleo Junction – Miwani, December 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 21,
+   "unit": "km",
+   "period": "2025",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 316,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "21.0",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-project-length-km-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     316
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-project-completion-pct-mamboleo-junction-miwani",
+   "label": "Major road project: completion, Mamboleo Junction – Miwani, December 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 13,
+   "unit": "%",
+   "period": "2025",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 316,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "13.0",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-project-completion-pct-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     316
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-project-cost-ksh-m-mamboleo-junction-miwani",
+   "label": "Major road project: estimated project cost, Mamboleo Junction – Miwani, December 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 5194.52,
+   "unit": "KSh million",
+   "period": "2025",
+   "scope": "Mamboleo Junction – Miwani",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 316,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "5,194.52",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": "tesseract-600dpi-psm4",
+    "matched": null,
+    "reason": "The second method read no digits on the page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-project-cost-ksh-m-mamboleo-junction-miwani"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     316
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-project-length-km-miwani-chemelil",
+   "label": "Major road project: length, Miwani – Chemelil, December 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 27.4,
+   "unit": "km",
+   "period": "2025",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 316,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "27.4",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": "tesseract-600dpi-psm4",
+    "matched": null,
+    "reason": "The second method read no digits on the page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-project-length-km-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     316
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-project-completion-pct-miwani-chemelil",
+   "label": "Major road project: completion, Miwani – Chemelil, December 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 15.1,
+   "unit": "%",
+   "period": "2025",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 316,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "15.1",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": "tesseract-600dpi-psm4",
+    "matched": null,
+    "reason": "The second method read no digits on the page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-project-completion-pct-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     316
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-transport",
+   "record_id": "kisumu-transport-es2026-2025-project-cost-ksh-m-miwani-chemelil",
+   "label": "Major road project: estimated project cost, Miwani – Chemelil, December 2025 (Economic Survey 2026)",
+   "kind": "roads table cell (KNBS Economic Survey)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 4964.72,
+   "unit": "KSh million",
+   "period": "2025",
+   "scope": "Miwani – Chemelil",
+   "source": [
+    {
+     "id": "knbs-economic-survey-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 316,
+   "printed_page": 277,
+   "read": "PDF text layer, checked against the rendered page",
+   "printed_text": "4,964.72",
+   "note": "The table states no county; the project is placed in Kisumu because both named ends (Kisumu Boys, Mamboleo, Miwani, Chemelil) lie in Kisumu County. Contractor names are not printed and are not recorded.",
+   "others": [],
+   "machine_check": {
+    "result": "not checkable",
+    "method": "tesseract-600dpi-psm4",
+    "matched": null,
+    "reason": "The second method read no digits on the page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-transport",
+    "record_ids": [
+     "kisumu-transport-es2026-2025-project-cost-ksh-m-miwani-chemelil"
+    ],
+    "source_document_id": "knbs-economic-survey-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     316
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
