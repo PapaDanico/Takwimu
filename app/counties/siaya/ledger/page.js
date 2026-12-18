@@ -40,7 +40,7 @@ export default function SiayaLedger() {
           <li id="no-averaging"><b>No averaging and no verdicts.</b> Every value is shown as its source printed it, with the page it was read from. None is averaged, preferred or corrected here, and a missing value is never shown as zero.</li>
           <li>A discrepancy case is any pair of values for the same measure and year that differ by more than {l.threshold} per cent of the smaller one. Each case carries a class saying what the documents themselves show about the difference (<a href="#led-classes">counts by class</a>); the class is our reading, and every case stays open until a specialist reviews it.</li>
           <li>Own-source revenue, hospital income (FIF) and appropriations-in-aid are counted differently by each publisher: see <Link href="/learn/#own-source-revenue">own-source revenue, FIF and A-i-A explained</Link>.</li>
-          <li id="two-registers"><b>Two registers, two counts.</b> The <Link href="/data/#conflicts">conflict register</Link> holds the cases an editor has explained ({reg.conflicts.length}, with definitions and a hypothesis); this page lists every machine-classified pair of ledger values that differ ({l.cases.length} cases). A ledger case that compares values of a curated case links to it, and the curated case lists it.</li>
+          <li id="two-registers"><b>Two registers, two counts.</b> The <Link href="/datasets/#conflicts">conflict register</Link> holds the cases an editor has explained ({reg.conflicts.length}, with definitions and a hypothesis); this page lists every machine-classified pair of ledger values that differ ({l.cases.length} cases). A ledger case that compares values of a curated case links to it, and the curated case lists it.</li>
           <li>Values are in KSh million unless marked as KSh billion (figures reused from the ten-year series keep the unit of that series).</li>
         </ul>
       </section>
@@ -85,7 +85,7 @@ export default function SiayaLedger() {
             <caption className="sr-only">Number of discrepancy cases in each class, with what the class means</caption>
             <thead><tr><th scope="col">Class</th><th scope="col">Cases</th><th scope="col">What it means</th></tr></thead>
             <tbody>{l.classOrder.map((k) => <tr key={k} data-class={k}><th scope="row"><ClassBadge cls={k} /></th><td>{l.classCounts[k]}</td><td>{l.classDefs[k]}</td></tr>)}</tbody>
-            <tfoot><tr><th scope="row">All cases</th><td>{l.cases.length}</td><td>Cases resolved by source are logged in the <Link href="/data/#cbrop-development-spending-2024-25">conflict register</Link>; errors in the documents themselves are flagged beside the value.</td></tr></tfoot>
+            <tfoot><tr><th scope="row">All cases</th><td>{l.cases.length}</td><td>Cases resolved by source are logged in the <Link href="/datasets/#cbrop-development-spending-2024-25">conflict register</Link>; errors in the documents themselves are flagged beside the value.</td></tr></tfoot>
           </table>
         </TableWrap>
       </section>
@@ -93,7 +93,7 @@ export default function SiayaLedger() {
       <section className="card" aria-labelledby="pending-2025-h">
         <h2 id="pending-2025-h">Pending bills at 30 June 2025: every source side by side</h2>
         <PendingAtDate fy="2024/25" id="pending-2025" caption="Pending bills at 30 June 2025 (end of FY 2024/25), every value by source, with scope, date and accounting basis" />
-        <p className="how">The KSh 545.95 million is printed twice: in Table 3.457 of the Controller of Budget&apos;s FY 2024/25 report and in the county&apos;s own fourth-quarter report (KSh 545,950,403.16). Both describe the County Executive&apos;s opening stock of 1 July 2024 less payments made in the year, with no new bills added. The other values add the bills of the year or the County Assembly. See <a href="/data/#pending-close-2025">case pending-close-2025</a>.</p>
+        <p className="how">The KSh 545.95 million is printed twice: in Table 3.457 of the Controller of Budget&apos;s FY 2024/25 report and in the county&apos;s own fourth-quarter report (KSh 545,950,403.16). Both describe the County Executive&apos;s opening stock of 1 July 2024 less payments made in the year, with no new bills added. The other values add the bills of the year or the County Assembly. See <a href="/datasets/#pending-close-2025">case pending-close-2025</a>.</p>
       </section>
 
       <section className="card" aria-labelledby="led-sum">
@@ -111,7 +111,7 @@ export default function SiayaLedger() {
       <section className="card" aria-labelledby="led-cav">
         <h2 id="led-cav">Not used, and where to find the data</h2>
         <ul className="how">{l.meta.not_used.map((c) => <li key={c}>{c}</li>)}</ul>
-        <p className="src">Every value, with its source, pages, reading method and confidence, is in the <Link href="/datasets/?q=siaya-fiscal-ledger">dataset catalogue</Link> and in <a href="/data/siaya-fiscal-ledger.json">siaya-fiscal-ledger.json</a>. Disagreements already on the ten-year series are in the <Link href="/data/#conflicts">conflict register</Link>. See also <Link href="/counties/siaya/audits/">audit findings</Link> and the <Link href="/counties/siaya/">Siaya County hub</Link>.</p>
+        <p className="src">Every value, with its source, pages, reading method and confidence, is in the <Link href="/datasets/?q=siaya-fiscal-ledger">dataset catalogue</Link> and in <a href="/data/siaya-fiscal-ledger.json">siaya-fiscal-ledger.json</a>. Disagreements already on the ten-year series are in the <Link href="/datasets/#conflicts">conflict register</Link>. See also <Link href="/counties/siaya/audits/">audit findings</Link> and the <Link href="/counties/siaya/">Siaya County hub</Link>.</p>
       </section>
     </main>
   );

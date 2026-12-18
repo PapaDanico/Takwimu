@@ -77,7 +77,7 @@ export default function Method() {
 
       <section id="conflicts" className="card" aria-labelledby="cn-h">
         <h2 id="cn-h">When sources disagree</h2>
-        <p>Both values are shown side by side with their sources. We never average them or pick a winner without evidence. Every open case, with both readings and their documents, is in one place: the <Link href="/data/#conflicts">conflict register</Link>.</p>
+        <p>Both values are shown side by side with their sources. We never average them or pick a winner without evidence. Every open case, with both readings and their documents, is in one place: the <Link href="/datasets/#conflicts">conflict register</Link>.</p>
       </section>
 
       <section id="review" className="card" aria-labelledby="rv-h">

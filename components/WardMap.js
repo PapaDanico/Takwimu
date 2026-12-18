@@ -197,7 +197,7 @@ export default function WardMap({
   return (
     <figure className="wmap">
       <style>{CSS}</style>
-      <p id={helpId} className="wmap-help">
+      <p id={helpId} className="wmap-help" data-dup="ui">
         {sub ? 'Drag to move the map, or use the arrow keys when it is selected. Zoom with the buttons or the + and − keys; 0 resets. Constituency names appear when zoomed in. Tab moves between constituencies; click a constituency or press Enter to see its details below the map.' : 'Drag to move the map, or use the arrow keys when it is selected. Zoom with the buttons or the + and − keys; 0 resets. Ward names appear when zoomed in. Tab moves between wards; click a ward or press Enter to see its details below the map.'}
       </p>
 
@@ -268,7 +268,7 @@ export default function WardMap({
           </div>
         ) : null}
       </div>
-      <div className="wmap-detail" role="status" aria-live="polite">
+      <div className="wmap-detail" role="status" aria-live="polite" data-dup="ui">
         {(() => { const w = WARDS.find((x) => x.id === sel); return w ? <><b>{w.name}</b>{sub ? ' constituency' : <> ward, {w.con} constituency</>}, IEBC code {w.code}{values ? <>. {valueLabel ? `${valueLabel}: ` : ''}{fmtV(valOf(w))}</> : null}.</> : `Select a ${sub ? 'constituency' : 'ward'} to see its name${sub ? '' : ', constituency'} and IEBC code here.`; })()}
       </div>
       {values ? (

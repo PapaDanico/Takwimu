@@ -15,7 +15,9 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const c = bySlug(params.slug);
   if (ON_PAGES.includes(params.slug)) return pageMeta(`/counties/${params.slug}/`, { title: `${c.name} County`, description: `${c.name} County public finance: budget, spending, own-source revenue, pending bills, audit opinions and population, every figure with its official source and page, conflicting sources side by side.` });
-  return pageMeta(`/counties/${params.slug}/`, { title: `${c ? c.name : 'County'} County`, description: `Status of ${c ? c.name : 'this county'} on Takwimu Kenya: what is published and what is still needed.` });
+  // A county still in preparation shows the same status text as every other one, so it is kept out of search and out
+  // of the sitemap until it is reviewable (owner directive 18 Dec 2026); the URL stays for the map and the finder.
+  return pageMeta(`/counties/${params.slug}/`, { title: `${c ? c.name : 'County'} County`, description: `Status of ${c ? c.name : 'this county'} on Takwimu Kenya: what is published and what is still needed.`, robots: { index: false, follow: true } });
 }
 
 const NEEDED = [
@@ -45,7 +47,6 @@ export default function CountyPending({ params }) {
       <section className="card" aria-labelledby="meanwhile-h">
         <h2 id="meanwhile-h">While you wait</h2>
         <ul className="steps">
-          <li><Link href="/counties/siaya/">See an example of a published county page</Link></li>
           <li><Link href="/method/">How we check every figure</Link></li>
           <li><Link href="/counties/">Back to all 47 counties</Link></li>
         </ul>

@@ -222,7 +222,7 @@ function WebGaps({ groups }) {
   const listed = groups.filter((g) => !g.home);
   return (
     <>
-      {linked.length ? <ul className="rp-list">{linked.map((g) => <li key={g.file} data-gap-home={g.home.href} data-check={JSON.stringify(g.rows.map((x) => x.reason))}><span className="mono">data/{g.file}</span>: {g.rows.length} {g.rows.length === 1 ? 'gap' : 'gaps'} (<a href={g.home.href}>{g.home.label}</a>)</li>)}</ul> : null}
+      {linked.length ? <ul className="rp-list">{linked.map((g) => <li key={g.file} data-gap-home={g.home.href} data-check={JSON.stringify(g.rows.map((x) => x.reason))}><span className="mono" data-dup="cite">data/{g.file}</span>: {g.rows.length} {g.rows.length === 1 ? 'gap' : 'gaps'} (<a href={g.home.href}>{g.home.label}</a>)</li>)}</ul> : null}
       {listed.length ? (
         <table className="rp-table gaps">
           <colgroup><col style={{ width: '30%' }} /><col style={{ width: '52%' }} /><col style={{ width: '18%' }} /></colgroup>
@@ -259,7 +259,7 @@ export default function Report({ r, edition = 'web' }) {
             ? (web ? <p><strong>DRAFT:</strong> every figure is “{PROVISIONAL}” unless marked.</p> : <p><strong>DRAFT.</strong> Every figure in this report is “{PROVISIONAL}” unless it carries a mark. This notice replaces a label on each figure; the watermark stays until every included figure has a review record.</p>)
             : <p>Every figure in this report has an approved review record.</p>}
           <p className="rp-state">Review state: {st.provisional} provisional, {st.approved} approved, {st.disputed} disputed, {st.superseded} superseded, {st.withdrawn} withdrawn.</p>
-          {web ? <p className="rp-legend-marks">Marks, review states and how to read a report: <a href={`${METHOD_HREF}#review`}>one page for all five reports</a>.</p> : <p className="rp-legend-marks">Marks: <span className="rp-mark approved">Approved</span> approved in editorial review; <span className="rp-mark disputed">Disputed</span> the data file records a conflict for this value (both readings are kept); <span className="rp-mark superseded">Superseded</span> replaced by a later reading; a withdrawn value prints the withdrawal and its reason instead of the number.</p>}
+          {web ? null : <p className="rp-legend-marks">Marks: <span className="rp-mark approved">Approved</span> approved in editorial review; <span className="rp-mark disputed">Disputed</span> the data file records a conflict for this value (both readings are kept); <span className="rp-mark superseded">Superseded</span> replaced by a later reading; a withdrawn value prints the withdrawal and its reason instead of the number.</p>}
         </div>
         <dl className="rp-meta">
           <div><dt>Edition</dt><dd>{r.edition}</dd></div>
@@ -267,7 +267,7 @@ export default function Report({ r, edition = 'web' }) {
           <div><dt>Reference period</dt><dd>{r.referencePeriod}</dd></div>
           <div><dt>Snapshot ID</dt><dd className="mono">{r.snapshot.id}</dd></div>
           <div><dt>Geography</dt><dd>{r.meta.geography || 'Siaya County (county code 41), Kenya'}</dd></div>
-          <div><dt>Licence</dt><dd>Takwimu text: reuse with credit (<a href={`${METHOD_HREF}#licence`}>terms</a>). Source documents keep their publishers’ terms.</dd></div>
+          {web ? null : <div><dt>Licence</dt><dd>Takwimu text: reuse with credit (<a href={`${METHOD_HREF}#licence`}>terms</a>). Source documents keep their publishers’ terms.</dd></div>}
         </dl>
         <nav className="rp-toc" aria-label="Contents">
           <h2>Contents</h2>
@@ -308,11 +308,11 @@ export default function Report({ r, edition = 'web' }) {
         </table>}
       </section>
 
-      {r.meta.letter === 'A' ? <Dictionary r={r} n={n0 + 2} /> : null}
+      {r.meta.letter === 'A' ? <Dictionary r={r} n={n0 + 2} web={web} /> : null}
 
       <section id="bibliography" className="rp-section rp-appendix" aria-labelledby="bibliography-h">
         <h2 id="bibliography-h">{n0 + appendices.length - 1}. Bibliography and document versions</h2>
-        <p>{web ? <>Documents cited by the figures on this page (<a href={`${METHOD_HREF}#bibliography`}>conventions</a>).</> : <>Every document cited by a figure in this report, with the SHA-256 digest of the file version read (<a href={`${METHOD_HREF}#bibliography`}>conventions</a>).</>}</p>
+        {web ? null : <p>{<>Every document cited by a figure in this report, with the SHA-256 digest of the file version read (<a href={`${METHOD_HREF}#bibliography`}>conventions</a>).</>}</p>}
         {web ? (
           // Web edition: one line per document; its version, SHA-256 digest and licence are held once, in the source
           // library record (or, for a document outside the library, in the PDF edition's bibliography).
@@ -322,7 +322,7 @@ export default function Report({ r, edition = 'web' }) {
             <tbody>{r.bibliography.map((s) => (
               <tr key={s.id} id={`src-${s.id}`}>
                 <th scope="row" className="mono">{s.id}</th>
-                <td>{s.title}. {s.publisher || 'Publisher not stated'}. {s.date || 'Date not stated'}.</td>
+                <td data-dup="cite">{s.title}. {s.publisher || 'Publisher not stated'}. {s.date || 'Date not stated'}.</td>
                 <td className="url">{LIBRARY_IDS.has(s.id) ? <a href={`/counties/siaya/sources/#doc-${s.id}`}>Source library</a> : s.url ? <a href={s.url}>{hostOf(s.url)}</a> : 'Not recorded'}</td>
               </tr>
             ))}</tbody>
@@ -353,24 +353,37 @@ export default function Report({ r, edition = 'web' }) {
       <section id="snapshot" className="rp-section rp-appendix" aria-labelledby="snapshot-h">
         <h2 id="snapshot-h">{n0 + appendices.length}. Snapshot, method and licence</h2>
         <p>Snapshot ID <span className="mono">{r.snapshot.id}</span> identifies the input files {web ? 'of this report' : 'below'} and the review state of every value at the time of printing (review state: {st.provisional} provisional, {st.approved} approved, {st.disputed} disputed, {st.superseded} superseded, {st.withdrawn} withdrawn). {web ? <><a href={`${METHOD_HREF}#snapshot`}>How it is computed</a>.</> : <>How it is computed, the method, the confidence scales and the licence are at <a href={METHOD_HREF}>How to read these reports</a> <span className="rp-url">({SITE_HOST}{METHOD_HREF})</span>.</>} This report contains no personal data and names no contractor or individual.</p>
-        {web ? <p>The <a href={`/reports/${r.meta.slug}.pdf`}>PDF</a> lists the SHA-256 digest of each of the {r.snapshot.files.length} input files.</p> : <table className="rp-table snap">
+        {web ? null : <table className="rp-table snap">
           <colgroup><col style={{ width: '32%' }} /><col style={{ width: '68%' }} /></colgroup>
           <thead><tr><th scope="col">Input file</th><th scope="col">SHA-256</th></tr></thead>
           <tbody>{r.snapshot.files.map((f) => <tr key={f.file}><th scope="row" className="mono">{f.file}</th><td className="mono hash">{f.sha256}</td></tr>)}</tbody>
         </table>}
       </section>
+      {web ? (
+        // The report shell's fixed lines, once at the foot of every web edition (owner directive 18 Dec 2026): marks
+        // and review states, licence, bibliography conventions and input digests are explained on the method page.
+        <footer className="rp-shell" data-dup="shell">
+          <p><a href={`${METHOD_HREF}#review`}>Marks and review states</a> · Takwimu text: reuse with credit (<a href={`${METHOD_HREF}#licence`}>terms</a>); source documents keep their publishers’ terms · <a href={`${METHOD_HREF}#bibliography`}>Bibliography conventions</a> · The <a href={`/reports/${r.meta.slug}.pdf`}>PDF</a> lists the SHA-256 digest of each input file.</p>
+        </footer>
+      ) : null}
     </main>
   );
 }
 
-function Dictionary({ r, n }) {
+function Dictionary({ r, n, web }) {
+  // Web edition: an entry whose definition is held on a site page is linked there, not repeated (owner directive 18 Dec
+  // 2026); the PDF keeps the whole dictionary.
+  const homed = web ? r.dictionary.filter((d) => d.home) : [];
+  const rows = web ? r.dictionary.filter((d) => !d.home) : r.dictionary;
+  const homes = [...new Map(homed.map((d) => [d.home.href, d.home])).values()];
   return (
     <section id="dictionary" className="rp-section rp-appendix" aria-labelledby="dictionary-h">
       <h2 id="dictionary-h">{n}. Indicator dictionary</h2>
+      {homes.map((h) => <p key={h.href}>{homed.filter((d) => d.home.href === h.href).length} fiscal measures are defined on <a href={h.href} data-moved-to={h.href} data-check={JSON.stringify(homed.filter((d) => d.home.href === h.href).map((d) => d.definition))}>{h.label}</a>.</p>)}
       <table className="rp-table dict">
         <colgroup><col style={{ width: '28%' }} /><col style={{ width: '16%' }} /><col style={{ width: '56%' }} /></colgroup>
         <thead><tr><th scope="col">Indicator</th><th scope="col">Unit</th><th scope="col">Definition</th></tr></thead>
-        <tbody>{r.dictionary.map((d) => <tr key={d.label}><th scope="row">{d.label}</th><td>{d.unit}</td><td>{d.definition}</td></tr>)}</tbody>
+        <tbody>{rows.map((d) => <tr key={d.label}><th scope="row">{d.label}</th><td>{d.unit}</td><td>{d.definition}</td></tr>)}</tbody>
       </table>
     </section>
   );

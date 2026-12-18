@@ -2,7 +2,6 @@ import Link from 'next/link';
 import PageHead from '../PageHead';
 import Abbrs from '../Abbrs';
 import { Provisional } from '../ObsTable';
-import { LABEL } from './AnalysisCalc';
 import { ANALYSIS_BASE, ANALYSIS_TOPICS, topicOf, topicHref } from '../../lib/analysis-topics';
 import { pageMeta } from '../../lib/page-meta';
 
@@ -22,8 +21,9 @@ export default function AnalysisTopic({ slug, abbrs, children }) {
         sub={t.summary} path={path} shareText={`Siaya analysis, ${t.title.toLowerCase()}: calculated from published figures`} />
       {abbrs ? <Abbrs list={abbrs} /> : null}
       <section className="card gold" aria-label="About these figures">
-        <Provisional dataset={['siaya-analysis', 'siaya-analysis-layers']} lead={<><Link href={`${ANALYSIS_BASE}#an-read`} className="tag warn" id="calc-label" title="How these calculations are made, traced and limited">{LABEL}</Link> </>} />
-        {abbrs && abbrs.includes('FIF') ? null : <p className="how">Own-source revenue and how each publisher counts it: <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</p>}
+        {/* The calculated label, how the figures are made and the own-source revenue note are stated once, on the
+            analysis index (owner directive 18 Dec 2026); the eyebrow links there. */}
+        <Provisional dataset={['siaya-analysis', 'siaya-analysis-layers']} />
       </section>
       <nav aria-label="Analysis topics" className="no-print"><ul className="toc">
         {ANALYSIS_TOPICS.map((x) => <li key={x.slug}><Link href={`${ANALYSIS_BASE}${x.slug}/`} aria-current={x.slug === slug ? 'page' : undefined}>{x.nav}</Link></li>)}

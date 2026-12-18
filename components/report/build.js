@@ -599,8 +599,9 @@ function reportE() {
 function dictionary() {
   const seen = new Set();
   const out = [];
-  const add = (label, unit, definition) => { if (seen.has(label)) return; seen.add(label); out.push({ label, unit: unit || '–', definition: definition || 'As printed in the source; no separate definition recorded.' }); };
-  Object.values(L.measures).forEach((m) => add(m.label, m.unit, m.definition));
+  const add = (label, unit, definition, home) => { if (seen.has(label)) return; seen.add(label); out.push({ label, home, unit: unit || '–', definition: definition || 'As printed in the source; no separate definition recorded.' }); };
+  // The fiscal measures' definitions are held on the ledger page; the web edition links there instead of repeating them.
+  Object.values(L.measures).forEach((m) => add(m.label, m.unit, m.definition, { href: '/counties/siaya/ledger/', label: 'Siaya fiscal reconciliation' }));
   ECON.sectors.forEach((s) => add(`Gross value added: ${s.label}`, 'KSh million', `KNBS Gross County Product, ISIC section ${s.isic_section}.`));
   HEALTH.observations.forEach((o) => add(o.label, o.unit, o.method));
   EDU.observations.forEach((o) => add(cap(o.indicator), o.unit, `${o.function === 'devolved' ? 'Devolved (county) function' : 'National function'}; ${o.value_type || 'value'} as printed.`));

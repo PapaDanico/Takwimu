@@ -70,7 +70,7 @@ export default function ComparePage() {
             ])}</tbody>
           </table>
         </TableWrap>
-        <p className="src">Source: IEBC, <a href={extra.VOTERS.source.url}>{extra.VOTERS.source.title}</a>. The 290 rows add to the file&apos;s total of {fmt(extra.VOTERS.checks.published_total)}; IEBC cites 22,120,458 elsewhere, and the file does not explain the gap of 17,926 (see the <Link href="/data/#conflicts">conflict register</Link>). The IEBC states no reuse licence for this file; cite the IEBC.</p>
+        <p className="src">Source: IEBC, <a href={extra.VOTERS.source.url}>{extra.VOTERS.source.title}</a>. The 290 rows add to the file&apos;s total of {fmt(extra.VOTERS.checks.published_total)}; IEBC cites 22,120,458 elsewhere, and the file does not explain the gap of 17,926 (see the <Link href="/datasets/#conflicts">conflict register</Link>). The IEBC states no reuse licence for this file; cite the IEBC.</p>
       </section>
       <section className="card" aria-labelledby="read-h">
         <h2 id="read-h">How to read this comparison</h2>
@@ -78,7 +78,7 @@ export default function ComparePage() {
           <li><b>One source per year.</b> Each year comes from one Controller of Budget report (FY {data.years.join(', FY ')}), chapter 2, which lists every county in the same table.</li>
           <li><b>Read by OCR.</b> The reports are scanned images, so every value was read by text recognition. The 47 rows add up to the printed totals, and the budget, spending and revenue parts add up within each row. A percentage whose reading did not agree with the printed amounts is shown as not available, with the reading kept in the table view.</li>
           <li><b>No verdicts.</b> A higher or lower figure is not good or bad by itself: counties differ in size, population and needs. The list is not ordered by value when a reading is doubtful or not yet verified.</li>
-          <li><b>Where sources differ.</b> Siaya&apos;s table values differ slightly from the county chapter in a few places; both are in the <Link href="/data/#conflicts">conflict register</Link>.</li>
+          <li><b>Where sources differ.</b> Siaya&apos;s table values differ slightly from the county chapter in a few places; both are in the <Link href="/datasets/#conflicts">conflict register</Link>.</li>
         </ul>
       </section>
     </main>

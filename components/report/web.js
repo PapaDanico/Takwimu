@@ -11,7 +11,7 @@
 import registry from './reports.json';
 import { buildReport, SLUGS, figsOf, reviewState } from './build';
 import { MOVED_ANCHORS } from '../../lib/analysis-topics';
-import { source } from './model';
+import { source, countyFileOf } from './model';
 import layers from '../../data/siaya-analysis-layers.json';
 
 const OWNER_ORDER = ['B', 'C', 'D', 'E', 'A'];
@@ -31,6 +31,21 @@ export const GAP_HOME = {
   'siaya-audits.json': { href: '/counties/siaya/audits/#aud-gaps', label: 'Siaya audits, years with no report' },
   'siaya-fiscal-ledger.json': { href: '/counties/siaya/ledger/#gap-reasons', label: 'Siaya ledger, missing values' },
 };
+
+// A registry county's gap lists are held in full on the page of their kind (owner directive 18 Dec 2026: one home per
+// fact); the report counts them and links there. [page, anchor, label] by kind.
+const COUNTY_GAP_PAGE = {
+  ledger: ['ledger', 'gap-reasons', 'fiscal reconciliation, missing values'], audits: ['audits', 'aud-gaps', 'audit opinions, years with no report'],
+  population: ['people', 'pop-gaps', 'population, gaps'], indicators: ['indicators', 'ind-gaps', 'indicators, gaps'], gcp: ['economy', 'eco-gaps', 'economy, not published'],
+  governance: ['governance', 'gov-aprm', 'governance, gaps'], grants: ['grants', 'gr-gaps', 'grants, gaps'], departments: ['departments', 'dep-gaps', 'departments, gaps'],
+  projects: ['projects', 'pr-gaps', 'projects, gaps'], findings: ['findings', 'fi-gaps', 'audit findings, gaps'],
+};
+function gapHome(file) {
+  if (GAP_HOME[file]) return GAP_HOME[file];
+  const c = countyFileOf(file);
+  const pg = c && COUNTY_GAP_PAGE[c.kind];
+  return pg ? { href: `/counties/${c.slug}/${pg[0]}/#${pg[1]}`, label: `${c.slug[0].toUpperCase()}${c.slug.slice(1)} ${pg[2]}` } : null;
+}
 
 const ptrs = (b) => figsOf([b]).map((f) => `${f.file}#${f.ptr}`);
 const plain = (parts) => (parts || []).map((p) => (p && typeof p === 'object' ? `#${p.file}${p.ptr}` : String(p))).join('');
@@ -138,7 +153,7 @@ export function buildWebReport(slug) {
   const gapGroups = [];
   r.gaps.forEach((g) => {
     let grp = gapGroups.find((x) => x.file === g.file);
-    if (!grp) { grp = { file: g.file, home: GAP_HOME[g.file] || null, rows: [] }; gapGroups.push(grp); }
+    if (!grp) { grp = { file: g.file, home: gapHome(g.file), rows: [] }; gapGroups.push(grp); }
     grp.rows.push(g);
   });
   CACHE[slug] = {

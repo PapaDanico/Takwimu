@@ -70,7 +70,7 @@ export default function CountyLibrary({ params }) {
                 {g.docs.map((d) => (
                   <tr key={d.id} id={`doc-${d.id}`}>
                     <th scope="row">{d.url ? <a href={d.url} rel="noopener nofollow">{d.title}</a> : d.title}{d.period && d.period !== d.published ? <><br /><small>Period: {d.period}</small></> : null}</th>
-                    <td>{d.publisher}</td>
+                    <td data-dup="cite">{d.publisher}</td>
                     <td>{d.published}</td>
                     <td>{STATUS[d.status] || d.status}{d.sha256 ? <><br /><small className="mono" title={d.sha256}>SHA-256 {d.sha256.slice(0, 12)}&hellip;</small></> : null}</td>
                     <td><small>{d.data_reuse}</small></td>
