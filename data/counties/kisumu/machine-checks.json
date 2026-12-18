@@ -11,10 +11,10 @@
    "parts": "A stored total that the source prints only as its parts (recurrent and development pending bills; male and female counts; the Executive and Assembly payables tables) agrees when each part is found on the page by the same method and the parts add up to the stored value at its precision."
   },
   "match_rule": "agree: the stored value appears among the numbers read on the page, in the stored unit or scaled to shillings, thousands, millions or billions, to the precision printed or to the precision stored, whichever is coarser (9223.35 KSh million agrees with a printed 9,223,350,139); numbers with fewer than three significant digits are not used, and a value printed only that way (\"Kshs.2.4 billion\") is not checkable.",
-  "checked_on": "2026-11-29",
+  "checked_on": "2026-12-18",
   "counts": {
-   "agree": 4541,
-   "not checkable": 4688,
+   "agree": 4571,
+   "not checkable": 4790,
    "disagree": 28
   }
  },
@@ -25111,6 +25111,1105 @@
    "result": "not checkable",
    "method": null,
    "reason": "Not a single number (text, a list of amounts or a series)."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-dwq",
+   "source_id": "WASREB-IMPACT-08",
+   "source_sha256": "9e71db2e36d5470b95d288ac5fcb63fd84a82e17fb18506a10ce7f61335747ed",
+   "pdf_page": 32,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-08",
+   "source_sha256": "9e71db2e36d5470b95d288ac5fcb63fd84a82e17fb18506a10ce7f61335747ed",
+   "pdf_page": 32,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "103"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-metering-ratio",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-total-score",
+   "source_id": "WASREB-IMPACT-08",
+   "source_sha256": "9e71db2e36d5470b95d288ac5fcb63fd84a82e17fb18506a10ce7f61335747ed",
+   "pdf_page": 32,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "121"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact08-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-dwq",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-09",
+   "source_sha256": "af68e87a22e219e346ef97fa30d2d3efb15f1bd04881a3bed24a30a2c03a81a6",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm11",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "104"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-metering-ratio",
+   "source_id": "WASREB-IMPACT-09",
+   "source_sha256": "af68e87a22e219e346ef97fa30d2d3efb15f1bd04881a3bed24a30a2c03a81a6",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-total-score",
+   "source_id": "WASREB-IMPACT-09",
+   "source_sha256": "af68e87a22e219e346ef97fa30d2d3efb15f1bd04881a3bed24a30a2c03a81a6",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "119"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact09-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-dwq",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-10",
+   "source_sha256": "03606fc18bd398aaabed78cd0b689bfdb21893b0a4a101a26b931a14b6918fe6",
+   "pdf_page": 34,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "105"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-metering-ratio",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-total-score",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact10-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-dwq",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-11",
+   "source_sha256": "5d5f9eee99bc45c3a9cb82cd9122646177fca4f2126722243b0fecb496c59d1e",
+   "pdf_page": 29,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "106"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-metering-ratio",
+   "source_id": "WASREB-IMPACT-11",
+   "source_sha256": "5d5f9eee99bc45c3a9cb82cd9122646177fca4f2126722243b0fecb496c59d1e",
+   "pdf_page": 29,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-total-score",
+   "source_id": "WASREB-IMPACT-11",
+   "source_sha256": "5d5f9eee99bc45c3a9cb82cd9122646177fca4f2126722243b0fecb496c59d1e",
+   "pdf_page": 29,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "116"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact11-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-dwq",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-12",
+   "source_sha256": "28f718e511ec764b75aafa67bceb24a391358532446b983ee477a548b5ab8e99",
+   "pdf_page": 40,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "not checkable",
+   "reason": "The second method read no digits on the page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-metering-ratio",
+   "source_id": "WASREB-IMPACT-12",
+   "source_sha256": "28f718e511ec764b75aafa67bceb24a391358532446b983ee477a548b5ab8e99",
+   "pdf_page": 40,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-total-score",
+   "source_id": "WASREB-IMPACT-12",
+   "source_sha256": "28f718e511ec764b75aafa67bceb24a391358532446b983ee477a548b5ab8e99",
+   "pdf_page": 40,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "not checkable",
+   "reason": "The second method read no digits on the page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact12-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-dwq",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-13",
+   "source_sha256": "9d7950451f564e9a655f06b0bd6fed53c718fd23436c435617957e7308922dad",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-300dpi-psm11",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "104"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-metering-ratio",
+   "source_id": "WASREB-IMPACT-13",
+   "source_sha256": "9d7950451f564e9a655f06b0bd6fed53c718fd23436c435617957e7308922dad",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-total-score",
+   "source_id": "WASREB-IMPACT-13",
+   "source_sha256": "9d7950451f564e9a655f06b0bd6fed53c718fd23436c435617957e7308922dad",
+   "pdf_page": 41,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "125"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact13-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-dwq",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-14",
+   "source_sha256": "1c16398561d133484d46b28ad4714db5b4a809c28441781973a4e2f14d14f39c",
+   "pdf_page": 36,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "102"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-metering-ratio",
+   "source_id": "WASREB-IMPACT-14",
+   "source_sha256": "1c16398561d133484d46b28ad4714db5b4a809c28441781973a4e2f14d14f39c",
+   "pdf_page": 36,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-total-score",
+   "source_id": "WASREB-IMPACT-14",
+   "source_sha256": "1c16398561d133484d46b28ad4714db5b4a809c28441781973a4e2f14d14f39c",
+   "pdf_page": 36,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "128"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact14-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-dwq",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-15",
+   "source_sha256": "64d4dc4dcb9da3258b223cc409f071e40d732f8fb474cfbcda4a1edeef2444fb",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "not checkable",
+   "reason": "The second method read no digits on the page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-metering-ratio",
+   "source_id": "WASREB-IMPACT-15",
+   "source_sha256": "64d4dc4dcb9da3258b223cc409f071e40d732f8fb474cfbcda4a1edeef2444fb",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "not checkable",
+   "reason": "The second method read no digits on the page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-total-score",
+   "source_id": "WASREB-IMPACT-15",
+   "source_sha256": "64d4dc4dcb9da3258b223cc409f071e40d732f8fb474cfbcda4a1edeef2444fb",
+   "pdf_page": 33,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "not checkable",
+   "reason": "The second method read no digits on the page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact15-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-dwq",
+   "source_id": "WASREB-IMPACT-16",
+   "source_sha256": "2865f8b50aa13d6826e4c3f16439989d0580f83226899c9e30a87b5c0424f770",
+   "pdf_page": 46,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-16",
+   "source_sha256": "2865f8b50aa13d6826e4c3f16439989d0580f83226899c9e30a87b5c0424f770",
+   "pdf_page": 46,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "103"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-metering-ratio",
+   "source_id": "WASREB-IMPACT-16",
+   "source_sha256": "2865f8b50aa13d6826e4c3f16439989d0580f83226899c9e30a87b5c0424f770",
+   "pdf_page": 46,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-total-score",
+   "source_id": "WASREB-IMPACT-16",
+   "source_sha256": "2865f8b50aa13d6826e4c3f16439989d0580f83226899c9e30a87b5c0424f770",
+   "pdf_page": 46,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "148"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact16-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-dwq",
+   "source_id": "WASREB-IMPACT-17",
+   "source_sha256": "cc4890b43786021abc3d2f8a65f6294805c527645a2af862b7f46462c1521eca",
+   "pdf_page": 52,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-collection-efficiency",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-17",
+   "source_sha256": "cc4890b43786021abc3d2f8a65f6294805c527645a2af862b7f46462c1521eca",
+   "pdf_page": 52,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "105"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-metering-ratio",
+   "source_id": "WASREB-IMPACT-17",
+   "source_sha256": "cc4890b43786021abc3d2f8a65f6294805c527645a2af862b7f46462c1521eca",
+   "pdf_page": 52,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-total-score",
+   "source_id": "WASREB-IMPACT-17",
+   "source_sha256": "cc4890b43786021abc3d2f8a65f6294805c527645a2af862b7f46462c1521eca",
+   "pdf_page": 52,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "150"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact17-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-dwq",
+   "source_id": "WASREB-IMPACT-18",
+   "source_sha256": "93c826ddcf57075968f72814dc9e68cf1f141eec080bccfb7090c928d8d09720",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-nrw",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-water-coverage",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-hours-of-supply",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-staff-productivity",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-collection-efficiency",
+   "source_id": "WASREB-IMPACT-18",
+   "source_sha256": "93c826ddcf57075968f72814dc9e68cf1f141eec080bccfb7090c928d8d09720",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-personnel-cost-share",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-om-cost-coverage",
+   "source_id": "WASREB-IMPACT-18",
+   "source_sha256": "93c826ddcf57075968f72814dc9e68cf1f141eec080bccfb7090c928d8d09720",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "105"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-metering-ratio",
+   "source_id": "WASREB-IMPACT-18",
+   "source_sha256": "93c826ddcf57075968f72814dc9e68cf1f141eec080bccfb7090c928d8d09720",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm6",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "100"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-total-score",
+   "source_id": "WASREB-IMPACT-18",
+   "source_sha256": "93c826ddcf57075968f72814dc9e68cf1f141eec080bccfb7090c928d8d09720",
+   "pdf_page": 55,
+   "original_method": "PDF text layer",
+   "method": "tesseract-600dpi-psm4",
+   "checked_on": "2026-12-18",
+   "result": "agree",
+   "matched": "158"
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-rank-in-category",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
+  },
+  {
+   "dataset": "kisumu-water",
+   "id": "kisumu-water-impact18-rank-overall",
+   "result": "not checkable",
+   "method": null,
+   "reason": "Fewer than three significant digits: too short to match safely on a page."
   },
   {
    "dataset": "kisumu-projects",
