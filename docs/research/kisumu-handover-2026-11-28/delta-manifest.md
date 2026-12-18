@@ -96,6 +96,7 @@ Status words: held, partial, blocked, lead (URL recorded, document not read), no
 | Fisheries: lake totals 2019-2024 | held | n/a (regional) | done (ES 2024, 2025) |
 | Fisheries: cage culture | held (NAPR 2024 Table 8.7) | held (NAPR 8.7; abstract 2.3.6 for 2022-2023) | 2019-2021 Kisumu cage harvest not available |
 | Fisheries: KMFRI frame survey, CAS, LVFO | lead | lead | kmfri.go.ke reachable (200); catalogue pages only; next: locate the 2022 Frame Survey PDF |
+| Lake (owner list 1c), 18 Dec 2026 | gap | gap | no new public lake source beyond the indicators.json lake totals. Economic Survey 2026 Table 8.5(a) (KNBS copy, PDF p.242) reprints 2021-2024 unchanged (Lake Victoria 94,349; 86,394; 70,313; 67,575 t) and adds 2025: Lake Victoria 70,231 t, Lake Kanyaboli 17.6 t (provisional); not yet entered in indicators.json (next evidence PR). Blocked, not bypassed: kefs.go.ke (expired certificate), repository.eac.int LVFO frame surveys (expired certificate), iotc.org (connection reset at TLS), statistics.kilimo.go.ke (proxy tunnel closed), knbs.or.ke (certificate chain). The lake page stays held. |
 | Poverty 2022 | held | held | done; small-area estimates quarantined |
 | Poverty 2015/16 and 2021 | partial (2015/16 in history.json; 2021 report not found) | partial (register values) | next: KNBS repository search for the 2021 Kenya Poverty Report |
 | KDHS 2022 county | held (fact sheet + KIR + main report) | held (fact sheet; KIR values in gap D) | next: main-report county tables with confidence intervals for the "<1" value |
