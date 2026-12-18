@@ -20,10 +20,10 @@
    "siaya-budget-departments": 1240,
    "siaya-county-series": 191,
    "siaya-analysis-layers": 442,
-   "indicators": 117,
+   "indicators": 127,
    "siaya-programmes": 73
   },
-  "total": 4122
+  "total": 4132
  },
  "entries": [
   {
@@ -223728,6 +223728,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2025",
      "pdf_page": 264
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-victoria-2021",
+     "value": 94349,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -223786,6 +223794,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2025",
      "pdf_page": 264
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-victoria-2022",
+     "value": 86394,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -223844,6 +223860,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2025",
      "pdf_page": 264
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-victoria-2023",
+     "value": 70313,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224009,6 +224033,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2025",
      "pdf_page": 264
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-kanyaboli-2021",
+     "value": 286,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224067,6 +224099,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2025",
      "pdf_page": 264
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-kanyaboli-2022",
+     "value": 387,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224125,6 +224165,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2025",
      "pdf_page": 264
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-kanyaboli-2023",
+     "value": 84.3,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224241,6 +224289,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2024",
      "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-victoria-2021",
+     "value": 94349,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224299,6 +224355,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2024",
      "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-victoria-2022",
+     "value": 86394,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224357,6 +224421,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2024",
      "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-victoria-2023",
+     "value": 70313,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224407,7 +224479,16 @@
    "read": "text layer, checked against the page image",
    "printed_text": "67,575.0",
    "note": "Kenyan landings from Lake Victoria, all riparian counties together (Siaya, Kisumu, Homa Bay, Migori, Busia). A lake-wide total: never assign it, or a share of it, to one county. Economic Survey 2025 edition; source line: Kenya Fisheries Service. Marked * Provisional in this edition.",
-   "others": [],
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-victoria-2024",
+     "value": 67575,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
+    }
+   ],
    "machine_check": {
     "result": "agree",
     "method": "tesseract-600dpi-psm6",
@@ -224522,6 +224603,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2024",
      "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-kanyaboli-2021",
+     "value": 286,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224580,6 +224669,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2024",
      "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-kanyaboli-2022",
+     "value": 387,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224638,6 +224735,14 @@
      "unit": "tonnes",
      "source": "KNBS-ES-2024",
      "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-kanyaboli-2023",
+     "value": 84.3,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
     }
    ],
    "machine_check": {
@@ -224688,7 +224793,16 @@
    "read": "text layer, checked against the page image",
    "printed_text": "14.0",
    "note": "Landings from Lake Kanyaboli (Yala Swamp, Siaya County), reported separately from Lake Victoria. A lake total, not a county total of all fisheries. The 2024 figure (14.0 t, provisional) is far below 2023 (84.3 t); the Survey gives no reason. Kept as printed. Economic Survey 2025 edition; source line: Kenya Fisheries Service. Marked * Provisional in this edition.",
-   "others": [],
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2026-fish-landed-lake-kanyaboli-2024",
+     "value": 14,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2026",
+     "pdf_page": 242
+    }
+   ],
    "machine_check": {
     "result": "not checkable",
     "method": null,
@@ -224705,6 +224819,616 @@
     "source_sha256": "c37245d6eb13535529559ee2c9e545a39d5dc6d6609db0819546e5fcc2e149d4",
     "pages_checked": [
      264
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-victoria-2021",
+   "label": "Fish landed, Lake Victoria (Kenya), Lake Victoria (Kenyan landings), 2021",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 94349,
+   "unit": "tonnes",
+   "period": "2021",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "94,349.0",
+   "note": "Kenyan landings from Lake Victoria, all riparian counties together (Siaya, Kisumu, Homa Bay, Migori, Busia). A lake-wide total: never assign it, or a share of it, to one county. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2024-fish-landed-lake-victoria-2021",
+     "value": 94349,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2024",
+     "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-victoria-2021",
+     "value": 94349,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "94,349.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-victoria-2021"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-victoria-2022",
+   "label": "Fish landed, Lake Victoria (Kenya), Lake Victoria (Kenyan landings), 2022",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 86394,
+   "unit": "tonnes",
+   "period": "2022",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "86,394.0",
+   "note": "Kenyan landings from Lake Victoria, all riparian counties together (Siaya, Kisumu, Homa Bay, Migori, Busia). A lake-wide total: never assign it, or a share of it, to one county. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2024-fish-landed-lake-victoria-2022",
+     "value": 86394,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2024",
+     "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-victoria-2022",
+     "value": 86394,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "86,394.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-victoria-2022"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-victoria-2023",
+   "label": "Fish landed, Lake Victoria (Kenya), Lake Victoria (Kenyan landings), 2023",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 70313,
+   "unit": "tonnes",
+   "period": "2023",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "70,313.0",
+   "note": "Kenyan landings from Lake Victoria, all riparian counties together (Siaya, Kisumu, Homa Bay, Migori, Busia). A lake-wide total: never assign it, or a share of it, to one county. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2024-fish-landed-lake-victoria-2023",
+     "value": 70313,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2024",
+     "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-victoria-2023",
+     "value": 70313,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "70,313.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-victoria-2023"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-victoria-2024",
+   "label": "Fish landed, Lake Victoria (Kenya), Lake Victoria (Kenyan landings), 2024",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 67575,
+   "unit": "tonnes",
+   "period": "2024",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "67,575.0",
+   "note": "Kenyan landings from Lake Victoria, all riparian counties together (Siaya, Kisumu, Homa Bay, Migori, Busia). A lake-wide total: never assign it, or a share of it, to one county. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-victoria-2024",
+     "value": 67575,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "67,575.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-victoria-2024"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-victoria-2025",
+   "label": "Fish landed, Lake Victoria (Kenya), Lake Victoria (Kenyan landings), 2025",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 70231,
+   "unit": "tonnes",
+   "period": "2025",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "70,231.0",
+   "note": "Kenyan landings from Lake Victoria, all riparian counties together (Siaya, Kisumu, Homa Bay, Migori, Busia). A lake-wide total: never assign it, or a share of it, to one county. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Marked * Provisional in this edition.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "70,231.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-victoria-2025"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-kanyaboli-2021",
+   "label": "Fish landed, Lake Kanyaboli (Kenya), Lake Kanyaboli (Kenyan landings), 2021",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 286,
+   "unit": "tonnes",
+   "period": "2021",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "286.0",
+   "note": "Landings from Lake Kanyaboli (Yala Swamp, Siaya County), reported separately from Lake Victoria. A lake total, not a county total of all fisheries. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2024-fish-landed-lake-kanyaboli-2021",
+     "value": 286,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2024",
+     "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-kanyaboli-2021",
+     "value": 286,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "286.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-kanyaboli-2021"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-kanyaboli-2022",
+   "label": "Fish landed, Lake Kanyaboli (Kenya), Lake Kanyaboli (Kenyan landings), 2022",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 387,
+   "unit": "tonnes",
+   "period": "2022",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "387.0",
+   "note": "Landings from Lake Kanyaboli (Yala Swamp, Siaya County), reported separately from Lake Victoria. A lake total, not a county total of all fisheries. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2024-fish-landed-lake-kanyaboli-2022",
+     "value": 387,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2024",
+     "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-kanyaboli-2022",
+     "value": 387,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "387.0",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-kanyaboli-2022"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-kanyaboli-2023",
+   "label": "Fish landed, Lake Kanyaboli (Kenya), Lake Kanyaboli (Kenyan landings), 2023",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 84.3,
+   "unit": "tonnes",
+   "period": "2023",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "84.3",
+   "note": "Landings from Lake Kanyaboli (Yala Swamp, Siaya County), reported separately from Lake Victoria. A lake total, not a county total of all fisheries. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2024-fish-landed-lake-kanyaboli-2023",
+     "value": 84.3,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2024",
+     "pdf_page": 246
+    },
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-kanyaboli-2023",
+     "value": 84.3,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "84.3",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-kanyaboli-2023"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-kanyaboli-2024",
+   "label": "Fish landed, Lake Kanyaboli (Kenya), Lake Kanyaboli (Kenyan landings), 2024",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 14,
+   "unit": "tonnes",
+   "period": "2024",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "14.0",
+   "note": "Landings from Lake Kanyaboli (Yala Swamp, Siaya County), reported separately from Lake Victoria. A lake total, not a county total of all fisheries. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Same as the Economic Survey 2025 edition.",
+   "others": [
+    {
+     "dataset": "indicators",
+     "id": "es2025-fish-landed-lake-kanyaboli-2024",
+     "value": 14,
+     "unit": "tonnes",
+     "source": "KNBS-ES-2025",
+     "pdf_page": 264
+    }
+   ],
+   "machine_check": {
+    "result": "not checkable",
+    "method": null,
+    "matched": null,
+    "reason": "Fewer than three significant digits: too short to match safely on a page."
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-kanyaboli-2024"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "indicators",
+   "record_id": "es2026-fish-landed-lake-kanyaboli-2025",
+   "label": "Fish landed, Lake Kanyaboli (Kenya), Lake Kanyaboli (Kenyan landings), 2025",
+   "kind": "fisheries (official statistic)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 17.6,
+   "unit": "tonnes",
+   "period": "2025",
+   "scope": "lake",
+   "source": [
+    {
+     "id": "KNBS-ES-2026",
+     "title": "Economic Survey 2026",
+     "url": "https://repository.knbs.or.ke/server/api/core/bitstreams/0f93337f-d810-48af-bd1a-9de0a11498e6/content",
+     "sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc"
+    }
+   ],
+   "pdf_page": 242,
+   "printed_page": 203,
+   "read": "text layer, checked against the page image",
+   "printed_text": "17.6",
+   "note": "Landings from Lake Kanyaboli (Yala Swamp, Siaya County), reported separately from Lake Victoria. A lake total, not a county total of all fisheries. Economic Survey 2026 edition; source line: Kenya Fisheries Service. Marked * Provisional in this edition.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "17.6",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "indicators",
+    "record_ids": [
+     "es2026-fish-landed-lake-kanyaboli-2025"
+    ],
+    "source_document_id": "KNBS-ES-2026",
+    "source_sha256": "8e26f32b6b7a43250b7c175f24193c00332a0c00244faf0ad050f64dfb14bafc",
+    "pages_checked": [
+     242
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
