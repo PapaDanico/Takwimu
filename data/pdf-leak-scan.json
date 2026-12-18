@@ -6,18 +6,18 @@
   "kisumu": {
    "sentinels_sha256": "b689846535d1f7bef8e0898625a889931aac92fcefc7bac9ff4e2a7c0a473c71",
    "pdfs": {
-    "briefs/siaya-fiscal-brief.pdf": "6d2c728bfde73fd9a63b09a84e6707687ecc19d50667999ff572efe7776581cf",
-    "reports/kisumu-development-opportunities.pdf": "55a0a416ca50bebe199c3f8275eca59428f65e33637825633441016cccae9b92",
-    "reports/kisumu-evidence-compendium.pdf": "25a70c944e67093582ca98c437027602a19d01f857cbfbab86914e81c6908854",
-    "reports/kisumu-fiscal-accountability.pdf": "356c798dbd325f36ad5d0674fe0f7a549d53ba39158f2a8e520a1dadcd850434",
-    "reports/kisumu-fiscal-brief.pdf": "d9a5fc3ce790ab81a0879e2ecd1d8fc8c170bfbd83078b9fe26b5aae455e0b27",
-    "reports/kisumu-health-community-services.pdf": "a26e4d0a072a89f563142afc004a10d5aab39c9d6470a78f62f52877a16dbb9a",
-    "reports/siaya-development-opportunities.pdf": "229d8bc0abd53efa77a092101d0207f357b671e05752286a48a24273f19525a1",
-    "reports/siaya-evidence-compendium.pdf": "f50523001747c031e0e66ea60fd774331cd7c85481bc2646dd4dbcb3eecc2e8e",
-    "reports/siaya-fiscal-accountability.pdf": "8d16900576fd259bc0e4e662c4f05f5c0b3989df4b77058d0803e357cbda5c2a",
-    "reports/siaya-fiscal-brief.pdf": "6d2c728bfde73fd9a63b09a84e6707687ecc19d50667999ff572efe7776581cf",
-    "reports/siaya-health-community-services.pdf": "f10a74ea295ab9a96e11aa65984d2686f47da828689b837e538199928359cda0",
-    "reports/siaya-programme-atlas.pdf": "1f1ee49e984d506c11d8424eb033681c25e0381a536d58565a6ab87f3790918b"
+    "briefs/siaya-fiscal-brief.pdf": "f08a9b173b20792028969382bb747bf63a8d7b8930767409cf887f5c2b3899d4",
+    "reports/kisumu-development-opportunities.pdf": "db3434c29d657e64c7ec5ba0e73b6b1eb70040cb937ec8bf7b47d9d3b42bc74b",
+    "reports/kisumu-evidence-compendium.pdf": "eae475221d790019b6c296bc6db9db77db0dd788877a2dec5564a51806099546",
+    "reports/kisumu-fiscal-accountability.pdf": "a05e1a33ecab47544a456e208f413e4f9c713a59aaba236ee1b63008793ab119",
+    "reports/kisumu-fiscal-brief.pdf": "bc549619edf55f59f6f68e9954f99260b5f9ea21b56041ff49a8a27d61f2b2cb",
+    "reports/kisumu-health-community-services.pdf": "ea0c0d8b896703b38c100737d981a52b08fb49a26dabae1b33c75edf87641d01",
+    "reports/siaya-development-opportunities.pdf": "c6eb701bdcc22921dc4f7682d70508e7d88cc718aa65ec3caf25702e51adf0ec",
+    "reports/siaya-evidence-compendium.pdf": "e38c5522809473f315faeb7fe3e0f4d55489783ebc0294b03e1cda0edf34481b",
+    "reports/siaya-fiscal-accountability.pdf": "69beee2989452666824011712512a045d850001e0b32c4069c58c2121d89271b",
+    "reports/siaya-fiscal-brief.pdf": "f08a9b173b20792028969382bb747bf63a8d7b8930767409cf887f5c2b3899d4",
+    "reports/siaya-health-community-services.pdf": "7b088ab5bc4856b7d2d111fa8c9394f72a6deadd8e50fcc2a5f479666c077622",
+    "reports/siaya-programme-atlas.pdf": "f2dd6ddc084bd6bbde861f23faa6541ce994310c6e9dd92f04fdc3bf52fd6bcf"
    }
   }
  }
