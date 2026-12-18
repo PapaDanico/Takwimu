@@ -31,6 +31,12 @@ export const GAP_HOME = {
   'siaya-audits.json': { href: '/counties/siaya/audits/#aud-gaps', label: 'Siaya audits, years with no report' },
   'siaya-fiscal-ledger.json': { href: '/counties/siaya/ledger/#gap-reasons', label: 'Siaya ledger, missing values' },
 };
+// A file whose gaps are held on several pages: the home of each row. The analysis layers' gaps are listed in the record
+// table of their layer (wage bill, development share, own-source revenue on the ledger, pending bills burden).
+const GAP_ROW_HOME = {
+  'siaya-analysis-layers.json': (g) => (g.family === 'B3' ? { href: '/counties/siaya/ledger/#osr-b3', label: 'Siaya ledger, own-source revenue layer' }
+    : { href: MOVED_ANCHORS[FAMILY_ANCHOR[g.family]] || '/counties/siaya/analysis/', label: `Siaya analysis, layer ${g.family}` }),
+};
 
 // A registry county's gap lists are held in full on the page of their kind (owner directive 18 Dec 2026: one home per
 // fact); the report counts them and links there. [page, anchor, label] by kind.
@@ -40,7 +46,8 @@ const COUNTY_GAP_PAGE = {
   governance: ['governance', 'gov-aprm', 'governance, gaps'], grants: ['grants', 'gr-gaps', 'grants, gaps'], departments: ['departments', 'dep-gaps', 'departments, gaps'],
   projects: ['projects', 'pr-gaps', 'projects, gaps'], findings: ['findings', 'fi-gaps', 'audit findings, gaps'],
 };
-function gapHome(file) {
+function gapHome(file, row) {
+  if (GAP_ROW_HOME[file] && row) return GAP_ROW_HOME[file](row);
   if (GAP_HOME[file]) return GAP_HOME[file];
   const c = countyFileOf(file);
   const pg = c && COUNTY_GAP_PAGE[c.kind];
@@ -152,8 +159,9 @@ export function buildWebReport(slug) {
   const ids = [...new Set(figs.map((f) => f.source).filter(Boolean))].sort();
   const gapGroups = [];
   r.gaps.forEach((g) => {
-    let grp = gapGroups.find((x) => x.file === g.file);
-    if (!grp) { grp = { file: g.file, home: gapHome(g.file), rows: [] }; gapGroups.push(grp); }
+    const home = gapHome(g.file, g);
+    let grp = gapGroups.find((x) => x.file === g.file && (x.home && x.home.href) === (home && home.href));
+    if (!grp) { grp = { file: g.file, home, rows: [] }; gapGroups.push(grp); }
     grp.rows.push(g);
   });
   CACHE[slug] = {

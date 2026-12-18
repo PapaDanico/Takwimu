@@ -113,7 +113,7 @@ const layerRows = (pred) => each(LAYF, '/records', (r) => pred(r) && r.status ==
 const layerFy = (r) => (String(r.period).match(/\d{4}\/\d{2}/) || [''])[0];
 // One figure per fiscal year for a chart: the first record of the year that passes pred (null for a gap).
 const layerSeries = (pred) => FYS.map((fy) => { const hit = each(LAYF, '/records', (r) => r.status === 'value' && layerFy(r) === fy && pred(r))[0]; return hit ? layerFig(hit[0], hit[1]) : null; });
-const layerGaps = () => LAY.records.filter((r) => r.status === 'gap').map((r) => ({ topic: r.title, reason: r.gap_reason }));
+const layerGaps = () => LAY.records.filter((r) => r.status === 'gap').map((r) => ({ topic: r.title, reason: r.gap_reason, family: r.family }));
 // The Auditor-General's own ratio, shown beside a layer result (a finding title in data/siaya-audits.json).
 const oagRatioRows = (family) => {
   const ids = [...new Set(LAY.records.filter((r) => r.family === family).flatMap((r) => (r.beside || []).filter((b) => b.role === 'auditor_reported').map((b) => (b.record.match(/id=([^\]]+)/) || [])[1])).filter(Boolean))];

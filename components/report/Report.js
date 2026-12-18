@@ -223,7 +223,7 @@ function WebGaps({ groups }) {
   const listed = groups.filter((g) => !g.home);
   return (
     <>
-      {linked.length ? <ul className="rp-list">{linked.map((g) => <li key={g.file} data-gap-home={g.home.href} data-check={JSON.stringify(g.rows.map((x) => x.reason))}><span className="mono" data-dup="cite">data/{g.file}</span>: {g.rows.length} {g.rows.length === 1 ? 'gap' : 'gaps'} (<a href={g.home.href}>{g.home.label}</a>)</li>)}</ul> : null}
+      {linked.length ? <ul className="rp-list">{linked.map((g) => <li key={g.file + g.home.href} data-gap-home={g.home.href} data-check={JSON.stringify(g.rows.map((x) => x.reason))}><span className="mono" data-dup="cite">data/{g.file}</span>: {g.rows.length} {g.rows.length === 1 ? 'gap' : 'gaps'} (<a href={g.home.href}>{g.home.label}</a>)</li>)}</ul> : null}
       {listed.length ? (
         <table className="rp-table gaps">
           <colgroup><col style={{ width: '30%' }} /><col style={{ width: '52%' }} /><col style={{ width: '18%' }} /></colgroup>

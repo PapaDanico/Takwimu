@@ -10,7 +10,7 @@ import AUD_DATA from '../../../../data/siaya-audits.json';
 import { pageMeta } from '../../../../lib/page-meta';
 
 export const metadata = pageMeta('/counties/siaya/audits/', {
-  title: 'Audit findings',
+  title: 'Siaya: audit opinions and findings',
   description: 'Auditor-General opinions and findings for the County Executive and the County Assembly of Siaya, FY 2013/14 to FY 2024/25: each opinion as printed, findings by category with report and page, and the matters later reports list as unresolved.',
 });
 
@@ -30,7 +30,7 @@ const entityYears = (entity) => years.filter((fy) => a.findings.some((f) => f.en
 export default function SiayaAudits() {
   return (
     <main id="main" className="wrap page">
-      <PageHead county={{ slug: 'siaya', name: 'Siaya' }} eyebrow="Audit" title="Audit findings"
+      <PageHead county={{ slug: 'siaya', name: 'Siaya' }} eyebrow="Audit" title="Audit opinions and findings"
         sub="What the Auditor-General reported on the accounts of the County Executive and the County Assembly of Siaya: the opinion for each year, the findings by category, and the matters later reports list as still unresolved."
         path="/counties/siaya/audits/" shareText="Siaya: Auditor-General audit findings" />
 
