@@ -14,6 +14,16 @@ import { licenceLabel, TERMS_HREF } from '../../lib/licence';
 import { SITE_HOST } from '../../lib/site';
 
 export const METHOD_HREF = '/method/';
+// A reader-facing name for an input file (owner direction 18 Dec 2026: repository paths stay in the data downloads,
+// not in the reports): "counties/kisumu/indicators.json" -> "Kisumu indicators", "siaya-health.json" -> "Siaya health".
+const FILE_NAMES = { 'history.json': 'Siaya ten-year series', 'counties-cob.json': 'Controller of Budget all-county tables', 'conflicts.json': 'Source conflict register', 'reviews.json': 'Editorial review records', 'source-manifest.json': 'Source document register', 'cpi.json': 'Consumer price index' };
+export function fileName(file) {
+  const f = String(file).replace(/^data\//, '');
+  if (FILE_NAMES[f]) return FILE_NAMES[f];
+  const words = f.replace(/\.json$/, '').replace(/^counties\//, '').split(/[/-]+/).filter(Boolean);
+  const out = words.join(' ').replace(/\bcob\b/, 'CoB').replace(/\bgcp\b/, 'GCP');
+  return out[0].toUpperCase() + out.slice(1);
+}
 // Web edition: a document link reads as its host (the PDF prints the full address).
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'link'; } };
 const num = (v) => fmtNum(v, { dp: 6 });
@@ -223,12 +233,12 @@ function WebGaps({ groups }) {
   const listed = groups.filter((g) => !g.home);
   return (
     <>
-      {linked.length ? <ul className="rp-list">{linked.map((g) => <li key={g.file + g.home.href} data-gap-home={g.home.href} data-check={JSON.stringify(g.rows.map((x) => x.reason))}><span className="mono" data-dup="cite">data/{g.file}</span>: {g.rows.length} {g.rows.length === 1 ? 'gap' : 'gaps'} (<a href={g.home.href}>{g.home.label}</a>)</li>)}</ul> : null}
+      {linked.length ? <ul className="rp-list">{linked.map((g) => <li key={g.file + g.home.href} data-gap-home={g.home.href} data-check={JSON.stringify(g.rows.map((x) => x.reason))}>{fileName(g.file)}: {g.rows.length} {g.rows.length === 1 ? 'gap' : 'gaps'} (<a href={g.home.href}>listed here</a>)</li>)}</ul> : null}
       {listed.length ? (
         <table className="rp-table gaps">
           <colgroup><col style={{ width: '30%' }} /><col style={{ width: '52%' }} /><col style={{ width: '18%' }} /></colgroup>
           <thead><tr><th scope="col">Item</th><th scope="col">Reason</th><th scope="col">Data file</th></tr></thead>
-          <tbody>{listed.flatMap((g) => g.rows).map((g, i) => <tr key={i}><th scope="row">{g.topic}</th><td>{g.reason}</td><td className="mono">data/{g.file}</td></tr>)}</tbody>
+          <tbody>{listed.flatMap((g) => g.rows).map((g, i) => <tr key={i}><th scope="row">{g.topic}</th><td>{g.reason}</td><td>{fileName(g.file)}</td></tr>)}</tbody>
         </table>
       ) : null}
     </>
@@ -304,8 +314,8 @@ export default function Report({ r, edition = 'web' }) {
         <p>{web ? <>Gaps are listed, never filled (<a href={`${METHOD_HREF}#known-gaps`}>how</a>).</> : <>Gaps in the input files of this report, listed and never filled (see <a href={`${METHOD_HREF}#known-gaps`}>how gaps are handled</a>).</>}</p>
         {web ? <WebGaps groups={r.gapGroups} /> : <table className="rp-table gaps">
           <colgroup><col style={{ width: '30%' }} /><col style={{ width: '52%' }} /><col style={{ width: '18%' }} /></colgroup>
-          <thead><tr><th scope="col">Item</th><th scope="col">Reason</th><th scope="col">Data file</th></tr></thead>
-          <tbody>{r.gaps.map((g, i) => <tr key={i}><th scope="row">{g.topic}</th><td>{g.reason}</td><td className="mono">data/{g.file}</td></tr>)}</tbody>
+          <thead><tr><th scope="col">Item</th><th scope="col">Reason</th><th scope="col">Dataset</th></tr></thead>
+          <tbody>{r.gaps.map((g, i) => <tr key={i}><th scope="row">{g.topic}</th><td>{g.reason}</td><td>{fileName(g.file)}</td></tr>)}</tbody>
         </table>}
       </section>
 
@@ -356,8 +366,8 @@ export default function Report({ r, edition = 'web' }) {
         <p>Snapshot ID <span className="mono">{r.snapshot.id}</span> identifies the input files {web ? 'of this report' : 'below'} and the review state of every value at the time of printing (review state: {st.provisional} provisional, {st.approved} approved, {st.disputed} disputed, {st.superseded} superseded, {st.withdrawn} withdrawn). {web ? <><a href={`${METHOD_HREF}#snapshot`}>How it is computed</a>.</> : <>How it is computed, the method, the confidence scales and the licence are at <a href={`${METHOD_HREF}#reports`}>How to read these reports</a> <span className="rp-url">({SITE_HOST}{METHOD_HREF}#reports)</span>.</>} This report contains no personal data and names no contractor or individual.</p>
         {web ? null : <table className="rp-table snap">
           <colgroup><col style={{ width: '32%' }} /><col style={{ width: '68%' }} /></colgroup>
-          <thead><tr><th scope="col">Input file</th><th scope="col">SHA-256</th></tr></thead>
-          <tbody>{r.snapshot.files.map((f) => <tr key={f.file}><th scope="row" className="mono">{f.file}</th><td className="mono hash">{f.sha256}</td></tr>)}</tbody>
+          <thead><tr><th scope="col">Input dataset</th><th scope="col">SHA-256</th></tr></thead>
+          <tbody>{r.snapshot.files.map((f) => <tr key={f.file}><th scope="row">{fileName(f.file)}</th><td className="mono hash">{f.sha256}</td></tr>)}</tbody>
         </table>}
       </section>
       {web ? (
