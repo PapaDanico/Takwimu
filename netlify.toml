@@ -93,6 +93,19 @@
   status = 301
   force = true
 
+# One method page (owner directive 18 Dec 2026): how to read the reports moved into /method/#reports.
+[[redirects]]
+  from = "/reports/method/"
+  to = "/method/#reports"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/reports/method"
+  to = "/method/#reports"
+  status = 301
+  force = true
+
 # Owner UX decisions U2/U6 (21 Nov 2026): merged and moved pages. Each old path also keeps a static fallback page
 # (meta refresh, link and rel=canonical, components/Moved.js) for the static export served without these rules.
 # The smoke test checks every pair below against its fallback page.

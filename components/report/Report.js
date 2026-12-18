@@ -3,7 +3,8 @@
 // Repetition rules (UX sweep U3): the provisional state is stated once on the cover; a figure carries a mark only
 // when its review state is an exception (approved, disputed, superseded, withdrawn). A note, unit, source, page or
 // confidence shared by every row of a table is stated once under the caption; notes that differ are footnoted.
-// How to read the reports, the method, the confidence scales and the licence live once at /reports/method/.
+// How to read the reports, the confidence scales, bibliography conventions and the licence live once on the method page
+// (/method/#reports; owner directive 18 Dec 2026 folded /reports/method/ into it).
 import { Fragment } from 'react';
 import ReportChart from './ReportChart';
 import { PROVISIONAL, LIBRARY_IDS } from './model';
@@ -12,7 +13,7 @@ import { fmtNum } from '../../lib/format';
 import { licenceLabel, TERMS_HREF } from '../../lib/licence';
 import { SITE_HOST } from '../../lib/site';
 
-export const METHOD_HREF = '/reports/method/';
+export const METHOD_HREF = '/method/';
 // Web edition: a document link reads as its host (the PDF prints the full address).
 const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return 'link'; } };
 const num = (v) => fmtNum(v, { dp: 6 });
@@ -28,7 +29,7 @@ const fmtValue = (f) => {
 const dataValue = (f) => (f.suppress ? undefined : typeof f.value === 'object' && f.value !== null ? JSON.stringify(f.value) : String(f.value));
 const pageOf = (f) => (f.page == null ? 'Not stated' : `${typeof f.page === 'number' ? 'PDF p. ' : ''}${f.page}${f.printed != null && f.printed !== f.page ? ` (printed ${f.printed})` : ''}`);
 // Confidence: the 1-5 rubric of /method/ prints "N of 5". A file that grades on its own scale keeps its grade and
-// names the scale (no mapping to 1-5 is defined; /reports/method/#confidence lists the scales).
+// names the scale (no mapping to 1-5 is defined; /method/#confidence-scales lists the scales).
 export function confOf(f) {
   const c = f.confidence;
   if (c == null) return 'Not graded';
@@ -278,7 +279,7 @@ export default function Report({ r, edition = 'web' }) {
         </nav>
         {web ? (
           <p className="rp-howto">This page shows what is unique to Report {r.meta.letter}; tables held in full on a county page or in another report are summarised and linked. The <a href={`/reports/${r.meta.slug}.pdf`}>PDF</a> is the complete, standalone edition.{/own[- ]source revenue|\bFIF\b/i.test(JSON.stringify([r.sections, r.gaps])) ? <> Own-source revenue terms: <a href="/learn/#own-source-revenue">explained</a>.</> : null}</p>
-        ) : <p className="rp-howto">How to read this report, the method, the confidence scales and the licence are set out once for all five reports at <a href={METHOD_HREF}>How to read these reports</a> <span className="rp-url">({SITE_HOST}{METHOD_HREF})</span>. In short: <strong>Findings</strong> are values as the documents print them; <strong>Interpretation</strong> is Takwimu’s reading, not a finding; where documents disagree all values are shown and none is chosen.{/own[- ]source revenue|\bFIF\b/i.test(JSON.stringify(r)) ? <> Own-source revenue, hospital income (FIF) and A-i-A are counted differently by each publisher: <a href="/learn/#own-source-revenue">explained</a> <span className="rp-url">({SITE_HOST}/learn/#own-source-revenue)</span>.</> : null}</p>}
+        ) : <p className="rp-howto">How to read this report, the method, the confidence scales and the licence are set out once for all five reports at <a href={`${METHOD_HREF}#reports`}>How to read these reports</a> <span className="rp-url">({SITE_HOST}{METHOD_HREF}#reports)</span>. In short: <strong>Findings</strong> are values as the documents print them; <strong>Interpretation</strong> is Takwimu’s reading, not a finding; where documents disagree all values are shown and none is chosen.{/own[- ]source revenue|\bFIF\b/i.test(JSON.stringify(r)) ? <> Own-source revenue, hospital income (FIF) and A-i-A are counted differently by each publisher: <a href="/learn/#own-source-revenue">explained</a> <span className="rp-url">({SITE_HOST}/learn/#own-source-revenue)</span>.</> : null}</p>}
       </header>
 
       {r.sections.map((s, i) => (
@@ -300,7 +301,7 @@ export default function Report({ r, edition = 'web' }) {
 
       <section id="gaps" className="rp-section rp-appendix" aria-labelledby="gaps-h">
         <h2 id="gaps-h">{n0 + 1}. Data gaps</h2>
-        <p>{web ? <>Gaps are listed, never filled (<a href={`${METHOD_HREF}#gaps`}>how</a>).</> : <>Gaps in the input files of this report, listed and never filled (see <a href={`${METHOD_HREF}#gaps`}>how gaps are handled</a>).</>}</p>
+        <p>{web ? <>Gaps are listed, never filled (<a href={`${METHOD_HREF}#known-gaps`}>how</a>).</> : <>Gaps in the input files of this report, listed and never filled (see <a href={`${METHOD_HREF}#known-gaps`}>how gaps are handled</a>).</>}</p>
         {web ? <WebGaps groups={r.gapGroups} /> : <table className="rp-table gaps">
           <colgroup><col style={{ width: '30%' }} /><col style={{ width: '52%' }} /><col style={{ width: '18%' }} /></colgroup>
           <thead><tr><th scope="col">Item</th><th scope="col">Reason</th><th scope="col">Data file</th></tr></thead>
@@ -352,7 +353,7 @@ export default function Report({ r, edition = 'web' }) {
 
       <section id="snapshot" className="rp-section rp-appendix" aria-labelledby="snapshot-h">
         <h2 id="snapshot-h">{n0 + appendices.length}. Snapshot, method and licence</h2>
-        <p>Snapshot ID <span className="mono">{r.snapshot.id}</span> identifies the input files {web ? 'of this report' : 'below'} and the review state of every value at the time of printing (review state: {st.provisional} provisional, {st.approved} approved, {st.disputed} disputed, {st.superseded} superseded, {st.withdrawn} withdrawn). {web ? <><a href={`${METHOD_HREF}#snapshot`}>How it is computed</a>.</> : <>How it is computed, the method, the confidence scales and the licence are at <a href={METHOD_HREF}>How to read these reports</a> <span className="rp-url">({SITE_HOST}{METHOD_HREF})</span>.</>} This report contains no personal data and names no contractor or individual.</p>
+        <p>Snapshot ID <span className="mono">{r.snapshot.id}</span> identifies the input files {web ? 'of this report' : 'below'} and the review state of every value at the time of printing (review state: {st.provisional} provisional, {st.approved} approved, {st.disputed} disputed, {st.superseded} superseded, {st.withdrawn} withdrawn). {web ? <><a href={`${METHOD_HREF}#snapshot`}>How it is computed</a>.</> : <>How it is computed, the method, the confidence scales and the licence are at <a href={`${METHOD_HREF}#reports`}>How to read these reports</a> <span className="rp-url">({SITE_HOST}{METHOD_HREF}#reports)</span>.</>} This report contains no personal data and names no contractor or individual.</p>
         {web ? null : <table className="rp-table snap">
           <colgroup><col style={{ width: '32%' }} /><col style={{ width: '68%' }} /></colgroup>
           <thead><tr><th scope="col">Input file</th><th scope="col">SHA-256</th></tr></thead>
