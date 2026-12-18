@@ -102,7 +102,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | CLAUDE.md | Series must go back 10 years | 10 | yes | data/history.json years, data/cpi.json fiscal_year |
 | CLAUDE.md | Kisumu (042) published | 42, published | yes | lib/county-registry.js |
 | kisumu-coverage.md (current status) | register holds 459 records (172 distinct files, 11 duplicates) | 459, 172, 11 | yes | docs/research/kisumu-2026-11-27/kisumu-sources.json |
-| kisumu-coverage.md (current status) | the generated section is current | written by this run | yes | docs/research/kisumu-2026-11-27/kisumu-coverage.md after "## Current status (generated)" |
+| kisumu-coverage.md (current status) | the generated section is current | current | yes | docs/research/kisumu-2026-11-27/kisumu-coverage.md after "## Current status (generated)" |
 
 ## 4. Source registers
 
@@ -339,7 +339,7 @@ data/counties/kisumu/machine-checks.json: 9257 checks; agree 4541, disagree 28, 
 - components/report/reports.json: e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be
 - data/cbk.json: 6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86
 - data/conflicts.json: 5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8
-- data/corrections.json: f06dced7faf20c73a2770b278261459d515307d605658406ac5d350450c032c5
+- data/corrections.json: b55baba7c09ed2af1dcf32a6293026e367cf1a7d663feec36e93c1fcc284d9c1
 - data/counties-cob.json: cb4c26d09550a90eb161e064fb5bec51cc26c87c35faa314731488acb40e7907
 - data/counties/kisumu/abstract.json: bec8e6f8a5d1991379030dcf60a402ebc71af26bdc91b7d34cf4a9373c434f38
 - data/counties/kisumu/audit-findings.json: 3d381081b255030bce3a875b85f52da4aeca3100f3e1184c612c320871922f58
