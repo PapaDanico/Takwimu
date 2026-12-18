@@ -36,6 +36,7 @@ export default function CountyIndicators({ params }) {
           <li>A figure for Lake Victoria or a region is not a county figure; where a value covers more than {m.name}, the area is named under it.</li>
           <li>&ldquo;Needs page check&rdquo; marks a value read from the PDF text layer or a web page and not yet compared with the page image. &ldquo;Source error flagged&rdquo; marks a value kept exactly as printed although the document itself appears wrong (the note says why); such values are never charted.</li>
           <li>Where publishers differ, both values are shown side by side with a possible explanation; none is averaged or preferred.</li>
+          {ind.waterHome ? <li>The water utility&rsquo;s key performance indicators for every year are on the <Link href={`/counties/${slug}/water/`}>water utility</Link> page; this page keeps its other WASREB figures.</li> : null}
         </ul>
       </section>
 

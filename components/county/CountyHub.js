@@ -24,7 +24,7 @@ const THEMES = {
     title: 'City, water, lake and transport',
     lines: [
       ['City of Kisumu', [['departments', 'the city\u2019s budget, spending and absorption, as a department of the county']]],
-      ['Water (KIWASCO)', [['indicators', 'regulator and utility service figures'], ['environment', 'piped water connections by sub-county'], ['audits', 'audit opinions on the county-owned water company']]],
+      ['Water (KIWASCO)', [['water', 'performance indicators year by year'], ['indicators', 'other regulator figures'], ['environment', 'piped water connections by sub-county'], ['audits', 'audit opinions on the county-owned water company']]],
       ['Lake Victoria', [['agriculture', 'beach management units, fishing boats, fish outlets and aquaculture'], ['indicators', 'cage fish farming']]],
       ['Transport', [['safety', 'reported road traffic accidents by category']]],
     ],
