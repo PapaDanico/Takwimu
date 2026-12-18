@@ -8,15 +8,15 @@
   "rules": "Downloads untrusted, one folder each, never executed; read with pdftotext/tesseract/zipfile. SHA-256 of file as received. No personal data; contractor names withheld; media are claims to verify.",
   "status_values": "held = downloaded here (or held in repo/prov and reused); link-only = URL recorded, not downloaded; manual-download = blocked to automated clients; missing = searched, not found; failed = server returned a broken file",
   "counts": {
-   "total": 459,
-   "held": 191,
+   "total": 469,
+   "held": 201,
    "link-only": 249,
    "manual-download": 7,
    "missing": 7,
    "failed": 2,
    "not": 3,
    "by_tier": {
-    "primary official": 294,
+    "primary official": 304,
     "civil-society secondary": 2,
     "official claim": 5,
     "official secondary research": 9,
@@ -28,7 +28,7 @@
     "official compilation": 1
    },
    "duplicate_records": 11,
-   "distinct_files": 172
+   "distinct_files": 182
   },
   "duplicates_rule": "duplicate_of names the first record (register order) holding the same SHA-256; the duplicate stays listed because its address differs (added 28 Nov 2026)."
  },
@@ -9529,6 +9529,216 @@
    "bytes": 8343985,
    "machine_readable": "text layer",
    "note": "425 pages; PDF created 8 Oct 2020 (document metadata). Not the Senate review (COB-SENATE-COB-REVIEW-2019-20). All-county report."
+  },
+  {
+   "id": "WASREB-IMPACT-08",
+   "title": "Impact 8: A Performance Report of Kenya's Water Services Sector (FY 2013/14)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2013/14",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/WASREB_Impact_Report8.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.7 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.32",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-8.pdf",
+   "sha256": "9e71db2e36d5470b95d288ac5fcb63fd84a82e17fb18506a10ce7f61335747ed",
+   "bytes": 3185530,
+   "machine_readable": "text layer",
+   "note": "PDF created 2015-11-20 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-09",
+   "title": "Impact 9: A Performance Report of Kenya's Water Services Sector (FY 2014/15)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2014/15",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/WASREB_Impact_Report9.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.7 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.33",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-9.pdf",
+   "sha256": "af68e87a22e219e346ef97fa30d2d3efb15f1bd04881a3bed24a30a2c03a81a6",
+   "bytes": 2544123,
+   "machine_readable": "text layer",
+   "note": "PDF created 2016-09-26 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-10",
+   "title": "Impact 10: A Performance Report of Kenya's Water Services Sector (FY 2015/16 and FY 2016/17)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2015/16 and FY 2016/17",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/WASREB_IMPACT_Issue10_FINAL.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.4 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.34",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-10.pdf",
+   "sha256": "03606fc18bd398aaabed78cd0b689bfdb21893b0a4a101a26b931a14b6918fe6",
+   "bytes": 6009045,
+   "machine_readable": "text layer",
+   "note": "PDF created 2018-05-09 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-11",
+   "title": "Impact 11: A Performance Report of Kenya's Water Services Sector (FY 2017/18)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2017/18",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/WASREB_Impact_Report11.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.3 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.29",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-11.pdf",
+   "sha256": "5d5f9eee99bc45c3a9cb82cd9122646177fca4f2126722243b0fecb496c59d1e",
+   "bytes": 4240047,
+   "machine_readable": "text layer",
+   "note": "PDF created 2019-09-03 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-12",
+   "title": "Impact 12: A Performance Report of Kenya's Water Services Sector (FY 2018/19)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2018/19",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/WASREB_Impact_Report12.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.3 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.40",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-12.pdf",
+   "sha256": "28f718e511ec764b75aafa67bceb24a391358532446b983ee477a548b5ab8e99",
+   "bytes": 2933017,
+   "machine_readable": "text layer",
+   "note": "PDF created 2020-06-18 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-13",
+   "title": "Impact 13: A Performance Report of Kenya's Water Services Sector (FY 2019/20)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2019/20",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/WASREB_Impact_Report13.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.3 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.41",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-13.pdf",
+   "sha256": "9d7950451f564e9a655f06b0bd6fed53c718fd23436c435617957e7308922dad",
+   "bytes": 3117739,
+   "machine_readable": "text layer",
+   "note": "PDF created 2021-06-17 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-14",
+   "title": "Impact 14: A Performance Report of Kenya's Water Services Sector (FY 2020/21)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2020/21",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/Wasreb_Impact_Report_14.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.3 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.36",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-14.pdf",
+   "sha256": "1c16398561d133484d46b28ad4714db5b4a809c28441781973a4e2f14d14f39c",
+   "bytes": 3485409,
+   "machine_readable": "text layer",
+   "note": "PDF created 2022-06-20 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-15",
+   "title": "Impact 15: A Performance Report of Kenya's Water Services Sector (FY 2021/22)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2021/22",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2023/08/WASREB_Impact_Report15.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.3 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.33",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-15.pdf",
+   "sha256": "64d4dc4dcb9da3258b223cc409f071e40d732f8fb474cfbcda4a1edeef2444fb",
+   "bytes": 4229827,
+   "machine_readable": "text layer",
+   "note": "PDF created 2023-06-13 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-16",
+   "title": "Impact 16: A Performance Report of Kenya's Water Services Sector (FY 2022/23)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2022/23",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2024/06/Impact-Report-16.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.3 KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.46",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-16.pdf",
+   "sha256": "2865f8b50aa13d6826e4c3f16439989d0580f83226899c9e30a87b5c0424f770",
+   "bytes": 20723722,
+   "machine_readable": "scan (table as image)",
+   "note": "PDF created 2024-06-19 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
+  },
+  {
+   "id": "WASREB-IMPACT-17",
+   "title": "Impact 17: A Performance Report of Kenya's Water Services Sector (FY 2023/24)",
+   "publisher": "Water Services Regulatory Board",
+   "date": null,
+   "period": "FY 2023/24",
+   "url": "https://wasreb.go.ke/wp-content/uploads/2025/06/IMPACT-REPORT-17.pdf",
+   "licence": "Not stated; public regulatory report; cite",
+   "tier": "primary official (regulator)",
+   "datasets": [
+    "water"
+   ],
+   "figures": "Table 3.4 (a) KIWASCO row (printed \"Kisumu\")",
+   "kisumu_location": "PDF p.52",
+   "status": "held (downloaded 18 Dec 2026 from the public wasreb.go.ke issue page link)",
+   "download_path": "/tmp/claude-0/src/wasreb/pdf/impact-17.pdf",
+   "sha256": "cc4890b43786021abc3d2f8a65f6294805c527645a2af862b7f46462c1521eca",
+   "bytes": 6034439,
+   "machine_readable": "scan (table as image)",
+   "note": "PDF created 2025-06-25 (document metadata). Kisumu values in data/counties/kisumu/water.json (held)."
   }
  ]
 }
