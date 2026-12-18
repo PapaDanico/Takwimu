@@ -67,6 +67,10 @@ function sentinelsFor(slug, kinds, only = null) {
       const ds = cr.datasetName(slug, 'water');
       d.observations.forEach((o) => rec(ds, o.id, o));
       if (!only) add(d.meta.title, 'water title');
+    } else if (kind === 'transport') {
+      const ds = cr.datasetName(slug, 'transport');
+      d.observations.forEach((o) => rec(ds, o.id, o));
+      if (!only) add(d.meta.title, 'transport title');
     } else if (kind === 'gcp') {
       const ds = cr.datasetName(slug, 'gcp');
       d.observations.forEach((o) => rec(ds, o.id, o));
