@@ -4,20 +4,20 @@
  },
  "scans": {
   "kisumu": {
-   "sentinels_sha256": "c8c9dd478821c61361610e51e4403c802b9f3d995fdcbb158f5c4f5506d6e138",
+   "sentinels_sha256": "5ecda1bce23af63a80f23bd301cae3b3d2a9604eaf2312ec35d9c76b90e8cb80",
    "pdfs": {
     "briefs/siaya-fiscal-brief.pdf": "f08a9b173b20792028969382bb747bf63a8d7b8930767409cf887f5c2b3899d4",
-    "reports/kisumu-development-opportunities.pdf": "db3434c29d657e64c7ec5ba0e73b6b1eb70040cb937ec8bf7b47d9d3b42bc74b",
-    "reports/kisumu-evidence-compendium.pdf": "eae475221d790019b6c296bc6db9db77db0dd788877a2dec5564a51806099546",
-    "reports/kisumu-fiscal-accountability.pdf": "a05e1a33ecab47544a456e208f413e4f9c713a59aaba236ee1b63008793ab119",
+    "reports/kisumu-development-opportunities.pdf": "563b995fa3e37612f92295cb6400ccc79f863ea1d9247e65dc5ff773385db21c",
+    "reports/kisumu-evidence-compendium.pdf": "72e5455b9fc50a30409c49a2d7359981070361c8b15bbdd89625c3f0812d9d86",
+    "reports/kisumu-fiscal-accountability.pdf": "3db07c208afc1c3c63155a5b9acf50f38eeb26fd18dedc37aa192a338ff4b89f",
     "reports/kisumu-fiscal-brief.pdf": "bc549619edf55f59f6f68e9954f99260b5f9ea21b56041ff49a8a27d61f2b2cb",
-    "reports/kisumu-health-community-services.pdf": "ea0c0d8b896703b38c100737d981a52b08fb49a26dabae1b33c75edf87641d01",
-    "reports/siaya-development-opportunities.pdf": "c6eb701bdcc22921dc4f7682d70508e7d88cc718aa65ec3caf25702e51adf0ec",
-    "reports/siaya-evidence-compendium.pdf": "e38c5522809473f315faeb7fe3e0f4d55489783ebc0294b03e1cda0edf34481b",
-    "reports/siaya-fiscal-accountability.pdf": "69beee2989452666824011712512a045d850001e0b32c4069c58c2121d89271b",
+    "reports/kisumu-health-community-services.pdf": "93087f4d54b19a4f075a34c94979c0053120473ecff3292f35a9ea28215bb795",
+    "reports/siaya-development-opportunities.pdf": "eee6d1039ae3c482ad3cbee0638ad33a16d46801d8d4a6e84bc91a4e2d21f2c4",
+    "reports/siaya-evidence-compendium.pdf": "18f9bd2daa96f78205dba5b94664991697803468e1e7d7ed1c84b6533db15ee4",
+    "reports/siaya-fiscal-accountability.pdf": "77594608784e3cd669e75ec4ccf334f767d7a5a598ad07b7bf8b84e57edf56a9",
     "reports/siaya-fiscal-brief.pdf": "f08a9b173b20792028969382bb747bf63a8d7b8930767409cf887f5c2b3899d4",
-    "reports/siaya-health-community-services.pdf": "7b088ab5bc4856b7d2d111fa8c9394f72a6deadd8e50fcc2a5f479666c077622",
-    "reports/siaya-programme-atlas.pdf": "f2dd6ddc084bd6bbde861f23faa6541ce994310c6e9dd92f04fdc3bf52fd6bcf"
+    "reports/siaya-health-community-services.pdf": "282809f202a25c8e18c7289f8c2133416ec04e55ebc496fcc33f146138e03b87",
+    "reports/siaya-programme-atlas.pdf": "d0bb39d86fca8b6c06407cd4645ef43f617685c9eb770b93a02f6f6e5ba0f3a9"
    }
   }
  }
