@@ -105,7 +105,8 @@ export function fig(file, ptr, o = {}) {
     label: o.label,
     unit: pick(o.unit, rec.unit, null),
     period: pick(o.period, rec.period, rec.fy, rec.year, null),
-    source: pick(o.source, rec.source_id, rec.doc_id, null),
+    // A source described in words may name its data file, e.g. "(data/county.json)": readers see the description only.
+    source: ((x) => (typeof x === 'string' ? x.replace(/\s*\(data\/[\w/.-]+\.json\)/g, '') : x))(pick(o.source, rec.source_id, rec.doc_id, null)),
     page: pick(o.page, rec.pdf_page, rec.page_pdf, rec.page, null),
     printed: pick(o.printed, rec.printed_page, rec.page_printed, null),
     confidence: pick(o.confidence, rec.confidence, null),
