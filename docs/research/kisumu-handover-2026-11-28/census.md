@@ -96,7 +96,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | README Status | Ten-year series: FY 2013/14 to FY 2025/26 | 2013/14, 2025/26 | yes | data/history.json years |
 | README Status | Corrections: 17 corrections footnoted beside 26 values, 14 source-error records | 17, 26, 14 | yes | lib/correction-notes.js; lib/editorial.js sourceErrors() |
 | README Status | Kisumu (published 28 Nov 2026: hub, fiscal reconciliation, audit opinions, population, indicators, health, education, trade and markets, governance, agriculture and fisheries, water and environment, social protection, road safety and communications, budget by department, grants and partners, projects, audit findings, research library, analysis, a three-page fiscal brief with PDF, wards and constituencies with IEBC boundary maps, sources under `app/counties/[slug]/`, built from `lib/county-registry.js` through `lib/county-pages.js`): 331 values (291 ledger, 35 audit opinions, 5 population), 36 ledger discrepancy cases, 38 explained conflict cases, 51 values marked "Needs page check", 0 approved | 331, 291, 35, 5, 38, 0 | yes | lib/county-review.js entries and counts; data/counties/kisumu/conflicts.json |
-| README Status | Site: 140 pages | 140 | yes | .html files under dist/ |
+| README Status | Site: 141 pages | 141 | yes | .html files under dist/ |
 | README Status | 92 downloadable datasets plus 1 link-only (IMF) | 92, 1, IMF | yes | lib/explore.js catalogue() files.csv |
 | README Status | 9 draft reports | 9 | yes | components/report/reports.json |
 | CLAUDE.md | lib/counties.js lists 47 counties; Siaya (/counties/siaya/ hub, old URLs kept) and Kisumu (from 28 Nov 2026) are published | 47, Siaya, Kisumu | yes | lib/counties.js |
@@ -342,7 +342,7 @@ data/counties/kisumu/machine-checks.json: 9591 checks; agree 4706, disagree 33, 
 ## Inputs (SHA-256)
 
 - .claude/CLAUDE.md: 0d86fe0884c152984c937668673ea50c3fcdb22145c0201b201dfde54a031a30
-- README.md: 871cb88467256047b531c8ef0b639d15fc9060a825d7420757abc5f8c4d21ebd
+- README.md: e82ab50d6d435b4b5d50db391d70b10029832268872330d9dda51138be13b392
 - components/report/reports.json: e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be
 - data/cbk.json: 6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86
 - data/conflicts.json: 5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8
@@ -360,12 +360,12 @@ data/counties/kisumu/machine-checks.json: 9591 checks; agree 4706, disagree 33, 
 - data/counties/kisumu/governance.json: c2053bff80e1e7aa57d743b22f31155750b1d36f5d5a557b5d58431bf06d76c0
 - data/counties/kisumu/grants.json: badee7cddb4c63790933eff9a2add9819b027a0e73c909bdaf6b6d154af099ec
 - data/counties/kisumu/indicators.json: e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234
-- data/counties/kisumu/machine-checks.json: 27f78ba49e2fdfb1ef517e9ecc2060b5e63c08689642099d2ca25aae0dc119c4
+- data/counties/kisumu/machine-checks.json: 51983931e09bb58a6bf7d7e97d00d07be6f585b18ddc0f780ec82aa4cf0c40bd
 - data/counties/kisumu/population.json: 45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6
 - data/counties/kisumu/projects.json: b02ac7688690c90eea633530a525280e78fd65f2fc0059d31890595bea7bd015
 - data/counties/kisumu/review-packs.json: 4b570a53b0ccae5122fbec7efee0f91292629be9d7502fd096791310b547c2d0
 - data/counties/kisumu/source-library.json: f916712a2ee2649e4d476fcc4572522333bb4fd223530c983ddeb508a08ba54e
-- data/counties/kisumu/transport.json: f1d21b97129eecd0f4de8934ee73cfeccfb26bdfe4cfaed30fc173483d0065eb
+- data/counties/kisumu/transport.json: 3742cda64700a7eefa9cf0f3ce811b854ad0b9cb6adb158925b69a4b5af3cdb4
 - data/counties/kisumu/wards-geo.json: c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6
 - data/counties/kisumu/water.json: 1e2c4094a5804a61cee0d8b109705a1793a6e47b2c5e58b9469f232b141e05cb
 - data/county.json: d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5

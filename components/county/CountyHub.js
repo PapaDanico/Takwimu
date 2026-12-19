@@ -26,12 +26,13 @@ const THEMES = {
       ['City of Kisumu', [['departments', 'the city\u2019s budget, spending and absorption, as a department of the county']]],
       ['Water (KIWASCO)', [['water', 'performance indicators year by year'], ['indicators', 'other regulator figures'], ['environment', 'piped water connections by sub-county'], ['audits', 'audit opinions on the county-owned water company']]],
       ['Lake Victoria', [['agriculture', 'beach management units, fishing boats, fish outlets and aquaculture'], ['indicators', 'cage fish farming']]],
-      ['Transport', [['safety', 'reported road traffic accidents by category']]],
+      ['Transport', [['transport', 'roads by class and agency, Roads 2000, major road works and public service vehicles'], ['safety', 'reported road traffic accidents by category']]],
     ],
     gaps: [
       'Urban upgrading programme spending and results in the city (KISIP): not yet held.',
       'Lake Victoria fish landings for the county (KeFS annual statistics): the publisher\u2019s site certificate expired on 14 September 2026, so the file was not retrieved; the check is not bypassed.',
       'National road agencies\u2019 spending on roads in the county (KURA and KeNHA): not yet held.',
+      'Kisumu International Airport traffic and Lake Victoria port and shipping: not yet held (listed on the roads and transport page).',
     ],
   },
 };
