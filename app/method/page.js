@@ -16,7 +16,7 @@ import { DEP, SER, gaps as layerGaps } from '../../lib/layers';
 import { Provisional } from '../../components/ObsTable';
 import { SITE_HOST } from '../../lib/site';
 import registry from '../../components/report/reports.json';
-import { REVIEW_FILES, REVIEW_STATE } from '../../components/report/snapshot';
+import { REVIEW_STATE } from '../../components/report/snapshot';
 
 const RUBRIC = [
   { score: 5, meaning: 'Read directly from the primary document and confirmed a second way (for example a second reading of the page, or a matching total).' },
@@ -135,7 +135,7 @@ export default function Method() {
         <h3 id="bibliography">Bibliography conventions</h3>
         <p>A report&rsquo;s bibliography lists every document cited by a figure in it, keyed by the identifier used in the data files. The SHA-256 digest identifies the exact file version read; &ldquo;not recorded&rdquo; means the file was not captured. &ldquo;Link and cite only&rdquo; means the publisher states no reuse licence: link to the document and cite it; do not redistribute it. Sources cited by description are datasets or compilations without a single document.</p>
         <h3 id="snapshot">Snapshot ID</h3>
-        <p>The first 12 hex digits of a SHA-256 digest over the names and digests of a report&rsquo;s input files, the review files ({REVIEW_FILES.map((f) => `data/${f}`).join(', ')}) and the {REVIEW_STATE}. Rebuilding from the same files gives the same ID; any data change or new review decision changes it.</p>
+        <p>The first 12 hex digits of a SHA-256 digest over the names and digests of a report&rsquo;s input files, the editorial review records and the {REVIEW_STATE}. Rebuilding from the same files gives the same ID; any data change or new review decision changes it.</p>
         <h3 id="licence">Licence</h3>
         <p>Takwimu Kenya&rsquo;s original text, tables and charts may be reused for personal, educational, journalistic, research or commercial purposes with the credit &ldquo;Takwimu Kenya ({SITE_HOST}), based on [the original publisher]&rdquo;, without suggesting endorsement; say so if you change the material. The underlying documents and figures remain under their publishers&rsquo; own licences, listed in each report&rsquo;s bibliography.</p>
       </section>

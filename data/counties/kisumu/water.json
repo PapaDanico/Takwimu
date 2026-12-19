@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Kisumu: KIWASCO water service performance, WASREB IMPACT editions 8 to 18 (FY 2013/14 to 2024/25)",
+  "title": "Kisumu: KIWASCO water service performance, WASREB IMPACT editions 8 to 18 (FY 2013/14 to 2024/25) (published on /counties/kisumu/water/)",
   "county": "Kisumu",
   "county_code": 42,
   "utility": "Kisumu Water and Sanitation Company (KIWASCO), printed as \"Kisumu\" in the WASREB tables",
   "rule": "One record per KPI cell of the KIWASCO row in the overall ranking table of each WASREB IMPACT edition, as printed. Every row was read from the rendered page; where the PDF has a text layer it agreed with the page. Column order differs between editions (IMPACT 12 onward prints revenue collection before personnel costs); each record names its column. Column headings are given in the IMPACT 18 wording; earlier editions word some headings slightly differently. KIWASCO is in the Very Large category in every edition. Ranks are among publicly owned utilities; the number of utilities ranked changes by edition. The FY 2024/25 row is also held in indicators.json (wasreb18-utility-*); the test checks the two agree. Every value is provisional until a reviewer approves it.",
   "status": "Provisional: awaiting editorial review",
-  "held": true,
+  "held": false,
   "extracted": "2026-12-18"
  },
  "indicators": {
