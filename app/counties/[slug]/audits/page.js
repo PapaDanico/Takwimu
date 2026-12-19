@@ -44,7 +44,7 @@ export default function CountyAudits({ params }) {
       <PageToc items={[['aud-op', 'Opinions by year'], ['aud-gaps', 'Reports not held'], ['aud-cav', 'Caveats']]} />
       <section className="card gold" aria-labelledby="aud-read">
         <h2 id="aud-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[a.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[a.dataset]} hubHref={`/counties/${slug}/`} />
         <ul className="how">
           <li><b>An opinion is a finding about financial statements, not a verdict on any person.</b> No individual is named on this page.</li>
           <li>An unqualified opinion means the accounts give a fair view. A qualified opinion means they do, except for the matters listed. An adverse opinion means they do not. A disclaimer means the auditor could not obtain enough evidence to form an opinion.</li>

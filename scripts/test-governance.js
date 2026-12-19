@@ -4,8 +4,12 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
-const data = JSON.parse(fs.readFileSync(path.join(root, 'data', 'siaya-governance.json'), 'utf8'));
-const schema = JSON.parse(fs.readFileSync(path.join(root, 'schemas', 'siaya-governance.schema.json'), 'utf8'));
+// Optional argument: another county's file in the same format (e.g. data/counties/kisumu/governance.json), checked against
+// schemas/county-governance.schema.json and that county's source library.
+const file = process.argv[2] ? path.resolve(root, process.argv[2]) : path.join(root, 'data', 'siaya-governance.json');
+const county = Boolean(process.argv[2]);
+const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+const schema = JSON.parse(fs.readFileSync(path.join(root, 'schemas', county ? 'county-governance.schema.json' : 'siaya-governance.schema.json'), 'utf8'));
 const errors = [];
 let tests = 0;
 const fail = (m) => errors.push(m);
@@ -38,10 +42,11 @@ function check(s, v, where) {
     });
   }
 }
-tests++; check(schema, data, 'siaya-governance');
+const label = county ? path.basename(path.dirname(file)) + '-governance' : 'siaya-governance';
+tests++; check(schema, data, label);
 
 // Every item and finding: source id known to this file and to the source library, page, edition and year match its source.
-const lib = JSON.parse(fs.readFileSync(path.join(root, 'data', 'source-library.json'), 'utf8'));
+const lib = JSON.parse(fs.readFileSync(county ? path.join(path.dirname(file), 'source-library.json') : path.join(root, 'data', 'source-library.json'), 'utf8'));
 const libDocs = Array.isArray(lib) ? lib : (lib.documents || lib.sources || []);
 const sources = Object.fromEntries(data.sources.map((s) => [s.source_id, s]));
 data.sources.forEach((s) => {
@@ -58,7 +63,8 @@ data.ibp_cbts.editions.forEach((e) => {
     if (it.source_id !== e.source_id || it.edition !== e.edition || it.year !== e.year) fail(`${it.id}: source/edition/year differ from its edition block ${e.edition}`);
   });
 });
-data.aprm.findings.forEach((f) => items.push(f));
+if (data.aprm) data.aprm.findings.forEach((f) => items.push(f));
+else { tests++; if (!(data.gaps || []).some((g) => /APRM/.test(g.topic))) fail('aprm is null without an APRM gap'); }
 data.ibp_cbts.conflicts.forEach((c) => c.positions.forEach((p, i) => items.push({ ...p, id: `${c.id}#${i}` })));
 const ids = new Set();
 items.forEach((it) => {
@@ -68,7 +74,8 @@ items.forEach((it) => {
   if (!it.edition || !Number.isInteger(it.year)) fail(`${it.id}: missing edition or year`);
   if (it.edition !== s.edition || it.year !== s.year) fail(`${it.id}: edition/year ${it.edition}/${it.year} differ from source ${s.source_id}`);
   if (!Number.isInteger(it.page_pdf) || it.page_pdf < 1 || it.page_pdf > s.pdf_pages) fail(`${it.id}: page_pdf ${it.page_pdf} outside 1..${s.pdf_pages}`);
-  if (s.siaya_pages_pdf && !s.siaya_pages_pdf.includes(it.page_pdf)) fail(`${it.id}: page ${it.page_pdf} is not a Siaya page of ${s.source_id}`);
+  const cp = s.siaya_pages_pdf || s.county_pages_pdf;
+  if (cp && !cp.includes(it.page_pdf)) fail(`${it.id}: page ${it.page_pdf} is not a county page of ${s.source_id}`);
   if (s.printed_page_numbers && s.printed_to_pdf_offset !== undefined && /^\d+/.test(it.page_printed || '')) {
     if (parseInt(it.page_printed, 10) + s.printed_to_pdf_offset !== it.page_pdf) fail(`${it.id}: printed page ${it.page_printed} does not map to PDF page ${it.page_pdf}`);
   }
@@ -97,8 +104,8 @@ data.ibp_cbts.editions.forEach((e) => e.items.forEach((it) => {
 tests++;
 const idx = data.ibp_cbts.editions.map((e) => e.items.find((x) => x.measure === 'Transparency index'));
 idx.forEach((x, i) => { if (!x) fail(`edition ${data.ibp_cbts.editions[i].edition}: no transparency index of its own`); });
-const pr = data.aprm.perception_score_range;
-data.aprm.findings.forEach((f) => {
+const pr = data.aprm ? data.aprm.perception_score_range : null;
+(data.aprm ? data.aprm.findings : []).forEach((f) => {
   if (f.unit === pr.unit.split(' (')[0]) ['highest', 'second', 'lowest'].forEach((k) => f[k] && inRange(f[k].value, pr.min, pr.max, `${f.id}/${k}`));
 });
 
@@ -111,4 +118,4 @@ while ((m = honorific.exec(text))) fail(`possible personal name near "${text.sli
 if (/\b(?:Governor|Senator|Speaker|Deputy Governor)\s+[A-Z][a-z]+\s+[A-Z][a-z]+/.test(text)) fail('possible named office holder');
 
 if (errors.length) { errors.forEach((e) => console.error('FAIL', e)); console.error(`${errors.length} failure(s) in ${tests} checks`); process.exit(1); }
-console.log(`siaya-governance: ${tests} checks passed`);
+console.log(`${label}: ${tests} checks passed`);

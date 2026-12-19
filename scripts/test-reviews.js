@@ -213,7 +213,7 @@ if (dist) {
 // ---- renderers not yet wired to the register ----
 // history.json values are also drawn by pages that read the file directly (the Siaya hub, profile, insights and
 // others). Until they are wired, a real rejection of a history value must stop the build instead of leaking there.
-const UNWIRED = { history: ['/counties/siaya/', '/profile/', '/method/', '/counties/siaya/brief/', '/data/', '/subcounties/', '/insights/', '/analytics/', '/counties/siaya/pulse/'] };
+const UNWIRED = { history: ['/counties/siaya/', '/profile/', '/method/', '/counties/siaya/brief/', '/datasets/', '/subcounties/', '/insights/', '/analytics/', '/counties/siaya/pulse/'] };
 Object.entries(UNWIRED).forEach(([d, pages]) => ok(rs.counts(d).rejected === 0, `${d}: a value is rejected, but ${pages.join(', ')} still read data/${d}.json directly; wire them to lib/review-status.js masked() first`));
 
 // ---- synthetic rejection (node scripts/test-reviews.js dist --synthetic) ----

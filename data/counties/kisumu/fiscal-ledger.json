@@ -384,6 +384,16 @@
    "url": "https://libraryir.parliament.go.ke/server/api/core/bitstreams/1447a52c-f2bc-46b9-aba5-17d836968856/content",
    "sha256": "20629f1f492a6bc0a435acbf2ead2f481489b8bd6344604997df6ea7ec2c14a8",
    "licence": "Public audit report tabled in Parliament (Parliament library copy); cite and link; redistribution not licensed."
+  },
+  "COB-COB-REPORT-2019-20": {
+   "title": "County Governments Budget Implementation Review Report for the FY 2019/20",
+   "publisher": "Office of the Controller of Budget",
+   "kind": "controller_of_budget",
+   "publication_date": "not stated (PDF created 8 October 2020)",
+   "reference_period": "FY 2019/20",
+   "url": "https://cob.go.ke/download/county-governments-budget-implementation-review-report-for-the-fy-2019-20/",
+   "sha256": "ef41deda74c0a3266bb78a3972b25a2d4b165d5769de36be2ab0021e3d9733e8",
+   "licence": "Controller of Budget public report (cob.go.ke download); cite and link; redistribution not licensed."
   }
  },
  "observations": [

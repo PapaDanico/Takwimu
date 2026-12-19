@@ -96,6 +96,7 @@ Status words: held, partial, blocked, lead (URL recorded, document not read), no
 | Fisheries: lake totals 2019-2024 | held | n/a (regional) | done (ES 2024, 2025) |
 | Fisheries: cage culture | held (NAPR 2024 Table 8.7) | held (NAPR 8.7; abstract 2.3.6 for 2022-2023) | 2019-2021 Kisumu cage harvest not available |
 | Fisheries: KMFRI frame survey, CAS, LVFO | lead | lead | kmfri.go.ke reachable (200); catalogue pages only; next: locate the 2022 Frame Survey PDF |
+| Lake (owner list 1c), 18 Dec 2026 | gap | gap | no new public lake source beyond the indicators.json lake totals. Economic Survey 2026 Table 8.5(a) (KNBS copy, PDF p.242) reprints 2021-2024 unchanged (Lake Victoria 94,349; 86,394; 70,313; 67,575 t) and adds 2025: Lake Victoria 70,231 t, Lake Kanyaboli 17.6 t (provisional); not yet entered in indicators.json (next evidence PR). Blocked, not bypassed: kefs.go.ke (expired certificate), repository.eac.int LVFO frame surveys (expired certificate), iotc.org (connection reset at TLS), statistics.kilimo.go.ke (proxy tunnel closed), knbs.or.ke (certificate chain). The lake page stays held. |
 | Poverty 2022 | held | held | done; small-area estimates quarantined |
 | Poverty 2015/16 and 2021 | partial (2015/16 in history.json; 2021 report not found) | partial (register values) | next: KNBS repository search for the 2021 Kenya Poverty Report |
 | KDHS 2022 county | held (fact sheet + KIR + main report) | held (fact sheet; KIR values in gap D) | next: main-report county tables with confidence intervals for the "<1" value |
@@ -135,3 +136,66 @@ Status words: held, partial, blocked, lead (URL recorded, document not read), no
 - Wired: `lib/county-registry.js` (kind `indicators`), `lib/county-review.js`, `lib/county-pages.js` (page counts cover public kinds only), `scripts/county-leaks.js` and `scripts/test-unpublished-counties.js` (sentinels for held indicator records), `lib/review-status.js`, `lib/review-pack.js`, `lib/siaya-topics.js` (catalogue `siaya-indicators`), `scripts/build-data.js` (publishes `indicators.json`), `scripts/test-reviews.js`, `schemas/reviews.schema.json`.
 - Page: `app/counties/siaya/people/` poverty section shows the 2022 estimates through the review mask (the old "no recent figure" line was wrong after this delta); `data/history.json` poverty gap text updated without values.
 - Regenerated: review packs, machine checks, review queue, research deliverables, report PDFs.
+
+## 11. Licence questions (parent session request), checked 28 Nov 2026
+
+Each answer is from the publisher's own record. The KNBS DSpace repository, `repository.knbs.or.ke/server/api/core/items/<id>`, gives fields `dc.rights` and `dc.rights.uri`. knbs.or.ke itself fails TLS from here.
+
+| Document | Repository item | dc.rights (as recorded) | dc.rights.uri | commercial_reuse |
+|---|---|---|---|---|
+| KNBS Gross County Product 2025 | 7b86f948-dc7c-4862-952a-a18169e6d136 | Attribution-NonCommercial 4.0 International | http://creativecommons.org/licenses/by-nc/4.0/ | non-commercial only |
+| KNBS Gross County Product 2024 | 8eb93ffa-014f-4e8f-8ff2-a1c1d6d4187f | Attribution-NonCommercial 4.0 International | http://creativecommons.org/licenses/by-nc/4.0/ | non-commercial only |
+| Siaya County Statistical Abstract 2015 | 023678b8-6251-4ea4-8d30-9a201acde629 | Attribution-NonCommercial 4.0 International | http://creativecommons.org/licenses/by-nc/4.0/ | non-commercial only |
+| Kenya Demographic and Health Survey 2022, Volume 1 | c2764a2a-2662-49a9-9268-8e065cd507b8 | Attribution-NonCommercial 4.0 International | http://creativecommons.org/licenses/by-nc/4.0/ | non-commercial only |
+| KDHS 2022 Siaya fact sheet (and Kisumu, a33ddaa3) | eaf54dcf-c06d-4e57-8ddc-f1fbd51304bd | Attribution-NonCommercial 4.0 International | http://creativecommons.org/licenses/by-nc/4.0/ | non-commercial only |
+
+KDHS copies hosted by the DHS Program (dhsprogram.com FR380 and PR143) fall under the DHS Program terms of use. The terms page (https://dhsprogram.com/Legal/Terms-of-Use.cfm) returned "Error Occurred While Processing Request" on 28 Nov 2026, so this check could not confirm its wording. The existing records keep "link and cite; do not republish tables without permission" for the DHS-hosted copies. The KNBS-hosted KDHS volume is CC BY-NC 4.0. The two copies have different licences, and both rule out commercial reuse.
+
+Conclusion: the `licence_check_needed` flags for KNBS GCP, the Siaya abstract 2015 and KDHS 2022 can be closed as **CC BY-NC 4.0 (non-commercial only)**, on the KNBS repository records above. This matches the `non-commercial-only` value the integrator gave the five KNBS records added in Release 9.
+
+## 12. Kisumu depth (owner, 28 Nov 2026: "Kisumu carries even more detail than Siaya")
+
+- New held kind `abstract`: `data/counties/kisumu/abstract.json`. It uses the indicators schema, adds `sector` (the pages session's domain list) and `sub_county`, and holds 5,989 values. The kind is not in Kisumu's `public_kinds` until its pages exist; the leak guard scans its record ids.
+- Method: every row and column of the 60 Kisumu Statistical Abstract 2024 tables whose layout parses cleanly, read from the PDF text layer.
+  - A table is accepted only if every data line parses and each row has exactly one cell per column. Two-level headers (e.g. Male / Female / Total under each year) are accepted only when the sub-header line has exactly the right labels.
+  - Sub-county rows are summed against the printed Total. Where they do not add up, both are kept as printed and the value is flagged (confidence 2).
+  - ".." cells (not available) are not entered.
+  - Sampled tables were checked against the page images (1.3.4 ECDE enrolment, 1.6.1-1.6.4 library service); all values matched.
+- Not entered:
+  - privacy small-cell tables (1.2.5, 1.5.9, 4.3.3);
+  - fiscal tables, which await the ledger comparison (2.1.3-2.1.5, 3.1.16, 3.1.17, 3.1.24);
+  - population projections already held (1.1.1, 1.1.4);
+  - GCP (2.1.1: KNBS GCP reports are the primary);
+  - tables already entered as county totals in `indicators.json` (1.4.5, 1.4.12, 2.3.6, 2.1.2);
+  - the 115 tables whose layout could not be verified automatically (merged or wrapped headers). These stay pending, each listed in `abstract-dispositions-kisumu-2024.md`.
+- One likely source error seen on the page image (kept as printed): Table 1.3.4, Muhoroni / Masogo-Nyang'oma 2020, public 10,672 + private 10,496 = total 21,168, about ten times the neighbouring wards.
+- Count after this release: Kisumu 6,496 values (331 ledger, audits and population; 176 indicators; 5,989 abstract) against Siaya's 4,122.
+- Ward register (follow-up): Table 1.7.1 registered voters by sub-county, ward and sex for 2013, 2017 and 2022. That is 315 values for 35 printed rows, all in `abstract.json` (table_id `csa24-1.7.1`).
+  - Groups come from the page image; every row checks (male + female = total).
+  - Each value is keyed to the IEBC ward slug and code from the pages session's `geography.json` (Gazette Notice 13904 of 2025). Two names differ from IEBC's: "Chemelil/ Tamu" is IEBC's chemelil, and "Muhoroni" is IEBC's muhoroni-koru.
+  - Printed oddities are kept as printed: "Kobura" appears under both Nyando and Kadibo (the Kadibo row is not matched to an IEBC ward), and only four Nyakach wards are printed (north-nyakach, 1217, is absent).
+  - The ward-to-sub-county map also filled `sub_county` on 2,315 other abstract ward rows. 3,257 abstract values now carry an IEBC ward slug. All 315 new values agree with the OCR second reading.
+- Count: Kisumu 6,811 values (331 + 176 + 6,304) against Siaya's 4,122.
+- Corrections (28 Nov 2026, after a check by the pages session and a new uniqueness test). All values stay as printed; only labels and keys changed, and the count is unchanged at 6,304.
+  - Ward joins on sub-county rows removed. The back-fill had joined rows printed as the sub-county "Muhoroni" to ward muhoroni-koru: 241 values in 32 sub-county tables. Ward fields are now set only in tables printed by ward: 1.3.3, 1.3.4 and 1.3.6-1.3.8 (ECDE), 1.4.3 (community health promoters) and 1.7.1. Within those, "Muhoroni/ Koru", "Awasi/ Onjoko", "North Nyakach" and "Kobura" are matched from each page. In those tables Kobura is printed under Kadibo only. Every ward row in the six tables now carries a ward slug: 3,281 ward-keyed values in all. `test-indicators` fails any sub-county row that carries a ward.
+  - Table 1.4.3: the eight "Total" rows are sub-county subtotals printed after each sub-county's wards, not county totals. They now carry `sub_county` and geography sub-county, and each is sum-checked against its wards. One subtotal does not add up: Nyakach 2023 female, wards 373 against a printed 375; both kept.
+  - Tables 1.4.11 (ART) and 1.4.14 (malaria cases) print two age blocks under the same sub-county labels. The new field `age_group` records "Under 5 years" or "Over 5 years" as printed. In 1.4.11 the 2023 male figure exceeds the female figure in every row, the reverse of 2020-2022. This may be a column swap; the values are kept as printed and flagged (confidence 2).
+  - Labels the parser lost where a printed label spans several rows, now assigned by print order from the page layout:
+    - 2.2.1 weights and measures: category and unit;
+    - 2.3.5 beehives, 2.3.9 irrigated acreage and 3.1.9 trees planted: sub-county.
+  - New test: no two values in a table may share row and column unless `age_group`, `sub_county` or `ward` tells them apart.
+- Release 19 evidence (28 Nov 2026, merged as main 7f18bbc), all held:
+  - `findings`: 104 coded Auditor-General findings, from the County Executive 2023/24 (48) and 2022/23 (56) reports.
+  - `departments`: CoB budget, exchequer, expenditure and absorption by department, FY 2014/15 (Table 21), FY 2015/16 and 2016/17 (Table 3.51), FY 2017/18 (Table 3.51, 12 cells doubtful as printed), FY 2018/19 (Table 3.49), FY 2019/20 (Table 3-84, report from cob.go.ke) and FY 2020/21 (Table 3.96), all added 29 Nov 2026, and FY 2021/22-2024/25; 162 rows over eleven years (FY 2014/15-2024/25), read from page images.
+  - `water` (added 18 Dec 2026, held): KIWASCO's KPI row (printed "Kisumu") in the WASREB IMPACT overall ranking table, editions 8 to 18, FY 2013/14 to 2024/25 except FY 2015/16 (IMPACT 10 covers 2015/16 and 2016/17 in one table, recorded as 2016/17 with a note); 12 indicators per edition (drinking water quality, non-revenue water, coverage, hours of supply, staff productivity, personnel cost share, collection efficiency, O&M cost coverage, metering, score, two ranks), 132 values read from page images (text layer agreed where present). IMPACT 8-17 downloaded from the public wasreb.go.ke issue pages and hashed. Not yet read: IMPACT 1-7 and the general data tables of IMPACT 8-17. Unlocks the hub's Water (KIWASCO) topic (owner list 1b).
+  - `transport` (added 18 Dec 2026, held): Kisumu rows of KNBS Economic Survey road tables, from the registered KNBS repository copies (same SHA-256 as data/source-library.json). KeRRA Class C rural roads by surface type 2023, 2024, 2025* (ES 2026 Table 11.9; the 2025 rise follows the 2025 Road Inventory and Condition Survey mapping previously unmapped roads, noted on each record); Roads 2000 programme status 2021-2024 (ES 2024 and ES 2025 Table 11.9; 2022 and 2023 printed by both editions, kept side by side, they agree); three major road works with both ends in Kisumu (Kisumu Boys - Mamboleo, Mamboleo Junction - Miwani, Miwani - Chemelil) as at December 2023, 2024 and 2025 (Table 11.11). 57 values, read from the text layer and checked against the rendered page; machine check 39 agree, 0 disagree. Gaps listed in the file: Kisumu airport traffic (the survey prints JKIA, MIA and "other airports" only), Kisumu port, KURA urban roads, Class C before 2023, R2000 2020 and 2025, cross-county projects (Kisii - Ahero; Chemelil - Muhoroni - Kipsitet), road accidents. Unlocks the hub's Transport topic for roads (owner list 1d); airport and port remain gaps. Extended the same day with Kisumu County Statistical Abstract 2024 Tables 2.5.1 (2023 road length by class and sub-county), 2.5.3 (KeNHA, KURA and KeRRA length by surface, 2019-2023) and 2.5.4 (2023 public service vehicles): 115 more values (172 in all), ".." cells listed as gaps, sums tested (the abstract's International Trunk row and grand total do not sum as printed and say so); two conflicts of definition shown side by side (KeRRA 2023: Class C 204.9 km in ES 2026 against 454.8 km "covered" in the abstract). Table 2.5.2 excluded (mixed units in one column). Machine check: 5 abstract cells disagree because OCR misread the condensed font; re-read at 300 dpi and kept as printed.
+  - `projects` (extended 18 Dec 2026, published kind): the 10 projects of CoB FY 2019/20 Table 3-83 (PDF p.171, report COB-COB-REPORT-2019-20), read from the page at 300 dpi; text layer and machine check agree (30 of 30). FY 2020/21 has no Kisumu project table: the report states the County Treasury did not provide a schedule (PDF p.182); recorded as a gap, not filled.
+    - Every department column sums to its printed total, and all 24 totals agree with `counties-cob.json`.
+    - One source inconsistency is kept: in 2021/22 the Office of the Governor's recurrent absorption is printed as 38.3%, but its own amounts give 81.4%.
+- After Release 19 (next PR):
+  - County Assembly 2023/24 findings: 14.
+  - KDHS 2014 Kisumu county values (FR308): 14 indicators. These give the 2014 end of the ten-year health pair that Siaya already has in `history.json`; they are public, labelled Provisional.
+- CoB FY2019/20 annual county report: still a gap.
+  - cob.go.ke serves it behind a bot check, which was not bypassed.
+  - A Parliament library search (DSpace discover API, 28 Nov 2026) finds only the Senate committee's report on it (item a33fe8b9), not the CoB report itself.
+  - FY 2019/20 therefore stays on county sources (the CFSP 2021 quotation) in the ledger.

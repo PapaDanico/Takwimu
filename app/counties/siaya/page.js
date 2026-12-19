@@ -4,6 +4,7 @@ import KenyaMap from '../../../components/KenyaMap';
 import PageToc from '../../../components/PageToc';
 import { Provisional } from '../../../components/ObsTable';
 import { SIAYA_GROUPS } from '../../../lib/siaya-nav';
+import HubGroups from '../../../components/county/HubGroups';
 import { b1 } from '../../../lib/layers';
 import { pageMeta } from '../../../lib/page-meta';
 
@@ -66,20 +67,14 @@ export default function Home() {
         <h1>Siaya County finances at a glance</h1>
         <p className="page-sub">
           Revenue, spending, unpaid bills and audit in one view, with every figure traced to the
-          document it came from.
+          document it came from. Terms such as <Link href="/learn/#own-source-revenue">own-source revenue</Link> and
+          absorption are explained on <Link href="/learn/">Learn</Link>.
         </p>
-        <nav aria-label="Siaya County pages" className="hub-groups">
-          {SIAYA_GROUPS.map((g) => (
-            <div key={g.label}>
-              <h2 className="mini">{g.label}</h2>
-              <ul>{g.links.map(([h, t]) => <li key={h}><Link href={h}>{t}</Link></li>)}</ul>
-            </div>
-          ))}
-        </nav>
+        <HubGroups name="Siaya" groups={SIAYA_GROUPS} />
         <p className="asof"><a href="/reports/siaya-fiscal-brief.pdf" download>Download the fiscal brief (PDF, three A4 pages)</a></p>
-        <Provisional dataset={['history', 'siaya-audits', 'siaya-fiscal-ledger']} />
+        <Provisional dataset={['history', 'siaya-audits', 'siaya-fiscal-ledger']} full />
       </header>
-      <PageToc items={[['where-h', 'Where Siaya is'], ['position', 'County position'], ['key-h', 'Key figures'], ['obl', 'Pending bills, arrears and stalled projects'], ['aud', 'Audit'], ['tenh', 'Ten years'], ['inyh', `FY ${IY.fy} in-year reports`], ['learnh', 'Budget terms'], ['where', 'Sub-counties']]} />
+      <PageToc items={[['where-h', 'Where Siaya is'], ['position', 'County position'], ['key-h', 'Key figures'], ['obl', 'Pending bills, arrears and stalled projects'], ['aud', 'Audit'], ['tenh', 'Ten years'], ['inyh', `FY ${IY.fy} in-year reports`], ['where', 'Sub-counties']]} />
       <section className="card" aria-labelledby="where-h">
         <h2 id="where-h">Where Siaya is</h2>
         <KenyaMap focus="siaya" ariaLabel="Map of Kenya with Siaya County highlighted" />
@@ -99,7 +94,7 @@ export default function Home() {
           {AUD.entities.map((e) => <span key={e.entity} className={`pill ${/^Unqualified/.test(e.opinion) ? 'good' : 'warn'}`}>Audit FY {e.fy}, {e.label}: {e.opinion}</span>)}
           <span className="pill warn">Sources disagree on revenue</span>
           <a className="pill warn" href="/counties/siaya/ledger/#pending-2025">Pending bills at 30 Jun 2025: sources disagree (KSh {m2(P25R.min)}M to KSh {m2(P25R.max)}M)</a>
-          <a className="pill warn" href="/data/#pending-2024">Pending bills at 30 Jun 2024: sources disagree (KSh {fmt(pend24.pending_total_m)}M to {budget.pending_bills.opening_30_jun_2024_billion}B)</a>
+          <a className="pill warn" href="/datasets/#pending-2024">Pending bills at 30 Jun 2024: sources disagree (KSh {fmt(pend24.pending_total_m)}M to {budget.pending_bills.opening_30_jun_2024_billion}B)</a>
         </div>
         <p className="rule-note">
           Amber marks a figure below 50 per cent of its target, a development budget less than 60 per
@@ -121,7 +116,7 @@ export default function Home() {
         <h2 id="obl">Pending bills, arrears and stalled projects</h2>
         <p className="lead">What the county owes, what is owed to it, and what has stopped midway.</p>
         <div className="tiles">
-          <Tile label="Pending bills at 30 June 2024" value={`KSh ${fmt(pend24.pending_total_m)}M`} tone="warn" tag="Sources disagree" note={<>Closing stock in the FY 2023/24 report, the year&apos;s own report (printed page {pend24Src.printed_page}; County Executive only, excluding bills incurred in the year), as in the ten-year series. The FY 2024/25 report gives an opening stock of KSh {budget.pending_bills.opening_30_jun_2024_billion} billion for the same date. Range KSh {fmt(pend24.pending_total_m)} million to KSh {budget.pending_bills.opening_30_jun_2024_billion} billion; see <a href="/data/#pending-2024">case pending-2024</a>. Every year, the roll-forward and the ratios: <Link href="/counties/siaya/analysis/pending-bills/#pending">Siaya analysis</Link>.</>} />
+          <Tile label="Pending bills at 30 June 2024" value={`KSh ${fmt(pend24.pending_total_m)}M`} tone="warn" tag="Sources disagree" note={<>Closing stock in the FY 2023/24 report, the year&apos;s own report (printed page {pend24Src.printed_page}; County Executive only, excluding bills incurred in the year), as in the ten-year series. The FY 2024/25 report gives an opening stock of KSh {budget.pending_bills.opening_30_jun_2024_billion} billion for the same date. Range KSh {fmt(pend24.pending_total_m)} million to KSh {budget.pending_bills.opening_30_jun_2024_billion} billion; see <a href="/datasets/#pending-2024">case pending-2024</a>. Every year, the roll-forward and the ratios: <Link href="/counties/siaya/analysis/pending-bills/#pending">Siaya analysis</Link>.</>} />
           <Tile label="Pending bills at 30 June 2025" value={`KSh ${m2(P25R.min)}M to ${m2(P25R.max)}M`} tone="warn" tag="Sources disagree" note={<>{P25.length} printed values for the same date. The lowest, KSh {m2(P25R.min)} million, is the County Executive&apos;s opening stock less payments with no new bills added (Controller of Budget Table 3.457 and the county&apos;s Q4 report); the others add the bills of the year or the County Assembly. Every value with its source, page, scope and basis: <Link href="/counties/siaya/ledger/#pending-2025">fiscal reconciliation</Link>.</>} />
           <Tile label="Settled in FY 2024/25" value={`KSh ${fmt(budget.pending_bills.settled_in_year_million)}M`} note={`About ${settledPct} per cent of the KSh ${budget.pending_bills.opening_30_jun_2024_billion} billion opening balance in the FY 2024/25 report (derived).`} />
           <Tile label="Revenue arrears, 30 June 2025" value={`KSh ${budget.revenue_arrears_30_jun_2025_million}M`} note="Revenue owed to the county by payers but not yet collected." />
@@ -167,7 +162,7 @@ export default function Home() {
             <tbody>
               {IY_MEASURES.map((m) => (
                 <tr key={m.measure}>
-                  <th scope="row">{m.label}{IY_CONFLICT[m.measure] && <> <a className="tag warn" href={`/data/#${IY_CONFLICT[m.measure]}`}>Reports differ</a></>}</th>
+                  <th scope="row">{m.label}{IY_CONFLICT[m.measure] && <> <a className="tag warn" href={`/datasets/#${IY_CONFLICT[m.measure]}`}>Reports differ</a></>}</th>
                   {IY.periods.map((p) => {
                     const f = p.figures.find((x) => x.measure === m.measure);
                     return <td key={p.id} className="mono">{f ? iyValue(f) : '—'}{f && f.as_of ? <small style={{ display: 'block' }}>at {shortDate(f.as_of)}</small> : null}</td>;
@@ -178,15 +173,10 @@ export default function Home() {
           </table>
         </TableWrap>
         <div className="src">
-          Sources: {IY.periods.map((p, i) => <span key={p.id}>{i ? '; ' : ''}<a href={p.report.url}>{p.report.title}</a>, section {p.report.section}, confidence {p.confidence} of 5</span>)}. Page numbers for each figure are in the <Link href="/data/">data files</Link>. — means the report gives no figure.
+          Sources: {IY.periods.map((p, i) => <span key={p.id}>{i ? '; ' : ''}<a href={p.report.url}>{p.report.title}</a>, section {p.report.section}, confidence {p.confidence} of 5</span>)}. Page numbers for each figure are in the <Link href="/datasets/">data files</Link>. — means the report gives no figure.
           <br />
-          Notes: {IY.note} The two reports disagree on the Assembly&apos;s opening unpaid bills, and their revenue-arrears totals cover different things; both values are shown and explained in the <Link href="/data/#conflicts">conflict register</Link>.
+          Notes: {IY.note} The two reports disagree on the Assembly&apos;s opening unpaid bills, and their revenue-arrears totals cover different things; both values are shown and explained in the <Link href="/datasets/#conflicts">conflict register</Link>.
         </div>
-      </section>
-
-      <section className="card" id="learn" aria-labelledby="learnh">
-        <h2 id="learnh">What do these budget terms mean?</h2>
-        <p className="lead">Own-source revenue, the share of budget spent (absorption rate), pending bills and audit opinion are explained in plain English on <Link href="/learn/">Learn</Link>, including <Link href="/learn/#own-source-revenue">why own-source revenue totals differ</Link> between the Controller of Budget, the county and the Auditor-General.</p>
       </section>
 
       <section className="card" aria-labelledby="where">

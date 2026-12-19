@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "County source library (data/counties/<slug>/source-library.json): one record per document, Siaya's record shape plus evidence_class",
+  "type": "object",
+  "required": ["meta", "documents"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["title", "county", "county_code", "built_from", "rule", "updated", "status", "held", "counts"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string" },
+        "county": { "type": "string" },
+        "county_code": { "type": "integer", "minimum": 1, "maximum": 47 },
+        "built_from": { "type": "string" },
+        "rule": { "type": "string" },
+        "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "status": { "type": "string", "pattern": "^Provisional" },
+        "held": { "type": "boolean" },
+        "counts": { "type": "object" }
+      }
+    },
+    "documents": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/document" } }
+  },
+  "$defs": {
+    "url": { "type": ["string", "null"], "pattern": "^https://[^\\s]+$" },
+    "document": {
+      "type": "object",
+      "required": ["document_id", "title", "publisher", "document_type", "publication_date", "publication_date_as_recorded", "reference_period", "source_url", "landing_url",
+                   "evidence_class", "tier_as_recorded", "may_cite_as_fact", "primary_backing", "retrieval_status", "retrieval_note", "sha256", "bytes", "licence", "data_reuse",
+                   "commercial_reuse", "document_redistribution", "datasets", "county_relevance", "research_use", "duplicate_of", "note", "review_status", "last_checked_at"],
+      "additionalProperties": false,
+      "properties": {
+        "document_id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$" },
+        "title": { "type": "string" },
+        "publisher": { "type": "string" },
+        "document_type": { "type": ["string", "null"] },
+        "publication_date": { "type": "string", "pattern": "^(\\d{4}(-\\d{2}(-\\d{2})?)?|not stated)$" },
+        "publication_date_as_recorded": { "type": ["string", "null"] },
+        "reference_period": { "type": "string" },
+        "source_url": { "$ref": "#/$defs/url" },
+        "landing_url": { "$ref": "#/$defs/url" },
+        "evidence_class": { "enum": ["primary official", "official statistics", "official secondary", "official mirror (secondary copy)", "official claim (to reconcile)", "civil-society secondary", "academic (contextual only)", "media claim (to verify)"] },
+        "tier_as_recorded": { "type": ["string", "null"] },
+        "may_cite_as_fact": { "type": "boolean" },
+        "primary_backing": { "type": ["string", "null"] },
+        "retrieval_status": { "enum": ["held", "link-only", "blocked to automated clients", "missing", "failed", "not public", "not yet published", "not applicable"] },
+        "retrieval_note": { "type": "string" },
+        "sha256": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" },
+        "bytes": { "type": ["integer", "null"], "minimum": 1 },
+        "licence": { "type": "string" },
+        "data_reuse": { "enum": ["figures may be reused with citation", "link and cite only", "permission required"] },
+        "commercial_reuse": { "enum": ["allowed", "attribution-required", "non-commercial-only", "unknown", "not-allowed"] },
+        "document_redistribution": { "type": "boolean", "enum": [false] },
+        "datasets": { "type": "array", "items": { "type": "string" } },
+        "county_relevance": { "type": ["string", "null"] },
+        "research_use": { "type": ["string", "null"] },
+        "duplicate_of": { "type": ["string", "null"] },
+        "note": { "type": ["string", "null"] },
+        "review_status": { "enum": ["not reviewed"] },
+        "last_checked_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    }
+  }
+}

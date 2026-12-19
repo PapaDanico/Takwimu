@@ -5,6 +5,7 @@ import TableWrap from '../../../../components/TableWrap';
 import LedgerView from '../../../../components/LedgerView';
 import { ledgerTables } from '../../../../components/LedgerTables';
 import CountyProvisional from '../../../../components/county/CountyProvisional';
+import CountyTrends from '../../../../components/county/CountyTrends';
 import { paramsFor } from '../../../../components/county/params';
 import { fmtNum } from '../../../../lib/format';
 import * as cp from '../../../../lib/county-pages';
@@ -35,7 +36,7 @@ export default function CountyLedger({ params }) {
 
       <section className="card gold" aria-labelledby="led-read">
         <h2 id="led-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[l.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[l.dataset]} hubHref={`/counties/${slug}/`} />
         <p><b>Why the figures differ.</b> Official documents often give different figures for the same year because they describe different things: an original or a supplementary budget, a full year or part of one, own-source revenue with or without hospital income (Facility Improvement Financing, FIF) and other appropriations-in-aid, and money counted when it moves (cash) or when it is owed (accrual). A difference is a question to put to the documents, not evidence that any figure is wrong.</p>
         <ul className="how">
           <li><b>No averaging and no verdicts.</b> Every value is shown as its source printed it, with the page it was read from. None is averaged, preferred or corrected here, and a missing value is never shown as zero.</li>
@@ -47,8 +48,10 @@ export default function CountyLedger({ params }) {
       </section>
 
       <nav aria-label="Sections on this page"><ul className="toc">
-        <li><a href="#led-comp">Completeness</a></li><li><a href="#led-side">Every source side by side</a></li><li><a href="#conflicts">Explained conflicts</a></li><li><a href="#led-sum">Open cases</a></li><li><a href="#led-cav">Not used</a></li>
+        <li><a href="#led-trend">Ten-year trends</a></li><li><a href="#led-comp">Completeness</a></li><li><a href="#led-side">Every source side by side</a></li><li><a href="#conflicts">Explained conflicts</a></li><li><a href="#led-sum">Open cases</a></li><li><a href="#led-cav">Not used</a></li>
       </ul></nav>
+
+      <CountyTrends l={l} name={m.name} />
 
       <section className="card" aria-labelledby="led-comp">
         <h2 id="led-comp">Which values exist: completeness by measure and year</h2>

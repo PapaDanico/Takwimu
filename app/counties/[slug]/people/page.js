@@ -33,7 +33,7 @@ export default function CountyPeople({ params }) {
       <PageToc items={[['pop-pts', 'Census count and projections'], ...(p.sub ? [['pop-sub', 'By sub-county']] : []), ...(p.print_differences.length ? [['pop-diff', 'Where printed figures differ']] : []), ['pop-gaps', 'Gaps']]} />
       <section className="card gold" aria-labelledby="pop-read">
         <h2 id="pop-read">How to read this page</h2>
-        <CountyProvisional counts={cp.counts(slug)} datasets={[p.dataset]} />
+        <CountyProvisional counts={cp.counts(slug)} datasets={[p.dataset]} hubHref={`/counties/${slug}/`} />
         <p>{p.meta.rule}</p>
       </section>
 

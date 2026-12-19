@@ -21,14 +21,14 @@ const readData = (f) => JSON.parse(fs.readFileSync(path.join(counties.ROOT, 'dat
 const manifest = new Set([...readData('source-manifest.json').documents, ...readData('source-library.json').documents].map((d) => d.sha256).filter(Boolean));
 const numOf = (s) => Number(String(s).replace(/,/g, '').replace(/%$/, ''));
 
-counties.withKind('indicators').forEach((slug) => {
-  const d = counties.load(slug, 'indicators');
-  const tag = (x) => `${slug} indicators ${x}`;
-  const out = check(counties.schema('indicators'), d, `${slug}-indicators`);
+[...counties.withKind('indicators').map((s) => [s, 'indicators']), ...counties.withKind('abstract').map((s) => [s, 'abstract'])].forEach(([slug, kind]) => {
+  const d = counties.load(slug, kind);
+  const tag = (x) => `${slug} ${kind} ${x}`;
+  const out = check(counties.schema(kind), d, `${slug}-${kind}`);
   ok(out.length === 0, tag(`schema: ${out.slice(0, 5).join('; ')}`));
   const code = counties.COUNTY_DATA[slug].code;
   ok(d.meta.county_code === code, tag('meta.county_code'));
-  const held = !counties.isPublicKind(slug, 'indicators');
+  const held = !counties.isPublicKind(slug, kind);
   ok(Boolean(d.meta.held) === held, tag(`meta.held must be ${held}`));
   const research = counties.COUNTY_DATA[slug].research ? new Set((JSON.parse(fs.readFileSync(counties.abs(counties.COUNTY_DATA[slug].research), 'utf8')).sources || []).map((r) => r.sha256).filter(Boolean)) : new Set();
   const src = Object.fromEntries(d.sources.map((s) => [s.source_id, s]));
@@ -41,7 +41,7 @@ counties.withKind('indicators').forEach((slug) => {
     ok(s.licence && s.commercial_reuse, tag(`${s.source_id}: licence and commercial_reuse`));
     if (/NC|NonCommercial/i.test(s.licence)) ok(s.commercial_reuse === 'not_permitted', tag(`${s.source_id}: a non-commercial licence must set commercial_reuse not_permitted`));
   });
-  const ids = new Set();
+  const ids = new Set(); const rowKeys = new Map();
   d.observations.forEach((o) => {
     const w = tag(o.id);
     ok(!ids.has(o.id), `${w}: duplicate id`); ids.add(o.id);
@@ -58,6 +58,8 @@ counties.withKind('indicators').forEach((slug) => {
     if (o.geography === 'county') ok(o.county_code === code, `${w}: county row of another county`);
     if (slug !== 'siaya') ok(o.geography !== 'lake' && o.geography !== 'national', `${w}: lake and national rows belong in data/indicators.json`);
     if (slug === 'siaya') ok(o.county_code !== 42 && !/kisumu/i.test(o.area), `${w}: a Kisumu row in the published file`);
+    { const k = [o.table_id, o.row, o.column, o.age_group || '', o.sub_county || '', o.ward || ''].join('|'); if (o.table_id) { ok(!rowKeys.has(k), `${w}: same table, row and column as ${rowKeys.get(k)} with no dimension (age_group, sub_county or ward) to tell them apart`); rowKeys.set(k, o.id); } }
+    if (o.geography === 'sub-county') ok(!o.ward && !o.ward_slug && o.ward_code_iebc == null, `${w}: a sub-county row is never joined to a ward (ward, ward_slug, ward_code_iebc must be empty)`);
     if (/target/.test(o.kind)) ok(/target/i.test(o.label + o.note), `${w}: a target must say so in its label or note`);
     if (o.kind === 'publisher claim') ok(/claim/i.test(o.note || ''), `${w}: a publisher claim must say so in its note`);
     if (o.standard_error !== undefined && o.standard_error !== null) ok(o.standard_error > 0 && /Annex|standard error/i.test(o.note || ''), `${w}: a standard error needs its printed source in the note`);
@@ -70,4 +72,4 @@ counties.withKind('indicators').forEach((slug) => {
 });
 
 if (errors.length) { console.error(`test-indicators: ${errors.length} failures\n  ${errors.slice(0, 40).join('\n  ')}`); process.exit(1); }
-console.log(`test-indicators: ${n} checks passed (${counties.withKind('indicators').join(', ')})`);
+console.log(`test-indicators: ${n} checks passed (${counties.withKind('indicators').join(', ')} indicators; ${counties.withKind('abstract').join(', ')} abstract)`);

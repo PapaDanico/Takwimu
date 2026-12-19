@@ -63,6 +63,15 @@ if (fs.existsSync(smFile)) {
   const locs = [...fs.readFileSync(smFile, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
   smUrls = locs.length;
   locs.filter((u) => sources.has(u.replace(/\/?$/, '/'))).forEach((u) => errors.push(`sitemap lists ${u}, which is a redirect source in netlify.toml`));
+  // Every sitemap URL is a built, indexable page: its HTML exists, is not a redirect stub (meta refresh) and is not
+  // marked noindex (owner review, 28 Nov 2026: stubs and print pages stay out of the sitemap).
+  locs.forEach((u) => {
+    const f = path.join(dist, u.replace(/^\//, ''), u.endsWith('.html') ? '' : 'index.html');
+    if (!fs.existsSync(f)) { errors.push(`sitemap lists ${u}, which has no built page`); return; }
+    const h = fs.readFileSync(f, 'utf8');
+    if (/http-equiv=["']refresh["']/i.test(h)) errors.push(`sitemap lists ${u}, which is a redirect stub`);
+    if (/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(h)) errors.push(`sitemap lists ${u}, which is marked noindex`);
+  });
 } else errors.push('dist/sitemap.xml is missing');
 
 if (errors.length) {
@@ -70,4 +79,4 @@ if (errors.length) {
   errors.forEach((e) => console.error(`  - ${e}`));
   process.exit(1);
 }
-console.log(`check-redirects: ${blocks.length} redirects (host rule ${OLD_HOST} -> ${SITE_URL} first), ${checked} over built files, all stubs agree; ${smUrls} sitemap URLs, none a redirect source`);
+console.log(`check-redirects: ${blocks.length} redirects (host rule ${OLD_HOST} -> ${SITE_URL} first), ${checked} over built files, all stubs agree; ${smUrls} sitemap URLs, each a built, indexable page and none a redirect source`);

@@ -7,7 +7,7 @@ import { pageMeta } from '../../lib/page-meta';
 
 export const metadata = pageMeta('/reports/', {
   title: 'Publications',
-  description: 'Takwimu Kenya publications for Siaya County: the one-page fiscal brief (HTML and PDF), five print-ready evidence reports, and how to ask for a brief on another county or constituency.',
+  description: 'Takwimu Kenya publications for Siaya and Kisumu counties: three-page fiscal briefs (HTML and PDF), print-ready evidence reports, and how to ask for a brief on another county or constituency.',
 });
 
 // Publications (owner decision U2, 21 Nov 2026): the one-page brief, its PDF, reports A to E and "About our briefs"
@@ -21,26 +21,36 @@ export default function Publications() {
       <p className="page-sub">Everything here is built only from the data files on this site. Every figure gives its source, page, period, unit and confidence. While any figure is unreviewed, a publication is marked DRAFT and says so once, at the top.</p>
       <Provisional dataset={DATASET_IDS.filter((d) => d !== 'imf')} /></header>
       <nav aria-label="Sections on this page"><ul className="toc">
-        <li><a href="#brief">One-page brief</a></li><li><a href="#evidence">Evidence reports</a></li><li><a href="#briefs">About our briefs</a></li>
+        <li><a href="#brief">County fiscal briefs</a></li><li><a href="#evidence">Evidence reports</a></li><li><a href="#briefs">About our briefs</a></li>
       </ul></nav>
 
       <section className="card" aria-labelledby="brief-h" id="brief">
-        <h2 id="brief-h">Siaya one-page fiscal brief</h2>
-        <p>Revenue, spending, unpaid bills and audit for Siaya on one A4 page. Read it as a <Link href="/counties/siaya/brief/">web page</Link> or download the <a href="/reports/siaya-fiscal-brief.pdf" download>PDF (A4)</a>.</p>
+        <h2 id="brief-h">County fiscal briefs</h2>
+        <p>Revenue, spending, unpaid bills and audit for one county on three A4 pages, marked DRAFT until reviewed.</p>
+        <ul>
+          <li>Siaya: read it as a <Link href="/counties/siaya/brief/">web page</Link> or download the <a href="/reports/siaya-fiscal-brief.pdf" download>PDF (A4)</a>.</li>
+          <li>Kisumu: read it as a <Link href="/counties/kisumu/brief/">web page</Link> or download the <a href="/reports/kisumu-fiscal-brief.pdf" download>PDF (A4)</a>.</li>
+        </ul>
       </section>
 
       <section className="card" aria-labelledby="evidence-h" id="evidence">
-        <h2 id="evidence-h">Siaya evidence reports A to E</h2>
-        <p>Five print-ready reports. Shared method, licence and how to read them are set out once in the <Link href="/reports/method/">reports appendix</Link>.</p>
-        <ul className="steps">
-          {reports.map((r) => (
-            <li key={r.meta.slug}>
-              <h3 className="mini"><Link href={`/reports/${r.meta.slug}/`}>Report {r.meta.letter}: {r.meta.title}</Link></h3>
-              <p>{r.meta.subtitle}.</p>
-              <p className="rp-index-meta">{r.edition} · data as of {r.date} · snapshot <span className="mono">{r.snapshot.id}</span>{r.draft ? ' · DRAFT' : ''} · <a href={`/reports/${r.meta.slug}.pdf`}>PDF (A4)</a></p>
-            </li>
-          ))}
-        </ul>
+        <h2 id="evidence-h">Evidence reports</h2>
+        <p>Print-ready reports, each marked DRAFT until its figures are reviewed. Shared method, licence and how to read them are set out once in the <Link href="/method/#reports">method page</Link>.</p>
+        {[['Siaya', reports.filter((r) => !r.meta.county)], ['Kisumu', reports.filter((r) => r.meta.county === 'kisumu')]].filter(([, list]) => list.length).map(([name, list]) => (
+          <div key={name}>
+            <h3 id={`evidence-${name.toLowerCase()}`}>{name}: reports {list.map((r) => r.meta.letter).join(', ')}</h3>
+            <ul className="steps">
+              {list.map((r) => (
+                <li key={r.meta.slug}>
+                  <h4 className="mini"><Link href={`/reports/${r.meta.slug}/`}>Report {r.meta.letter}: {r.meta.title}</Link></h4>
+                  <p>{r.meta.subtitle}.</p>
+                  <p className="rp-index-meta">{r.edition} · data as of {r.date || 'not stated'} · snapshot <span className="mono">{r.snapshot.id}</span>{r.draft ? ' · DRAFT' : ''} · <a href={`/reports/${r.meta.slug}.pdf`}>PDF (A4)</a></p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        <p className="how">Kisumu has no report E: there is no programme register (NGO, CSO and donor programmes) for Kisumu yet, so a programme atlas cannot be built from published evidence.</p>
       </section>
 
       <section className="card" aria-labelledby="briefs-h" id="briefs">

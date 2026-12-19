@@ -26,7 +26,7 @@ const COLUMNS = [
     heading: 'Trust',
     links: [
       { href: '/method/', label: 'How we handle numbers' },
-      { href: '/data/#conflicts', label: 'Where sources disagree' },
+      { href: '/datasets/#conflicts', label: 'Where sources disagree' },
       { href: '/reports/#briefs', label: 'About our briefs' },
     ],
   },
@@ -82,15 +82,7 @@ export default function SiteFooter() {
             </div>
           </div>
 
-          <div className="folds">
-            {COLUMNS.map((col) => (
-              <details key={col.heading} className="fold">
-                <summary>{col.heading}<span aria-hidden="true">+</span></summary>
-                <LinkList links={col.links} />
-              </details>
-            ))}
-          </div>
-
+          {/* One link set for every width (owner review, 28 Nov 2026): a grid of headed lists, two columns on a phone. */}
           <div className="footer-cols">
             {COLUMNS.map((col) => (
               <div key={col.heading}>

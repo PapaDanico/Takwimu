@@ -1,5 +1,4 @@
 import ExploreHead from '../../components/ExploreHead';
-import OsrNote from '../../components/OsrNote';
 import StatStrip from '../../components/StatStrip';
 import { Suspense } from 'react';
 import TrendsView from '../../components/TrendsView';
@@ -108,7 +107,7 @@ export default function KenyaPage() {
 
       <section className="card" id="counties" aria-labelledby="counties-h">
         <h2 id="counties-h">All 47 counties together</h2>
-        <p className="lead">The printed totals of the Controller of Budget&apos;s county tables, FY {prev} and FY {latest}, read by OCR. To see each county, use <Link href="/compare/">Compare counties</Link>.</p>
+        <p className="lead">The printed totals of the Controller of Budget&apos;s county tables, FY {prev} and FY {latest}, read by OCR. To see each county, use <Link href="/compare/">Compare counties</Link>. Own-source revenue is as the Controller of Budget counts it; <Link href="/learn/#own-source-revenue">other publishers count it differently</Link>.</p>
         <div style={{ marginTop: 14 }}><StatStrip label="County totals" items={countyItems} /></div>
         <p className="src">Source: <a href={cobSource(latest).url}>{cobSource(latest).title}</a> and <a href={cobSource(prev).url}>the FY {prev} report</a>, chapter 2 tables. Earlier years (from FY {COB_YEARS[0]}) are in the trend explorer. Nominal shillings; the two years are not adjusted for prices here (see the <Link href="/kenya/?i=counties-total-expenditure-total&amp;basis=real#trends">trend explorer</Link> for real terms).</p>
       </section>
@@ -177,7 +176,7 @@ export default function KenyaPage() {
           <table className="data">
             <caption className="sr-only">IMF World Economic Outlook and World Bank WDI values for the same measure and year, with the reason they differ</caption>
             <thead><tr><th scope="col">Measure</th><th scope="col" className="num">IMF WEO</th><th scope="col" className="num">World Bank WDI</th><th scope="col">Why they differ</th></tr></thead>
-            <tbody>{IMF_WB.map((c) => <tr key={c.id}><th scope="row">{c.measure}<small style={{ display: 'block', fontWeight: 400 }}>{c.unit}</small></th><td className="num">{show(c.values[0].value, 2)}</td><td className="num">{show(c.values[1].value, 2)}</td><td><span className="tag warn">Definitional difference</span> {c.definitions} {c.hypothesis} <a href={`/data/#${c.id}`}>Case {c.id}</a>.</td></tr>)}</tbody>
+            <tbody>{IMF_WB.map((c) => <tr key={c.id}><th scope="row">{c.measure}<small style={{ display: 'block', fontWeight: 400 }}>{c.unit}</small></th><td className="num">{show(c.values[0].value, 2)}</td><td className="num">{show(c.values[1].value, 2)}</td><td><span className="tag warn">Definitional difference</span> {c.definitions} {c.hypothesis} <a href={`/datasets/#${c.id}`}>Case {c.id}</a>.</td></tr>)}</tbody>
           </table>
         </TableWrap>
         <p className="src">Source: IMF World Economic Outlook, {imfV0.vintage} (published {shortDate(imfV0.published)}), <a href="https://www.imf.org/en/Publications/WEO">imf.org</a>; link and cite only, © IMF (no copy of the IMF data is offered for download). World Bank, World Development Indicators, CC BY 4.0.</p>
@@ -213,7 +212,6 @@ export default function KenyaPage() {
         </TableWrap>
         </More>
       </section>
-      <OsrNote />
     </main>
   );
 }

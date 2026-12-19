@@ -47,14 +47,51 @@ function sentinelsFor(slug, kinds, only = null) {
       const ds = cr.datasetName(slug, 'population');
       d.points.forEach((p) => rec(ds, p.id, p));
       if (!only) add(d.meta.title, 'population title');
+    } else if (kind === 'findings') {
+      const ds = cr.datasetName(slug, 'findings');
+      d.findings.forEach((f) => rec(ds, f.id, f));
+      if (!only) add(d.meta.title, 'findings title');
+    } else if (kind === 'grants') {
+      const ds = cr.datasetName(slug, 'grants');
+      d.records.forEach((x) => rec(ds, x.id, x));
+      if (!only) add(d.meta.title, 'grants title');
+    } else if (kind === 'projects') {
+      const ds = cr.datasetName(slug, 'projects');
+      d.projects.forEach((x) => rec(ds, x.id, x));
+      if (!only) add(d.meta.title, 'projects title');
+    } else if (kind === 'governance') {
+      const ds = cr.datasetName(slug, 'governance');
+      d.ibp_cbts.editions.forEach((e) => e.items.forEach((x) => rec(ds, x.id, x)));
+      if (!only) add(d.meta.title, 'governance title');
+    } else if (kind === 'water') {
+      const ds = cr.datasetName(slug, 'water');
+      d.observations.forEach((o) => rec(ds, o.id, o));
+      if (!only) add(d.meta.title, 'water title');
+    } else if (kind === 'transport') {
+      const ds = cr.datasetName(slug, 'transport');
+      d.observations.forEach((o) => rec(ds, o.id, o));
+      if (!only) add(d.meta.title, 'transport title');
+    } else if (kind === 'gcp') {
+      const ds = cr.datasetName(slug, 'gcp');
+      d.observations.forEach((o) => rec(ds, o.id, o));
+      if (!only) add(d.meta.title, 'gcp title');
+    } else if (kind === 'library') {
+      const ds = cr.datasetName(slug, 'library');
+      d.documents.forEach((x) => rec(ds, x.document_id, x));
+      if (!only) add(d.meta.title, 'library title');
+    } else if (kind === 'departments') {
+      const ds = cr.datasetName(slug, 'departments');
+      d.records.forEach((r) => rec(ds, r.id, r));
+      if (!only) add(d.meta.title, 'departments title');
     } else if (kind === 'conflicts') {
       if (!only) d.conflicts.forEach((x) => add(x.id, `conflict case ${x.id}`));
-    } else if (kind === 'indicators') {
+    } else if (kind === 'indicators' || kind === 'abstract') {
       // Source ids the published Siaya/regional indicators file also cites (shared documents) are not sentinels.
-      const ds = cr.datasetName(slug, 'indicators');
+      const ds = cr.datasetName(slug, kind);
       const pub = new Set(JSON.parse(fs.readFileSync(path.join(counties.ROOT, 'data', 'indicators.json'), 'utf8')).sources.map((x) => x.source_id));
       d.observations.forEach((o) => rec(ds, o.id, o));
-      if (!only) { d.sources.filter((x) => !SHARED.has(x.source_id) && !pub.has(x.source_id)).forEach((x) => add(x.source_id, `indicator source ${x.source_id}`)); add(d.meta.title, 'indicators title'); d.conflicts.forEach((x) => add(x.id, `indicator conflict ${x.id}`)); }
+      // An abstract file shares its source with the county's indicators file, so only its record ids are sentinels.
+      if (!only && kind === 'indicators') { d.sources.filter((x) => !SHARED.has(x.source_id) && !pub.has(x.source_id)).forEach((x) => add(x.source_id, `indicator source ${x.source_id}`)); add(d.meta.title, 'indicators title'); d.conflicts.forEach((x) => add(x.id, `indicator conflict ${x.id}`)); }
     }
   });
   // Short ids make poor sentinels; drop anything under 8 characters.

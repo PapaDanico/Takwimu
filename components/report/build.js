@@ -8,6 +8,7 @@ import { badge } from '../../lib/review-status';
 import { CATEGORY as AUDIT_CATEGORY } from '../../lib/audits';
 import { latestOpinion, smallCountSentence } from './rules';
 import { MOVED_ANCHORS } from '../../lib/analysis-topics';
+import { countyReport, countyGaps } from './build-county';
 
 const L = DATA['siaya-fiscal-ledger.json'];
 const ECON = DATA['siaya-economy.json'];
@@ -112,7 +113,7 @@ const layerRows = (pred) => each(LAYF, '/records', (r) => pred(r) && r.status ==
 const layerFy = (r) => (String(r.period).match(/\d{4}\/\d{2}/) || [''])[0];
 // One figure per fiscal year for a chart: the first record of the year that passes pred (null for a gap).
 const layerSeries = (pred) => FYS.map((fy) => { const hit = each(LAYF, '/records', (r) => r.status === 'value' && layerFy(r) === fy && pred(r))[0]; return hit ? layerFig(hit[0], hit[1]) : null; });
-const layerGaps = () => LAY.records.filter((r) => r.status === 'gap').map((r) => ({ topic: r.title, reason: r.gap_reason }));
+const layerGaps = () => LAY.records.filter((r) => r.status === 'gap').map((r) => ({ topic: r.title, reason: r.gap_reason, family: r.family }));
 // The Auditor-General's own ratio, shown beside a layer result (a finding title in data/siaya-audits.json).
 const oagRatioRows = (family) => {
   const ids = [...new Set(LAY.records.filter((r) => r.family === family).flatMap((r) => (r.beside || []).filter((b) => b.role === 'auditor_reported').map((b) => (b.record.match(/id=([^\]]+)/) || [])[1])).filter(Boolean))];
@@ -231,9 +232,7 @@ function reportA() {
   const opinions = auditOpinionRows();
   const census2019 = pop.find((f) => f.period === '2019');
   const gcp24 = gcpS('GCP2025', 'current')[4];
-  const kdhs = each('siaya-health.json', '/observations', (o) => o.source_id && /^KDHS/.test(o.source_id));
   const hazards = each('siaya-climate.json', '/observations', (o) => /pcra-ward-(flood|drought)/.test(o.series));
-  const sum = PROG.summary;
   return [
     { id: 'summary', title: 'Executive summary', topics: topics('economy', 'ledger', 'audits', 'programmes'), findings: [
       { type: 'list', items: [
@@ -257,17 +256,15 @@ function reportA() {
       'KNBS revises earlier years in each edition; the two editions are kept side by side and the later one is used only where a single series is needed. A share of county GVA is not a share of national GDP.',
     ] },
     { id: 'finance', title: 'Public finance', topics: topics('analysis', 'ledger'), findings: [
-      { type: 'chart', kind: 'column', title: 'Approved budget and total expenditure, KSh million (Controller of Budget reports)', unit: 'KSh million', labels: FYS.map(fyLabel),
-        series: [{ name: 'Approved budget', figs: latestBudget }, { name: 'Total expenditure', figs: latestSpend }] },
-      { type: 'chart', kind: 'line', title: 'Own-source revenue and closing pending bills, KSh million (Controller of Budget reports)', unit: 'KSh million', labels: FYS.map(fyLabel),
-        series: [{ name: 'Own-source revenue', figs: osr }, { name: 'Pending bills at year end', figs: pend }] },
-      { type: 'p', text: 'Every source value for these measures, the open discrepancy cases and the audit evidence are in Report B (Fiscal Accountability and Budget Execution).' },
+      { type: 'list', items: [
+        ['Pending bills at 30 June 2025 as the Controller of Budget reports them: ', pend[lastI], '. Other documents give other stocks for the same date; Report B sets them side by side.'],
+      ] },
+      { type: 'p', text: 'This synthesis gives the headline figures only (budget, spending and own-source revenue are in the summary). The ten-year budget and spending series, absorption, the wage bill and development share, own-source revenue by publisher, pending bills and the open discrepancy cases are in Report B (Fiscal Accountability and Budget Execution).' },
     ], interpretation: [
       'Spending has stayed below the approved budget in every year held. Own-source revenue remains small beside the budget. The pending-bills stock depends on which document and which date is used.',
     ] },
     { id: 'health', title: 'Health', topics: topics('health'), findings: [
-      { type: 'figs', caption: 'Household survey indicators (KDHS 2014 and 2022): sample estimates without confidence intervals', rows: kdhs.map(([o, p]) => ({ f: healthFig(o, p) })) },
-      { type: 'p', text: 'Disease burden, staffing, community health units and conflicting HIV estimates are in Report C.' },
+      { type: 'p', text: 'The household survey indicators (KDHS 2014 and 2022), disease burden, staffing, community health units and the conflicting HIV estimates are in Report C (Health and Community Services), section by section.' },
     ], interpretation: ['Survey indicators for maternal care improved between the two surveys. They are samples, so small changes should not be over-read.'] },
     { id: 'education', title: 'Education', topics: topics('education'), findings: [
       { type: 'figs', home: TOPIC.education, caption: 'Enrolment and teachers (Ministry of Education booklets, KNBS abstracts and county plan)', rows: each('siaya-education.json', '/observations', (o) => /^(primary_enrolment|secondary_enrolment|pre_primary_enrolment|gross_enrolment_rate|net_enrolment_rate|pupil_teacher_ratio)$/.test(o.indicator) && (!o.sex || o.sex === 'total')).map(([o, p]) => ({ f: eduFig(o, p) })) },
@@ -282,18 +279,14 @@ function reportA() {
       { type: 'conflicts', caption: 'Water access: figures with different definitions', groups: climConflicts() },
     ], interpretation: ['Water access ranges widely because the documents measure different things (households, population, utility service areas).'] },
     { id: 'infrastructure', title: 'Infrastructure and project delivery', topics: topics('projects'), findings: [
-      { type: 'records', caption: 'Projects with an Auditor-General finding (contractors are not named)', columns: PROJECT_COLS, rows: projectRows((p) => p.audit_finding_ids.length) },
+      { type: 'p', text: 'The projects with an Auditor-General finding are listed in Report B (Project evidence), and those recorded as delayed, suspended or of unknown status in Report D (Infrastructure constraints). Contractors are not named.' },
     ], interpretation: ['Status is the latest status any document records; only one project has independent verification of completion.'] },
     { id: 'governance', title: 'Governance and audit', topics: topics('governance', 'audits'), findings: [
       { type: 'figs', caption: 'County Budget Transparency Survey (IBP Kenya)', rows: GOV.ibp_cbts.editions.flatMap((e, i) => e.items.map((it, j) => [it, j]).filter(([, j]) => typeof held('siaya-governance.json', P('ibp_cbts', 'editions', i, 'items', j, 'value')) === 'number').map(([it, j]) => ({ f: fig('siaya-governance.json', P('ibp_cbts', 'editions', i, 'items', j, 'value'), { label: `${it.measure} (${it.edition})`, period: String(it.year), confidence: it.confidence }) }))) },
-      { type: 'figs', home: TOPIC.audits, caption: 'Auditor-General opinions', rows: opinions },
+      { type: 'p', text: 'The Auditor-General opinion for every year held, with the matters raised, is in Report B (Audit opinions and issues); the latest is in the summary above.' },
     ], interpretation: ['Transparency scores are document-availability scores, not measures of budget quality. Audit opinions describe the accounts, not individuals.'] },
     { id: 'partners', title: 'NGO, CSO and donor ecosystem', topics: topics('programmes'), findings: [
-      { type: 'figs', caption: 'Programme records by geography and evidence type', rows: [
-        ...Object.keys(sum.by_geography_class).map((k) => ({ f: progFig(P('summary', 'by_geography_class', k), `Records: ${words(k)}`, { unit: 'records' }) })),
-        ...Object.keys(sum.by_evidence_type).map((k) => ({ f: progFig(P('summary', 'by_evidence_type', k), `Records: ${words(k)}`, { unit: 'records' }) })),
-      ] },
-      { type: 'p', text: 'Report E lists every programme record. Multi-county and national totals are never attributed to Siaya.' },
+      { type: 'p', text: 'Report E (Programme Atlas) counts the programme records by geography and evidence type and lists every one; the total is in the summary above. Multi-county and national totals are never attributed to Siaya.' },
     ], interpretation: ['Most programme records are self-reported by the implementer; few have an independent evaluation.'] },
     { id: 'wards', title: 'Ward and sub-county disparities', topics: topics('wards', 'health', 'climate'), findings: [
       { type: 'figs', caption: 'People per health worker by sub-county, 2022 (county plan)', rows: healthRows((o) => /^population-per-/.test(o.measure)) },
@@ -606,8 +599,9 @@ function reportE() {
 function dictionary() {
   const seen = new Set();
   const out = [];
-  const add = (label, unit, definition) => { if (seen.has(label)) return; seen.add(label); out.push({ label, unit: unit || '–', definition: definition || 'As printed in the source; no separate definition recorded.' }); };
-  Object.values(L.measures).forEach((m) => add(m.label, m.unit, m.definition));
+  const add = (label, unit, definition, home) => { if (seen.has(label)) return; seen.add(label); out.push({ label, home, unit: unit || '–', definition: definition || 'As printed in the source; no separate definition recorded.' }); };
+  // The fiscal measures' definitions are held on the ledger page; the web edition links there instead of repeating them.
+  Object.values(L.measures).forEach((m) => add(m.label, m.unit, m.definition, { href: '/counties/siaya/ledger/', label: 'Siaya fiscal reconciliation' }));
   ECON.sectors.forEach((s) => add(`Gross value added: ${s.label}`, 'KSh million', `KNBS Gross County Product, ISIC section ${s.isic_section}.`));
   HEALTH.observations.forEach((o) => add(o.label, o.unit, o.method));
   EDU.observations.forEach((o) => add(cap(o.indicator), o.unit, `${o.function === 'devolved' ? 'Devolved (county) function' : 'National function'}; ${o.value_type || 'value'} as printed.`));
@@ -643,8 +637,9 @@ export function reviewState(figs) {
 export function buildReport(slug) {
   const meta = registry.reports.find((r) => r.slug === slug);
   if (!meta) return null;
-  const sections = BUILDERS[meta.letter]();
-  const gaps = gapsOf(meta.inputs);
+  // A registry county's report (meta.county) is built by components/report/build-county.js.
+  const sections = meta.county ? countyReport(meta) : BUILDERS[meta.letter]();
+  const gaps = meta.county ? countyGaps(meta) : gapsOf(meta.inputs);
   const figs = figsOf(sections);
   const ids = [...new Set(figs.map((f) => f.source).filter(Boolean))].sort();
   const bibliography = ids.filter((id) => source(id)).map((id) => source(id));
@@ -652,7 +647,7 @@ export function buildReport(slug) {
   const periods = figs.map((f) => String(f.period || '')).map((p) => (p.match(/(19|20)\d{2}/g) || [])).flat().map(Number).sort((a, b) => a - b);
   return {
     meta, sections, gaps, figs, bibliography, described,
-    dictionary: meta.letter === 'A' ? dictionary() : [],
+    dictionary: meta.letter === 'A' && !meta.county ? dictionary() : [],
     edition: registry.edition,
     date: dataDate(meta.inputs),
     referencePeriod: periods.length ? `${periods[0]} to ${periods[periods.length - 1]} (earliest and latest years in the figures shown)` : 'Not stated',

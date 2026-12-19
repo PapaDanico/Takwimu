@@ -21,7 +21,7 @@ const pages = (o) => `PDF p. ${o.pdf_page}${o.printed_page ? ` (printed p. ${o.p
 // number of values and years each one shows. This component only chooses which table is visible.
 // curatedBase: where the curated conflict register lives (Siaya: /data/#; another county: its own ledger page).
 // unclassed: the county's cases have no class yet (data/ledger-classes.json covers Siaya only).
-export default function LedgerView({ measures, tables, stats, cases, initial, curatedBase = '/data/#', unclassed = false }) {
+export default function LedgerView({ measures, tables, stats, cases, initial, curatedBase = '/datasets/#', unclassed = false }) {
   const uid = useId();
   const [m, setM] = useState(initial);
   const measure = measures.find((x) => x.key === m);

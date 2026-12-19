@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import OsrNote from '../../../../components/OsrNote';
 import PageHead from '../../../../components/PageHead';
 import TableWrap from '../../../../components/TableWrap';
 import { LineChart, ColumnChart } from '../../../../components/Charts';
@@ -89,6 +88,7 @@ export default function Insights() {
       </ul></nav>
 
       <StatStrip label="Key figures" items={kpis} />
+      <p className="src">Own-source revenue as the Controller of Budget prints it; the county and the Auditor-General count it differently: <Link href="/learn/#own-source-revenue">why the totals differ</Link>.</p>
 
       <section id="spending" className="card insight" aria-labelledby="spending-h">
         <p className="eyebrow">Insight 1</p>
@@ -125,7 +125,6 @@ export default function Insights() {
         <h2 id="gaps-h">What is missing</h2>
         <p className="lead">{hist.meta.gaps.length} gaps in the ten-year series are listed, with their reasons, once: see <Link href="/method/#known-gaps">known gaps</Link>. Nothing is filled or estimated.</p>
       </section>
-      <OsrNote />
     </main>
   );
 }

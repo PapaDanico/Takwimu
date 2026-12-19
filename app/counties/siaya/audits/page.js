@@ -1,5 +1,4 @@
 import { Provisional } from '../../../../components/ObsTable';
-import OsrNote from '../../../../components/OsrNote';
 import PageToc from '../../../../components/PageToc';
 import Reviewed from '../../../../components/Reviewed';
 import Link from 'next/link';
@@ -11,7 +10,7 @@ import AUD_DATA from '../../../../data/siaya-audits.json';
 import { pageMeta } from '../../../../lib/page-meta';
 
 export const metadata = pageMeta('/counties/siaya/audits/', {
-  title: 'Audit findings',
+  title: 'Siaya: audit opinions and findings',
   description: 'Auditor-General opinions and findings for the County Executive and the County Assembly of Siaya, FY 2013/14 to FY 2024/25: each opinion as printed, findings by category with report and page, and the matters later reports list as unresolved.',
 });
 
@@ -31,7 +30,7 @@ const entityYears = (entity) => years.filter((fy) => a.findings.some((f) => f.en
 export default function SiayaAudits() {
   return (
     <main id="main" className="wrap page">
-      <PageHead county={{ slug: 'siaya', name: 'Siaya' }} eyebrow="Audit" title="Audit findings"
+      <PageHead county={{ slug: 'siaya', name: 'Siaya' }} eyebrow="Audit" title="Audit opinions and findings"
         sub="What the Auditor-General reported on the accounts of the County Executive and the County Assembly of Siaya: the opinion for each year, the findings by category, and the matters later reports list as still unresolved."
         path="/counties/siaya/audits/" shareText="Siaya: Auditor-General audit findings" />
 
@@ -44,6 +43,7 @@ export default function SiayaAudits() {
           <li id="oag-unavailable"><b>The Auditor-General&rsquo;s website was unavailable on 21 Nov 2026</b> (oagkenya.go.ke returned &ldquo;Under Maintenance&rdquo;). The reports used here are the copies tabled in Parliament and held in the Parliament library; each link opens that copy.</li>
           <li>The County Executive and the County Assembly are audited separately and are shown separately. For FY 2013/14 the first audit covered the whole county government over 16 months.</li>
           <li>Opinions are quoted as printed. Titles of findings are short neutral summaries; amounts are as printed, with the report&rsquo;s own label, and are never added together.</li>
+          <li>Several findings concern own-source revenue (money the county raises itself); what it includes, and why publishers&rsquo; totals differ, is <Link href="/learn/#own-source-revenue">explained on Learn</Link>.</li>
         </ul>
       </section>
 
@@ -128,7 +128,6 @@ export default function SiayaAudits() {
         <ul className="how">{a.caveats.map((c) => <li key={c}>{c}</li>)}</ul>
         <p className="src">Sources: {a.documents.length} documents from the Parliament library, each linked beside its opinion and findings. Every finding is in the <Link href="/datasets/?q=siaya-audit-findings">dataset catalogue</Link> and in <a href="/data/siaya-audits.json">siaya-audits.json</a>. See also the <Link href="/counties/siaya/ledger/">fiscal reconciliation</Link> and the <Link href="/counties/siaya/">Siaya County hub</Link>.</p>
       </section>
-      <OsrNote />
     </main>
   );
 }

@@ -41,7 +41,7 @@ const srv = http.createServer((req, res) => {
   const bad = [];
   pg.on('console', (m) => { if (/content security policy|refused to/i.test(m.text())) bad.push(m.text()); });
   pg.on('pageerror', (e) => bad.push(String(e)));
-  for (const u of ['/', '/counties/', '/counties/siaya/', '/counties/siaya/analysis/', ...ANALYSIS_TOPICS.map((t) => AN(t.slug)), '/counties/siaya/insights/', '/counties/siaya/people/', '/counties/siaya/economy/', '/counties/siaya/governance/', '/counties/siaya/audits/', '/counties/siaya/ledger/', '/counties/siaya/sources/', '/counties/kisumu/', '/learn/', '/faq/', '/method/', '/data/', '/terms/', '/privacy/', '/datasets/', '/kenya/', '/compare/', '/stories/', '/stories/county-budget-absorption/', '/stories/population-and-towns/', '/stories/own-source-revenue/', '/reports/', '/reports/method/', ...REPORT_SLUGS.map((x) => `/reports/${x}/`)]) {
+  for (const u of ['/', '/counties/', '/counties/siaya/', '/counties/siaya/analysis/', ...ANALYSIS_TOPICS.map((t) => AN(t.slug)), '/counties/siaya/insights/', '/counties/siaya/people/', '/counties/siaya/economy/', '/counties/siaya/governance/', '/counties/siaya/audits/', '/counties/siaya/ledger/', '/counties/siaya/sources/', '/counties/kisumu/', '/learn/', '/faq/', '/method/', '/terms/', '/privacy/', '/datasets/', '/kenya/', '/compare/', '/stories/', '/stories/county-budget-absorption/', '/stories/population-and-towns/', '/stories/own-source-revenue/', '/reports/', ...REPORT_SLUGS.map((x) => `/reports/${x}/`)]) {
     const r = await pg.goto(base + u, { waitUntil: 'load' });
     check(r.status() === 200, `${u} loads`);
     check((await pg.locator('main h1').count()) === 1, `${u} has one h1`);
@@ -59,12 +59,23 @@ const srv = http.createServer((req, res) => {
   // analysis (one page per topic since design review P1-2; the eleven charts are unchanged): spending = share spent, unspent, A3, B1, B2, B4;
   // pending bills = pending (2), B5; revenue = A2; per person = A1 (the ten-year spending chart is on Insights only, D05); departments: latest budget; health: + survey results moved from /profile/; wards: + sub-county populations.
   const TOPICS = { health: 2 + 1 + 1, education: 2, agriculture: 2, wards: 1, climate: 0, 'analysis/spending': 6, 'analysis/pending-bills': 3, 'analysis/revenue': 1, 'analysis/per-person': 1, 'analysis/audit-findings': 0, departments: 1, projects: 1, programmes: 1 };
+  for (const hub of ['/counties/siaya/', '/counties/kisumu/', '/method/']) {
+    await pg.goto(base + hub, { waitUntil: 'load' });
+    const rc = pg.locator('main .provisional .review-counts');
+    check(await rc.count() === 1 && /Editorial review of [\d,]+ values?: \d[\d,]* approved, [\d,]+ pending, \d[\d,]* rejected/.test(await rc.first().innerText()), `${hub}: shows the review counts once`);
+    // One hub template (owner review item 9, R26): every county hub lists its pages by the same themes.
+    // One hub body (owner review R27): a registry county hub follows Siaya's order, with no repeated page list.
+    if (hub === '/counties/kisumu/') { const h = await pg.locator('main h2[id]').allInnerTexts();
+      check(/^Where Kisumu is$/.test(h[0]) && h[1] === 'Key figures' && h.indexOf('Audit opinions') > h.indexOf('Key figures') && h.indexOf('Years held') > h.indexOf('Audit opinions') && !h.includes('What is published') && !h.includes('How to read these pages'), `${hub}: hub body in Siaya's order (where, key figures, pending bills, audit, years held), no repeated page list`); }
+    if (hub !== '/method/') check(await pg.locator('main nav.hub-groups').count() === 1 && await pg.locator('main nav.hub-groups h2', { hasText: 'Money' }).count() === 1 && await pg.locator('main nav.hub-groups h2', { hasText: 'Evidence' }).count() === 1, `${hub}: pages grouped by theme (Money ... Evidence), one template`);
+  }
   for (const [slug, charts] of Object.entries(TOPICS)) {
     const u = `/counties/siaya/${slug}/`;
     const r = await pg.goto(base + u, { waitUntil: 'load' });
     check(r.status() === 200 && (await pg.locator('main h1').count()) === 1, `${u} loads with one h1`);
     check(/Provisional: awaiting editorial review/i.test(await pg.locator('main .provisional').first().innerText()), `${u}: labelled "Provisional: awaiting editorial review"`);
-    if (slug !== 'wards') check(/Editorial review of [\d,]+ values?: \d[\d,]* approved, [\d,]+ pending, \d[\d,]* rejected/.test(await pg.locator('main .provisional .review-counts').first().innerText()), `${u}: shows review counts (approved, pending, rejected)`);
+    // Review counts are printed once, on the hub and /method/ (owner review, 28 Nov 2026); topic pages keep the label.
+    check(await pg.locator('main .provisional .review-counts').count() === 0, `${u}: review counts are left to the hub (label only)`);
     check(REVIEW_APPROVED > 0 || await pg.locator('main [data-review="approved"]').count() === 0, `${u}: no "Approved" tag without an approved review record`);
     const figs = pg.locator('main figure.chart');
     const n = await figs.count();
@@ -142,7 +153,7 @@ const srv = http.createServer((req, res) => {
     check(await pg.locator('main a[href="/counties/siaya/wards/"]').count() >= 1, 'analysis: climate finance links to the ward map');
     await pg.goto(base + AN('revenue'), { waitUntil: 'load' });
     // Sweep D24: own-source revenue composition, Siaya by document and all 47 counties, linked to the OSR dispute case.
-    check(await pg.locator('#osr-parts tbody tr').count() === anJson.records.filter((r) => r.family === 'A8' && r.status === 'value' && r.calc.op === 'ratio_pct').length && /388\.63/.test(await pg.locator('#osr-parts').innerText()) && await pg.locator('#osr-dispute-parts a[href="/data/#osr-2024-25-county-statement"]').count() === 1, 'analysis: OSR composition table (FIF 388.63 for FY 2023/24) and the dispute explained part by part');
+    check(await pg.locator('#osr-parts tbody tr').count() === anJson.records.filter((r) => r.family === 'A8' && r.status === 'value' && r.calc.op === 'ratio_pct').length && /388\.63/.test(await pg.locator('#osr-parts').innerText()) && await pg.locator('#osr-dispute-parts a[href="/datasets/#osr-2024-25-county-statement"]').count() === 1, 'analysis: OSR composition table (FIF 388.63 for FY 2023/24) and the dispute explained part by part');
     // Project register: eight-state legend, reported beside audit-found, one verified project, filters, finding links.
     const pJson = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'siaya-projects.json'), 'utf8'));
     await pg.goto(base + '/counties/siaya/projects/', { waitUntil: 'load' });
@@ -425,8 +436,8 @@ const srv = http.createServer((req, res) => {
   await pg.goto(base + '/method/', { waitUntil: 'load' });
   const gapText = await pg.locator('#known-gaps').innerText();
   check(['FinAccess', 'Uwezo', 'NG-CDF', 'KNBS 2019 census'].every((g) => new RegExp(`Known gap: [^\\n]*${g}[^\\n]*\\n+[^\\n]*Retry quarterly`).test(gapText)), 'Method lists FinAccess, Uwezo, NG-CDF and KNBS census as known gaps, each with a reason and "Retry quarterly"');
-  await pg.goto(base + '/data/', { waitUntil: 'load' });
-  check(!/Known gap:/.test(await pg.locator('main').innerText()) && await pg.locator('main a[href="/method/#known-gaps"]').count() >= 1, 'Data page links the known gaps instead of repeating them');
+  await pg.goto(base + '/datasets/', { waitUntil: 'load' });
+  check(!/Known gap:/.test(await pg.locator('main').innerText()) && await pg.locator('main a[href="/method/#known-gaps"]').count() >= 1, 'Datasets page (with the folded Siaya series) links the known gaps instead of repeating them');
   const csv = await pg.request.get(base + '/data/history.csv');
   check(csv.ok() && (await csv.text()).startsWith('"indicator"'), 'history.csv served with header');
   const conf = await (await pg.request.get(base + '/data/conflicts.json')).json();

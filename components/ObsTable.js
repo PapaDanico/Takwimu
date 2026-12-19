@@ -96,12 +96,14 @@ export function ReviewCounts({ dataset }) {
   return <small className="review-counts" data-review-counts={[].concat(dataset).join(' ')}> {countsSentence(c)}</small>;
 }
 export const REVIEW_HREF = '/method/#review';
-export function Provisional({ dataset, lead = null }) {
+// The full review counts are printed once per county, on its hub, and on /method/ (owner review, 28 Nov 2026):
+// pass `full` there. Every other page keeps the label and links to the explanation.
+export function Provisional({ dataset, lead = null, full = false }) {
   const c = dataset ? countsOf(dataset) : null;
   return (
     <p className="provisional">
       {lead}{isProvisional(c) ? <span className="tag warn">Provisional: awaiting editorial review</span> : null}
-      {dataset ? <ReviewCounts dataset={dataset} /> : null} <a href={REVIEW_HREF}>What this means</a>
+      {dataset && full ? <ReviewCounts dataset={dataset} /> : null} <a href={REVIEW_HREF}>What this means</a>
     </p>
   );
 }

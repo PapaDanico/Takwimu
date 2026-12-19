@@ -48,10 +48,13 @@ const asData = (v) => (typeof v === 'object' && v !== null ? JSON.stringify(v) :
 // funder, and must not also occur in the project or audit files; and no figure may read a contractor field.
 const COMPANY = /\b[A-Z][A-Za-z&]+(?: (?:[A-Z][A-Za-z&]+|and|of|&))* (?:Limited|Ltd\.?|PLC|Company|Corporation)\b/g;
 const progs = data('siaya-programmes.json').programmes;
-const namedOrgs = progs.flatMap((p) => [p.implementing_organisation, p.funder]).filter((x) => typeof x === 'string').join('\n');
+// Named organisations a report may print: programme implementers and funders (Siaya), and the separately audited
+// public entities of each registry county (e.g. a county-owned water company), as its audits file names them.
+const countyEntities = (() => { const reg = require('../lib/county-registry'); return reg.ON_PAGES.filter((s) => reg.has(s, 'audits')).flatMap((s) => Object.values(reg.load(s, 'audits').meta.entities || {})); })();
+const namedOrgs = [...progs.flatMap((p) => [p.implementing_organisation, p.funder]), ...countyEntities].filter((x) => typeof x === 'string').join('\n');
 const projAudText = ['siaya-projects.json', 'siaya-audits.json'].map((f) => fs.readFileSync(path.join(root, 'data', f), 'utf8')).join('\n');
 const companyLeaks = (text) => [...new Set(text.replace(/\s+/g, ' ').match(COMPANY) || [])]
-  .filter((m) => !namedOrgs.split('\n').some((o) => o.includes(m) || m.includes(o.trim()) && o.trim().length > 6) || projAudText.includes(m));
+  .filter((m) => { const n = (x) => x.replace(/\bLtd\.?/g, 'Limited'); return !namedOrgs.split('\n').some((o) => n(o).includes(n(m)) || n(m).includes(n(o).trim()) && o.trim().length > 6) || projAudText.includes(m); });
 // The check is not vacuous: it must catch a made-up contractor and pass a named implementer.
 if (!companyLeaks('works by Acme Builders Limited were certified').length) { console.error('test-reports: company-name pattern no longer matches a sample contractor'); process.exit(1); }
 const CONTRACTOR_FIELD = /contract(or)?(_|\/|$)/i;
@@ -220,13 +223,16 @@ srv.listen(0, async () => {
     // The fiscal brief (owner, 27 Nov 2026): two or three A4 pages, each a whole section page, nothing wider than the
     // printed column or clipped (scripts/lib/brief-check.js, the checks scripts/make-brief-pdf.js runs after printing).
     {
-      const { layoutProblems, pdfProblems, ROUTE } = require('./lib/brief-check');
-      const bp = await browser.newPage();
-      const layout = await layoutProblems(bp, `http://localhost:${srv.address().port}${ROUTE}`);
-      await bp.close();
-      const b = pdfProblems(path.join(root, 'public', 'reports', 'siaya-fiscal-brief.pdf'), dist);
-      [...layout, ...b.problems].forEach((m) => fail('siaya-fiscal-brief', m));
-      summary.push(`brief siaya-fiscal-brief: ${b.pages} pages (2 to 3 allowed), A4, ${layout.length ? 'layout problems' : 'no overflow or clipping in print layout'}`);
+      const { layoutProblems, pdfProblems, BRIEFS } = require('./lib/brief-check');
+      for (const [county, B] of Object.entries(BRIEFS)) {
+        const name = `${county}-fiscal-brief`;
+        const bp = await browser.newPage();
+        const layout = await layoutProblems(bp, `http://localhost:${srv.address().port}${B.route}`);
+        await bp.close();
+        const b = pdfProblems(path.join(root, B.pdf), dist, B);
+        [...layout, ...b.problems].forEach((m) => fail(name, m));
+        summary.push(`brief ${name}: ${b.pages} pages (2 to 3 allowed), A4, ${layout.length ? 'layout problems' : 'no overflow or clipping in print layout'}`);
+      }
     }
   } finally {
     await browser.close();

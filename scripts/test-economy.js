@@ -6,8 +6,10 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.join(__dirname, '..');
-const data = JSON.parse(fs.readFileSync(path.join(root, 'data', 'siaya-economy.json'), 'utf8'));
-const schema = JSON.parse(fs.readFileSync(path.join(root, 'schemas', 'siaya-economy.schema.json'), 'utf8'));
+// Optional argument: another county's file in the same format (e.g. data/counties/kisumu/gcp.json).
+const file = process.argv[2] ? path.resolve(root, process.argv[2]) : path.join(root, 'data', 'siaya-economy.json');
+const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+const schema = JSON.parse(fs.readFileSync(path.join(root, 'schemas', process.argv[2] ? 'county-gcp.schema.json' : 'siaya-economy.schema.json'), 'utf8'));
 const errors = [];
 const fail = (m) => errors.push(m);
 let checks = 0;
@@ -41,7 +43,7 @@ function checkSchema(s, value, where, out) {
   }
 }
 const schemaErrors = [];
-checkSchema(schema, data, 'siaya-economy', schemaErrors);
+checkSchema(schema, data, path.basename(file, '.json'), schemaErrors);
 schemaErrors.forEach((m) => fail(`schema ${m}`));
 checks += 1;
 
