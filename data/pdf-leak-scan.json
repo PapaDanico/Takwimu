@@ -2,23 +2,5 @@
  "meta": {
   "rule": "PDFs in dist/ scanned clean with pdftotext against each county's held-record sentinels (scripts/test-unpublished-counties.js --record-pdfs). A build host without pdftotext accepts a PDF only when its SHA-256 is listed here under the same sentinels_sha256; anything else fails the build. The local gates check that this file is current."
  },
- "scans": {
-  "kisumu": {
-   "sentinels_sha256": "5ecda1bce23af63a80f23bd301cae3b3d2a9604eaf2312ec35d9c76b90e8cb80",
-   "pdfs": {
-    "briefs/siaya-fiscal-brief.pdf": "f08a9b173b20792028969382bb747bf63a8d7b8930767409cf887f5c2b3899d4",
-    "reports/kisumu-development-opportunities.pdf": "563b995fa3e37612f92295cb6400ccc79f863ea1d9247e65dc5ff773385db21c",
-    "reports/kisumu-evidence-compendium.pdf": "72e5455b9fc50a30409c49a2d7359981070361c8b15bbdd89625c3f0812d9d86",
-    "reports/kisumu-fiscal-accountability.pdf": "3db07c208afc1c3c63155a5b9acf50f38eeb26fd18dedc37aa192a338ff4b89f",
-    "reports/kisumu-fiscal-brief.pdf": "bc549619edf55f59f6f68e9954f99260b5f9ea21b56041ff49a8a27d61f2b2cb",
-    "reports/kisumu-health-community-services.pdf": "93087f4d54b19a4f075a34c94979c0053120473ecff3292f35a9ea28215bb795",
-    "reports/siaya-development-opportunities.pdf": "eee6d1039ae3c482ad3cbee0638ad33a16d46801d8d4a6e84bc91a4e2d21f2c4",
-    "reports/siaya-evidence-compendium.pdf": "18f9bd2daa96f78205dba5b94664991697803468e1e7d7ed1c84b6533db15ee4",
-    "reports/siaya-fiscal-accountability.pdf": "77594608784e3cd669e75ec4ccf334f767d7a5a598ad07b7bf8b84e57edf56a9",
-    "reports/siaya-fiscal-brief.pdf": "f08a9b173b20792028969382bb747bf63a8d7b8930767409cf887f5c2b3899d4",
-    "reports/siaya-health-community-services.pdf": "282809f202a25c8e18c7289f8c2133416ec04e55ebc496fcc33f146138e03b87",
-    "reports/siaya-programme-atlas.pdf": "d0bb39d86fca8b6c06407cd4645ef43f617685c9eb770b93a02f6f6e5ba0f3a9"
-   }
-  }
- }
+ "scans": {}
 }
