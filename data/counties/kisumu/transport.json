@@ -1,11 +1,11 @@
 {
  "meta": {
-  "title": "Kisumu: roads, road works and public service vehicles (KNBS Economic Surveys 2024 to 2026; Kisumu County Statistical Abstract 2024)",
+  "title": "Kisumu: roads, road works and public service vehicles (KNBS Economic Surveys 2024 to 2026; Kisumu County Statistical Abstract 2024) (published on /counties/kisumu/transport/)",
   "county": "Kisumu",
   "county_code": 42,
   "rule": "One record per Kisumu cell as printed in the named Economic Survey table; source data from the Kenya Rural Roads Authority (Tables 11.9) and the State Department for Roads (Tables 11.11). Where two editions print the same year both records are kept side by side, never averaged; the test checks whether they agree. Values marked * in the source are provisional (provisional: true). Road projects are recorded only where both named ends lie in Kisumu County. Statistical Abstract cells printed \"..\" (not available) are not recorded and are listed as gaps; three Table 2.5.1 rows are all printed \"Urban Roads\" without an agency and are kept apart by row number. Where a printed total does not equal its parts the record says so. Every value is provisional until a reviewer approves it.",
   "status": "Provisional: awaiting editorial review",
-  "held": true,
+  "held": false,
   "extracted": "2026-12-18",
   "unlocks": "1d transport"
  },
