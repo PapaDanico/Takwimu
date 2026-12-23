@@ -17,6 +17,7 @@ export function generateMetadata({ params }) {
 }
 
 const yr = (p) => p.replace('FY ', '');
+const ACCRUAL = [['accrual_transfers_from_board', 'Transfers from the Board'], ['accrual_total_revenue', 'Total revenue'], ['accrual_total_expenses', 'Total expenses'], ['accrual_surplus_deficit', 'Surplus or (deficit)']];
 const ksh = (o) => o.value_as_printed;
 
 // One printed value with its record key; a withheld or doubtful record says so instead of a number.
@@ -83,7 +84,7 @@ export default function CountyNgcdf({ params }) {
             <table className="data">
               <caption className="sr-only">{c} constituency NG-CDF Statement of Receipts and Payments by fiscal year, Kenya shillings as printed; where the next report prints the same year it is shown below</caption>
               <thead><tr><th scope="col">Line (KSh)</th>{P.map((p) => <th key={p} scope="col">{yr(p)}</th>)}</tr></thead>
-              <tbody>{Object.entries(n.indicators).map(([k, v]) => (
+              <tbody>{Object.entries(n.indicators).filter(([k]) => !k.startsWith('accrual_')).map(([k, v]) => (
                 <tr key={k}><th scope="row">{v.label}</th>{P.map((p) => <Cell key={p} c={n.cell[`${c}|${k}|${p}`]} />)}</tr>
               ))}</tbody>
             </table>
@@ -108,16 +109,19 @@ export default function CountyNgcdf({ params }) {
 
       <section className="card" aria-labelledby="ng-accrual">
         <h2 id="ng-accrual">Accrual statements from FY 2024/25</h2>
-        <p className="lead">From FY 2024/25 the reports present accrual-basis statements (financial performance and cash flows) instead of a Statement of Receipts and Payments, with no prior-year column. They measure on a different basis, so they are kept as a separate series and never joined to the cash-basis tables above.</p>
-        {n.accrual.length ? (
-          <TableWrap label={`${m.name} NG-CDF accrual-basis statements`}>
+        <p className="lead">From FY 2024/25 the reports present accrual-basis statements (financial performance and cash flows) instead of a Statement of Receipts and Payments, with no prior-year column. Revenue and expenses are counted when earned or incurred, not when cash moves, so these figures are not comparable with receipts and payments. They are kept as a separate series and never joined to the cash-basis tables above.</p>
+        {n.accrual.length ? (<>
+          <TableWrap label={`${m.name} NG-CDF accrual-basis statements, ${n.accrualPeriods.join(', ')}`}>
             <table className="data">
-              <caption className="sr-only">{m.name} NG-CDF accrual-basis statement lines by constituency, Kenya shillings as printed</caption>
-              <thead><tr><th scope="col">Constituency</th><th scope="col">Year</th><th scope="col">Statement and line</th><th scope="col">KSh, as printed</th></tr></thead>
-              <tbody>{n.accrual.map((o) => <tr key={o.id}><th scope="row">{o.constituency}</th><td>{o.period}</td><td>{o.row}</td><td><Val o={o} /></td></tr>)}</tbody>
+              <caption className="sr-only">{m.name} NG-CDF accrual-basis Statement of Financial Performance by constituency, {n.accrualPeriods.join(', ')}, Kenya shillings as printed</caption>
+              <thead><tr><th scope="col">Constituency</th>{ACCRUAL.map(([k, h]) => <th key={k} scope="col">{h}</th>)}</tr></thead>
+              <tbody>{n.constituencies.map((c) => (
+                <tr key={c}><th scope="row">{c}</th>{ACCRUAL.map(([k]) => { const o = n.accrual.find((x) => x.constituency === c && x.indicator === k); return <td key={k}>{o ? <Val o={o} /> : <span className="muted">Not printed</span>}</td>; })}</tr>
+              ))}</tbody>
             </table>
           </TableWrap>
-        ) : (
+          <p className="src">Source: Office of the Auditor-General, FY 2024/25 reports, Statement of Financial Performance (IPSAS accrual basis); report and page for each constituency under <a href="#ng-src">reports read</a>. Kisumu East&rsquo;s column heading is printed as the template text &ldquo;Insert Current FY&rdquo;; the statement title gives the year.</p>
+        </>) : (
           <ul className="how">{accrualGaps.map((g) => <li key={g.item}><b>{g.item}</b> ({g.status}): {g.reason}</li>)}</ul>
         )}
       </section>
