@@ -44,3 +44,12 @@ After a PDF-affecting change: reprint the PDFs (`make-reports-pdf.js` and `make-
 - 28.6 as above.
 - Homa Bay (043) stays draft until the evidence session has a reviewable set.
 - Evidence is collecting KISIP/KUSP (held); no merge is expected from it soon.
+
+## Decisions after 28.6 (coordinator, 23 Dec)
+- Ratchet payload budget approved (`data/payload-budget.json`; `check-payload.js --record` only lowers).
+- 28.7 (after evidence's next merge):
+  - Raw abstract or ledger tables over about 300 cells show an inline summary (totals, years, source and page) plus a `<details>` "Full table".
+  - The full table is a static HTML fragment in the same route folder (for example `table-<id>.html`): noindex, not in the sitemap, and covered by the leak and data-obs scans. Without JS it is a plain link to the same fragment.
+  - After that, lower each ratchet record.
+  - Chart table views stay inline.
+- Lighthouse home-page accessibility 98 (from 100): parked. axe is clean; its incompletes are pre-existing gradient contrast items.
