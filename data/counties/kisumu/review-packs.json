@@ -5,14 +5,14 @@
   "generated_by": "scripts/review-packs.js",
   "scope": "Every value in data/counties/kisumu/ (fiscal ledger, audit opinions, population); the county's rows of data/counties-cob.json are reused inside its ledger.",
   "counts": {
-   "total": 10095,
+   "total": 10123,
    "approved": 0,
-   "pending": 10095,
+   "pending": 10123,
    "disputed": 74,
    "rejected": 0,
    "needs_page_check": 6545
   },
-  "total": 10095
+  "total": 10123
  },
  "entries": [
   {
@@ -149144,6 +149144,1378 @@
     "source_sha256": "092198451f9e94d3ab4e52c3cd1dfce08891e11e421fe32643386bd3be07805d",
     "pages_checked": [
      33
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-ke-fy2025-2025-accrual-transfers-from-board",
+   "label": "Accrual basis: transfers from the NG-CDF Board (not comparable to receipts), Kisumu East, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179441954,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu East constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KE-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu East Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/539863de-abeb-40b9-a58a-1673d58a443c",
+     "sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c"
+    }
+   ],
+   "pdf_page": 51,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,441,954",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column. The column heading is printed as \"Insert Current FY\" (template text left in the report); the statement title gives the year.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "179,441,954",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-ke-fy2025-2025-accrual-transfers-from-board"
+    ],
+    "source_document_id": "OAG-NGCDF-KE-FY2025",
+    "source_sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c",
+    "pages_checked": [
+     51
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-ke-fy2025-2025-accrual-total-revenue",
+   "label": "Accrual basis: total revenue (not comparable to receipts), Kisumu East, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179441954,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu East constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KE-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu East Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/539863de-abeb-40b9-a58a-1673d58a443c",
+     "sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c"
+    }
+   ],
+   "pdf_page": 51,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,441,954",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column. The column heading is printed as \"Insert Current FY\" (template text left in the report); the statement title gives the year.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "179,441,954",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-ke-fy2025-2025-accrual-total-revenue"
+    ],
+    "source_document_id": "OAG-NGCDF-KE-FY2025",
+    "source_sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c",
+    "pages_checked": [
+     51
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-ke-fy2025-2025-accrual-total-expenses",
+   "label": "Accrual basis: total expenses (not comparable to payments), Kisumu East, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 188355638,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu East constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KE-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu East Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/539863de-abeb-40b9-a58a-1673d58a443c",
+     "sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c"
+    }
+   ],
+   "pdf_page": 51,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "188,355,638",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column. The column heading is printed as \"Insert Current FY\" (template text left in the report); the statement title gives the year.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "188,355,638",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-ke-fy2025-2025-accrual-total-expenses"
+    ],
+    "source_document_id": "OAG-NGCDF-KE-FY2025",
+    "source_sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c",
+    "pages_checked": [
+     51
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-ke-fy2025-2025-accrual-surplus-deficit",
+   "label": "Accrual basis: surplus or (deficit) (not comparable to the cash surplus), Kisumu East, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": -8913684,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu East constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KE-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu East Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/539863de-abeb-40b9-a58a-1673d58a443c",
+     "sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c"
+    }
+   ],
+   "pdf_page": 51,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "(8,913,684)",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column. The column heading is printed as \"Insert Current FY\" (template text left in the report); the statement title gives the year.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "8,913,684",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-ke-fy2025-2025-accrual-surplus-deficit"
+    ],
+    "source_document_id": "OAG-NGCDF-KE-FY2025",
+    "source_sha256": "ae803a2611f1a6539757a51e743cc7a1c98ebac56fceca53bb3827c0a6f5fb1c",
+    "pages_checked": [
+     51
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kw-fy2025-2025-accrual-transfers-from-board",
+   "label": "Accrual basis: transfers from the NG-CDF Board (not comparable to receipts), Kisumu West, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179441954,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu West constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KW-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu West Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0466d0c3-4103-4133-a42c-cae46549e987",
+     "sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b"
+    }
+   ],
+   "pdf_page": 65,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,441,954",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "179,441,954",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kw-fy2025-2025-accrual-transfers-from-board"
+    ],
+    "source_document_id": "OAG-NGCDF-KW-FY2025",
+    "source_sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b",
+    "pages_checked": [
+     65
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kw-fy2025-2025-accrual-total-revenue",
+   "label": "Accrual basis: total revenue (not comparable to receipts), Kisumu West, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179441954,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu West constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KW-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu West Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0466d0c3-4103-4133-a42c-cae46549e987",
+     "sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b"
+    }
+   ],
+   "pdf_page": 65,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,441,954",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "179,441,954",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kw-fy2025-2025-accrual-total-revenue"
+    ],
+    "source_document_id": "OAG-NGCDF-KW-FY2025",
+    "source_sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b",
+    "pages_checked": [
+     65
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kw-fy2025-2025-accrual-total-expenses",
+   "label": "Accrual basis: total expenses (not comparable to payments), Kisumu West, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 176929153,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu West constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KW-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu West Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0466d0c3-4103-4133-a42c-cae46549e987",
+     "sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b"
+    }
+   ],
+   "pdf_page": 65,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "176,929,153",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "176,929,153",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kw-fy2025-2025-accrual-total-expenses"
+    ],
+    "source_document_id": "OAG-NGCDF-KW-FY2025",
+    "source_sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b",
+    "pages_checked": [
+     65
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kw-fy2025-2025-accrual-surplus-deficit",
+   "label": "Accrual basis: surplus or (deficit) (not comparable to the cash surplus), Kisumu West, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 2512802,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu West constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KW-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu West Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0466d0c3-4103-4133-a42c-cae46549e987",
+     "sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b"
+    }
+   ],
+   "pdf_page": 65,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "2,512,802",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "2,512,802",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kw-fy2025-2025-accrual-surplus-deficit"
+    ],
+    "source_document_id": "OAG-NGCDF-KW-FY2025",
+    "source_sha256": "3595689b2d1a96fd177038578324289cb5ed330d9516dceefbb0a08a35ff329b",
+    "pages_checked": [
+     65
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kc-fy2025-2025-accrual-transfers-from-board",
+   "label": "Accrual basis: transfers from the NG-CDF Board (not comparable to receipts), Kisumu Central, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 188414052,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu Central constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KC-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu Central Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3faea50b-7b4b-4c30-8275-f2caeb965fca",
+     "sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e"
+    }
+   ],
+   "pdf_page": 64,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "188,414,052",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "188,414,052",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kc-fy2025-2025-accrual-transfers-from-board"
+    ],
+    "source_document_id": "OAG-NGCDF-KC-FY2025",
+    "source_sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e",
+    "pages_checked": [
+     64
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kc-fy2025-2025-accrual-total-revenue",
+   "label": "Accrual basis: total revenue (not comparable to receipts), Kisumu Central, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 188414052,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu Central constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KC-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu Central Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3faea50b-7b4b-4c30-8275-f2caeb965fca",
+     "sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e"
+    }
+   ],
+   "pdf_page": 64,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "188,414,052",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "188,414,052",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kc-fy2025-2025-accrual-total-revenue"
+    ],
+    "source_document_id": "OAG-NGCDF-KC-FY2025",
+    "source_sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e",
+    "pages_checked": [
+     64
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kc-fy2025-2025-accrual-total-expenses",
+   "label": "Accrual basis: total expenses (not comparable to payments), Kisumu Central, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 198057487,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu Central constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KC-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu Central Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3faea50b-7b4b-4c30-8275-f2caeb965fca",
+     "sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e"
+    }
+   ],
+   "pdf_page": 64,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "198,057,487",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "198,057,487",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kc-fy2025-2025-accrual-total-expenses"
+    ],
+    "source_document_id": "OAG-NGCDF-KC-FY2025",
+    "source_sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e",
+    "pages_checked": [
+     64
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-kc-fy2025-2025-accrual-surplus-deficit",
+   "label": "Accrual basis: surplus or (deficit) (not comparable to the cash surplus), Kisumu Central, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": -9643435,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Kisumu Central constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-KC-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Kisumu Central Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3faea50b-7b4b-4c30-8275-f2caeb965fca",
+     "sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e"
+    }
+   ],
+   "pdf_page": 64,
+   "printed_page": null,
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "(9,643,435)",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "9,643,435",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-kc-fy2025-2025-accrual-surplus-deficit"
+    ],
+    "source_document_id": "OAG-NGCDF-KC-FY2025",
+    "source_sha256": "b10ce6ca4ab093092ae2b59eb25f3b36ffe65406b45ba93e14b0ee976b0c367e",
+    "pages_checked": [
+     64
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-seme-fy2025-2025-accrual-transfers-from-board",
+   "label": "Accrual basis: transfers from the NG-CDF Board (not comparable to receipts), Seme, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 170469857,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Seme constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-SEME-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund Seme Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0f6e4fbc-e4fe-4c4b-9d83-a7c54171a7e7",
+     "sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f"
+    }
+   ],
+   "pdf_page": 56,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "170,469,857",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "170,469,857",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-seme-fy2025-2025-accrual-transfers-from-board"
+    ],
+    "source_document_id": "OAG-NGCDF-SEME-FY2025",
+    "source_sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f",
+    "pages_checked": [
+     56
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-seme-fy2025-2025-accrual-total-revenue",
+   "label": "Accrual basis: total revenue (not comparable to receipts), Seme, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 170498399,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Seme constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-SEME-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund Seme Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0f6e4fbc-e4fe-4c4b-9d83-a7c54171a7e7",
+     "sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f"
+    }
+   ],
+   "pdf_page": 56,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "170,498,399",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "170,498,399",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-seme-fy2025-2025-accrual-total-revenue"
+    ],
+    "source_document_id": "OAG-NGCDF-SEME-FY2025",
+    "source_sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f",
+    "pages_checked": [
+     56
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-seme-fy2025-2025-accrual-total-expenses",
+   "label": "Accrual basis: total expenses (not comparable to payments), Seme, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 182538657,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Seme constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-SEME-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund Seme Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0f6e4fbc-e4fe-4c4b-9d83-a7c54171a7e7",
+     "sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f"
+    }
+   ],
+   "pdf_page": 56,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "182,538,657",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "182,538,657",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-seme-fy2025-2025-accrual-total-expenses"
+    ],
+    "source_document_id": "OAG-NGCDF-SEME-FY2025",
+    "source_sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f",
+    "pages_checked": [
+     56
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-seme-fy2025-2025-accrual-surplus-deficit",
+   "label": "Accrual basis: surplus or (deficit) (not comparable to the cash surplus), Seme, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": -12040258,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Seme constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-SEME-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund Seme Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/0f6e4fbc-e4fe-4c4b-9d83-a7c54171a7e7",
+     "sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f"
+    }
+   ],
+   "pdf_page": 56,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "(12,040,258)",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "12,040,258",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-seme-fy2025-2025-accrual-surplus-deficit"
+    ],
+    "source_document_id": "OAG-NGCDF-SEME-FY2025",
+    "source_sha256": "436271d1bbd655bc69adaa1bcc846f401ec8517de2c3e420fdc410bfd305645f",
+    "pages_checked": [
+     56
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyando-fy2025-2025-accrual-transfers-from-board",
+   "label": "Accrual basis: transfers from the NG-CDF Board (not comparable to receipts), Nyando, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179501953,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyando constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYANDO-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Nyando Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3f045c5b-0735-45a3-b7bd-8dfe4a2a604c",
+     "sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,501,953",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "179,501,953",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyando-fy2025-2025-accrual-transfers-from-board"
+    ],
+    "source_document_id": "OAG-NGCDF-NYANDO-FY2025",
+    "source_sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyando-fy2025-2025-accrual-total-revenue",
+   "label": "Accrual basis: total revenue (not comparable to receipts), Nyando, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179501953,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyando constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYANDO-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Nyando Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3f045c5b-0735-45a3-b7bd-8dfe4a2a604c",
+     "sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,501,953",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "179,501,953",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyando-fy2025-2025-accrual-total-revenue"
+    ],
+    "source_document_id": "OAG-NGCDF-NYANDO-FY2025",
+    "source_sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyando-fy2025-2025-accrual-total-expenses",
+   "label": "Accrual basis: total expenses (not comparable to payments), Nyando, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 183718084,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyando constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYANDO-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Nyando Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3f045c5b-0735-45a3-b7bd-8dfe4a2a604c",
+     "sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "183,718,084",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "183,718,084",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyando-fy2025-2025-accrual-total-expenses"
+    ],
+    "source_document_id": "OAG-NGCDF-NYANDO-FY2025",
+    "source_sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyando-fy2025-2025-accrual-surplus-deficit",
+   "label": "Accrual basis: surplus or (deficit) (not comparable to the cash surplus), Nyando, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": -4216131,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyando constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYANDO-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund- Nyando Constituency For the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/3f045c5b-0735-45a3-b7bd-8dfe4a2a604c",
+     "sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa"
+    }
+   ],
+   "pdf_page": 44,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "(4,216,131)",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "4,216,131",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyando-fy2025-2025-accrual-surplus-deficit"
+    ],
+    "source_document_id": "OAG-NGCDF-NYANDO-FY2025",
+    "source_sha256": "ca6c03bd51edb92ad3a931b603cee79fa3ea12baae103bdcb1726ba6e26cacfa",
+    "pages_checked": [
+     44
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-transfers-from-board",
+   "label": "Accrual basis: transfers from the NG-CDF Board (not comparable to receipts), Muhoroni, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179441954,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Muhoroni constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-MUHORONI-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Muhoroni Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/ff06b77a-7d25-4a88-85ce-bbf480541fa9",
+     "sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,441,954",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "179,441,954",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-transfers-from-board"
+    ],
+    "source_document_id": "OAG-NGCDF-MUHORONI-FY2025",
+    "source_sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-total-revenue",
+   "label": "Accrual basis: total revenue (not comparable to receipts), Muhoroni, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179441954,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Muhoroni constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-MUHORONI-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Muhoroni Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/ff06b77a-7d25-4a88-85ce-bbf480541fa9",
+     "sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,441,954",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm6",
+    "matched": "179,441,954",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-total-revenue"
+    ],
+    "source_document_id": "OAG-NGCDF-MUHORONI-FY2025",
+    "source_sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-total-expenses",
+   "label": "Accrual basis: total expenses (not comparable to payments), Muhoroni, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 207466542,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Muhoroni constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-MUHORONI-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Muhoroni Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/ff06b77a-7d25-4a88-85ce-bbf480541fa9",
+     "sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "207,466,542",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "207,466,542",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-total-expenses"
+    ],
+    "source_document_id": "OAG-NGCDF-MUHORONI-FY2025",
+    "source_sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-surplus-deficit",
+   "label": "Accrual basis: surplus or (deficit) (not comparable to the cash surplus), Muhoroni, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": -28024587,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Muhoroni constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-MUHORONI-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Muhoroni Constituency for the Year Ended 30 June 2025",
+     "url": "https://libraryir.parliament.go.ke/items/ff06b77a-7d25-4a88-85ce-bbf480541fa9",
+     "sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "(28,024,587)",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "28,024,587",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-muhoroni-fy2025-2025-accrual-surplus-deficit"
+    ],
+    "source_document_id": "OAG-NGCDF-MUHORONI-FY2025",
+    "source_sha256": "8150a25d11156cc059d7afebeb3d476622faaeac3b9cb5c7ae91649551a7b51e",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyakach-fy2025-2025-accrual-transfers-from-board",
+   "label": "Accrual basis: transfers from the NG-CDF Board (not comparable to receipts), Nyakach, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179629954,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyakach constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYAKACH-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Nyakach Constituency for the Year Ended 30 June,2025",
+     "url": "https://libraryir.parliament.go.ke/items/b9b6ef65-e69f-4c71-98cd-2a56e500973d",
+     "sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,629,954",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "179,629,954",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyakach-fy2025-2025-accrual-transfers-from-board"
+    ],
+    "source_document_id": "OAG-NGCDF-NYAKACH-FY2025",
+    "source_sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyakach-fy2025-2025-accrual-total-revenue",
+   "label": "Accrual basis: total revenue (not comparable to receipts), Nyakach, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 179638454,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyakach constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYAKACH-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Nyakach Constituency for the Year Ended 30 June,2025",
+     "url": "https://libraryir.parliament.go.ke/items/b9b6ef65-e69f-4c71-98cd-2a56e500973d",
+     "sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "179,638,454",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "179,638,454",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyakach-fy2025-2025-accrual-total-revenue"
+    ],
+    "source_document_id": "OAG-NGCDF-NYAKACH-FY2025",
+    "source_sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyakach-fy2025-2025-accrual-total-expenses",
+   "label": "Accrual basis: total expenses (not comparable to payments), Nyakach, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 167812257,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyakach constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYAKACH-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Nyakach Constituency for the Year Ended 30 June,2025",
+     "url": "https://libraryir.parliament.go.ke/items/b9b6ef65-e69f-4c71-98cd-2a56e500973d",
+     "sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "167,812,257",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "167,812,257",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyakach-fy2025-2025-accrual-total-expenses"
+    ],
+    "source_document_id": "OAG-NGCDF-NYAKACH-FY2025",
+    "source_sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5",
+    "pages_checked": [
+     45
+    ],
+    "reviewer_role": "",
+    "reviewer_is_not_extractor": true,
+    "decision": "",
+    "rationale": "",
+    "date": "",
+    "supersedes": []
+   }
+  },
+  {
+   "dataset": "kisumu-ngcdf",
+   "record_id": "kisumu-ngcdf-nyakach-fy2025-2025-accrual-surplus-deficit",
+   "label": "Accrual basis: surplus or (deficit) (not comparable to the cash surplus), Nyakach, FY 2024/25 (FY 2024/25 report, current year)",
+   "kind": "NG-CDF statement cell (Auditor-General report)",
+   "state": "Provisional: awaiting editorial review",
+   "value": 11826198,
+   "unit": "KSh",
+   "period": "FY 2024/25",
+   "scope": "Nyakach constituency",
+   "source": [
+    {
+     "id": "OAG-NGCDF-NYAKACH-FY2025",
+     "title": "Report of the Auditor-General on National Government Constituencies Development Fund-Nyakach Constituency for the Year Ended 30 June,2025",
+     "url": "https://libraryir.parliament.go.ke/items/b9b6ef65-e69f-4c71-98cd-2a56e500973d",
+     "sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5"
+    }
+   ],
+   "pdf_page": 45,
+   "printed_page": "1",
+   "read": "page image (scanned report), confirmed by a second OCR reading of a 300 dpi crop",
+   "printed_text": "11,826,198",
+   "note": "Accrual basis (IPSAS Statement of Financial Performance), not comparable to receipts/payments: from FY 2024/25 the report has no Statement of Receipts and Payments and no prior-year column.",
+   "others": [],
+   "machine_check": {
+    "result": "agree",
+    "method": "tesseract-600dpi-psm4",
+    "matched": "11,826,198",
+    "reason": null
+   },
+   "template": {
+    "id": "REV-YYYY-NNN",
+    "dataset": "kisumu-ngcdf",
+    "record_ids": [
+     "kisumu-ngcdf-nyakach-fy2025-2025-accrual-surplus-deficit"
+    ],
+    "source_document_id": "OAG-NGCDF-NYAKACH-FY2025",
+    "source_sha256": "6d432ea8c94d7762b8a0e4e3b93ceb8771936d1eac7264f2978ff443c2007df5",
+    "pages_checked": [
+     45
     ],
     "reviewer_role": "",
     "reviewer_is_not_extractor": true,
