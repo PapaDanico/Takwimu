@@ -789,3 +789,10 @@ details.fold-table > summary { cursor: pointer; min-height: 44px; display: flex;
 @media print { .pagetoc { position: static; } details.fold-table > summary { display: none; } }
 /* Phones: brief tables and notes wrap (labels, sources and site addresses), so the A4 brief reads at 320px; print keeps its layout. */
 @media screen and (max-width: 640px) { .brief-table th, .brief-table td, .brief-table tbody th { white-space: normal; overflow-wrap: anywhere; } .brief-note, .brief-text, .brief-list { overflow-wrap: anywhere; } }
+
+/* Release 28.7: a large table held in a static fragment (components/FragmentDetails.js), and the plain links to the
+   ledger's per-measure fragments (components/LedgerView.js). */
+details.frag { margin-top: var(--space-2); min-width: 0; max-width: 100%; }
+details.frag > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--ink-muted); font-weight: 600; font-size: var(--text-sm); }
+ul.fraglinks { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); font-size: var(--text-sm); }
+ul.fraglinks li { min-height: 24px; }

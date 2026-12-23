@@ -4,9 +4,9 @@ import PageHead from '../../../../components/PageHead';
 import CountyNav from '../../../../components/county/CountyNav';
 import TableWrap from '../../../../components/TableWrap';
 import CountyProvisional from '../../../../components/county/CountyProvisional';
-import { ValueFlags } from '../../../../components/county/Cite';
+import FindingsTable, { CAT, FRAG_FINDINGS, groupId } from '../../../../components/county/FindingsTable';
+import FragmentDetails from '../../../../components/FragmentDetails';
 import { paramsFor } from '../../../../components/county/params';
-import { fmtNum } from '../../../../lib/format';
 import * as cp from '../../../../lib/county-pages';
 import { pageMeta } from '../../../../lib/page-meta';
 
@@ -17,9 +17,6 @@ export function generateMetadata({ params }) {
   return pageMeta(`/counties/${params.slug}/findings/`, { title: `${m.name}: audit findings`, description: `What the Auditor-General reported on the County Executive of ${m.name}: each numbered finding coded by topic, with the amounts the report prints and a link to the report page. Offices only; no personal or firm names.` });
 }
 
-const CAT = { payroll: 'Payroll and staff costs', unsupported_expenditure: 'Spending without supporting documents', transfers: 'Transfers', cash_and_bank: 'Cash and bank', budget_control: 'Budget control', governance: 'Governance and oversight', projects: 'Projects', financial_reporting: 'Financial reporting', procurement: 'Procurement', ict: 'ICT systems', pending_bills: 'Pending bills', imprest: 'Imprest (staff advances)', assets: 'Assets', other: 'Other' };
-const SECTION = { financial_statements: 'Basis for opinion (financial statements)', emphasis_of_matter: 'Emphasis of matter', other_matter: 'Other matter', lawfulness: 'Lawfulness and use of public resources', internal_controls: 'Internal controls, risk management and governance' };
-const ksh = (v) => `KSh ${fmtNum(v)}`;
 
 export default function CountyFindings({ params }) {
   const { slug } = params;
@@ -33,7 +30,7 @@ export default function CountyFindings({ params }) {
       cells: Object.fromEntries(fys.map((fy) => { const g = f.groups.find((x) => x.entity === e && x.fy === fy); const gap = f.gaps.find((x) => x.entity === e && x.fy === fy); return [fy, g ? { coded: true, n: g.list.length } : gap ? { coded: false } : null]; })) }));
     return { fys, rows };
   })();
-  const gid = (g) => `f-${g.entity}-${g.fy.replace('/', '-')}`;
+  const gid = groupId;
   return (<>
     <main id="main" className="wrap page">
       <PageHead county={{ slug, name: m.name }} eyebrow="Audit findings" title="Audit findings"
@@ -85,26 +82,12 @@ export default function CountyFindings({ params }) {
         <section className="card" key={gid(g)} aria-labelledby={gid(g)}>
           <h2 id={gid(g)}>{g.entityLabel}, FY {g.fy}</h2>
           <p className="how">{g.doc_url ? <a href={g.doc_url} rel="noopener">{g.doc_title}</a> : g.doc_title}. Published {g.published}; period FY {g.fy}; {g.list.length} findings.</p>
-          <TableWrap label={`${g.entityLabel}: audit findings, FY ${g.fy}`}>
-            <table className="data">
-              <caption className="sr-only">Auditor-General findings on the {g.entityLabel}, FY {g.fy}: summary, topic, amounts as printed, report section and page</caption>
-              <thead><tr><th scope="col">Finding</th><th scope="col">Topic</th><th scope="col">Amounts as printed</th><th scope="col">Where in the report</th></tr></thead>
-              <tbody>
-                {g.list.map((x) => (
-                  <tr key={x.id} data-obs={x.review.key}>
-                    <th scope="row">
-                      {x.review.hide ? <span className="muted withheld">{x.review.label}</span> : <>{x.title}{x.report_heading && x.report_heading.text ? <><br /><small>Report heading: &ldquo;{x.report_heading.text}&rdquo;</small></> : null}</>}
-                      <ValueFlags label={x.state_label} needsCheck={x.needs_page_check} />
-                      {x.unresolved_prior_year && x.unresolved_prior_year.flag ? <><br /><small className="tag warn">Also raised in an earlier year</small> <small>{x.unresolved_prior_year.basis}</small></> : null}
-                    </th>
-                    <td>{CAT[x.category] || x.category}</td>
-                    <td>{x.review.hide ? null : (x.amounts.length ? <ul className="plain">{x.amounts.map((a) => <li key={a.label}>{a.unit === 'KSh' ? ksh(a.value) : `${fmtNum(a.value)} ${a.unit}`}: {a.label}</li>)}</ul> : <span className="muted">No amount printed</span>)}</td>
-                    <td>{SECTION[x.section] || x.section}, paragraph {x.paragraph}; {x.doc_url ? <a href={x.doc_url} rel="noopener">PDF p. {x.page}</a> : `PDF p. ${x.page}`}{x.note ? <><br /><small>{x.note}</small></> : null}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </TableWrap>
+          {g.list.length > FRAG_FINDINGS ? (
+            <>
+              <p className="how" data-table-summary={gid(g)}>Summary: {g.list.length} findings{(() => { const by = {}; g.list.forEach((x) => { by[x.category] = (by[x.category] || 0) + 1; }); return `, by topic: ${Object.entries(by).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).map(([k, n]) => `${CAT[k] || k} ${n}`).join('; ')}`; })()}. {g.list.filter((x) => x.unresolved_prior_year && x.unresolved_prior_year.flag).length} also raised in an earlier year.</p>
+              <FragmentDetails href={`${base}table-${gid(g)}.html`} label={`${g.list.length} findings, ${g.entityLabel}, FY ${g.fy}`} />
+            </>
+          ) : <FindingsTable g={g} />}
         </section>
       ))}
 

@@ -142,11 +142,13 @@ if (dist) {
   counties.slugs().filter((s) => !counties.legacy(s)).forEach((slug) => {
     const own = relFiles.filter((f) => new RegExp(`(^|/)counties/${slug}(/|$)`).test(f));
     const allowed = counties.state(slug) === 'published' ? counties.pages(slug).flatMap((p) => [`counties/${slug}/${p ? `${p}/` : ''}index.html`, `counties/${slug}/${p ? `${p}/` : ''}index.txt`]) : [`counties/${slug}/index.html`, `counties/${slug}/index.txt`];
-    own.forEach((f) => ok(allowed.includes(f), `${slug}: dist/${f} is not a page its state (${counties.state(slug)}) allows`));
+    // Release 28.7: a published page's route folder may also hold its static table fragments (scripts/check-fragments.js).
+    const isFragment = (f) => counties.state(slug) === 'published' && counties.pages(slug).some((p) => p && new RegExp(`^counties/${slug}/${p}/(measure|table)-[a-z0-9_.-]+\\.html$`, 'i').test(f));
+    own.forEach((f) => ok(allowed.includes(f) || isFragment(f), `${slug}: dist/${f} is not a page its state (${counties.state(slug)}) allows`));
     if (counties.state(slug) === 'published') {
       counties.pages(slug).forEach((p) => ok(own.includes(`counties/${slug}/${p ? `${p}/` : ''}index.html`), `${slug}: listed page "${p}" is missing from dist/`));
       // Every value of a public kind is on a page, with its review label.
-      const html = counties.pages(slug).map((p) => { const f = path.join(dist, 'counties', slug, p, 'index.html'); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : ''; }).join('\n');
+      const html = [...counties.pages(slug).map((p) => { const f = path.join(dist, 'counties', slug, p, 'index.html'); return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : ''; }), ...own.filter(isFragment).map((f) => fs.readFileSync(path.join(dist, f), 'utf8'))].join('\n');
       const shown = new Set([...html.matchAll(/data-obs="([^"]+)"/g)].map((x) => x[1]));
       cr.entries(slug).filter((e) => counties.isPublicRecord(slug, (Object.entries({ ledger: 'fiscal-ledger', audits: 'audits', population: 'population', indicators: 'indicators', abstract: 'abstract' }).find(([, v]) => e.dataset === `${slug}-${v}`) || [null])[0], e.id)).forEach((e) => ok(shown.has(`${e.dataset}:${e.id}`), `${slug}: ${e.dataset}|${e.id} is not shown on any of its pages`));
       // The page label exactly once on each page that shows values while any is unreviewed (smoke-test rule N3).

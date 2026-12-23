@@ -276,9 +276,11 @@ const srv = http.createServer((req, res) => {
   const osrCases = ledJson.discrepancies.filter((d) => d.indicator_id === 'osr_total_actual').length;
   check(await pg.locator('#led-case-list > li').count() === osrCases && await pg.locator('#led-table a[href*="#page="]').count() >= 1, 'ledger: own-source revenue shows every source with page links and its open cases');
   await pg.locator('main select').first().selectOption('equitable_share_received');
+  await pg.locator('#led-table[data-loaded="equitable_share_received"]').waitFor({ timeout: 10000 });
   const esText = await pg.locator('#led-table').innerText();
   check(/6,680/.test(esText) && !/5,680/.test(esText) && await pg.locator('#led-case-list > li').count() === ledJson.discrepancies.filter((d) => d.indicator_id === 'equitable_share_received').length, 'ledger: choosing a measure switches the table and cases (FY 2023/24 equitable share shows the printed 6,680)');
   await pg.locator('main select').first().selectOption('expenditure_total');
+  await pg.locator('#led-table[data-loaded="expenditure_total"]').waitFor({ timeout: 10000 });
   check(await pg.locator('#led-table [data-source-error-flag="L233"]', { hasText: /31st June/ }).count() === 1, 'ledger: the county report\'s "31st June 2025" is flagged "Source error in original", quoted, value kept');
   // Siaya Source Library: one card per record in data/source-library.json, client-side search and filters, no form fields beyond the search box.
   const libJson = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'source-library.json'), 'utf8'));
@@ -602,6 +604,7 @@ const srv = http.createServer((req, res) => {
   {
     await pg.goto(base + '/counties/siaya/ledger/', { waitUntil: 'load' });
     await pg.locator('main select').first().selectOption('pending_bills_close');
+  await pg.locator('#led-table[data-loaded="pending_bills_close"]').waitFor({ timeout: 10000 });
     check(await pg.locator('#led-table [data-correction="siaya-fiscal-ledger:L276"]', { hasText: /Corrected 23 Nov 2026: was KSh 789\.96 million/ }).isVisible(), 'corrections: a corrected ledger value shows its footnote beside it (L276, was KSh 789.96 million)');
     await pg.goto(base + '/learn/', { waitUntil: 'load' });
     const ex = await pg.locator('#own-source-revenue').textContent();

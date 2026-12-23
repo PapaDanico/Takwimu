@@ -54,7 +54,7 @@ export default function CountyEducation({ params }) {
         </section>
       ) : null}
 
-      <AbstractTables tables={[...ward, ...sub]} />
+      <AbstractTables tables={[...ward, ...sub]} fragBase={base} />
       <p className="src wrap">See also <Link href={`/counties/${slug}/wards/`}>wards and constituencies</Link> and the <Link href={`/counties/${slug}/sources/`}>{m.name} sources</Link>.</p>
     </main>
     <CountyNav name={m.name} links={cp.nav(slug)} current={base} />

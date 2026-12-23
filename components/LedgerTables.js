@@ -1,12 +1,13 @@
-// Server-rendered tables for /counties/siaya/ledger/: one table per measure, every source's value by fiscal year with
-// the page it was read from. The page renders all of them here and hands them to components/LedgerView.js (client),
-// which only chooses which one is visible; the values are therefore in the static HTML once, and the client payload
-// carries the rendered tables instead of the ledger data plus a second copy of each table.
+// Server-rendered tables for the ledger pages: one table per measure, every source's value by fiscal year with the
+// page it was read from. Release 28.7: the page renders the initial measure only and hands it to
+// components/LedgerView.js (client); every measure is also a static fragment rendered from MeasureTable, so each value
+// is in static HTML once per file and the page payload no longer carries every table.
 import TableWrap from './TableWrap';
 import Reviewed from './Reviewed';
 import SourceErrorFlag, { MachineTag } from './SourceErrorFlag';
 import { fmtNum } from '../lib/format';
 import CorrectionNote, { CorrectionMark } from './CorrectionNote';
+import ClassBadge from './ClassBadge';
 
 const num = (v) => fmtNum(v, { dp: 2 });
 const amount = (o) => (o.unit === 'KSh billion' ? `KSh ${num(o.value)} billion` : `KSh ${num(o.value)} million`);
@@ -65,13 +66,47 @@ export function MeasureTable({ measure, values, kinds }) {
   );
 }
 
-// The fields of a case claim that the client lists (components/LedgerView.js), not the whole observation.
-const claim = (o) => ({ review: o.review, value: o.value, unit: o.unit, url: o.url, source: o.source, pdf_page: o.pdf_page, printed_page: o.printed_page, printed: o.printed });
+// The open discrepancy cases of one measure. curatedBase: where the curated conflict register lives (Siaya:
+// /datasets/#; another county: its own ledger page). unclassed: the county's cases have no class yet
+// (data/ledger-classes.json covers Siaya only).
+export function MeasureCases({ measure, cases, curatedBase = '/datasets/#', unclassed = false }) {
+  const open = cases.filter((c) => c.measure === measure.key && c.status === 'open');
+  return (
+    <>
+      <h3 id="led-cases">Open discrepancy cases: {measure.label}</h3>
+      {open.length ? (
+        <ol className="ds-list" id="led-case-list">
+          {open.map((c) => (
+            <li key={c.id} className="ds" id={c.id}>
+              <h4>{c.period}: {c.withheld ? 'amounts withheld' : <>{num(c.a_m)} against {num(c.b_m)} (KSh million)</>} <ClassBadge cls={c.cls} /></h4>
+              <dl>
+                <dt>Claim A</dt><dd><Reviewed b={c.a.review}>{() => amount(c.a)}</Reviewed>, <a href={c.a.url} rel="noopener">{c.a.source}</a>, {pages(c.a)}{c.a.printed ? <> (printed: &ldquo;{c.a.printed}&rdquo;)</> : null}</dd>
+                <dt>Claim B</dt><dd><Reviewed b={c.b.review}>{() => amount(c.b)}</Reviewed>, <a href={c.b.url} rel="noopener">{c.b.source}</a>, {pages(c.b)}{c.b.printed ? <> (printed: &ldquo;{c.b.printed}&rdquo;)</> : null}</dd>
+                <dt>Difference</dt><dd>{c.withheld ? `Withheld: ${c.withheld.reason}` : <>KSh {num(c.diff)} million, {num(c.pct)} per cent of the smaller value</>}</dd>
+                <dt>Possible basis mismatch</dt><dd><ul className="plain">{c.basis.map((b) => <li key={b}>{b}</li>)}</ul></dd>
+                {unclassed ? <><dt>Class</dt><dd>Not yet classed. A specialist reads both pages before any class is given.</dd></> : <><dt>Class</dt><dd><ClassBadge cls={c.cls} /> {c.cls_reason} <small className="cite">Evidence: {c.cls_evidence.join('; ')}</small></dd></>}
+                {c.curated && c.curated.length ? <><dt>Curated register</dt><dd>Also explained as {c.curated.map((id, i) => <span key={id}>{i ? ', ' : ''}case <a href={`${curatedBase}${id}`}>{id}</a></span>)} in the conflict register.</dd></> : null}
+                <dt>Status</dt><dd>{c.cls === 'resolved by source' ? 'Settled by the printed source; not yet reviewed. Both values stand as printed.' : 'Open, not yet reviewed. Both values stand.'}</dd>
+              </dl>
+            </li>
+          ))}
+        </ol>
+      ) : <p>No open case for this measure: where more than one source gives a value, they agree within the threshold.</p>}
+    </>
+  );
+}
 
-// Props for components/LedgerView.js: every measure's table, keyed by measure; the counts the client states for the
-// chosen one; and the cases with only what the client lists.
-export function ledgerTables({ measures, kinds, values, cases }) {
-  const tables = Object.fromEntries(measures.map((m) => [m.key, <MeasureTable key={m.key} measure={m} values={values} kinds={kinds} />]));
-  const stats = Object.fromEntries(measures.map((m) => { const rows = measureRows(values, m.key); return [m.key, { values: rows.reduce((s, r) => s + r.byKind.flat().length, 0), years: rows.length }]; }));
-  return { tables, stats, cases: cases.map((c) => ({ ...c, a: claim(c.a), b: claim(c.b) })) };
+// One measure as the page and its fragment show it: the table of every source by year, then its open cases.
+export function MeasureBlock({ measure, l, curatedBase, unclassed }) {
+  return <><MeasureTable measure={measure} values={l.values} kinds={l.kinds} /><MeasureCases measure={measure} cases={l.cases} curatedBase={curatedBase} unclassed={unclassed} /></>;
+}
+
+// Props for components/LedgerView.js (Release 28.7): the initial measure's block, rendered on the server (every
+// measure is also a static fragment, app/counties/.../ledger/[fragment]/route.js); the counts the client states for
+// each measure; and which measure each case belongs to, so a link to one case can open its measure.
+export function ledgerTables(l, initial, opts = {}) {
+  const { measures, values, cases } = l;
+  const table = <MeasureBlock measure={measures.find((x) => x.key === initial)} l={l} {...opts} />;
+  const stats = Object.fromEntries(measures.map((m) => { const rows = measureRows(values, m.key); return [m.key, { values: rows.reduce((s, r) => s + r.byKind.flat().length, 0), years: rows.length, open: cases.filter((c) => c.measure === m.key && c.status === 'open').length }]; }));
+  return { table, stats, caseIndex: Object.fromEntries(cases.map((c) => [c.id, c.measure])) };
 }
