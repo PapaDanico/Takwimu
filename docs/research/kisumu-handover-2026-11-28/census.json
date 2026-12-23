@@ -238,7 +238,7 @@
    "top_level_arrays": {
     "conflicts": 0,
     "gaps": 0,
-    "observations": 6304,
+    "observations": 7319,
     "sources": 1
    },
    "type": "support file (not itemised by lib/review-status.js or lib/county-registry.js)",
@@ -540,7 +540,7 @@
    "observations": null,
    "title": "Machine cross-checks of Kisumu values (independent second reading)",
    "top_level_arrays": {
-    "checks": 10123
+    "checks": 11138
    },
    "type": "machine cross-check results",
    "years_in_fields": null
@@ -636,7 +636,7 @@
    "observations": null,
    "title": "Review packs: every Kisumu value with what a reviewer needs to check it (county published)",
    "top_level_arrays": {
-    "entries": 10123
+    "entries": 11138
    },
    "type": "review packs (preparation, not review)",
    "years_in_fields": "2012-2029"
@@ -2159,7 +2159,7 @@
   "data/conflicts.json": "5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8",
   "data/corrections.json": "b55baba7c09ed2af1dcf32a6293026e367cf1a7d663feec36e93c1fcc284d9c1",
   "data/counties-cob.json": "cb4c26d09550a90eb161e064fb5bec51cc26c87c35faa314731488acb40e7907",
-  "data/counties/kisumu/abstract.json": "bec8e6f8a5d1991379030dcf60a402ebc71af26bdc91b7d34cf4a9373c434f38",
+  "data/counties/kisumu/abstract.json": "49f51ca9a46a9373cb35b8371b3e3bd1db093fbb8ba21ac59a6932d6bb101ea7",
   "data/counties/kisumu/audit-findings.json": "3d381081b255030bce3a875b85f52da4aeca3100f3e1184c612c320871922f58",
   "data/counties/kisumu/audits.json": "14ae1130ef8241dcb7f4fce1a1b6e77d21b9b6efd7e19c6cd82582c857e64f2f",
   "data/counties/kisumu/conflicts.json": "b49f7faf3bc31234f6fd9f7bb1d6e828c8d548533659ebf74d6ce1cb4bd5502c",
@@ -2171,11 +2171,11 @@
   "data/counties/kisumu/governance.json": "c2053bff80e1e7aa57d743b22f31155750b1d36f5d5a557b5d58431bf06d76c0",
   "data/counties/kisumu/grants.json": "badee7cddb4c63790933eff9a2add9819b027a0e73c909bdaf6b6d154af099ec",
   "data/counties/kisumu/indicators.json": "e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234",
-  "data/counties/kisumu/machine-checks.json": "effb047054a49f021977db95467a09620905ceae1a510cf95aced750c594c12d",
+  "data/counties/kisumu/machine-checks.json": "1704b6c0d1e30f14e6048db5a4d9c2ff5c2ba0bc0f738e3403b45117fbaa500a",
   "data/counties/kisumu/ngcdf.json": "df86ff36ac6f2834a5aa7a9925f0c8bcf8d9949d994b3cbbd572ff1a1dccc3a1",
   "data/counties/kisumu/population.json": "45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6",
   "data/counties/kisumu/projects.json": "b02ac7688690c90eea633530a525280e78fd65f2fc0059d31890595bea7bd015",
-  "data/counties/kisumu/review-packs.json": "76bb0615812f0ebf56e08e8bec46d43d1b2fbf722400b249a41c40326fd53a50",
+  "data/counties/kisumu/review-packs.json": "0d77474b261d53c5189bd10f4a30ec46f6cdaccdb4435ec2a195c2383fc8dab2",
   "data/counties/kisumu/source-library.json": "375f89fa336f53742e0c31315862b0843c75d622d807143d18e11b13c0cb1af4",
   "data/counties/kisumu/transport.json": "3742cda64700a7eefa9cf0f3ce811b854ad0b9cb6adb158925b69a4b5af3cdb4",
   "data/counties/kisumu/wards-geo.json": "c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6",
@@ -2227,11 +2227,11 @@
  "machine_checks": {
   "kisumu": {
    "actual_counts": {
-    "agree": 5232,
+    "agree": 5378,
     "disagree": 37,
-    "not checkable": 4854
+    "not checkable": 5723
    },
-   "checks": 10123,
+   "checks": 11138,
    "disagreements": [
     {
      "dataset": "kisumu-abstract",
@@ -2939,9 +2939,9 @@
    ],
    "file": "data/counties/kisumu/machine-checks.json",
    "meta_counts": {
-    "agree": 5232,
+    "agree": 5378,
     "disagree": 37,
-    "not checkable": 4854
+    "not checkable": 5723
    }
   },
   "siaya": {
@@ -4939,7 +4939,7 @@
    "by_state": {
     "approved": 0,
     "disputed": 309,
-    "provisional": 18917,
+    "provisional": 19932,
     "rejected": 0,
     "superseded": 0
    },
@@ -4947,7 +4947,7 @@
     "academic": 2,
     "official compilation": 925,
     "official mirror": 1562,
-    "primary": 16254,
+    "primary": 17269,
     "secondary-news": 6,
     "secondary-ngo": 86,
     "unclassified": 82
@@ -5015,7 +5015,7 @@
     "project record": 95,
     "roads table cell (KNBS Economic Survey)": 57,
     "roads table cell (Kisumu County Statistical Abstract)": 115,
-    "statistical abstract (administrative statistic)": 6351,
+    "statistical abstract (administrative statistic)": 7366,
     "water utility (administrative statistic)": 35,
     "water utility (baseline in a target table)": 5,
     "water utility (proposed target)": 6,
@@ -5024,7 +5024,7 @@
    },
    "last_period": "2031",
    "missing": {
-    "confidence": 14806,
+    "confidence": 15821,
     "page": 458,
     "period": 141,
     "publication_date": 476,
@@ -5033,11 +5033,11 @@
     "source_unresolved": 40,
     "unit": 109
    },
-   "missing_any": 14920,
-   "missing_any_counting_not_stated": 15371,
+   "missing_any": 15935,
+   "missing_any_counting_not_stated": 16386,
    "nulls_with_reason": 934,
    "nulls_without_reason": 69,
-   "observations": 18917,
+   "observations": 19932,
    "page_by_derived_from": 784,
    "page_not_applicable": 30,
    "periods_unparsed": 182,
@@ -5046,7 +5046,7 @@
     "inferred (TIER_RULES)": 3554,
     "no source": 42,
     "none": 40,
-    "recorded (Kisumu register)": 14897,
+    "recorded (Kisumu register)": 15912,
     "recorded (observation)": 174,
     "recorded (source kind)": 65,
     "recorded (source record)": 145
@@ -5056,7 +5056,7 @@
    "by_state": {
     "approved": 0,
     "disputed": 74,
-    "provisional": 10123,
+    "provisional": 11138,
     "rejected": 0,
     "superseded": 0
    },
@@ -5064,7 +5064,7 @@
     "academic": 0,
     "official compilation": 89,
     "official mirror": 7,
-    "primary": 9973,
+    "primary": 10988,
     "secondary-news": 0,
     "secondary-ngo": 15,
     "unclassified": 39
@@ -5108,7 +5108,7 @@
     "project amount (Controller of Budget table)": 146,
     "roads table cell (KNBS Economic Survey)": 57,
     "roads table cell (Kisumu County Statistical Abstract)": 115,
-    "statistical abstract (administrative statistic)": 6351,
+    "statistical abstract (administrative statistic)": 7366,
     "water utility (administrative statistic)": 20,
     "water utility (baseline in a target table)": 5,
     "water utility (proposed target)": 6,
@@ -5117,7 +5117,7 @@
    },
    "last_period": "FY 2029/2030",
    "missing": {
-    "confidence": 9792,
+    "confidence": 10807,
     "page": 10,
     "period": 1,
     "publication_date": 433,
@@ -5126,11 +5126,11 @@
     "source_unresolved": 35,
     "unit": 0
    },
-   "missing_any": 9792,
-   "missing_any_counting_not_stated": 9910,
+   "missing_any": 10807,
+   "missing_any_counting_not_stated": 10925,
    "nulls_with_reason": 0,
    "nulls_without_reason": 12,
-   "observations": 10123,
+   "observations": 11138,
    "page_by_derived_from": 0,
    "page_not_applicable": 0,
    "periods_unparsed": 40,
@@ -5138,7 +5138,7 @@
    "tier_basis": {
     "inferred (TIER_RULES)": 276,
     "none": 39,
-    "recorded (Kisumu register)": 9753,
+    "recorded (Kisumu register)": 10768,
     "recorded (observation)": 55
    }
   },
