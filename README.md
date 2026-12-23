@@ -70,8 +70,8 @@ Monitoring (not part of the build; see `docs/ops/monitoring.md`): `npm run ops:c
 ## Status (28 Nov 2026)
 
 - Counties: 2 of 47 published (Siaya, Kisumu); national pages cover all 47 where data exists.
-- Siaya values: 4,122 across 17 datasets, each with a review pack. 0 approved: approval needs a review record from an independent reviewer (`data/reviews.json` is empty); unreviewed values are labelled "Provisional: awaiting editorial review". New on 28 Nov: `data/indicators.json` adds poverty 2022, KDHS 2022 fact sheet, crops, Sibo utility and lake fish landings.
-- Machine cross-checks (second reading of the cited page): 2,435 agree, 80 disagree (need a person to read the page image), 1,607 not checkable.
+- Siaya values: 4,132 across 17 datasets, each with a review pack. 0 approved: approval needs a review record from an independent reviewer (`data/reviews.json` is empty); unreviewed values are labelled "Provisional: awaiting editorial review". New on 28 Nov: `data/indicators.json` adds poverty 2022, KDHS 2022 fact sheet, crops, Sibo utility and lake fish landings.
+- Machine cross-checks (second reading of the cited page): 2,444 agree, 80 disagree (need a person to read the page image), 1,608 not checkable.
 - Fiscal ledger: 164 discrepancy cases, 164 of them open (a case is open until a review record resolves it; `data/siaya-fiscal-ledger.json` holds the status); by class 47 definitional, 22 period or version, 15 probable source error, 2 resolved by source, 78 unexplained (`data/ledger-classes.json`; a class is not a status). Both values stand in every open case. Conflict register: 53 cases.
 - Ten-year series: FY 2013/14 to FY 2025/26 (FY 2025/26 from the CoB annual report Part 1 tables, 27 Nov 2026); FY 2019/20 stays a gap (CoB report not found), with county and look-back figures listed beside it.
 - Corrections: 17 corrections footnoted beside 26 values, 14 source-error records flagged beside theirs (kept as published, e.g. "31st June 2025", and the Economic Survey 2026 printing Siaya's OSR budget as FY 2025/26 revenue); no register page, `/corrections/` redirects to `/method/#corrections` (owner, 27 Nov 2026).
