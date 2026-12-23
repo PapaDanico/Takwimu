@@ -346,8 +346,8 @@ data/counties/kisumu/machine-checks.json: 11138 checks; agree 5378, disagree 37,
 
 ## Inputs (SHA-256)
 
-- .claude/CLAUDE.md: 0d86fe0884c152984c937668673ea50c3fcdb22145c0201b201dfde54a031a30
-- README.md: 7d74810483e82c4580a90fec052dc64a71df84460a594f556532d0f066da1d57
+- .claude/CLAUDE.md: 5675392ff385f509bccbb204591a2c5ae7068c239b40d5123ec6b50bb6ef1595
+- README.md: 0f17a62bdb6704d49cb3a35cbd5ba446e3dadbb25d83f858baba5eda471e6a2f
 - components/report/reports.json: e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be
 - data/cbk.json: 6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86
 - data/conflicts.json: 5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8
