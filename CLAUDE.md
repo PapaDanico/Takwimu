@@ -16,6 +16,7 @@
 - Decision: health facilities extend the existing health page through abstract public_tables — Reason: owner anti-duplication rule
 - Decision: payload budget ratchets per page (data/payload-budget.json; --record only lowers) — Reason: a flat 600 KB limit blocks 14 unrelated pages
 - Decision: 28.7 = inline summary plus a static full-table HTML fragment per table over about 300 cells (noindex, not in the sitemap, leak-scanned, plain link without JS) — Reason: coordinator rejected per-table sub-pages and download-only tables
+- Decision: 28.7 fragments are Next route handlers (<page>/[fragment]/route.js, files measure-<key>.html or table-<id>.html) rendered by lib/fragment.js; react-dom/server is loaded via a webpackIgnore dynamic import (a static import fails the build) — Reason: reuses the page components exactly; scripts/check-fragments.js gates them
 - Decision: Lighthouse 98 parked — Reason: axe is clean; its incompletes are pre-existing gradient contrast items
 - Decision: Kisumu NG-CDF accrual FY2024/25 kept as a separate table (basis field), never apportioned to wards — Reason: different accounting basis and boundaries
 

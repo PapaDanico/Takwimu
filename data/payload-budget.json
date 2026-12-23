@@ -7,7 +7,7 @@
     "/compare/": 573,
     "/datasets/": 881,
     "/counties/siaya/audits/": 684,
-    "/counties/siaya/ledger/": 1290,
+    "/counties/siaya/ledger/": 1043,
     "/counties/siaya/analysis/spending/": 1000,
     "/counties/siaya/analysis/revenue/": 558,
     "/counties/siaya/education/": 513,
@@ -15,10 +15,8 @@
     "/counties/siaya/sources/": 943,
     "/reports/siaya-fiscal-accountability/": 955,
     "/counties/kisumu/indicators/": 598,
-    "/counties/kisumu/health/": 768,
-    "/counties/kisumu/education/": 1483,
+    "/counties/kisumu/education/": 596,
     "/counties/kisumu/departments/": 623,
-    "/counties/kisumu/findings/": 1171,
     "/counties/kisumu/library/": 850
   }
 }
