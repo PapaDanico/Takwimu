@@ -1,0 +1,25 @@
+{
+  "note": "Per-page size limits in KB for pages over the 500 KB target; each may only go down (scripts/check-payload.js --record).",
+  "target_kb": 500,
+  "default_kb": 600,
+  "pages": {
+    "/kenya/": 795,
+    "/compare/": 573,
+    "/datasets/": 881,
+    "/counties/siaya/audits/": 684,
+    "/counties/siaya/ledger/": 1916,
+    "/counties/siaya/analysis/spending/": 1000,
+    "/counties/siaya/analysis/revenue/": 558,
+    "/counties/siaya/education/": 513,
+    "/counties/siaya/projects/": 668,
+    "/counties/siaya/sources/": 943,
+    "/reports/siaya-fiscal-accountability/": 955,
+    "/counties/kisumu/ledger/": 1086,
+    "/counties/kisumu/indicators/": 598,
+    "/counties/kisumu/health/": 768,
+    "/counties/kisumu/education/": 1483,
+    "/counties/kisumu/departments/": 623,
+    "/counties/kisumu/findings/": 1171,
+    "/counties/kisumu/library/": 850
+  }
+}

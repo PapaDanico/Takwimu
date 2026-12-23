@@ -40,6 +40,21 @@ export function KeyFigures({ tables, name }) {
   );
 }
 
+// Release 28.6: the table body is one server-built HTML string, not a React element tree, so the page's RSC payload
+// carries each cell once as text (about half the bytes). Same markup as before: th scope="row", data-obs on every
+// printed cell, "Not printed" and withheld labels; scripts/test-abstract-html.js checks it against the records.
+const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export function bodyHtml(t) {
+  return t.rows.map((r) => `<tr><th scope="row">${esc(t.rowLabel[r])}</th>${t.cols.map((c) => {
+    const x = t.cell[`${r}\u0000${c}`];
+    if (!x) return '<td><span class="muted">Not printed</span></td>';
+    const obs = x.review && x.review.key ? ` data-obs="${esc(x.review.key)}"` : '';
+    if (x.review && x.review.hide) return `<td${obs}><span class="muted withheld">${esc(x.review.label)}</span></td>`;
+    const v = x.v == null ? '<span class="muted">Not printed</span>' : esc(x.v);
+    return `<td${obs}>${v}${x.needs_page_check ? '<span class="sr-only" data-needs-page-check> (needs page check)</span>' : ''}</td>`;
+  }).join('')}</tr>`).join('');
+}
+
 export default function AbstractTables({ tables, headingLevel = 'h2' }) {
   const H = headingLevel;
   // A note printed under more than one table is said once, after the tables (smoke-test repetition guard).
@@ -58,14 +73,7 @@ export default function AbstractTables({ tables, headingLevel = 'h2' }) {
           <table className="data">
             <caption className="sr-only">{t.title}, as printed</caption>
             <thead><tr><th scope="col">Row as printed</th>{t.cols.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-            <tbody>{t.rows.map((r) => (
-              <tr key={r}><th scope="row">{t.rowLabel[r]}</th>{t.cols.map((c) => {
-                const x = t.cell[`${r}\u0000${c}`];
-                if (!x) return <td key={c}><span className="muted">Not printed</span></td>;
-                if (x.review && x.review.hide) return <td key={c} data-obs={x.review.key}><span className="muted withheld">{x.review.label}</span></td>;
-                return <td key={c} data-obs={x.review.key}>{x.v == null ? <span className="muted">Not printed</span> : x.v}{x.needs_page_check ? <span className="sr-only" data-needs-page-check> (needs page check)</span> : null}</td>;
-              })}</tr>
-            ))}</tbody>
+            <tbody dangerouslySetInnerHTML={{ __html: bodyHtml(t) }} />
           </table>
         </TableWrap>
         </details>
