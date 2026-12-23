@@ -178,7 +178,7 @@ details.tableview { margin-top: var(--space-3); font-size: var(--text-md); }
 details.tableview summary { cursor: pointer; color: var(--ink-muted); font-weight: 600; font-size: var(--text-sm); }
 details.refs { border-bottom: 1px solid var(--rule); }
 details.refs summary { cursor: pointer; font-weight: 700; font-size: var(--text-base); min-height: 44px; display: flex; align-items: center; }
-.tablewrap { overflow-x: auto; max-width: 100%; }
+.tablewrap { overflow-x: auto; max-width: 100%; position: relative; } /* positioned, so screen-reader-only spans inside cells scroll with the table instead of widening the page */
 /* Grid items default to min-width:auto and grow to their widest child; a wide table must scroll in its box instead. */
 main.wrap > *, .card, .brief-sheet { min-width: 0; }
 .data.rf td, .data.rf th[scope="row"] { vertical-align: top; min-width: 8.5em; }
