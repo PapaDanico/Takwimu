@@ -159,6 +159,7 @@ main a:not([class]):hover { text-decoration-thickness: 2px; }
 .tag.warn { background: color-mix(in srgb, var(--gold-500) 18%, transparent); color: var(--gold-ink); }
 .mc-tag { display: inline-block; font-size: var(--text-xs); font-weight: 600; padding: 1px var(--space-2); border-radius: var(--r-sm); border: 1px solid var(--sand-200); color: var(--ink-soft); }
 .mc-tag.warn { border-color: var(--gold-500); color: var(--gold-ink); }
+.data td.differs { background: color-mix(in srgb, var(--gold-500) 10%, transparent); }
 .tag.good { background: color-mix(in srgb, var(--mint-500) 16%, transparent); color: var(--mint-ink); }
 .figure { margin: var(--space-5) 0 0; border: 1px solid var(--rule); border-radius: var(--r-lg); padding: var(--space-4); background: var(--sand-50); }
 .figure .cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-2); align-items: baseline; }
