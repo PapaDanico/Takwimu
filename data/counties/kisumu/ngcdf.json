@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Kisumu: NG-CDF receipts and payments by constituency, Auditor-General reports FY 2013/14 to 2023/24, with the FY 2024/25 accrual statements as a separate series",
+  "title": "Kisumu: NG-CDF receipts and payments by constituency, Auditor-General reports FY 2013/14 to 2023/24, with the FY 2024/25 accrual statements as a separate series (published on /counties/kisumu/ngcdf/)",
   "county": "Kisumu",
   "county_code": 42,
   "geography": "IEBC constituencies (Kisumu East, Kisumu West, Kisumu Central, Seme, Nyando, Muhoroni, Nyakach); never joined to KNBS sub-counties.",
   "rule": "One record per cell of the Statement of Receipts and Payments in each Auditor-General report on a constituency's National Government Constituencies Development Fund (CDF before 2016) accounts, as printed. Each report prints the year it covers and the prior year; both are kept as separate vintages (current year, prior-year comparative), and where two reports print different figures for the same year both are listed in conflicts, never averaged. Read from the rendered page images of scanned reports (the OCR text layer is unreliable and was not used for values); a sample was re-read independently and agreed. Malformed printed figures are kept as text with status doubtful and no value. These are the fund's own cash-basis statements as audited; the audit opinion and findings are not coded here. No personal names are recorded. Every value is provisional until a reviewer approves it.",
   "status": "Provisional: awaiting editorial review",
-  "held": true,
+  "held": false,
   "extracted": "2026-12-18",
   "unlocks": "ward depth (owner list 2): NG-CDF per constituency"
  },
