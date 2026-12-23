@@ -12,7 +12,7 @@ export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('health');
 export function generateMetadata({ params }) {
   const m = cp.meta(params.slug);
-  return pageMeta(`/counties/${params.slug}/health/`, { title: `${m.name}: health`, description: `${m.name} County health statistics from the KNBS County Statistical Abstract 2024: community health promoters by ward, bed capacity, cancer cases and screening, HIV clients on treatment, malaria cases and deaths and outpatient use by sub-county, 2019-2023, each table as printed with its page.` });
+  return pageMeta(`/counties/${params.slug}/health/`, { title: `${m.name}: health`, description: `${m.name} County health statistics from the KNBS County Statistical Abstract 2024: health facilities by type and ownership, beds and cots, and facilities against the norm by sub-county, community health promoters by ward, bed capacity, cancer cases and screening, HIV clients on treatment, malaria cases and deaths and outpatient use by sub-county, 2019-2023, each table as printed with its page.` });
 }
 
 export default function CountyHealth({ params }) {
@@ -32,6 +32,7 @@ export default function CountyHealth({ params }) {
         <ul className="how">
           <li><Link href={`/counties/${slug}/sources/#abstract-tables`}>How the statistical abstract tables are read</Link></li>
           <li>Two tables print each sub-county twice, once per age group (HIV clients on treatment; malaria cases): the age group is part of the row label. In the HIV table, 2023 shows more males than females in every row, the reverse of 2020-2022; the columns may be swapped in print. The values are kept as printed, at confidence 2 of 5.</li>
+          <li>Health facilities, beds and cots, and facilities against the norm are printed by KNBS sub-county (eight, including Kadibo). They are not joined to IEBC constituencies or wards, which follow different boundaries, and not split across wards. Facility lists by ward (the national Kenya Master Health Facility List) are a gap: the registry site could not be reached when the data were collected.</li>
           <li>Household-survey health indicators (KDHS 2022) are on the <Link href={`/counties/${slug}/indicators/`}>indicators</Link> page.</li>
         </ul>
       </section>
