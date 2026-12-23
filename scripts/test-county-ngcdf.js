@@ -11,6 +11,8 @@
 // - in each column, total receipts - total payments = surplus (to 2 shillings) unless the record says it does not sum;
 // - every pair of reports that print different figures for the same constituency, year and line is listed in
 //   conflicts (side by side, never averaged), and every conflict lists existing records that do differ;
+// - basis: cash records are the receipts and payments statement; accrual records (FY 2024/25 IPSAS statement of financial
+//   performance) use accrual_* indicators, say they are not comparable, and are checked revenue - expenses = surplus;
 // - no personal names: no "Name:" text anywhere in the file;
 // - no review record cites the dataset.
 // Run: node scripts/test-county-ngcdf.js
@@ -66,12 +68,16 @@ slugs.forEach((slug) => {
       const v = Number(raw.replace(/[(),-]/g, '')) * (neg ? -1 : 1);
       ok(Math.abs(v - o.value) < 0.005, tag(`${o.id}: value_as_printed does not read as the value`));
     }
-    const k = `${o.source_id}|${o.period}`; (col[k] = col[k] || {})[o.indicator] = o;
+    ok((o.basis === 'accrual') === o.indicator.startsWith('accrual_'), tag(`${o.id}: accrual indicators and basis "accrual" go together`));
+    if (o.basis === 'accrual') ok(/not comparable to receipts\/payments/.test(o.note || '') && o.period === 'FY 2024/25', tag(`${o.id}: accrual records are FY 2024/25 and say they are not comparable`));
+    const k = `${o.source_id}|${o.period}|${o.basis}`; (col[k] = col[k] || {})[o.indicator] = o;
     if (o.value !== null) { const g = `${o.constituency}|${o.period}|${o.indicator}`; (grp[g] = grp[g] || []).push(o); }
   });
 
   Object.entries(col).forEach(([k, c]) => {
     const [tr, tp, sd] = ['total_receipts', 'total_payments', 'surplus_deficit'].map((x) => (c[x] ? c[x].value : null));
+    const [ar, ae, as] = ['accrual_total_revenue', 'accrual_total_expenses', 'accrual_surplus_deficit'].map((x) => (c[x] ? c[x].value : null));
+    if (ar !== null && ae !== null && as !== null) ok(Math.abs(ar - ae - as) <= 2 || /does not sum/.test(c.accrual_surplus_deficit.note || ''), tag(`${k}: accrual revenue - expenses != surplus and no note says so`));
     if (tr !== null && tp !== null && sd !== null) ok(Math.abs(tr - tp - sd) <= 2 || /does not sum/.test(c.surplus_deficit.note || ''), tag(`${k}: receipts - payments != surplus and no note says so`));
   });
 
