@@ -18,6 +18,7 @@ const srv = http.createServer((req, res) => {
   const port = srv.address().port;
   const b = await chromium.launch();
   const bad = [];
+  const over = [];
   for (const w of [320, 360, 768, 900, 1024, 1280]) {
     const ctx = await b.newContext({ viewport: { width: w, height: 800 } });
     const pg = await ctx.newPage();
@@ -25,6 +26,7 @@ const srv = http.createServer((req, res) => {
       await pg.goto(`http://localhost:${port}${u}`, { waitUntil: 'load' });
       const r = await pg.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth }));
       console.log(w, u, r.sw > r.iw ? `OVERFLOW ${r.sw}>${r.iw}` : 'ok');
+      if (r.sw > r.iw) over.push(`${w} ${u} ${r.sw}>${r.iw}`);
       if (w === 360) {
         const hrefs = await pg.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')));
         for (const h of hrefs) {
@@ -42,6 +44,9 @@ const srv = http.createServer((req, res) => {
     await ctx.close();
   }
   console.log(bad.length ? 'BROKEN LINKS:\n' + [...new Set(bad)].join('\n') : 'internal links ok');
+  // A page wider than the viewport fails the gate (it used to be logged only).
+  console.log(over.length ? `OVERFLOW on ${over.length} page widths:\n${over.join('\n')}` : 'no page wider than its viewport');
+  if (over.length || bad.length) process.exitCode = 1;
   await b.close();
   srv.close();
 });
