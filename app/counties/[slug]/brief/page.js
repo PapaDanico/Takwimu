@@ -160,6 +160,19 @@ export default function CountyBrief({ params }) {
             </table>
             <p className="brief-note">One Controller of Budget table, read by OCR the same way for all 47 counties; &ldquo;all counties&rdquo; is the table&rsquo;s total row. A position ranks the figure, not the county government. Earlier years: {host}{base}analysis/.</p>
           </section>
+          {services.length ? (
+          <section className="brief-block" aria-labelledby="brief-svc-h">
+            <h3 id="brief-svc-h">Services, roads and constituency funds</h3>
+            <table className="brief-table">
+              <caption className="sr-only">{m.name}: latest printed figures for water, roads, health facilities and NG-CDF, with period and source</caption>
+              <thead><tr><th scope="col">Measure</th><th scope="col">Figure</th><th scope="col">Period</th><th scope="col">Source</th></tr></thead>
+              <tbody>{services.map((r) => { const hid = r.cells.find((o) => o.review && o.review.hide); return (
+                <tr key={r.label}><th scope="row">{r.label}</th><td>{r.cells.length ? r.cells.reduce((inner, o) => <span data-obs={o.review.key}>{inner}</span>, hid ? hid.review.label : r.text) : r.text}</td><td>{r.period}</td><td>{r.source}; {host}{base}{r.page}/</td></tr>
+              ); })}</tbody>
+            </table>
+            <p className="brief-note">As printed, not added up; awaiting editorial review. NG-CDF is national money spent through constituency committees, not county spending.</p>
+          </section>
+          ) : null}
         </div>
 
         {/* ---------- Page 3: audit, open questions, gaps, sources ---------- */}
@@ -186,20 +199,6 @@ export default function CountyBrief({ params }) {
               </ul>
             </section>
           </div>
-
-          {services.length ? (
-          <section aria-labelledby="brief-svc-h">
-            <h2 id="brief-svc-h">Services, roads and constituency funds</h2>
-            <table className="brief-table">
-              <caption className="sr-only">{m.name}: latest printed figures for water, roads, health facilities and NG-CDF, with period and source</caption>
-              <thead><tr><th scope="col">Measure</th><th scope="col">Figure</th><th scope="col">Period</th><th scope="col">Source</th></tr></thead>
-              <tbody>{services.map((r) => { const hid = r.cells.find((o) => o.review && o.review.hide); return (
-                <tr key={r.label}><th scope="row">{r.label}</th><td>{r.cells.length ? r.cells.reduce((inner, o) => <span data-obs={o.review.key}>{inner}</span>, hid ? hid.review.label : r.text) : r.text}</td><td>{r.period}</td><td>{r.source}; {host}{base}{r.page}/</td></tr>
-              ); })}</tbody>
-            </table>
-            <p className="brief-note">Values as printed, not added up. NG-CDF is national money spent through constituency committees, not county spending; health facilities are by KNBS sub-county, roads by national agency. Every figure is awaiting editorial review like the rest of this brief.</p>
-          </section>
-          ) : null}
 
           <section aria-labelledby="brief-gap-h">
             <h2 id="brief-gap-h">Data gaps</h2>
