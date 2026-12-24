@@ -37,7 +37,7 @@ export default function CountyHealth({ params }) {
         </ul>
       </section>
       <KeyFigures tables={tables} name={m.name} />
-      <AbstractTables tables={tables} />
+      <AbstractTables tables={tables} fragBase={base} />
     </main>
     <CountyNav name={m.name} links={cp.nav(slug)} current={base} />
   </>);

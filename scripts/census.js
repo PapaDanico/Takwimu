@@ -344,7 +344,7 @@ REG_COUNTIES.forEach((slug) => { kis[slug] = { counts: cr.counts(slug), by_datas
 const kc = reg.has('kisumu', 'conflicts') ? reg.load('kisumu', 'conflicts').conflicts.length : null;
 const y1920 = H.years.find((y) => y.fy === '2019/20') || {};
 const y1920vals = Object.entries(y1920).filter(([k, v]) => typeof v === 'number').map(([k]) => k).sort();
-const distPages = DIST && fs.existsSync(DIST) ? (function walk(d) { return fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [1] : [])); })(DIST).length : null;
+const distPages = DIST && fs.existsSync(DIST) ? (function walk(d) { return fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') && !/^(measure|table)-/.test(e.name) ? [1] : [])); })(DIST).length : null;
 const packSet = new Set(packs.entries.map((e) => `${e.dataset}|${e.record_id}`));
 const siayaKeys = siayaScope.map((e) => `${e.dataset}|${e.id}`);
 const sources448 = KR.sources.length;
@@ -382,7 +382,7 @@ const claims = [
   C('README Status', 'ten-year series', STATUS, /Ten-year series: FY (\d{4}\/\d{2}) to FY (\d{4}\/\d{2})/, [H.years[0].fy, H.years[H.years.length - 1].fy], 'data/history.json years'),
   C('README Status', 'corrections', STATUS, /Corrections: ([\d,]+) corrections footnoted beside ([\d,]+) values, ([\d,]+) source-error records/, [new Set(notes.map((n) => n.id)).size, new Set(notes.map((n) => n.ref)).size, ed.sourceErrors().length], 'lib/correction-notes.js; lib/editorial.js sourceErrors()'),
   C('README Status', 'Kisumu values', STATUS, /Kisumu \(published [^)]*\): ([\d,]+) values \(([\d,]+) ledger, ([\d,]+) audit opinions, ([\d,]+) population\), [\d,]+ ledger discrepancy cases, ([\d,]+) explained conflict cases, [^,]*, ([\d,]+) approved/, kis.kisumu ? [['kisumu-fiscal-ledger', 'kisumu-audits', 'kisumu-population'].reduce((a, d) => a + (kis.kisumu.by_dataset[d] || 0), 0), kis.kisumu.by_dataset['kisumu-fiscal-ledger'] || 0, kis.kisumu.by_dataset['kisumu-audits'] || 0, kis.kisumu.by_dataset['kisumu-population'] || 0, kc, kis.kisumu.counts.approved] : [], 'lib/county-review.js entries and counts; data/counties/kisumu/conflicts.json'),
-  C('README Status', 'site pages', STATUS, /Site: ([\d,]+) pages/, [distPages === null ? 'not counted (run with --dist dist)' : distPages], '.html files under dist/'),
+  C('README Status', 'site pages', STATUS, /Site: ([\d,]+) pages/, [distPages === null ? 'not counted (run with --dist dist)' : distPages], '.html files under dist/, table fragments excluded'),
   C('README Status', 'datasets', STATUS, /([\d,]+) downloadable datasets plus ([\d,]+) link-only \(([^)]+)\)/, [csvN, linkOnly.length, linkOnly.map((d) => (/^imf/.test(d.id) ? 'IMF' : d.id)).join(', ')], 'lib/explore.js catalogue() files.csv'),
   C('README Status', 'reports', STATUS, /(\d+) draft reports/, [reportsReg.reports.length], 'components/report/reports.json'),
   C('CLAUDE.md', 'counties', CLAUDE, /lib\/counties\.js lists (\d+) counties; (\w+) \([^)]*\) and (\w+) \(from [^)]*\) are published/, [COUNTIES.length, ...published.map((c) => c.name)], 'lib/counties.js'),
