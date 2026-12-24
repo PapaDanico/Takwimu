@@ -4,6 +4,8 @@ import PageHead from '../../../../components/PageHead';
 import CountyNav from '../../../../components/county/CountyNav';
 import TableWrap from '../../../../components/TableWrap';
 import { paramsFor } from '../../../../components/county/params';
+import LibraryTable, { LIBRARY_FRAGMENT_CLASS, latest, libraryFragmentHref } from '../../../../components/county/LibraryTable';
+import FragmentDetails from '../../../../components/FragmentDetails';
 import * as cp from '../../../../lib/county-pages';
 import { pageMeta } from '../../../../lib/page-meta';
 
@@ -24,7 +26,6 @@ const CLASS_NOTE = {
   'media claim (to verify)': 'News reports. Each is a claim to verify, never cited as fact here: link and cite only, with the primary document that would confirm it where one is known.',
   'academic (contextual only)': 'Academic studies, for context only; never a primary source for a fiscal or official figure.',
 };
-const STATUS = { held: 'Held here', 'link-only': 'Linked, not held' };
 const anchor = (k) => `lib-${k.replace(/[^a-z]+/g, '-').replace(/-+$/, '')}`;
 
 export default function CountyLibrary({ params }) {
@@ -62,24 +63,19 @@ export default function CountyLibrary({ params }) {
         <section className="card" key={g.evidence_class} aria-labelledby={anchor(g.evidence_class)}>
           <h2 id={anchor(g.evidence_class)}>{g.evidence_class[0].toUpperCase()}{g.evidence_class.slice(1)}</h2>
           <p className="how">{CLASS_NOTE[g.evidence_class] || ''}{g.citable ? null : <> <span className="tag warn">Secondary: not cited as fact</span></>}</p>
-          <TableWrap label={`${m.name} library: ${g.evidence_class}`}>
-            <table className="data">
-              <caption className="sr-only">{m.name} research library, {g.evidence_class}: title, publisher, date, period, whether held, reuse terms{g.citable ? '' : ' and the primary document that would confirm it'}</caption>
-              <thead><tr><th scope="col">Document</th><th scope="col">Publisher</th><th scope="col">Published</th><th scope="col">Held</th><th scope="col">Reuse</th>{g.citable ? null : <th scope="col">To confirm against</th>}</tr></thead>
-              <tbody>
-                {g.docs.map((d) => (
-                  <tr key={d.id} id={`doc-${d.id}`}>
-                    <th scope="row">{d.url ? <a href={d.url} rel="noopener nofollow">{d.title}</a> : d.title}{d.period && d.period !== d.published ? <><br /><small>Period: {d.period}</small></> : null}</th>
-                    <td data-dup="cite">{d.publisher}</td>
-                    <td>{d.published}</td>
-                    <td>{STATUS[d.status] || d.status}{d.sha256 ? <><br /><small className="mono" title={d.sha256}>SHA-256 {d.sha256.slice(0, 12)}&hellip;</small></> : null}</td>
-                    <td><small>{d.data_reuse}</small></td>
-                    {g.citable ? null : <td><small>{d.primary_backing || 'No primary document identified yet'}</small></td>}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </TableWrap>
+          {g.evidence_class === LIBRARY_FRAGMENT_CLASS ? (() => {
+            const years = {}; g.docs.forEach((d) => { const y = (d.published.match(/^\d{4}/) || ['not stated'])[0]; years[y] = (years[y] || 0) + 1; });
+            const pubs = {}; g.docs.forEach((d) => { pubs[d.publisher] = (pubs[d.publisher] || 0) + 1; });
+            const top = Object.entries(pubs).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+            const dated = Object.keys(years).filter((y) => y !== 'not stated').sort();
+            return (
+              <>
+                <p className="how" data-table-summary="library">Summary: {g.docs.length} documents, published {dated[0]} to {dated[dated.length - 1]}{years['not stated'] ? ` (${years['not stated']} with no date stated)` : ''}. By publisher: {top.slice(0, 6).map(([p, n]) => `${p} ${n}`).join('; ')}{top.length > 6 ? `; ${top.slice(6).reduce((a, [, n]) => a + n, 0)} from ${top.length - 6} others` : ''}. The ten most recent:</p>
+                <LibraryTable m={m} g={g} docs={latest(g.docs, 10)} label={`${g.evidence_class}, ten most recent`} />
+                <FragmentDetails href={libraryFragmentHref(slug)} summary="Full list" label={`all ${g.docs.length} ${g.evidence_class} documents`} />
+              </>
+            );
+          })() : <LibraryTable m={m} g={g} />}
         </section>
       ))}
     </main>

@@ -19,3 +19,8 @@ Siaya ledger 1916 -> 1043; Kisumu ledger 1086 -> under 500; Kisumu education 148
 ## Next
 - Siaya ledger is still 1043 KB: the rest is OsrLedger, OsrSeries and PendingAtDate (not measure tables).
 - Other pages over 500 KB: /kenya/, /datasets/, /counties/siaya/{audits,analysis/spending,sources,projects}, reports/siaya-fiscal-accountability, kisumu indicators/departments/library.
+
+## 28.7 follow-up (coordinator decisions, 24 Dec)
+- (a) Siaya ledger calc-b3 "every record with inputs" moved to /counties/siaya/ledger/table-calc-b3.html (FragmentDetails); the two OSR B3 charts keep their built-in inline table views and now state a source. Siaya ledger 1043 -> 554 KB.
+- (b) Kisumu library: primary official list (369) shows a summary (years, publishers) and the ten most recent inline; "Full list" loads table-library.html (values: false, data-no-values: no provisional label or data-obs required). Library 850 KB -> under 500.
+- (c) Departments, indicators and education stay at about 600 KB under their ratchet (no lower threshold, no RSC trim). 28.7 closes after this merge.
