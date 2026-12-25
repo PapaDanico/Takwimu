@@ -10,7 +10,7 @@ import { plainDeep } from '../../../../lib/plain';
 import OsrLedger, { OSR_TOC } from '../../../../components/siaya/OsrLedger';
 import { OsrSeries, OSR_SERIES_TOC } from '../../../../components/siaya/Layers';
 import PendingAtDate from '../../../../components/siaya/PendingAtDate';
-import { ClassBadge } from '../../../../components/LedgerView';
+import ClassBadge from '../../../../components/ClassBadge';
 import reg from '../../../../data/conflicts.json';
 import { pageMeta } from '../../../../lib/page-meta';
 
@@ -75,7 +75,7 @@ export default function SiayaLedger() {
         <ol className="how">{l.reasons.map((r, i) => <li key={r} id={`gap-${i + 1}`}>{r}</li>)}</ol>
       </section>
 
-      <LedgerView measures={l.measures} {...ledgerTables(l)} initial="osr_total_actual" />
+      <LedgerView measures={l.measures} {...ledgerTables(l, 'osr_total_actual')} initial="osr_total_actual" fragBase="/counties/siaya/ledger/" />
 
       <section className="card" aria-labelledby="led-classes-h" id="led-classes">
         <h2 id="led-classes-h">Discrepancy cases by class</h2>

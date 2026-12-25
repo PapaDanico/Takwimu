@@ -74,7 +74,7 @@ export default function CountyLedger({ params }) {
         <ol className="how">{l.reasons.map((r, i) => <li key={r} id={`gap-${i + 1}`}>{r}</li>)}</ol>
       </section>
 
-      <LedgerView measures={l.measures} {...ledgerTables(l)} initial={initial} curatedBase={`/counties/${slug}/ledger/#`} unclassed />
+      <LedgerView measures={l.measures} {...ledgerTables(l, initial, { curatedBase: `/counties/${slug}/ledger/#`, unclassed: true })} initial={initial} fragBase={`/counties/${slug}/ledger/`} />
 
       <section className="card" aria-labelledby="conflicts-h" id="conflicts">
         <h2 id="conflicts-h">Explained conflicts: both values side by side</h2>

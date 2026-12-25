@@ -4,6 +4,7 @@
 import TableWrap from '../TableWrap';
 import CountyCite from './Cite';
 import FoldTables from '../FoldTables';
+import FragmentDetails from '../FragmentDetails';
 
 // Key figures (owner review item 10): for each table, the county total the abstract itself prints for the latest year,
 // when it prints one (a row labelled exactly "Total" and a column that is the year or "<year>: Total"). Nothing is
@@ -40,7 +41,64 @@ export function KeyFigures({ tables, name }) {
   );
 }
 
-export default function AbstractTables({ tables, headingLevel = 'h2' }) {
+// Release 28.6: the table body is one server-built HTML string, not a React element tree, so the page's RSC payload
+// carries each cell once as text (about half the bytes). Same markup as before: th scope="row", data-obs on every
+// printed cell, "Not printed" and withheld labels; scripts/test-abstract-html.js checks it against the records.
+const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export function bodyHtml(t) {
+  return t.rows.map((r) => `<tr><th scope="row">${esc(t.rowLabel[r])}</th>${t.cols.map((c) => {
+    const x = t.cell[`${r}\u0000${c}`];
+    if (!x) return '<td><span class="muted">Not printed</span></td>';
+    const obs = x.review && x.review.key ? ` data-obs="${esc(x.review.key)}"` : '';
+    if (x.review && x.review.hide) return `<td${obs}><span class="muted withheld">${esc(x.review.label)}</span></td>`;
+    const v = x.v == null ? '<span class="muted">Not printed</span>' : esc(x.v);
+    return `<td${obs}>${v}${x.needs_page_check ? '<span class="sr-only" data-needs-page-check> (needs page check)</span>' : ''}</td>`;
+  }).join('')}</tr>`).join('');
+}
+
+// Release 28.7: a table of more than FRAG_CELLS cells is shown on its page as an inline summary (size, years and the
+// county total row as printed, when the abstract prints one) with a <details> "Full table" that loads the static
+// fragment table-<id>.html from the page's folder (components/county/abstractFragments.js); without JS the details
+// hold a plain link to it. Smaller tables stay inline.
+export const FRAG_CELLS = 300;
+export const isLarge = (t) => t.rows.length * t.cols.length > FRAG_CELLS;
+export const tableFragmentHref = (base, t) => `${base}table-${t.id}.html`;
+const span = (t) => (t.cols.length ? `${t.cols[0].split(':')[0]} to ${t.cols[t.cols.length - 1].split(':')[0]}` : 'as printed');
+const head = (t) => <thead><tr><th scope="col">Row as printed</th>{t.cols.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>;
+
+export function FullTable({ t }) {
+  return (
+    <TableWrap label={t.title}>
+      <table className="data">
+        <caption className="sr-only">{t.title}, as printed</caption>
+        {head(t)}
+        <tbody dangerouslySetInnerHTML={{ __html: bodyHtml(t) }} />
+      </table>
+    </TableWrap>
+  );
+}
+
+function TableSummary({ t, fragBase }) {
+  const total = t.rows.find((r) => /^\s*total\s*$/i.test(t.rowLabel[r]));
+  const label = t.title.replace(/^Table [\d.]+:\s*/, '');
+  return (
+    <>
+      <p className="how" data-table-summary={t.id}>Summary: {t.rows.length} rows by {t.cols.length} columns, {span(t)}. {total ? 'The county total row, as printed:' : 'The abstract prints no county total row for this table; every row is in the full table.'}</p>
+      {total ? (
+        <TableWrap label={`${label}: county total as printed`}>
+          <table className="data">
+            <caption className="sr-only">{t.title}: county total row as printed</caption>
+            {head(t)}
+            <tbody dangerouslySetInnerHTML={{ __html: bodyHtml({ ...t, rows: [total] }) }} />
+          </table>
+        </TableWrap>
+      ) : null}
+      <FragmentDetails href={tableFragmentHref(fragBase, t)} label={`${t.rows.length} rows by ${t.cols.length} columns`} />
+    </>
+  );
+}
+
+export default function AbstractTables({ tables, headingLevel = 'h2', fragBase = null }) {
   const H = headingLevel;
   // A note printed under more than one table is said once, after the tables (smoke-test repetition guard).
   const seen = {};
@@ -52,23 +110,12 @@ export default function AbstractTables({ tables, headingLevel = 'h2' }) {
       <section key={t.id} className="card" aria-labelledby={`t-${t.id}`}>
         <H id={`t-${t.id}`}>{t.title.replace(/^Table [\d.]+:\s*/, '')}</H>
         <p className="lead">{t.title.match(/^Table [\d.]+/) ? `${t.title.match(/^Table [\d.]+/)[0]} of the abstract, as printed. ` : ''}{t.n} values; {t.kind}.{npc && npc < t.n ? ` ${npc} of them are marked "Needs page check".` : ''}</p>
-        <details className="fold-table" open>
-        <summary>Table: {t.rows.length} rows by {t.cols.length} {t.cols.length === 1 ? 'column' : 'columns'}</summary>
-        <TableWrap label={t.title}>
-          <table className="data">
-            <caption className="sr-only">{t.title}, as printed</caption>
-            <thead><tr><th scope="col">Row as printed</th>{t.cols.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-            <tbody>{t.rows.map((r) => (
-              <tr key={r}><th scope="row">{t.rowLabel[r]}</th>{t.cols.map((c) => {
-                const x = t.cell[`${r}\u0000${c}`];
-                if (!x) return <td key={c}><span className="muted">Not printed</span></td>;
-                if (x.review && x.review.hide) return <td key={c} data-obs={x.review.key}><span className="muted withheld">{x.review.label}</span></td>;
-                return <td key={c} data-obs={x.review.key}>{x.v == null ? <span className="muted">Not printed</span> : x.v}{x.needs_page_check ? <span className="sr-only" data-needs-page-check> (needs page check)</span> : null}</td>;
-              })}</tr>
-            ))}</tbody>
-          </table>
-        </TableWrap>
-        </details>
+        {fragBase && isLarge(t) ? <TableSummary t={t} fragBase={fragBase} /> : (
+          <details className="fold-table" open>
+            <summary>Table: {t.rows.length} rows by {t.cols.length} {t.cols.length === 1 ? 'column' : 'columns'}</summary>
+            <FullTable t={t} />
+          </details>
+        )}
         <p className="how"><CountyCite title={t.src_title} url={t.src_url} published={t.published} period={t.cols.length ? `${t.cols[0].split(':')[0]} to ${t.cols[t.cols.length - 1].split(':')[0]}` : 'as printed'} unit={t.unit} confidence={t.confidence} pdf={t.pages.join(', ')} printed={t.printed.join(', ') || null} table={t.title.match(/^Table [\d.]+/) ? t.title.match(/^Table [\d.]+/)[0] : null} read={t.read} />{npc ? <> <span className="tag warn">Needs page check</span></> : null}</p>
         {t.notes.filter((n) => !shared.includes(n)).length ? <ul className="how">{t.notes.filter((n) => !shared.includes(n)).map((n) => <li key={n}><small>{n}</small></li>)}</ul> : null}
       </section>

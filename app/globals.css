@@ -178,7 +178,9 @@ details.tableview { margin-top: var(--space-3); font-size: var(--text-md); }
 details.tableview summary { cursor: pointer; color: var(--ink-muted); font-weight: 600; font-size: var(--text-sm); }
 details.refs { border-bottom: 1px solid var(--rule); }
 details.refs summary { cursor: pointer; font-weight: 700; font-size: var(--text-base); min-height: 44px; display: flex; align-items: center; }
-.tablewrap { overflow-x: auto; }
+.tablewrap { overflow-x: auto; max-width: 100%; position: relative; } /* positioned, so screen-reader-only spans inside cells scroll with the table instead of widening the page */
+/* Grid items default to min-width:auto and grow to their widest child; a wide table must scroll in its box instead. */
+main.wrap > *, .card, .brief-sheet { min-width: 0; }
 .data.rf td, .data.rf th[scope="row"] { vertical-align: top; min-width: 8.5em; }
 .rf-page { display: block; font-size: var(--text-xs); font-weight: 400; color: var(--ink-soft); margin-top: var(--space-1); }
 .rf-np { font-style: italic; color: var(--ink-soft); }
@@ -771,12 +773,12 @@ svg text.axis-unit { font-family: var(--sans); font-weight: 600; fill: var(--ink
 .ds-foot > .ds-tech[open] { flex-basis: 100%; }
 
 /* County pages from the registry: long SHA-256 hashes wrap instead of widening the table. */
-.hash code { word-break: break-all; }
+.hash code, code.hash { word-break: break-all; }
 
 /* Owner review item 10 (R26): on desktop the "Sections on this page" menu stays in view under the site header as one
    scrolling row; long abstract tables fold into <details class="fold-table"> (open on desktop, closed on phones by
    components/FoldTables.js, opened for print). */
-details.fold-table { margin-top: var(--space-2); }
+details.fold-table { margin-top: var(--space-2); min-width: 0; max-width: 100%; }
 details.fold-table > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--ink-muted); font-weight: 600; font-size: var(--text-sm); }
 @media (min-width: 1024px) {
   .pagetoc { position: sticky; top: 82px; z-index: 30; margin-block: var(--space-3); padding: var(--space-2) var(--space-3); border: 1px solid var(--rule); border-radius: var(--r-lg); background: color-mix(in srgb, var(--surface) 94%, transparent); backdrop-filter: blur(8px); }
@@ -785,3 +787,12 @@ details.fold-table > summary { cursor: pointer; min-height: 44px; display: flex;
   main [id] { scroll-margin-top: 160px; }
 }
 @media print { .pagetoc { position: static; } details.fold-table > summary { display: none; } }
+/* Phones: brief tables and notes wrap (labels, sources and site addresses), so the A4 brief reads at 320px; print keeps its layout. */
+@media screen and (max-width: 640px) { .brief-table th, .brief-table td, .brief-table tbody th { white-space: normal; overflow-wrap: anywhere; } .brief-note, .brief-text, .brief-list { overflow-wrap: anywhere; } }
+
+/* Release 28.7: a large table held in a static fragment (components/FragmentDetails.js), and the plain links to the
+   ledger's per-measure fragments (components/LedgerView.js). */
+details.frag { margin-top: var(--space-2); min-width: 0; max-width: 100%; }
+details.frag > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: var(--ink-muted); font-weight: 600; font-size: var(--text-sm); }
+ul.fraglinks { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); font-size: var(--text-sm); }
+ul.fraglinks li { min-height: 24px; }

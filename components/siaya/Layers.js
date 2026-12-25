@@ -1,3 +1,4 @@
+import FragmentDetails from '../FragmentDetails';
 import Link from 'next/link';
 import TableWrap from '../TableWrap';
 import CalcTable from '../CalcTable';
@@ -159,9 +160,9 @@ export function OsrSeries() {
         <h2 id="osr-b3-h">Own-source revenue against target, in real terms and per person</h2>
         <p className="lead"><Label /> Each ratio uses one publisher&rsquo;s actual and target from the same document; real terms use national CPI at FY 2024/25 prices; per person uses only years with a population figure for the calendar year the fiscal year starts (none is interpolated). One line per publisher.</p>
         <LineChart labels={perfYears.map(fy)} unit="% of the annual target" yFormat="one" naText="No value from this publisher"
-          ariaLabel="Siaya own-source revenue as a share of the annual target by fiscal year and publisher, per cent" series={t.perfSeries} />
+          source={LAYER_SRC('each publisher\u2019s own-source revenue actual and annual target, printed in the same document')} ariaLabel="Siaya own-source revenue as a share of the annual target by fiscal year and publisher, per cent" series={t.perfSeries} />
         <LineChart labels={perfYears.map(fy)} unit="KSh million at FY 2024/25 prices" yFormat="int" naText="No value from this publisher"
-          ariaLabel="Siaya own-source revenue in real terms (FY 2024/25 prices) by fiscal year and publisher, KSh million" series={t.realSeries} />
+          source={LAYER_SRC('each publisher\u2019s own-source revenue actual and the national CPI (KNBS), at FY 2024/25 prices')} ariaLabel="Siaya own-source revenue in real terms (FY 2024/25 prices) by fiscal year and publisher, KSh million" series={t.realSeries} />
         <TableWrap label="Own-source revenue per person by year and publisher">
           <table className="data" id="osr-capita">
             <caption className="sr-only">Siaya own-source revenue per person, KSh at current prices, by fiscal year and publisher (Takwimu calculation)</caption>
@@ -169,10 +170,18 @@ export function OsrSeries() {
             <tbody>{capita.map((r) => <tr key={r.calc_id}><th scope="row">{r.title}</th><td className="num">{r.status === 'gap' ? <span className="muted" title={r.gap_reason}>Gap</span> : <Reviewed b={badge(DS, r.calc_id)}>{() => <b>{r.result}</b>}</Reviewed>}</td></tr>)}</tbody>
           </table>
         </TableWrap>
-        <details className="tableview"><summary>Every record ({t.records.length}), with its formula, inputs and gap reasons</summary><CalcTable dataset={DS} caption="Own-source revenue against target, real and per person: every record with inputs" records={records(t.records)} id="calc-b3" /></details>
+        {/* Release 28.7 (coordinator, 24 Dec): the records table is a static fragment; each chart keeps its own inline table view. */}
+        <FragmentDetails href={OSR_B3_FRAGMENT} label={`every record (${t.records.length}), with its formula, inputs and gap reasons`} />
       </section>
     </>
   );
+}
+
+// The full records table behind the B3 charts, as its fragment shows it (app/counties/siaya/ledger/[fragment]/route.js).
+export const OSR_B3_FRAGMENT = '/counties/siaya/ledger/table-calc-b3.html';
+export function OsrB3Records() {
+  const t = b3();
+  return <CalcTable dataset={DS} caption="Own-source revenue against target, real and per person: every record with inputs" records={records(t.records)} id="calc-b3" />;
 }
 
 export { SER };
