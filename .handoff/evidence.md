@@ -43,6 +43,11 @@ Branch `claude/evidence-siaya-kisumu`, level with main 8a1ec4f (merge 64c626c). 
 - Add a line to `docs/production-provenance.md` in time order, marking the previous line superseded.
 - One merge at a time. Draft PRs end with the Claude Code footer and session link; no model names. Push often.
 
+## Status 25 Dec 2026 (second evidence session)
+- PR #60 carries urban (KISIP/KUSP, 61 values), adp (ADPs FY 2018/19-2025/26, 115 values, 14 county-total comparisons with CoB), and both kinds in lib/county-review.js with machine checks (tesseract installed via apt-get). Head 7f4aba0 passed all 8 gates (Reproducible 68abc472). The owner approved the merge; the coordinator merges it.
+- Item 3 (FY2017/18 doubtful department cells) is blocked: libraryir.parliament.go.ke closes the proxy tunnel mid-exchange (5 tries, 25 Dec), and cob.go.ke has a bot check. Not bypassed; retry later.
+- Gate runner: /tmp/claude-0/gates.sh <sha> (it git-inits the archive so verify:repro works; axe-core must be installed globally: npm i -g axe-core).
+
 ## Queue (coordinator order, each held, one PR)
 1. **KISIP/KUSP** as kind `urban`. Not started: no sources, records or draft yet.
    - Tentative shape, already sent to pages (confirm it once the sources are read): `data/counties/kisumu/urban.json` and `schemas/county-urban.schema.json`.
