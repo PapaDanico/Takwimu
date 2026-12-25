@@ -4,19 +4,18 @@
 ## Session Learnings (auto-updated by handoff)
 
 ### Implicit Rules
-- Stack: Next.js 14 static export; deploy target Netlify (main auto-deploys); use gh api REST only (no GraphQL, no GitHub MCP)
-- Every value is labelled 'Provisional: awaiting editorial review'; data/reviews.json gets no invented records; contractor names withheld; no forms, cookies or trackers
-- After a PDF-affecting change: run make-reports-pdf.js and make-brief-pdf.js (Kisumu and Siaya), rebuild, run test-unpublished-counties.js dist --record-pdfs, then census.js --dist dist
-- Publishing a kind: add it to public_kinds and pages, set meta.held false, append '(published on /counties/kisumu/X/)' to the title, regenerate machine-check and review-packs, update the README page count
-- Commit and push often: usage-limit stops happen, and a stop hook demands a clean tree
+- Gates: bash /tmp/claude-0/gates.sh (clean git archive, Node 20 build without pdftotext, smoke, typecheck, test:reports, qa:axe, qa:crawl, qa:overflow, verify:repro must print Reproducible); recreate script if container is new
+- Reading dist/** with Read is denied; use scripts or curl the Netlify preview/live site
+- machine-check.js needs local PDFs, not rerun in container (as in 28.1-28.3)
+- .handoff/.injected ignored via .git/info/exclude
 
 ### Key Decisions
-- Decision: one merge at a time; send MERGING NOW before merging and 'main is free' with the SHA after the live check, to both the parent (session_01T36YaN4wx9gtbouBSvmaoC) and evidence (session_01T36YaPEWwtd16J7PQWzUBd) sessions — Reason: main auto-deploys to production; avoids races
-- Decision: run all gates on a clean git archive via /tmp/claude-0/gates.sh with a 2h timeout — Reason: Netlify only runs npm run build; the local gates are the CI
-- Decision: health facilities extend the existing health page through abstract public_tables — Reason: owner anti-duplication rule
-- Decision: payload budget ratchets per page (data/payload-budget.json; --record only lowers) — Reason: a flat 600 KB limit blocks 14 unrelated pages
-- Decision: 28.7 = inline summary plus a static full-table HTML fragment per table over about 300 cells (noindex, not in the sitemap, leak-scanned, plain link without JS) — Reason: coordinator rejected per-table sub-pages and download-only tables
-- Decision: Lighthouse 98 parked — Reason: axe is clean; its incompletes are pre-existing gradient contrast items
-- Decision: Kisumu NG-CDF accrual FY2024/25 kept as a separate table (basis field), never apportioned to wards — Reason: different accounting basis and boundaries
+- Decision: fragments = Next route handlers <page>/[fragment]/route.js rendered by lib/fragment.js; react-dom/server via webpackIgnore dynamic import — Reason: reuse page components; static import fails Next 14 build
+- Decision: scripts/check-fragments.js gates fragments (noindex, no script, linked from page, not in sitemap, data-obs unless data-no-values) — Reason: fragments must stay inside leak/review scans
+- Decision: test-reports and census treat fragments as part of their page, not pages — Reason: summaries link to full tables now in fragments; page count unchanged
+- Decision: coordinator — departments/indicators/education stay ~600 KB, no lower threshold, no RSC trim — Reason: more tables behind clicks hurts reading
+- Decision: urban page shows national-programme records in separate 'not a Kisumu figure' block, never in Kisumu tables — Reason: most World Bank figures are national
+- Decision: ward shown only as printed project location; nothing apportioned — Reason: no document prints programme money by ward
+- Decision: merge order evidence urban PR first, then page PR — Reason: coordinator order; page depends on data
 
 <!-- handoff:learnings:end -->
