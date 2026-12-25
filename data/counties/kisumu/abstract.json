@@ -226406,7 +226406,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226436,7 +226436,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226466,7 +226466,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226496,7 +226496,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226526,7 +226526,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226556,7 +226556,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226586,7 +226586,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226616,7 +226616,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226646,7 +226646,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226676,7 +226676,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226706,7 +226706,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226736,7 +226736,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226766,7 +226766,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226796,7 +226796,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226826,7 +226826,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226856,7 +226856,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226886,7 +226886,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226916,7 +226916,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226946,7 +226946,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -226976,7 +226976,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227006,7 +227006,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227036,7 +227036,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227066,7 +227066,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227096,7 +227096,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227126,7 +227126,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227156,7 +227156,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227186,7 +227186,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227216,7 +227216,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227246,7 +227246,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227276,7 +227276,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227306,7 +227306,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227336,7 +227336,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227366,7 +227366,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227396,7 +227396,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -227426,7 +227426,7 @@
    "read_method": "text layer",
    "confidence": 3,
    "standard_error": null,
-   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed \"..\" and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
+   "note": "Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under \"Sub County\" (the table lists eight rows including Kadibo, printed \"..\" and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.",
    "bound": null,
    "comparator": null
   },
@@ -244570,500 +244570,6 @@
    "hypothesis": "The abstract cites the county Department of Finance; the CoB report counts expenditure reported to it at the year end. Different cut-off dates or the treatment of pending bills and commitments may explain the gap; not established."
   },
   {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-ke-fy2020-2020-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-east-2019-20"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-ke-fy2020-2020-transfers-from-board",
-     "value": 123040876,
-     "unit": "KSh",
-     "period": "FY 2019/20",
-     "source_id": "OAG-NGCDF-KE-FY2020"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu East, FY 2019/20: the abstract prints an NG-CDF allocation of KSh 137,367,724; the Auditor-General's statement prints transfers from the Board of KSh 123,040,876.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-ke-fy2021-2021-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-east-2020-21"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-ke-fy2021-2021-transfers-from-board",
-     "value": 152267724,
-     "unit": "KSh",
-     "period": "FY 2020/21",
-     "source_id": "OAG-NGCDF-KE-FY2021"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu East, FY 2020/21: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 152,267,724.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-ke-fy2022-2022-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-east-2021-22"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-ke-fy2022-2022-transfers-from-board",
-     "value": 170088879,
-     "unit": "KSh",
-     "period": "FY 2021/22",
-     "source_id": "OAG-NGCDF-KE-FY2022"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu East, FY 2021/22: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 170,088,879.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-ke-fy2023-2023-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-east-2022-23"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-ke-fy2023-2023-transfers-from-board",
-     "value": 98288879,
-     "unit": "KSh",
-     "period": "FY 2022/23",
-     "source_id": "OAG-NGCDF-KE-FY2023"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu East, FY 2022/23: the abstract prints an NG-CDF allocation of KSh 145,087,603; the Auditor-General's statement prints transfers from the Board of KSh 98,288,879.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-ke-fy2024-2024-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-east-2023-24"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-ke-fy2024-2024-transfers-from-board",
-     "value": 198087603,
-     "unit": "KSh",
-     "period": "FY 2023/24",
-     "source_id": "OAG-NGCDF-KE-FY2024"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu East, FY 2023/24: the abstract prints an NG-CDF allocation of KSh 175,444,954; the Auditor-General's statement prints transfers from the Board of KSh 198,087,603.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-kc-fy2020-2020-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-central-2019-20"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-kc-fy2020-2020-transfers-from-board",
-     "value": 96532554,
-     "unit": "KSh",
-     "period": "FY 2019/20",
-     "source_id": "OAG-NGCDF-KC-FY2020"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu Central, FY 2019/20: the abstract prints an NG-CDF allocation of KSh 137,367,724; the Auditor-General's statement prints transfers from the Board of KSh 96,532,554.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-kc-fy2022-2022-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-central-2021-22"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-kc-fy2022-2022-transfers-from-board",
-     "value": 171277758,
-     "unit": "KSh",
-     "period": "FY 2021/22",
-     "source_id": "OAG-NGCDF-KC-FY2022"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu Central, FY 2021/22: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 171,277,758.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-kc-fy2023-2023-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-central-2022-23"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-kc-fy2023-2023-transfers-from-board",
-     "value": 89236206,
-     "unit": "KSh",
-     "period": "FY 2022/23",
-     "source_id": "OAG-NGCDF-KC-FY2023"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu Central, FY 2022/23: the abstract prints an NG-CDF allocation of KSh 151,960,174; the Auditor-General's statement prints transfers from the Board of KSh 89,236,206.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-kc-fy2024-2024-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-central-2023-24"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-kc-fy2024-2024-transfers-from-board",
-     "value": 208941046,
-     "unit": "KSh",
-     "period": "FY 2023/24",
-     "source_id": "OAG-NGCDF-KC-FY2024"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu Central, FY 2023/24: the abstract prints an NG-CDF allocation of KSh 184,129,901; the Auditor-General's statement prints transfers from the Board of KSh 208,941,046.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-kw-fy2020-2020-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-west-2019-20"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-kw-fy2020-2020-transfers-from-board",
-     "value": 123040876,
-     "unit": "KSh",
-     "period": "FY 2019/20",
-     "source_id": "OAG-NGCDF-KW-FY2020"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu West, FY 2019/20: the abstract prints an NG-CDF allocation of KSh 137,367,724; the Auditor-General's statement prints transfers from the Board of KSh 123,040,876.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-kw-fy2022-2022-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-west-2021-22"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-kw-fy2022-2022-transfers-from-board",
-     "value": 187126956,
-     "unit": "KSh",
-     "period": "FY 2021/22",
-     "source_id": "OAG-NGCDF-KW-FY2022"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu West, FY 2021/22: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 187,126,956.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-kw-fy2023-2023-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-kisumu-west-2022-23"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-kw-fy2023-2023-transfers-from-board",
-     "value": 87000000,
-     "unit": "KSh",
-     "period": "FY 2022/23",
-     "source_id": "OAG-NGCDF-KW-FY2023"
-    }
-   ],
-   "status": "open",
-   "summary": "Kisumu West, FY 2022/23: the abstract prints an NG-CDF allocation of KSh 145,087,603; the Auditor-General's statement prints transfers from the Board of KSh 87,000,000.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-seme-fy2020-2020-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-seme-2019-20"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-seme-fy2020-2020-transfers-from-board",
-     "value": 118740876,
-     "unit": "KSh",
-     "period": "FY 2019/20",
-     "source_id": "OAG-NGCDF-SEME-FY2020"
-    }
-   ],
-   "status": "open",
-   "summary": "Seme, FY 2019/20: the abstract prints an NG-CDF allocation of KSh 137,367,724; the Auditor-General's statement prints transfers from the Board of KSh 118,740,876.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-seme-fy2022-2022-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-seme-2021-22"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-seme-fy2022-2022-transfers-from-board",
-     "value": 172477758,
-     "unit": "KSh",
-     "period": "FY 2021/22",
-     "source_id": "OAG-NGCDF-SEME-FY2022"
-    }
-   ],
-   "status": "open",
-   "summary": "Seme, FY 2021/22: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 172,477,758.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-seme-fy2023-2023-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-seme-2022-23"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-seme-fy2023-2023-transfers-from-board",
-     "value": 99000000,
-     "unit": "KSh",
-     "period": "FY 2022/23",
-     "source_id": "OAG-NGCDF-SEME-FY2023"
-    }
-   ],
-   "status": "open",
-   "summary": "Seme, FY 2022/23: the abstract prints an NG-CDF allocation of KSh 138,215,033; the Auditor-General's statement prints transfers from the Board of KSh 99,000,000.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-muhoroni-fy2020-2020-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-muhoroni-2019-20"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-muhoroni-fy2020-2020-transfers-from-board",
-     "value": 123040876,
-     "unit": "KSh",
-     "period": "FY 2019/20",
-     "source_id": "OAG-NGCDF-MUHORONI-FY2020"
-    }
-   ],
-   "status": "open",
-   "summary": "Muhoroni, FY 2019/20: the abstract prints an NG-CDF allocation of KSh 137,367,724; the Auditor-General's statement prints transfers from the Board of KSh 123,040,876.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-muhoroni-fy2021-2021-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-muhoroni-2020-21"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-muhoroni-fy2021-2021-transfers-from-board",
-     "value": 148791749,
-     "unit": "KSh",
-     "period": "FY 2020/21",
-     "source_id": "OAG-NGCDF-MUHORONI-FY2021"
-    }
-   ],
-   "status": "open",
-   "summary": "Muhoroni, FY 2020/21: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 148,791,749.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-muhoroni-fy2022-2022-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-muhoroni-2021-22"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-muhoroni-fy2022-2022-transfers-from-board",
-     "value": 168664854,
-     "unit": "KSh",
-     "period": "FY 2021/22",
-     "source_id": "OAG-NGCDF-MUHORONI-FY2022"
-    }
-   ],
-   "status": "open",
-   "summary": "Muhoroni, FY 2021/22: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 168,664,854.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-muhoroni-fy2023-2023-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-muhoroni-2022-23"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-muhoroni-fy2023-2023-transfers-from-board",
-     "value": 101000000,
-     "unit": "KSh",
-     "period": "FY 2022/23",
-     "source_id": "OAG-NGCDF-MUHORONI-FY2023"
-    }
-   ],
-   "status": "open",
-   "summary": "Muhoroni, FY 2022/23: the abstract prints an NG-CDF allocation of KSh 145,087,603; the Auditor-General's statement prints transfers from the Board of KSh 101,000,000.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-nyando-fy2020-2020-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-nyando-2019-20"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-nyando-fy2020-2020-transfers-from-board",
-     "value": 102000000,
-     "unit": "KSh",
-     "period": "FY 2019/20",
-     "source_id": "OAG-NGCDF-NYANDO-FY2020"
-    }
-   ],
-   "status": "open",
-   "summary": "Nyando, FY 2019/20: the abstract prints an NG-CDF allocation of KSh 137,367,724; the Auditor-General's statement prints transfers from the Board of KSh 102,000,000.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-nyando-fy2021-2021-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-nyando-2020-21"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-nyando-fy2021-2021-transfers-from-board",
-     "value": 128040845,
-     "unit": "KSh",
-     "period": "FY 2020/21",
-     "source_id": "OAG-NGCDF-NYANDO-FY2021"
-    }
-   ],
-   "status": "open",
-   "summary": "Nyando, FY 2020/21: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 128,040,845.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-nyando-fy2022-2022-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-nyando-2021-22"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-nyando-fy2022-2022-transfers-from-board",
-     "value": 170088879,
-     "unit": "KSh",
-     "period": "FY 2021/22",
-     "source_id": "OAG-NGCDF-NYANDO-FY2022"
-    }
-   ],
-   "status": "open",
-   "summary": "Nyando, FY 2021/22: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 170,088,879.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-nyando-fy2023-2023-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-nyando-2022-23"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-nyando-fy2023-2023-transfers-from-board",
-     "value": 87000000,
-     "unit": "KSh",
-     "period": "FY 2022/23",
-     "source_id": "OAG-NGCDF-NYANDO-FY2023"
-    }
-   ],
-   "status": "open",
-   "summary": "Nyando, FY 2022/23: the abstract prints an NG-CDF allocation of KSh 145,087,603; the Auditor-General's statement prints transfers from the Board of KSh 87,000,000.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-nyakach-fy2021-2021-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-nyakach-2020-21"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-nyakach-fy2021-2021-transfers-from-board",
-     "value": 163367724,
-     "unit": "KSh",
-     "period": "FY 2020/21",
-     "source_id": "OAG-NGCDF-NYAKACH-FY2021"
-    }
-   ],
-   "status": "open",
-   "summary": "Nyakach, FY 2020/21: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 163,367,724.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-nyakach-fy2022-2022-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-nyakach-2021-22"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-nyakach-fy2022-2022-transfers-from-board",
-     "value": 187667413,
-     "unit": "KSh",
-     "period": "FY 2021/22",
-     "source_id": "OAG-NGCDF-NYAKACH-FY2022"
-    }
-   ],
-   "status": "open",
-   "summary": "Nyakach, FY 2021/22: the abstract prints an NG-CDF allocation of KSh 137,088,879; the Auditor-General's statement prints transfers from the Board of KSh 187,667,413.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
-   "id": "csa24-fiscal-2-1-3-kisumu-ngcdf-nyakach-fy2023-2023-transfers-from-board",
-   "observations": [
-    "csa24-t2-1-3-nyakach-2022-23"
-   ],
-   "outside_values": [
-    {
-     "dataset": "kisumu-ngcdf",
-     "record": "kisumu-ngcdf-nyakach-fy2023-2023-transfers-from-board",
-     "value": 97000000,
-     "unit": "KSh",
-     "period": "FY 2022/23",
-     "source_id": "OAG-NGCDF-NYAKACH-FY2023"
-    }
-   ],
-   "status": "open",
-   "summary": "Nyakach, FY 2022/23: the abstract prints an NG-CDF allocation of KSh 145,087,603; the Auditor-General's statement prints transfers from the Board of KSh 97,000,000.",
-   "hypothesis": "An allocation is not the same as money transferred in the year: transfers can lag allocations or include arrears from earlier years. Explained by definition only if the Board confirms; kept open."
-  },
-  {
    "id": "csa24-fiscal-2-1-4-K118",
    "observations": [
     "csa24-t2-1-4-own-source-revenue-2019-20"
@@ -245323,5 +244829,14 @@
    "hypothesis": "Table 2.1.5 lists main streams and departmental fees only; Table 2.1.4 may add the health Facility Improvement Fund or other A-I-A. The abstract does not say; not established."
   }
  ],
- "gaps": []
+ "gaps": [
+  {
+   "id": "csa24-2-1-3-ngcdf-hierarchy",
+   "what": "Table 2.1.3 NG-CDF/NGAAF allocations against the NG-CDF statements (ngcdf kind)",
+   "area": "Kisumu County",
+   "period": "FY 2019/20 to 2023/24",
+   "reason": "The abstract prints the allocation under \"Sub County\" (eight rows including Kadibo, printed \"..\"), while the ngcdf kind follows the Auditor-General's statements by IEBC constituency (seven). The two are kept as separate hierarchies: no join, no mapping and no reconciliation of totals across them, and nothing is apportioned to wards. They are shown side by side only at county level, with a note on the boundary difference.",
+   "next_action": "Pages: show the abstract Table 2.1.3 Total next to the ngcdf kind at county level with the boundary note; no row-level comparison."
+  }
+ ]
 }

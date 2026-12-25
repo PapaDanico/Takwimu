@@ -109797,7 +109797,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,367,724"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,367,724"
 - Current state: Provisional: awaiting editorial review
@@ -109812,7 +109812,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -109827,7 +109827,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -109842,7 +109842,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "145,087,603"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "145,087,603"
 - Current state: Provisional: awaiting editorial review
@@ -109857,7 +109857,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "175,444,954"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "175,444,954"
 - Current state: Provisional: awaiting editorial review
@@ -109872,7 +109872,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,367,724"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,367,724"
 - Current state: Provisional: awaiting editorial review
@@ -109887,7 +109887,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -109902,7 +109902,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -109917,7 +109917,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "151,960,174"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "151,960,174"
 - Current state: Provisional: awaiting editorial review
@@ -109932,7 +109932,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "184,129,901"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "184,129,901"
 - Current state: Provisional: awaiting editorial review
@@ -109947,7 +109947,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,367,724"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,367,724"
 - Current state: Provisional: awaiting editorial review
@@ -109962,7 +109962,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,479,979"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,479,979"
 - Current state: Provisional: awaiting editorial review
@@ -109977,7 +109977,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -109992,7 +109992,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "145,087,603"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "145,087,603"
 - Current state: Provisional: awaiting editorial review
@@ -110007,7 +110007,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "175,361,810"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "175,361,810"
 - Current state: Provisional: awaiting editorial review
@@ -110022,7 +110022,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,367,724"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,367,724"
 - Current state: Provisional: awaiting editorial review
@@ -110037,7 +110037,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,220,379"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,220,379"
 - Current state: Provisional: awaiting editorial review
@@ -110052,7 +110052,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -110067,7 +110067,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "138,215,033"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "138,215,033"
 - Current state: Provisional: awaiting editorial review
@@ -110082,7 +110082,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "166,593,720"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "166,593,720"
 - Current state: Provisional: awaiting editorial review
@@ -110097,7 +110097,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,367,724"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,367,724"
 - Current state: Provisional: awaiting editorial review
@@ -110112,7 +110112,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -110127,7 +110127,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -110142,7 +110142,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "145,087,603"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "145,087,603"
 - Current state: Provisional: awaiting editorial review
@@ -110157,7 +110157,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "175,361,810"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "175,361,810"
 - Current state: Provisional: awaiting editorial review
@@ -110172,7 +110172,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,367,724"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,367,724"
 - Current state: Provisional: awaiting editorial review
@@ -110187,7 +110187,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -110202,7 +110202,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -110217,7 +110217,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "145,087,603"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "145,087,603"
 - Current state: Provisional: awaiting editorial review
@@ -110232,7 +110232,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "175,425,810"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "175,425,810"
 - Current state: Provisional: awaiting editorial review
@@ -110247,7 +110247,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,367,724"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,367,724"
 - Current state: Provisional: awaiting editorial review
@@ -110262,7 +110262,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -110277,7 +110277,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "137,088,879"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "137,088,879"
 - Current state: Provisional: awaiting editorial review
@@ -110292,7 +110292,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "145,087,603"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed. In an open conflict case in the abstract file.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "145,087,603"
 - Current state: Provisional: awaiting editorial review
@@ -110307,7 +110307,7 @@ Machine check disagrees (check these first): `csa24-t1-4-21-kisumu-west-2019`.
 - Source: Kisumu County Statistical Abstract 2024 <https://repository.knbs.or.ke/entities/statisticalabstract/a5c06128-678d-4c72-b5a8-2109e70ec87f>; SHA-256 `96ce5eaf9585152f9ff0ab146c6d45a65c4b5f1f82e9d46898ab61284e0b5fa4`
 - Page: PDF p. 145 (printed p. 120); read by text layer
 - As printed or read: "175,361,810"
-- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County", but the rows are the seven IEBC constituencies (NG-CDF is allocated by constituency); Kadibo, a KNBS sub-county with no constituency, is printed ".." and not entered. Not joined to KNBS sub-counties. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
+- Note: Machine-parsed from the PDF text layer (table layout checked: every data line parsed, one cell per column); not image-checked. Table source line: CDF Board and NGAAF Offices, Kisumu County. Domain: public finance. Printed under "Sub County" (the table lists eight rows including Kadibo, printed ".." and not entered). Kept as printed; not joined to KNBS sub-counties, IEBC constituencies or the ngcdf kind. The title names NGAAF, but the Total equals the sum of the constituency rows, so no separate NGAAF line is printed.
 - Other sources, same measure and period: none
 - Machine cross-check: agree (tesseract-600dpi-psm6), found "175,361,810"
 - Current state: Provisional: awaiting editorial review
