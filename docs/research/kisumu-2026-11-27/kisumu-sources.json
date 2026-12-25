@@ -5996,7 +5996,8 @@
    "datasets": [
     "projects",
     "programmes",
-    "urban"
+    "urban",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
@@ -6022,7 +6023,8 @@
    "datasets": [
     "projects",
     "programmes",
-    "urban"
+    "urban",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
@@ -6074,7 +6076,8 @@
    "datasets": [
     "projects",
     "programmes",
-    "urban"
+    "urban",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
@@ -6100,7 +6103,8 @@
    "datasets": [
     "projects",
     "programmes",
-    "urban"
+    "urban",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
@@ -6126,7 +6130,8 @@
    "datasets": [
     "projects",
     "programmes",
-    "urban"
+    "urban",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
@@ -6152,7 +6157,8 @@
    "datasets": [
     "projects",
     "programmes",
-    "urban"
+    "urban",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
@@ -6178,7 +6184,8 @@
    "datasets": [
     "projects",
     "programmes",
-    "urban"
+    "urban",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
@@ -6203,7 +6210,8 @@
    "figures": "planned projects and programmes by ward and department, costs",
    "datasets": [
     "projects",
-    "programmes"
+    "programmes",
+    "adp"
    ],
    "kisumu_location": "whole document (county document)",
    "note": "",
