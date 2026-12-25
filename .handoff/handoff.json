@@ -1,67 +1,61 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T21:11:25.037Z",
+  "generatedAt": "2026-12-25T03:26:03.189Z",
   "project": "Takwimu",
-  "session": "5f8a0954",
-  "headline": "Takwimu pages session on branch claude/kisumu-phase2. Goal: publish Kisumu (042) on takwimukenya.com with more depth tha",
-  "summary": "Shipped Releases 28.1-28.6 to main via squash-merged PRs #48, #50, #52, #53, #55 and #56. The site is live on Netlify, auto-deployed from main. main is c058813. The 28.6 provenance line is on claude/kisumu-phase2 (d099802), unmerged; it goes out with the next release.",
-  "taskDescription": "Takwimu pages session on branch claude/kisumu-phase2. Goal: publish Kisumu (042) on takwimukenya.com with more depth than Siaya. Intent: civic finance transparency; every value sourced and provisional, gaps listed, conflicts side by side, never fabricated.",
-  "currentStatus": "Done:\n- water page (28.1)\n- transport page (28.2)\n- NG-CDF page (28.3)\n- health facilities tables on the existing health page (28.4)\n- 28.5: phone overflow fix, failing overflow gate, notes dedupe, brief services table\n- 28.6: server-built abstract table bodies, test-abstract-html, ratcheting check-payload\n\nRemaining:\n- 28.7 payload restructure: waits for the evidence session's next merge. Why: coordinator order.\n- 18 pages are still over the 500 KB target.",
+  "session": "15937e93",
+  "headline": "Takwimu pages session, branch claude/kisumu-phase2. Goal: cut page payload (28.7, done) and publish Kisumu urban program",
+  "summary": "28.7 shipped: ledger measures, Kisumu findings groups >10, education/health abstract tables >300 cells as static fragments; live main 499dc50 (PR #57). Follow-up PR #58 (calc-b3 records, Kisumu library list as fragments) live main 8a1ec4f; provenance lines on branch (7e92463). 28.8: merged evidence d070751 (kind urban) into branch, drafted /counties/kisumu/urban/ page, published kind in registry; build fails only at census --check due to evidence data (kisumu-sources.json meta.counts.total 543 vs 548 records). Asked evidence to fix.",
+  "taskDescription": "Takwimu pages session, branch claude/kisumu-phase2. Goal: cut page payload (28.7, done) and publish Kisumu urban programmes page KISIP/KUSP (28.8, drafted). Intent: civic finance transparency; every value sourced and provisional, never fabricated or apportioned.",
+  "currentStatus": "Done: 28.7 + follow-up live, both sessions told main free 8a1ec4f. 28.8 page drafted+pushed. Remaining: evidence fix of register count, re-merge evidence branch, full build, gates on clean archive, PR after evidence urban PR merges, owner-approved merge via coordinator, live check, provenance, main is free.",
   "keyDecisions": [
-    "Decision: one merge at a time; send MERGING NOW before merging and 'main is free' with the SHA after the live check, to both the parent (session_01T36YaN4wx9gtbouBSvmaoC) and evidence (session_01T36YaPEWwtd16J7PQWzUBd) sessions — Reason: main auto-deploys to production; avoids races",
-    "Decision: run all gates on a clean git archive via /tmp/claude-0/gates.sh with a 2h timeout — Reason: Netlify only runs npm run build; the local gates are the CI",
-    "Decision: health facilities extend the existing health page through abstract public_tables — Reason: owner anti-duplication rule",
-    "Decision: payload budget ratchets per page (data/payload-budget.json; --record only lowers) — Reason: a flat 600 KB limit blocks 14 unrelated pages",
-    "Decision: 28.7 = inline summary plus a static full-table HTML fragment per table over about 300 cells (noindex, not in the sitemap, leak-scanned, plain link without JS) — Reason: coordinator rejected per-table sub-pages and download-only tables",
-    "Decision: Lighthouse 98 parked — Reason: axe is clean; its incompletes are pre-existing gradient contrast items",
-    "Decision: Kisumu NG-CDF accrual FY2024/25 kept as a separate table (basis field), never apportioned to wards — Reason: different accounting basis and boundaries"
+    "Decision: fragments = Next route handlers <page>/[fragment]/route.js rendered by lib/fragment.js; react-dom/server via webpackIgnore dynamic import — Reason: reuse page components; static import fails Next 14 build",
+    "Decision: scripts/check-fragments.js gates fragments (noindex, no script, linked from page, not in sitemap, data-obs unless data-no-values) — Reason: fragments must stay inside leak/review scans",
+    "Decision: test-reports and census treat fragments as part of their page, not pages — Reason: summaries link to full tables now in fragments; page count unchanged",
+    "Decision: coordinator — departments/indicators/education stay ~600 KB, no lower threshold, no RSC trim — Reason: more tables behind clicks hurts reading",
+    "Decision: urban page shows national-programme records in separate 'not a Kisumu figure' block, never in Kisumu tables — Reason: most World Bank figures are national",
+    "Decision: ward shown only as printed project location; nothing apportioned — Reason: no document prints programme money by ward",
+    "Decision: merge order evidence urban PR first, then page PR — Reason: coordinator order; page depends on data"
   ],
   "userContribution": null,
   "userDecisions": [],
   "failedApproaches": [
-    "Approach: min-width:0 on details.fold-table only → Result: health page still 8,731 px wide → Lesson: absolutely positioned sr-only spans escaped .tablewrap; fixed with .tablewrap position:relative",
-    "Approach: flat 600 KB payload gate → Result: 14 pages failed, mostly untouched → Lesson: use a per-page ratchet",
-    "Approach: emit abstract table bodies as an HTML string → Result: only about 15% smaller → Lesson: the RSC payload still copies the string; 28.7 needs fragments",
-    "Approach: read dist/** files or run a browser on dist → Result: denied by the auto-mode classifier → Lesson: use npm scripts (qa:overflow, check-payload) or curl the Netlify preview",
-    "Approach: brief services table on page 3 → Result: the PDF went to 4 pages and failed the brief check (2-3 pages) → Lesson: put new blocks on page 2, which has spare height",
-    "Approach: split notes into sentences → Result: one method sentence repeated on 8 pages and the duplication guard failed → Lesson: state the method once on the sources page"
+    "Approach: static import react-dom/server in route handler → Result: Next 14 webpack error → Lesson: load via import(/* webpackIgnore: true */ 'react-dom/server')",
+    "Approach: merge PR via gh api PUT from this session → Result: blocked by permission check → Lesson: send MERGING NOW, ask coordinator to get owner approval and merge",
+    "Approach: gates.sh sourcing ~/.nvm → Result: nvm.sh not found → Lesson: NVM_DIR=/opt/nvm; also needs global axe-core (npm i -g axe-core)",
+    "Approach: census counting all .html → Result: fragments inflated page count → Lesson: census excludes measure-/table- files",
+    "Approach: ledger fragment without OSR explainer link → Result: check-osr-links failed → Lesson: pass explain link to fiscal fragments"
   ],
-  "blockers": null,
+  "blockers": "census --check fails: docs/research/kisumu-2026-11-27/kisumu-sources.json meta.counts.total 543 vs 548 records (evidence commit d070751). Evidence session session_01T36YaQSdjmxcLAKn5cBYf7 asked to fix.",
   "modifiedFiles": [
-    "app/counties/[slug]/water/page.js, transport/page.js, ngcdf/page.js: new kind pages",
-    "app/counties/[slug]/health/page.js: facilities reading note (KNBS sub-counties, KMHFL gap)",
-    "app/counties/[slug]/brief/page.js: services, roads and constituency funds table on page 2",
-    "lib/county-pages.js: water/transport/ngcdf/briefServices functions; abstract notes split into sentences with passing sum checks counted; sectorTables in table-number order; counts include water/transport/ngcdf",
-    "lib/county-registry.js: Kisumu pages and public_kinds include water, transport, ngcdf; abstract public_tables add 1.4.1, 1.4.2, 1.4.16",
-    "components/county/AbstractTables.js: bodyHtml server string for tbody",
-    "app/globals.css: .tablewrap position relative and max-width; min-width 0 on grid items; code.hash breaks; phone wrap for brief tables",
-    "scripts/qa/overflow.js: exits non-zero on any overflow",
-    "scripts/test-abstract-html.js, scripts/check-payload.js, data/payload-budget.json: new build gates",
-    "package.json: build runs test-abstract-html and check-payload after check-duplication",
-    "docs/production-provenance.md: lines for 28.1-28.6",
-    ".handoff/pages-28.6.md: guards, gates and 28.7 plan"
+    "app/counties/[slug]/urban/page.js: new urban page (county planned money, projects by document, national block, conflicts, gaps, documents)",
+    "lib/county-pages.js: urban() function, PAGE_TITLES, Money nav, sources list, KIND_OF_DATASET",
+    "lib/county-registry.js: Kisumu pages and public_kinds add urban",
+    "data/counties/kisumu/urban.json: held false, title suffix (published on /counties/kisumu/urban/)",
+    "README.md: Site 143 pages",
+    "docs/research/kisumu-handover-2026-11-28/census.*, kisumu-coverage.md: regenerated",
+    "docs/production-provenance.md: 28.7 and follow-up live lines",
+    ".handoff/pages-28.7.md, .handoff/pages-28.8.md: notes and plan"
   ],
   "implicitRules": [
-    "Stack: Next.js 14 static export; deploy target Netlify (main auto-deploys); use gh api REST only (no GraphQL, no GitHub MCP)",
-    "Every value is labelled 'Provisional: awaiting editorial review'; data/reviews.json gets no invented records; contractor names withheld; no forms, cookies or trackers",
-    "After a PDF-affecting change: run make-reports-pdf.js and make-brief-pdf.js (Kisumu and Siaya), rebuild, run test-unpublished-counties.js dist --record-pdfs, then census.js --dist dist",
-    "Publishing a kind: add it to public_kinds and pages, set meta.held false, append '(published on /counties/kisumu/X/)' to the title, regenerate machine-check and review-packs, update the README page count",
-    "Commit and push often: usage-limit stops happen, and a stop hook demands a clean tree"
+    "Gates: bash /tmp/claude-0/gates.sh (clean git archive, Node 20 build without pdftotext, smoke, typecheck, test:reports, qa:axe, qa:crawl, qa:overflow, verify:repro must print Reproducible); recreate script if container is new",
+    "Reading dist/** with Read is denied; use scripts or curl the Netlify preview/live site",
+    "machine-check.js needs local PDFs, not rerun in container (as in 28.1-28.3)",
+    ".handoff/.injected ignored via .git/info/exclude"
   ],
   "nextSteps": [
-    "Wait for the coordinator's next item or the evidence session's next merge (it is collecting KISIP/KUSP, held)",
-    "Then build 28.7 per .handoff/pages-28.6.md: table fragments for tables over about 300 cells, scans extended to cover fragments, then lower the payload-budget records",
-    "Carry the 28.6 provenance line (d099802 on claude/kisumu-phase2) in the next release",
-    "Homa Bay (043) stays draft until the evidence session has a reviewable set"
+    "Wait for evidence fix of kisumu-sources.json meta.counts.total, then git merge origin/claude/evidence-siaya-kisumu",
+    "npm run build, then bash /tmp/claude-0/gates.sh",
+    "After evidence urban PR merges: merge origin/main, open PR, send MERGING NOW, ask coordinator (session_01T36YaN4wx9gtbouBSvmaoC) to merge with owner approval",
+    "Live check /counties/kisumu/urban/, provenance line, send 'main is free <sha>' to coordinator and evidence"
   ],
   "keywords": [
     "takwimu",
-    "kisumu",
+    "kisumu urban",
+    "release 28.8",
+    "kisip kusp",
+    "fragments",
     "release 28.7",
-    "payload budget",
-    "abstract tables",
-    "coordination",
     "gates",
-    "provenance"
+    "coordination"
   ]
 }
