@@ -202,7 +202,10 @@ srv.listen(0, async () => {
           const u = href.split('#')[0];
           const f = path.join(dist, u, 'index.html');
           if (!fs.existsSync(f)) return null;
-          return fs.readFileSync(f, 'utf8').replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ');
+          // Release 28.7: a full table may sit in a static fragment the page links (data-fragment-href); it counts as shown.
+          const page = fs.readFileSync(f, 'utf8');
+          const frags = [...new Set([...page.matchAll(/ data-fragment-href="([^"]+)"/g)].map((x) => x[1]))].map((h) => path.join(dist, h)).filter((x) => fs.existsSync(x)).map((x) => fs.readFileSync(x, 'utf8'));
+          return [page, ...frags].join(' ').replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ');
         };
         const norm = (t) => String(t).replace(/\s+/g, ' ').trim();
         dom.moved.forEach((m) => {
