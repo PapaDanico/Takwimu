@@ -61,6 +61,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | data/counties/kisumu/review-packs.json | review packs (preparation, not review) | 2012-2029 | entries 11138 |
 | data/counties/kisumu/source-library.json | source register |  | documents 549 |
 | data/counties/kisumu/transport.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2019-2026 | sources 4, observations 172, gaps 13, conflicts 2 |
+| data/counties/kisumu/urban.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2017-2024 | sources 12, observations 61, conflicts 6, gaps 7 |
 | data/counties/kisumu/wards-geo.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  | features 35 |
 | data/counties/kisumu/water.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2013-2024 | sources 11, observations 132, gaps 3 |
 | data/county.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  |  |
@@ -71,6 +72,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | data/machine-checks.json | machine cross-check results |  | checks 4132 |
 | data/national.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) | 2010-2025 | indicators 53 |
 | data/ngo.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  | not_staged 8 |
+| data/payload-budget.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  |  |
 | data/pdf-leak-scan.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  |  |
 | data/political.json | support file (not itemised by lib/review-status.js or lib/county-registry.js) |  | not_staged 8 |
 | data/review-packs.json | review packs (preparation, not review) | 2003-2027 | entries 4132 |
@@ -97,15 +99,15 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | README Status | Ten-year series: FY 2013/14 to FY 2025/26 | 2013/14, 2025/26 | yes | data/history.json years |
 | README Status | Corrections: 17 corrections footnoted beside 26 values, 14 source-error records | 17, 26, 14 | yes | lib/correction-notes.js; lib/editorial.js sourceErrors() |
 | README Status | Kisumu (published 28 Nov 2026: hub, fiscal reconciliation, audit opinions, population, indicators, health, education, trade and markets, governance, agriculture and fisheries, water and environment, social protection, road safety and communications, budget by department, grants and partners, projects, audit findings, research library, analysis, a three-page fiscal brief with PDF, wards and constituencies with IEBC boundary maps, sources under `app/counties/[slug]/`, built from `lib/county-registry.js` through `lib/county-pages.js`): 331 values (291 ledger, 35 audit opinions, 5 population), 36 ledger discrepancy cases, 38 explained conflict cases, 51 values marked "Needs page check", 0 approved | 331, 291, 35, 5, 38, 0 | yes | lib/county-review.js entries and counts; data/counties/kisumu/conflicts.json |
-| README Status | Site: 142 pages | 142 | yes | .html files under dist/ |
+| README Status | Site: 142 pages | 143 | **NO** | .html files under dist/, table fragments excluded |
 | README Status | 92 downloadable datasets plus 1 link-only (IMF) | 92, 1, IMF | yes | lib/explore.js catalogue() files.csv |
 | README Status | 9 draft reports | 9 | yes | components/report/reports.json |
 | CLAUDE.md | lib/counties.js lists 47 counties; Siaya (/counties/siaya/ hub, old URLs kept) and Kisumu (from 28 Nov 2026) are published | 47, Siaya, Kisumu | yes | lib/counties.js |
 | CLAUDE.md | data/counties-cob.json (47 counties, FY 2021/22-2024/25 | 47, 2021/22, 2024/25 | yes | data/counties-cob.json years |
 | CLAUDE.md | Series must go back 10 years | 10 | yes | data/history.json years, data/cpi.json fiscal_year |
 | CLAUDE.md | Kisumu (042) published | 42, published | yes | lib/county-registry.js |
-| kisumu-coverage.md (current status) | register holds 543 records (256 distinct files, 11 duplicates) | 543, 256, 11 | yes | docs/research/kisumu-2026-11-27/kisumu-sources.json |
-| kisumu-coverage.md (current status) | the generated section is current | current | yes | docs/research/kisumu-2026-11-27/kisumu-coverage.md after "## Current status (generated)" |
+| kisumu-coverage.md (current status) | register holds 548 records (261 distinct files, 11 duplicates) | 548, meta.counts.total differs, 11 | **NO** | docs/research/kisumu-2026-11-27/kisumu-sources.json |
+| kisumu-coverage.md (current status) | the generated section is current | written by this run | yes | docs/research/kisumu-2026-11-27/kisumu-coverage.md after "## Current status (generated)" |
 
 ## 4. Source registers
 
@@ -113,7 +115,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | --- | --- |
 | source_library | 253 |
 | source_manifest | 125 |
-| kisumu_register | 543 |
+| kisumu_register | 548 |
 | kisumu_register_meta_total | 543 |
 | downloads_tsv_rows | 179 |
 | downloads_tsv_http200 | 177 |
@@ -124,7 +126,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 - source_library_downloaded_without_hash: 0
 - source_manifest_downloaded_without_hash: 0
 - kisumu_held_without_hash_or_download: 1 (KIWASCO-WEB-2026-11-28)
-- kisumu_held_with_hash_but_no_downloads_row: 89 (COB-COB-REPORT-2019-20, KIWASCO-ANNUAL-REPORT-2017, KIWASCO-ANNUAL-REPORT-2019, KIWASCO-TARIFF-PROPOSAL-2026, OAG-NGCDF-KC-FY2014, OAG-NGCDF-KC-FY2015, OAG-NGCDF-KC-FY2015-COPY2, OAG-NGCDF-KC-FY2016, OAG-NGCDF-KC-FY2017, OAG-NGCDF-KC-FY2018, OAG-NGCDF-KC-FY2019, OAG-NGCDF-KC-FY2020, OAG-NGCDF-KC-FY2022, OAG-NGCDF-KC-FY2023, OAG-NGCDF-KC-FY2024, OAG-NGCDF-KC-FY2025, OAG-NGCDF-KE-FY2014, OAG-NGCDF-KE-FY2015, OAG-NGCDF-KE-FY2016, OAG-NGCDF-KE-FY2017, OAG-NGCDF-KE-FY2018, OAG-NGCDF-KE-FY2020, OAG-NGCDF-KE-FY2021, OAG-NGCDF-KE-FY2022, OAG-NGCDF-KE-FY2023, OAG-NGCDF-KE-FY2024, OAG-NGCDF-KE-FY2025, OAG-NGCDF-KW-FY2014, OAG-NGCDF-KW-FY2015, OAG-NGCDF-KW-FY2016, OAG-NGCDF-KW-FY2017, OAG-NGCDF-KW-FY2018, OAG-NGCDF-KW-FY2019, OAG-NGCDF-KW-FY2020, OAG-NGCDF-KW-FY2022, OAG-NGCDF-KW-FY2023, OAG-NGCDF-KW-FY2025, OAG-NGCDF-MUHORONI-FY2014, OAG-NGCDF-MUHORONI-FY2015, OAG-NGCDF-MUHORONI-FY2016, OAG-NGCDF-MUHORONI-FY2017, OAG-NGCDF-MUHORONI-FY2018, OAG-NGCDF-MUHORONI-FY2019, OAG-NGCDF-MUHORONI-FY2019-COPY2, OAG-NGCDF-MUHORONI-FY2020, OAG-NGCDF-MUHORONI-FY2021, OAG-NGCDF-MUHORONI-FY2022, OAG-NGCDF-MUHORONI-FY2023, OAG-NGCDF-MUHORONI-FY2025, OAG-NGCDF-NYAKACH-FY2015, OAG-NGCDF-NYAKACH-FY2016, OAG-NGCDF-NYAKACH-FY2017, OAG-NGCDF-NYAKACH-FY2018, OAG-NGCDF-NYAKACH-FY2018-COPY2, OAG-NGCDF-NYAKACH-FY2019, OAG-NGCDF-NYAKACH-FY2021, OAG-NGCDF-NYAKACH-FY2022, OAG-NGCDF-NYAKACH-FY2023, OAG-NGCDF-NYAKACH-FY2025, OAG-NGCDF-NYANDO-FY2014, OAG-NGCDF-NYANDO-FY2015, OAG-NGCDF-NYANDO-FY2016, OAG-NGCDF-NYANDO-FY2017, OAG-NGCDF-NYANDO-FY2019, OAG-NGCDF-NYANDO-FY2020, OAG-NGCDF-NYANDO-FY2021, OAG-NGCDF-NYANDO-FY2022, OAG-NGCDF-NYANDO-FY2023, OAG-NGCDF-NYANDO-FY2025, OAG-NGCDF-SEME-FY2014, OAG-NGCDF-SEME-FY2016, OAG-NGCDF-SEME-FY2017, OAG-NGCDF-SEME-FY2018, OAG-NGCDF-SEME-FY2019, OAG-NGCDF-SEME-FY2020, OAG-NGCDF-SEME-FY2022, OAG-NGCDF-SEME-FY2023, OAG-NGCDF-SEME-FY2025, PBO-COUNTY-FACT-SHEETS-2024, WASREB-IMPACT-08, WASREB-IMPACT-09, WASREB-IMPACT-10, WASREB-IMPACT-11, WASREB-IMPACT-12, WASREB-IMPACT-13, WASREB-IMPACT-14, WASREB-IMPACT-15, WASREB-IMPACT-16, WASREB-IMPACT-17)
+- kisumu_held_with_hash_but_no_downloads_row: 94 (COB-COB-REPORT-2019-20, KIWASCO-ANNUAL-REPORT-2017, KIWASCO-ANNUAL-REPORT-2019, KIWASCO-TARIFF-PROPOSAL-2026, OAG-NGCDF-KC-FY2014, OAG-NGCDF-KC-FY2015, OAG-NGCDF-KC-FY2015-COPY2, OAG-NGCDF-KC-FY2016, OAG-NGCDF-KC-FY2017, OAG-NGCDF-KC-FY2018, OAG-NGCDF-KC-FY2019, OAG-NGCDF-KC-FY2020, OAG-NGCDF-KC-FY2022, OAG-NGCDF-KC-FY2023, OAG-NGCDF-KC-FY2024, OAG-NGCDF-KC-FY2025, OAG-NGCDF-KE-FY2014, OAG-NGCDF-KE-FY2015, OAG-NGCDF-KE-FY2016, OAG-NGCDF-KE-FY2017, OAG-NGCDF-KE-FY2018, OAG-NGCDF-KE-FY2020, OAG-NGCDF-KE-FY2021, OAG-NGCDF-KE-FY2022, OAG-NGCDF-KE-FY2023, OAG-NGCDF-KE-FY2024, OAG-NGCDF-KE-FY2025, OAG-NGCDF-KW-FY2014, OAG-NGCDF-KW-FY2015, OAG-NGCDF-KW-FY2016, OAG-NGCDF-KW-FY2017, OAG-NGCDF-KW-FY2018, OAG-NGCDF-KW-FY2019, OAG-NGCDF-KW-FY2020, OAG-NGCDF-KW-FY2022, OAG-NGCDF-KW-FY2023, OAG-NGCDF-KW-FY2025, OAG-NGCDF-MUHORONI-FY2014, OAG-NGCDF-MUHORONI-FY2015, OAG-NGCDF-MUHORONI-FY2016, OAG-NGCDF-MUHORONI-FY2017, OAG-NGCDF-MUHORONI-FY2018, OAG-NGCDF-MUHORONI-FY2019, OAG-NGCDF-MUHORONI-FY2019-COPY2, OAG-NGCDF-MUHORONI-FY2020, OAG-NGCDF-MUHORONI-FY2021, OAG-NGCDF-MUHORONI-FY2022, OAG-NGCDF-MUHORONI-FY2023, OAG-NGCDF-MUHORONI-FY2025, OAG-NGCDF-NYAKACH-FY2015, OAG-NGCDF-NYAKACH-FY2016, OAG-NGCDF-NYAKACH-FY2017, OAG-NGCDF-NYAKACH-FY2018, OAG-NGCDF-NYAKACH-FY2018-COPY2, OAG-NGCDF-NYAKACH-FY2019, OAG-NGCDF-NYAKACH-FY2021, OAG-NGCDF-NYAKACH-FY2022, OAG-NGCDF-NYAKACH-FY2023, OAG-NGCDF-NYAKACH-FY2025, OAG-NGCDF-NYANDO-FY2014, OAG-NGCDF-NYANDO-FY2015, OAG-NGCDF-NYANDO-FY2016, OAG-NGCDF-NYANDO-FY2017, OAG-NGCDF-NYANDO-FY2019, OAG-NGCDF-NYANDO-FY2020, OAG-NGCDF-NYANDO-FY2021, OAG-NGCDF-NYANDO-FY2022, OAG-NGCDF-NYANDO-FY2023, OAG-NGCDF-NYANDO-FY2025, OAG-NGCDF-SEME-FY2014, OAG-NGCDF-SEME-FY2016, OAG-NGCDF-SEME-FY2017, OAG-NGCDF-SEME-FY2018, OAG-NGCDF-SEME-FY2019, OAG-NGCDF-SEME-FY2020, OAG-NGCDF-SEME-FY2022, OAG-NGCDF-SEME-FY2023, OAG-NGCDF-SEME-FY2025, PBO-COUNTY-FACT-SHEETS-2024, WASREB-IMPACT-08, WASREB-IMPACT-09, WASREB-IMPACT-10, WASREB-IMPACT-11, WASREB-IMPACT-12, WASREB-IMPACT-13, WASREB-IMPACT-14, WASREB-IMPACT-15, WASREB-IMPACT-16, WASREB-IMPACT-17, WB-KISIP1-ICR, WB-KISIP1-PAD, WB-KISIP2-PAD, WB-KUSP-ICR, WB-KUSP-PAD)
 
 ### 4.2 Files with no record
 
@@ -176,7 +178,7 @@ Files that hold no itemised values (not enumerated by either library, so outside
 | --- | --- |
 | failed -> failed | 2 |
 | held -> held, no file hash recorded | 1 |
-| held -> held | 274 |
+| held -> held | 279 |
 | link-only -> held (per downloads.tsv) | 2 |
 | link-only -> link-only | 247 |
 | manual-download -> held (per downloads.tsv) | 1 |
@@ -195,7 +197,7 @@ Records whose status has changed since the register line was written:
 
 ### 4.7 kisumu-coverage.md against the register now
 
-- Register size stated: 448; actual: 543.
+- Register size stated: 448; actual: 548.
 - Says "Nothing here is in the repo": yes (the file and the Kisumu data layer are now in the repo).
 
 | URL named in kisumu-coverage.md | Register records | Download log | Good download now |
@@ -372,6 +374,7 @@ data/counties/kisumu/machine-checks.json: 11138 checks; agree 5378, disagree 37,
 - data/counties/kisumu/review-packs.json: 0d77474b261d53c5189bd10f4a30ec46f6cdaccdb4435ec2a195c2383fc8dab2
 - data/counties/kisumu/source-library.json: 375f89fa336f53742e0c31315862b0843c75d622d807143d18e11b13c0cb1af4
 - data/counties/kisumu/transport.json: 3742cda64700a7eefa9cf0f3ce811b854ad0b9cb6adb158925b69a4b5af3cdb4
+- data/counties/kisumu/urban.json: 3862aa763c69cb3fe24cc7f8fdd5cad333b0d07e0174582770e2f1ef0513f471
 - data/counties/kisumu/wards-geo.json: c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6
 - data/counties/kisumu/water.json: 1e2c4094a5804a61cee0d8b109705a1793a6e47b2c5e58b9469f232b141e05cb
 - data/county.json: d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5
@@ -385,6 +388,7 @@ data/counties/kisumu/machine-checks.json: 11138 checks; agree 5378, disagree 37,
 - data/machine-checks.json: 4f8a8299c682fdb8ccc04e6bc3cd7e03f6c05af0b106bcaf359bf8526975c9e1
 - data/national.json: fda96171ab8130dbdb38299e9b4ac6e3eb7c3689d070d88168f86f35f6ca6701
 - data/ngo.json: fb9624766ee6d608c95fcefb65d0777a12fae30dc5f92a8a41b081b9b25c8c49
+- data/payload-budget.json: ec96cd717e6e06c2e37887821f9b43e2780e58a848b5b86c1b77f0dcf55fe986
 - data/pdf-leak-scan.json: b2bd89a51f696cd279e65e6e1d5166705617503d8f83eca090f61cfb710ad562
 - data/political.json: d8345a13f1238abafe27c573151789c5f47d8a0b6e52a0300d84637711fd6345
 - data/review-packs.json: dac667341f6dbfc70860774dafb772dbb3ab37238fdfb6a4c11333301f9dcbd5
@@ -415,5 +419,5 @@ data/counties/kisumu/machine-checks.json: 11138 checks; agree 5378, disagree 37,
 - docs/research/gaps-2026-11-27/D-knbs-files.tsv: 35f02715cd789622aa3c71eab3aabf7865f5f5d39344f03c79b6137360f85c8d
 - docs/research/gaps-2026-11-27/E-files.tsv: c8cd18a86e31846e8c8fbbf49574c814daaa3905f401262d7fa9d7e16edf659c
 - docs/research/kisumu-2026-11-27/downloads.tsv: 6f202aec02ad58f5fffb34aa3824b47ad71c5046dd3f212efc5203ec2dd5df8e
-- docs/research/kisumu-2026-11-27/kisumu-coverage.md: 735a6eb0ecae4d27521f17c5c0f2cceb9c399d56737fbdcef02d4eeb32fd9974
-- docs/research/kisumu-2026-11-27/kisumu-sources.json: 571fa8caca0568fa37a4f4967cc01872b1784a22afe4f6146c358cf044f1405b
+- docs/research/kisumu-2026-11-27/kisumu-coverage.md: 6f82390b36f21b2b6e2e3fa14eb909e67380758fc63e5da56ff51270f4eb8e01
+- docs/research/kisumu-2026-11-27/kisumu-sources.json: e15e0d8d2a92c5ab54affc8e2af9c3e5941c0049e48630ae5f7856b9994ed4fc
