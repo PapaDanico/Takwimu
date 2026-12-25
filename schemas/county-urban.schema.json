@@ -43,7 +43,7 @@
         "required": ["source_id", "doc_type", "programmes", "title", "publisher", "publication_date", "url", "file_url", "sha256", "bytes", "licence"],
         "additionalProperties": false,
         "properties": {
-          "source_id": { "type": "string", "pattern": "^(WB|KCG)-[A-Z0-9-]+$" },
+          "source_id": { "type": "string", "pattern": "^(WB|KCG|KIPPRA)-[A-Z0-9-]+$" },
           "doc_type": {
             "enum": [
               "WB Project Appraisal Document",
