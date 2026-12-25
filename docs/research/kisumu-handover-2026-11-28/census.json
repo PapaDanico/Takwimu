@@ -71,10 +71,10 @@
    "where": "README Status"
   },
   {
-   "actual": "143",
+   "actual": "142",
    "claim": "Site: 142 pages",
    "how": ".html files under dist/, table fragments excluded",
-   "match": false,
+   "match": true,
    "where": "README Status"
   },
   {
@@ -120,10 +120,10 @@
    "where": "CLAUDE.md"
   },
   {
-   "actual": "548, meta.counts.total differs, 11",
+   "actual": "548, 261, 11",
    "claim": "register holds 548 records (261 distinct files, 11 duplicates)",
    "how": "docs/research/kisumu-2026-11-27/kisumu-sources.json",
-   "match": false,
+   "match": true,
    "where": "kisumu-coverage.md (current status)"
   },
   {
@@ -670,7 +670,7 @@
    "dataset": null,
    "file": "data/counties/kisumu/urban.json",
    "observations": null,
-   "title": "Kisumu: urban programmes KISIP (Kenya Informal Settlements Improvement Project 1 and 2) and KUSP (Kenya Urban Support Program), from World Bank project documents and county annual development plans (published on /counties/kisumu/urban/)",
+   "title": "Kisumu: urban programmes KISIP (Kenya Informal Settlements Improvement Project 1 and 2) and KUSP (Kenya Urban Support Program), from World Bank project documents and county annual development plans",
    "top_level_arrays": {
     "conflicts": 6,
     "gaps": 7,
@@ -2201,7 +2201,7 @@
   "data/counties/kisumu/review-packs.json": "0d77474b261d53c5189bd10f4a30ec46f6cdaccdb4435ec2a195c2383fc8dab2",
   "data/counties/kisumu/source-library.json": "375f89fa336f53742e0c31315862b0843c75d622d807143d18e11b13c0cb1af4",
   "data/counties/kisumu/transport.json": "3742cda64700a7eefa9cf0f3ce811b854ad0b9cb6adb158925b69a4b5af3cdb4",
-  "data/counties/kisumu/urban.json": "3862aa763c69cb3fe24cc7f8fdd5cad333b0d07e0174582770e2f1ef0513f471",
+  "data/counties/kisumu/urban.json": "0f43c781f407d1f3d909b39a72ee851d084311488ac60b00ed28c629dd901e07",
   "data/counties/kisumu/wards-geo.json": "c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6",
   "data/counties/kisumu/water.json": "1e2c4094a5804a61cee0d8b109705a1793a6e47b2c5e58b9469f232b141e05cb",
   "data/county.json": "d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5",
@@ -2246,8 +2246,8 @@
   "docs/research/gaps-2026-11-27/D-knbs-files.tsv": "35f02715cd789622aa3c71eab3aabf7865f5f5d39344f03c79b6137360f85c8d",
   "docs/research/gaps-2026-11-27/E-files.tsv": "c8cd18a86e31846e8c8fbbf49574c814daaa3905f401262d7fa9d7e16edf659c",
   "docs/research/kisumu-2026-11-27/downloads.tsv": "6f202aec02ad58f5fffb34aa3824b47ad71c5046dd3f212efc5203ec2dd5df8e",
-  "docs/research/kisumu-2026-11-27/kisumu-coverage.md": "6f82390b36f21b2b6e2e3fa14eb909e67380758fc63e5da56ff51270f4eb8e01",
-  "docs/research/kisumu-2026-11-27/kisumu-sources.json": "e15e0d8d2a92c5ab54affc8e2af9c3e5941c0049e48630ae5f7856b9994ed4fc"
+  "docs/research/kisumu-2026-11-27/kisumu-coverage.md": "93e38c1ed8296ad3a1fc73e9b3eea38b666453751b99996040806cbb1661593f",
+  "docs/research/kisumu-2026-11-27/kisumu-sources.json": "4d9a3995b5a1e2f7c4097e35ab6eba6d684ec42114216254c8b2ff1c9805d8a8"
  },
  "machine_checks": {
   "kisumu": {
@@ -4562,7 +4562,7 @@
    "downloads_tsv_rows": 179,
    "gap_file_rows_with_hash": 53,
    "kisumu_register": 548,
-   "kisumu_register_meta_total": 543,
+   "kisumu_register_meta_total": 548,
    "source_library": 253,
    "source_manifest": 125
   },
