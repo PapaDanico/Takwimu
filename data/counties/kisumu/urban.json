@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Kisumu: urban programmes KISIP (Kenya Informal Settlements Improvement Project 1 and 2) and KUSP (Kenya Urban Support Program), from World Bank project documents and county annual development plans",
+    "title": "Kisumu: urban programmes KISIP (Kenya Informal Settlements Improvement Project 1 and 2) and KUSP (Kenya Urban Support Program), from World Bank project documents and county annual development plans (published on /counties/kisumu/urban/)",
     "county": "Kisumu",
     "county_code": 42,
     "geography": "Each record keeps the level the source prints: national programme, county, municipality (City of Kisumu; Ahero-Awasi), or the ward printed as a project location. National programme figures are not Kisumu values and are never divided by county; county figures are never divided among settlements or wards.",
     "rule": "One record per printed cell in a World Bank project document (PAD, ICR) or a Kisumu County Annual Development Plan, as printed, with the PDF page, table, row and column. Planned, projected and actual figures stay separate (basis), and where two documents print different figures for the same item both are listed in conflicts, never averaged. Malformed figures are kept as text with status doubtful and no value. Contractor names are withheld; no personal names are recorded. Every value is provisional until a reviewer approves it.",
     "status": "Provisional: awaiting editorial review",
-    "held": true,
+    "held": false,
     "extracted": "2026-12-25",
     "unlocks": "urban programmes page (pages session, Release 28.8)",
     "cross_reference": "Controller of Budget receipts for KUSP and KISIP are in data/counties/kisumu/grants.json (grant lines named KUSP, KISIP or KISIP II) and are not duplicated here."
