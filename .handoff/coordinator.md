@@ -1,59 +1,56 @@
 ---
-date: 2026-12-24T04:13:38.807Z
+date: 2026-12-27T16:33:03.437Z
 project: Takwimu
-session: 8e4b1e28
+session: 209e92bf
 schema_version: 1
 next_steps_count: 4
 has_blockers: false
-keywords: takwimu coordination, release 28.7, payload ratchet, table fragments, kisumu, siaya ledger, evidence kisip, merge protocol
-headline: Coordinator for Takwimu Kenya (takwimukenya.com, Netlify auto-deploys main in ~12 min). Goal: drive two child sessions (
+keywords: takwimu, kisumu, coordination, release 28.9, adp, abstract 2024, gates, payload budget
+headline: Coordinator for Takwimu Kenya (takwimukenya.com; Netlify auto-deploys main). Goal: Kisumu deeper than Siaya, no duplicat
 ---
 
 # Session Handoff Snapshot
-> **Generated:** 12/24/2026, 4:13:38 AM
+> **Generated:** 12/27/2026, 4:33:03 PM
 
 ## 🎯 High-Level Objective
-* **Goal:** Coordinator for Takwimu Kenya (takwimukenya.com, Netlify auto-deploys main in ~12 min). Goal: drive two child sessions (pages: session_01T36YaPmqcQrtAf8Ej7wpww, branch claude/kisumu-phase2; evidence: session_01T36YaPEWwtd16J7PQWzUBd, branch claude/evidence-siaya-kisumu), verify each release live, report to owner in plain English. Why: owner wants Kisumu deeper than Siaya, no duplication, a site that is light and accessible.
+* **Goal:** Coordinator for Takwimu Kenya (takwimukenya.com; Netlify auto-deploys main). Goal: Kisumu deeper than Siaya, no duplicates, every release gated + verified live. Coordinate pages session session_01T36YaPmqcQrtAf8Ej7wpww (claude/kisumu-phase2) and evidence session session_01T36YaQSdjmxcLAKn5cBYf7 (claude/evidence-siaya-kisumu). Children's merges blocked by permission check → coordinator merges only after explicit owner approval.
 
 ## 📌 Current State & Next Steps
-* **Status:** Done: 28.3-28.7(1) live; sitemap 74; held kinds return 404; fragments return 200, none in the sitemap. Remaining: 28.7 items (a) Siaya ledger calc-b3 to a fragment and (b) Kisumu library list to a fragment, decided and sent to pages. Evidence collecting KISIP/KUSP (held).
-* **Next Action:** Wait for pages to finish 28.7 (a) calc-b3 fragment with inline OSR chart table views, (b) library fragment with inline summary; on MERGING NOW, verify live after ~13 min (Siaya ledger ~600 KB, library smaller, fragments 200, none in the sitemap, sitemap 74)
+* **Status:** Done: #60, #62, #61 merged + live-verified. Remaining: pages gating Release 28.9 (Kisumu ADP page, publishes kind adp, census/README 144, three payload records +1 KB with reason); evidence entering abstract 2024 education tables (1.3.11/13/17/18/20 by sub-county, held), merge after 28.9. PR #59 = coordinator notes draft, no action.
+* **Next Action:** Wait for pages MERGING NOW / blocked-merge request for 28.9 (ADP page); if blocked ask owner, gate merged tree, merge, live check: /counties/kisumu/adp/ 200, sitemap 76, adp.json 404
 
 ### Remaining Queue
-- [ ] If the pages merge is blocked by the permission check, ask the owner for approval; merge only with explicit approval
-- [ ] Evidence queue: KISIP/KUSP held, then Kisumu ADPs, then the FY2017/18 re-check; verify held kinds return 404 after each merge
-- [ ] Lighthouse 98 on the home page is parked (axe clean)
+- [ ] Then send main is free; evidence merges abstract education tables PR (held) — ask owner if blocked, re-gate if behind main
+- [ ] Keep evidence on delta-manifest gaps; keep pages on publishing held kinds with their pages
+- [ ] FY2017/18 CoB re-check remains recorded gap
 
 ## 🚫 Failed Approaches (DO NOT RETRY)
-* Approach: abstract table bodies as server-built HTML strings → Result: only ~15% saved, because RSC still carries a copy → Lesson: move big tables to static fragments
-* Approach: flat 600 KB payload gate → Result: 18 pages over → Lesson: use the ratchet
-* Approach: new child session merging via gh api → Result: blocked by its permission check → Lesson: ask the owner; never bypass. The coordinator may merge only after explicit owner approval
-* Approach: qa:overflow only printing → Result: overflow shipped to live pages → Lesson: the gate now fails on overflow
+* Approach: gates on plain git archive → Result: verify:repro fails (needs .git) → Lesson: run gates in git worktree
+* Approach: qa:axe in fresh container → Result: axe-core module missing → Lesson: npm i -g axe-core before gating
+* Approach: fetch CoB FY2017/18 PDF → Result: Parliament library tunnel closes, cob.go.ke bot check → Lesson: recorded gap, never bypass
+* Approach: grep live page for 'not a Kisumu figure' → Result: 0 because phrase split across elements → Lesson: strip tags before grep
 
 ## 🔑 Crucial Context & Implicit Rules
-* Merge protocol: one at a time; MERGING NOW, then merge with gh api PUT pulls/N/merge merge_method=merge, then 'main is free <sha>'
-* All 9 gates on a clean archive; verify:repro must print Reproducible
-* Wait ~12-14 min after a merge before the live check (curl sizes, 200/404, sitemap count)
-* GitHub only via gh api REST; GraphQL and gh pr are refused
-* Child sessions stall on usage limits (429); restart after reset
-* Never bypass TLS/bot checks; KMHFL blocked; held kinds stay 404
+* Merge via gh api PUT repos/papadanico/takwimu/pulls/N/merge -f merge_method=merge -f sha=<full head>
+* Protocol: send MERGING NOW to both children before merge; send 'main is free <sha>' after live check (~14 min deploy)
+* Coordinator gate script: /tmp/claude-0/s/732533687334/scratchpad/gates.sh (9 gates: build typecheck smoke test:reviews test:reports qa:axe qa:crawl qa:overflow verify:repro), NODE_PATH=$(npm root -g)
+* Live checks: held JSON 404, sitemap count, new page 200 + in sitemap + hub link
+* Handoff tool writes tracked .handoff/handoff.* and root CLAUDE.md/AGENTS.md; on coordinator branch restore those from origin/main and keep notes in .handoff/coordinator.md
 
 ## Key Decisions
-- Decision: every chart keeps an inline table view of the plotted values; records tables and document lists may move to fragments — Reason: CLAUDE.md chart rule plus payload
-- Decision: fragments are noindex, kept out of the sitemap, leak/data-obs scanned, with a plain-link fallback without JS — Reason: no hidden data, no new indexable pages (anti-duplication)
-- Decision: payload ratchet (data/payload-budget.json; --record only lowers) instead of a flat 600 KB gate — Reason: a flat gate would block every release
-- Decision: ~600 KB pages (Kisumu departments/indicators/education) accepted; no lower cell threshold, no broad RSC trim — Reason: readability over size
-- Decision: health facilities extend the existing health page (sub-counties, KNBS 8 incl. Kadibo, never joined to wards) — Reason: anti-duplication
-- Decision: PR #54 closed, superseded by #53 — Reason: #53 already carried the data
-- Decision: fresh pages session for 28.7 — Reason: old session too long; handoff in .handoff/handoff.md and pages-28.6.md on claude/kisumu-phase2
+- Decision: coordinator re-gates any PR whose head moved or whose base is behind main — Reason: child gate runs can die at usage limits; never merge an ungated sha
+- Decision: for PR behind main, gate local merge in git worktree and require its tree == refs/pull/N/merge tree before PUT merge with sha — Reason: proves the merged commit is exactly what was gated
+- Decision: payload ratchet may rise only for nav growth from newly published kind, <=1 KB/page, with mandatory reason field enforced by check-payload — Reason: each published kind adds a nav link to every county page; data/table growth still only lowers
+- Decision: abstract NG-CDF/NGAAF by KNBS sub-county (8 incl Kadibo) never joined to IEBC constituency ngcdf kind (7); county-level side-by-side only — Reason: separate hierarchies; evidence removed 26 row conflicts, added gap csa24-2-1-3-ngcdf-hierarchy
+- Decision: KCSE mean grade never summed/derived to county figure; units + sex split as printed — Reason: averages are not additive
+- Decision: evidence picks next item from delta-manifest gaps: fetchable primary source, Kisumu-only depth, no duplicate; extend existing kind before new — Reason: owner wants Kisumu deeper than Siaya without duplication
 
 ## 🙋 User Decisions (made by the human)
-- **Leave main branch unprotected**
-  - Rejected: Classic branch protection rule
-- **Approve merging Release 28.7 (PR #57)**
+- **Merge approved for #60 (urban + ADP held data)**
+- **Merge both approved: #62 urban page then #61 abstract tables**
 
 ## Summary
-Releases 28.3 (NG-CDF page), 28.4 (health facilities by sub-county), 28.5 (phone overflow fix, repeated note shown once, brief services table), 28.6 (server-built table bodies, payload ratchet) and 28.7 part 1 (ledger/findings/abstract fragments) merged and verified live. Old pages session retired; new one started from the handoff. Owner approved the PR #57 merge; coordinator merged it (main 499dc50). Ruleset deleted; owner chose to leave main unprotected.
+Both children hit usage limit 25 Dec ~04:05, idle till ~20:30; restarted. Merged #60 (urban + ADP held kinds, main 5ada8a7), #62 Release 28.8 Kisumu urban page (5c871f8; live 200, sitemap 75, national-programme block present), #61 abstract 2024 tables 2.1.3-2.1.6 held (9f8c7b3; live check clean). All on owner approval, each gated by coordinator with all 9 gates.
 
 ---
 *A short hint surfaces on session start; full context loads only if your next prompt matches a keyword above, or via manual `/handoff-resume`. The same record is available as a sibling `.json` file for external tools.*
