@@ -4,7 +4,7 @@
  },
  "scans": {
   "kisumu": {
-   "sentinels_sha256": "cd640160c7c834df20237642896ab4c733a244c8a545a10ac8827bdc65bf4083",
+   "sentinels_sha256": "437264d94375d0b042829a5f32e9ee91870a1516072475e89bb85047a50c38ad",
    "pdfs": {
     "briefs/siaya-fiscal-brief.pdf": "15a8f2a1a9e0222c2264221604c8274294670e8ed38b35b14b124b597ee4c583",
     "reports/kisumu-development-opportunities.pdf": "7169045702a56c808c437aa70192549b20f4ff52dd8df55d80311b63d5b59fb2",
