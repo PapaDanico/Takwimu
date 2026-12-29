@@ -22,6 +22,11 @@ const KIND = { approved_budget: 'Approved budget', expenditure_in_fy: 'Spent in 
 const STATUS = { 'completed-reported': 'Reported completed', active: 'Ongoing', unknown: 'Not stated', planned: 'Planned' };
 const amt = (a) => (a.unit === 'KSh' ? `KSh ${fmtNum(a.value)}` : a.unit === '%' ? `${fmtNum(a.value)}%` : `${fmtNum(a.value)} ${a.unit}`);
 const docTitle = (L, id) => (L.docs[id] && (L.docs[id].table || L.docs[id].title)) || id;
+const shortTable = (L, id) => {
+  const t = docTitle(L, id);
+  const m = t.match(/^Table [\d.-]+/i);
+  return m ? m[0] : t;
+};
 
 export default async function CountyProjects(props) {
   const params = await props.params;
@@ -31,6 +36,7 @@ export default async function CountyProjects(props) {
   const base = `/counties/${slug}/projects/`;
   // A note several rows share is printed once under the table and referenced by number.
   const NOTES = [...new Set(L.reported.flatMap((p) => p.notes || []))];
+  const REPORTED_DOCS = [...new Set(L.reported.flatMap((p) => p.amounts.map((a) => a.doc_id)))];
   return (<>
     <main id="main" className="wrap page">
       <PageHead county={{ slug, name: m.name }} eyebrow="Projects" title="Projects"
@@ -60,12 +66,13 @@ export default async function CountyProjects(props) {
               <tr key={p.id} id={p.id}>
                 <th scope="row">{p.name}{p.aliases.filter((a) => a.name !== p.name).length ? <><br /><small>Also printed as: {[...new Set(p.aliases.filter((a) => a.name !== p.name).map((a) => a.name))].join('; ')}</small></> : null}{p.finding_ids && p.finding_ids.length ? <><br /><small><Link href={`/counties/${slug}/findings/`}>Audit finding</Link> ({p.finding_ids.length})</small></> : null}</th>
                 <td>{[...new Set(p.location_as_printed.map((x) => x.text))].join('; ') || <span className="muted">Not printed</span>}</td>
-                <td><ul className="plain">{p.amounts.map((a, k) => <li key={k}><Reviewed b={a.review.key ? a.review : null}>{() => amt(a)}</Reviewed>: {KIND[a.kind] || a.kind.replace(/_/g, ' ')}, FY {a.fy} <small>({docTitle(L, a.doc_id)}, PDF p. {a.page})</small></li>)}</ul>{p.notes && p.notes.length ? <small>See note {p.notes.map((n) => NOTES.indexOf(n) + 1).join(', ')}.</small> : null}</td>
+                <td><ul className="plain">{p.amounts.map((a, k) => <li key={k}><Reviewed b={a.review.key ? a.review : null}>{() => amt(a)}</Reviewed>: {KIND[a.kind] || a.kind.replace(/_/g, ' ')}, FY {a.fy} <small>({shortTable(L, a.doc_id)}, PDF p. {a.page})</small></li>)}</ul>{p.notes && p.notes.length ? <small>See note {p.notes.map((n) => NOTES.indexOf(n) + 1).join(', ')}.</small> : null}</td>
                 <td>{STATUS[p.status] || p.status}{p.reported_status.filter((r) => r.implementation_pct_as_printed != null || r.remark_as_printed).map((r) => <span key={r.fy + r.page}><br /><small>FY {r.fy}: {r.implementation_pct_as_printed != null ? `${r.implementation_pct_as_printed}% implemented` : ''}{r.implementation_pct_as_printed != null && r.remark_as_printed ? '; ' : ''}{r.remark_as_printed || ''} (PDF p. {r.page})</small></span>)}</td>
               </tr>
             ))}</tbody>
           </table>
         </TableWrap>
+        {REPORTED_DOCS.length ? <ul className="how" aria-label="Source tables for the table above">{REPORTED_DOCS.map((id) => <li key={id}><small>{docTitle(L, id)}.</small></li>)}</ul> : null}
         {NOTES.length ? <ol className="how" aria-label="Notes on printed figures">{NOTES.map((n) => <li key={n}>{n}</li>)}</ol> : null}
       </section>
 
