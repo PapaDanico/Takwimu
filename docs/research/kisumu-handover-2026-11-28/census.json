@@ -71,8 +71,8 @@
    "where": "README Status"
   },
   {
-   "actual": "142",
-   "claim": "Site: 142 pages",
+   "actual": "144",
+   "claim": "Site: 144 pages",
    "how": ".html files under dist/, table fragments excluded",
    "match": true,
    "where": "README Status"
@@ -127,7 +127,7 @@
    "where": "kisumu-coverage.md (current status)"
   },
   {
-   "actual": "written by this run",
+   "actual": "current",
    "claim": "the generated section is current",
    "how": "docs/research/kisumu-2026-11-27/kisumu-coverage.md after \"## Current status (generated)\"",
    "match": true,
@@ -243,6 +243,20 @@
    },
    "type": "support file (not itemised by lib/review-status.js or lib/county-registry.js)",
    "years_in_fields": "2013-2024"
+  },
+  {
+   "dataset": null,
+   "file": "data/counties/kisumu/adp.json",
+   "observations": null,
+   "title": "Kisumu: Annual Development Plans FY 2018/19 to 2025/26, proposed budget by sector as printed, with county totals compared to Controller of Budget budget and expenditure (published on /counties/kisumu/adp/)",
+   "top_level_arrays": {
+    "comparisons": 14,
+    "gaps": 5,
+    "observations": 115,
+    "sources": 8
+   },
+   "type": "support file (not itemised by lib/review-status.js or lib/county-registry.js)",
+   "years_in_fields": "2018-2024"
   },
   {
    "dataset": null,
@@ -540,7 +554,7 @@
    "observations": null,
    "title": "Machine cross-checks of Kisumu values (independent second reading)",
    "top_level_arrays": {
-    "checks": 11138
+    "checks": 11313
    },
    "type": "machine cross-check results",
    "years_in_fields": null
@@ -636,7 +650,7 @@
    "observations": null,
    "title": "Review packs: every Kisumu value with what a reviewer needs to check it (county published)",
    "top_level_arrays": {
-    "entries": 11138
+    "entries": 11313
    },
    "type": "review packs (preparation, not review)",
    "years_in_fields": "2012-2029"
@@ -670,7 +684,7 @@
    "dataset": null,
    "file": "data/counties/kisumu/urban.json",
    "observations": null,
-   "title": "Kisumu: urban programmes KISIP (Kenya Informal Settlements Improvement Project 1 and 2) and KUSP (Kenya Urban Support Program), from World Bank project documents and county annual development plans",
+   "title": "Kisumu: urban programmes KISIP (Kenya Informal Settlements Improvement Project 1 and 2) and KUSP (Kenya Urban Support Program), from World Bank project documents and county annual development plans (published on /counties/kisumu/urban/)",
    "top_level_arrays": {
     "conflicts": 6,
     "gaps": 7,
@@ -2176,13 +2190,14 @@
  "generated_by": "scripts/census.js",
  "inputs": {
   ".claude/CLAUDE.md": "5675392ff385f509bccbb204591a2c5ae7068c239b40d5123ec6b50bb6ef1595",
-  "README.md": "0f17a62bdb6704d49cb3a35cbd5ba446e3dadbb25d83f858baba5eda471e6a2f",
+  "README.md": "f6b90b1517c6d0c62d91b400874208b7ed9ff3c19450000eca7f6cb6862e8878",
   "components/report/reports.json": "e6d0018e6ca450b9a4bb31d436a9f9321795464863e69e1bfd7ca4620d7181be",
   "data/cbk.json": "6c47b668a4baa2f6202e3b44dfe969a40f83ca40744cf82cb1597a6b750dca86",
   "data/conflicts.json": "5e7357a5c5a01a3c7f49b9ee086dd646fc96ba447193c9f54ae4f1931b4994d8",
   "data/corrections.json": "b55baba7c09ed2af1dcf32a6293026e367cf1a7d663feec36e93c1fcc284d9c1",
   "data/counties-cob.json": "cb4c26d09550a90eb161e064fb5bec51cc26c87c35faa314731488acb40e7907",
   "data/counties/kisumu/abstract.json": "49f51ca9a46a9373cb35b8371b3e3bd1db093fbb8ba21ac59a6932d6bb101ea7",
+  "data/counties/kisumu/adp.json": "0cd082f089f0701295865dc6c30fafdfbcb4c3fffd741041c9ecceb0695df40c",
   "data/counties/kisumu/audit-findings.json": "3d381081b255030bce3a875b85f52da4aeca3100f3e1184c612c320871922f58",
   "data/counties/kisumu/audits.json": "14ae1130ef8241dcb7f4fce1a1b6e77d21b9b6efd7e19c6cd82582c857e64f2f",
   "data/counties/kisumu/conflicts.json": "b49f7faf3bc31234f6fd9f7bb1d6e828c8d548533659ebf74d6ce1cb4bd5502c",
@@ -2194,14 +2209,14 @@
   "data/counties/kisumu/governance.json": "c2053bff80e1e7aa57d743b22f31155750b1d36f5d5a557b5d58431bf06d76c0",
   "data/counties/kisumu/grants.json": "badee7cddb4c63790933eff9a2add9819b027a0e73c909bdaf6b6d154af099ec",
   "data/counties/kisumu/indicators.json": "e3bea796c2754ddc7b97e53e141cca0fb998de0f656a54f3d7d26c7ab983b234",
-  "data/counties/kisumu/machine-checks.json": "1704b6c0d1e30f14e6048db5a4d9c2ff5c2ba0bc0f738e3403b45117fbaa500a",
+  "data/counties/kisumu/machine-checks.json": "1364e2fce2f7224ef0e5ec1565eeb0e4179a8d61b16cda941d39ef76845d273b",
   "data/counties/kisumu/ngcdf.json": "df86ff36ac6f2834a5aa7a9925f0c8bcf8d9949d994b3cbbd572ff1a1dccc3a1",
   "data/counties/kisumu/population.json": "45a0ba3bb5e7187a1f2314cc7e869e2c335f3fa183f45a5563dc6b4f8d4e59d6",
   "data/counties/kisumu/projects.json": "b02ac7688690c90eea633530a525280e78fd65f2fc0059d31890595bea7bd015",
-  "data/counties/kisumu/review-packs.json": "0d77474b261d53c5189bd10f4a30ec46f6cdaccdb4435ec2a195c2383fc8dab2",
+  "data/counties/kisumu/review-packs.json": "4b20d92bfb18a3d6303c24ca13388c92130b31f7dc4fd96fe3feeac480a85e68",
   "data/counties/kisumu/source-library.json": "375f89fa336f53742e0c31315862b0843c75d622d807143d18e11b13c0cb1af4",
   "data/counties/kisumu/transport.json": "3742cda64700a7eefa9cf0f3ce811b854ad0b9cb6adb158925b69a4b5af3cdb4",
-  "data/counties/kisumu/urban.json": "0f43c781f407d1f3d909b39a72ee851d084311488ac60b00ed28c629dd901e07",
+  "data/counties/kisumu/urban.json": "3862aa763c69cb3fe24cc7f8fdd5cad333b0d07e0174582770e2f1ef0513f471",
   "data/counties/kisumu/wards-geo.json": "c74821aa750fcca0be77a0a65a469492d0d77c2ba338f11ee1ce1117525ba3e6",
   "data/counties/kisumu/water.json": "1e2c4094a5804a61cee0d8b109705a1793a6e47b2c5e58b9469f232b141e05cb",
   "data/county.json": "d362d6fb4804fbe921db3ea484f4690804bb78b5b798f9bd37a13f1c0706f5b5",
@@ -2247,16 +2262,16 @@
   "docs/research/gaps-2026-11-27/E-files.tsv": "c8cd18a86e31846e8c8fbbf49574c814daaa3905f401262d7fa9d7e16edf659c",
   "docs/research/kisumu-2026-11-27/downloads.tsv": "6f202aec02ad58f5fffb34aa3824b47ad71c5046dd3f212efc5203ec2dd5df8e",
   "docs/research/kisumu-2026-11-27/kisumu-coverage.md": "93e38c1ed8296ad3a1fc73e9b3eea38b666453751b99996040806cbb1661593f",
-  "docs/research/kisumu-2026-11-27/kisumu-sources.json": "4d9a3995b5a1e2f7c4097e35ab6eba6d684ec42114216254c8b2ff1c9805d8a8"
+  "docs/research/kisumu-2026-11-27/kisumu-sources.json": "72c7dbe51fe16464b4780e81cfb3810ac6b9b329d52314a6303a3386b3bd5c58"
  },
  "machine_checks": {
   "kisumu": {
    "actual_counts": {
-    "agree": 5378,
-    "disagree": 37,
-    "not checkable": 5723
+    "agree": 5530,
+    "disagree": 45,
+    "not checkable": 5738
    },
-   "checks": 11138,
+   "checks": 11313,
    "disagreements": [
     {
      "dataset": "kisumu-abstract",
@@ -2276,6 +2291,25 @@
      "source_id": "KNBS-CSA-KISUMU-2024",
      "unit": "as printed (see table title)",
      "value": 1.81
+    },
+    {
+     "dataset": "kisumu-adp",
+     "first_reading": {
+      "as_printed": "1.2B",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-adp-2018-19-tourism-sports-arts-and-culture",
+     "pdf_page": 124,
+     "printed_page": "110",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 1200 (KSh million) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2018-2019",
+     "unit": "KSh million",
+     "value": 1200
     },
     {
      "dataset": "kisumu-departments",
@@ -2960,13 +2994,146 @@
      "source_id": "KNBS-CSA-KISUMU-2024",
      "unit": "km",
      "value": 11.4
+    },
+    {
+     "dataset": "kisumu-urban",
+     "first_reading": {
+      "as_printed": "1.3b",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-urban-kisip2-adp2425-planned",
+     "pdf_page": 291,
+     "printed_page": "291",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 1300000000 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2024-2025",
+     "unit": "KSh",
+     "value": 1300000000
+    },
+    {
+     "dataset": "kisumu-urban",
+     "first_reading": {
+      "as_printed": "12M",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-urban-kusp-adp1819-cctv",
+     "pdf_page": 40,
+     "printed_page": "26",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 12000000 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2018-2019",
+     "unit": "KSh",
+     "value": 12000000
+    },
+    {
+     "dataset": "kisumu-urban",
+     "first_reading": {
+      "as_printed": "90M",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-urban-kusp-adp1819-fire-station",
+     "pdf_page": 42,
+     "printed_page": "28",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 90000000 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2018-2019",
+     "unit": "KSh",
+     "value": 90000000
+    },
+    {
+     "dataset": "kisumu-urban",
+     "first_reading": {
+      "as_printed": "78M",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-urban-kusp-adp1819-fire-substations",
+     "pdf_page": 42,
+     "printed_page": "28",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 78000000 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2018-2019",
+     "unit": "KSh",
+     "value": 78000000
+    },
+    {
+     "dataset": "kisumu-urban",
+     "first_reading": {
+      "as_printed": "35M",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-urban-kusp-adp1819-footpaths",
+     "pdf_page": 41,
+     "printed_page": "27",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 35000000 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2018-2019",
+     "unit": "KSh",
+     "value": 35000000
+    },
+    {
+     "dataset": "kisumu-urban",
+     "first_reading": {
+      "as_printed": "90M",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-urban-kusp-adp1819-lake-front",
+     "pdf_page": 41,
+     "printed_page": "27",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 90000000 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2018-2019",
+     "unit": "KSh",
+     "value": 90000000
+    },
+    {
+     "dataset": "kisumu-urban",
+     "first_reading": {
+      "as_printed": "30M",
+      "method": "PDF text layer"
+     },
+     "id": "kisumu-urban-kusp-adp1819-parks",
+     "pdf_page": 43,
+     "printed_page": "29",
+     "second_reading": {
+      "matched": null,
+      "method": "tesseract-600dpi-psm6+psm4+more",
+      "reason": "The second method read the page but did not find 30000000 (KSh) in any scale.",
+      "result": "disagree"
+     },
+     "source_id": "KIPPRA-ADP-2018-2019",
+     "unit": "KSh",
+     "value": 30000000
     }
    ],
    "file": "data/counties/kisumu/machine-checks.json",
    "meta_counts": {
-    "agree": 5378,
-    "disagree": 37,
-    "not checkable": 5723
+    "agree": 5530,
+    "disagree": 45,
+    "not checkable": 5738
    }
   },
   "siaya": {
@@ -4509,8 +4676,8 @@
  "rule": "Mechanical counts from the data files as held, enumerated with lib/review-status.js and lib/county-registry.js. No value was changed. Tiers marked \"inferred\" come from TIER_RULES in scripts/census.js, not from a recorded field.",
  "sources": {
   "cited_hashes_not_in_manifest": {
-   "cited_distinct_hashes": 221,
-   "in_kisumu_register_only": 126,
+   "cited_distinct_hashes": 231,
+   "in_kisumu_register_only": 136,
    "in_library_only": 33,
    "in_manifest": 56,
    "in_neither": [
@@ -4969,7 +5136,7 @@
    "by_state": {
     "approved": 0,
     "disputed": 309,
-    "provisional": 19932,
+    "provisional": 20107,
     "rejected": 0,
     "superseded": 0
    },
@@ -4977,17 +5144,19 @@
     "academic": 2,
     "official compilation": 925,
     "official mirror": 1562,
-    "primary": 17269,
+    "primary": 17444,
     "secondary-news": 6,
     "secondary-ngo": 86,
     "unclassified": 82
    },
    "cited_sources_without_hash": 8,
    "confidence_inherited": 409,
-   "distinct_source_hashes": 221,
-   "distinct_source_ids": 250,
+   "distinct_source_hashes": 231,
+   "distinct_source_ids": 260,
    "first_period": "2003-04",
    "kinds": {
+    "ADP proposed budget by sector": 107,
+    "ADP proposed budget total": 8,
     "Auditor-General revenue figure (OCR, read twice)": 76,
     "IMF WEO value (actual)": 302,
     "IMF WEO value (estimate)": 8,
@@ -5046,6 +5215,10 @@
     "roads table cell (KNBS Economic Survey)": 57,
     "roads table cell (Kisumu County Statistical Abstract)": 115,
     "statistical abstract (administrative statistic)": 7366,
+    "urban programme value (county)": 10,
+    "urban programme value (municipality)": 31,
+    "urban programme value (national programme, not a county figure)": 3,
+    "urban programme value (ward)": 16,
     "water utility (administrative statistic)": 35,
     "water utility (baseline in a target table)": 5,
     "water utility (proposed target)": 6,
@@ -5054,20 +5227,20 @@
    },
    "last_period": "2031",
    "missing": {
-    "confidence": 15821,
+    "confidence": 15996,
     "page": 458,
     "period": 141,
-    "publication_date": 476,
+    "publication_date": 490,
     "publication_date_not_stated": 1872,
     "source": 42,
     "source_unresolved": 40,
     "unit": 109
    },
-   "missing_any": 15935,
-   "missing_any_counting_not_stated": 16386,
+   "missing_any": 16110,
+   "missing_any_counting_not_stated": 16561,
    "nulls_with_reason": 934,
    "nulls_without_reason": 69,
-   "observations": 19932,
+   "observations": 20107,
    "page_by_derived_from": 784,
    "page_not_applicable": 30,
    "periods_unparsed": 182,
@@ -5076,7 +5249,7 @@
     "inferred (TIER_RULES)": 3554,
     "no source": 42,
     "none": 40,
-    "recorded (Kisumu register)": 15912,
+    "recorded (Kisumu register)": 16087,
     "recorded (observation)": 174,
     "recorded (source kind)": 65,
     "recorded (source record)": 145
@@ -5086,7 +5259,7 @@
    "by_state": {
     "approved": 0,
     "disputed": 74,
-    "provisional": 11138,
+    "provisional": 11313,
     "rejected": 0,
     "superseded": 0
    },
@@ -5094,17 +5267,19 @@
     "academic": 0,
     "official compilation": 89,
     "official mirror": 7,
-    "primary": 10988,
+    "primary": 11163,
     "secondary-news": 0,
     "secondary-ngo": 15,
     "unclassified": 39
    },
    "cited_sources_without_hash": 1,
    "confidence_inherited": 0,
-   "distinct_source_hashes": 152,
-   "distinct_source_ids": 158,
+   "distinct_source_hashes": 162,
+   "distinct_source_ids": 168,
    "first_period": "FY 2012/13",
    "kinds": {
+    "ADP proposed budget by sector": 107,
+    "ADP proposed budget total": 8,
     "NG-CDF statement cell (Auditor-General report)": 532,
     "agriculture (official statistic)": 35,
     "audit finding (assets)": 12,
@@ -5139,6 +5314,10 @@
     "roads table cell (KNBS Economic Survey)": 57,
     "roads table cell (Kisumu County Statistical Abstract)": 115,
     "statistical abstract (administrative statistic)": 7366,
+    "urban programme value (county)": 10,
+    "urban programme value (municipality)": 31,
+    "urban programme value (national programme, not a county figure)": 3,
+    "urban programme value (ward)": 16,
     "water utility (administrative statistic)": 20,
     "water utility (baseline in a target table)": 5,
     "water utility (proposed target)": 6,
@@ -5147,20 +5326,20 @@
    },
    "last_period": "FY 2029/2030",
    "missing": {
-    "confidence": 10807,
+    "confidence": 10982,
     "page": 10,
     "period": 1,
-    "publication_date": 433,
+    "publication_date": 447,
     "publication_date_not_stated": 1465,
     "source": 0,
     "source_unresolved": 35,
     "unit": 0
    },
-   "missing_any": 10807,
-   "missing_any_counting_not_stated": 10925,
+   "missing_any": 10982,
+   "missing_any_counting_not_stated": 11100,
    "nulls_with_reason": 0,
    "nulls_without_reason": 12,
-   "observations": 11138,
+   "observations": 11313,
    "page_by_derived_from": 0,
    "page_not_applicable": 0,
    "periods_unparsed": 40,
@@ -5168,7 +5347,7 @@
    "tier_basis": {
     "inferred (TIER_RULES)": 276,
     "none": 39,
-    "recorded (Kisumu register)": 10768,
+    "recorded (Kisumu register)": 10943,
     "recorded (observation)": 55
    }
   },

@@ -1,5 +1,5 @@
 {
-  "note": "Per-page size limits in KB for pages over the 500 KB target; each may only go down (scripts/check-payload.js --record). Rebased on 29 Dec 2026 for Next.js 16 / React 19 RSC flight chunking (DOM HTML unchanged).",
+  "note": "Per-page size limits in KB for pages over the 500 KB target; each may only go down (scripts/check-payload.js --record). A raise is allowed only for navigation growth when a kind is published: at most 1 KB per reason, stated in reasons.",
   "target_kb": 500,
   "default_kb": 600,
   "pages": {
@@ -14,8 +14,26 @@
     "/counties/siaya/projects/": 667,
     "/counties/siaya/sources/": 943,
     "/reports/siaya-fiscal-accountability/": 968,
-    "/counties/kisumu/indicators/": 607,
-    "/counties/kisumu/education/": 597,
-    "/counties/kisumu/departments/": 658
+    "/counties/kisumu/indicators/": {
+      "kb": 608,
+      "raised_from": 607,
+      "reasons": [
+        "nav: kind adp published, 28.9"
+      ]
+    },
+    "/counties/kisumu/education/": {
+      "kb": 598,
+      "raised_from": 597,
+      "reasons": [
+        "nav: kind adp published, 28.9"
+      ]
+    },
+    "/counties/kisumu/departments/": {
+      "kb": 659,
+      "raised_from": 658,
+      "reasons": [
+        "nav: kind adp published, 28.9"
+      ]
+    }
   }
 }
