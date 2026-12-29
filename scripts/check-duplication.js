@@ -52,12 +52,19 @@ function blocksOf(html, { labels = true } = {}) {
     .filter(Boolean);
 }
 
+function cleanText(s) {
+  return decode(String(s || '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+}
+
 function pagesOf(root) {
   const sm = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
   return [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname).map((u) => {
     const f = path.join(root, u, 'index.html');
     const html = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
-    return { u, blocks: blocksOf(html), content: blocksOf(html, { labels: false }) };
+    const main = (html.match(/<main[\s\S]*<\/main>/) || [''])[0];
+    const eyebrow = cleanText((main.match(/<p[^>]*class="[^"]*\beyebrow\b[^"]*"[^>]*>([\s\S]*?)<\/p>/i) || [])[1]);
+    const h1 = cleanText((main.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || [])[1]);
+    return { u, eyebrow, h1, blocks: blocksOf(html), content: blocksOf(html, { labels: false }) };
   });
 }
 
@@ -81,7 +88,10 @@ function findings(root) {
     if (share >= PAIR_SHARE) pairs.push({ a: a.u, b: b.u, shared: n, share });
   }
   pairs.sort((x, y) => y.share - x.share);
-  return { pages: pages.length, repeated, pairs };
+  const eyebrowDupes = pages
+    .filter((p) => p.eyebrow && p.h1 && p.eyebrow.toLowerCase() === p.h1.toLowerCase())
+    .map((p) => ({ page: p.u, text: p.h1 }));
+  return { pages: pages.length, repeated, pairs, eyebrowDupes };
 }
 
 module.exports = { blocksOf, findings, WHITELIST };
@@ -99,6 +109,12 @@ if (require.main === module) {
     console.log(`check-duplication: ${f.pairs.length} page pairs share ${PAIR_SHARE * 100}% or more of their blocks:`);
     f.pairs.slice(0, show(25)).forEach((p) => console.log(`- ${Math.round(p.share * 100)}% (${p.shared} blocks) ${p.a} ~ ${p.b}`));
   }
-  if (!f.repeated.length && !f.pairs.length) console.log(`check-duplication: ${f.pages} indexable pages; no block of ${MIN_BLOCK}+ characters on ${MIN_PAGES}+ pages, no page pair sharing ${PAIR_SHARE * 100}%+ of blocks`);
-  if (!report && (f.repeated.length || f.pairs.length)) process.exit(1);
+  if (f.eyebrowDupes.length) {
+    console.log(`check-duplication: ${f.eyebrowDupes.length} pages repeat their H1 verbatim in their eyebrow:`);
+    f.eyebrowDupes.forEach((e) => console.log(`- ${e.page}: "${e.text}"`));
+  }
+  if (!f.repeated.length && !f.pairs.length && !f.eyebrowDupes.length) {
+    console.log(`check-duplication: ${f.pages} indexable pages; no block of ${MIN_BLOCK}+ characters on ${MIN_PAGES}+ pages, no page pair sharing ${PAIR_SHARE * 100}%+ of blocks, no eyebrow duplicating H1`);
+  }
+  if (!report && (f.repeated.length || f.pairs.length || f.eyebrowDupes.length)) process.exit(1);
 }

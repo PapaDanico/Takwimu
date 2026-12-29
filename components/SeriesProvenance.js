@@ -11,6 +11,7 @@ import hist from '../data/history.json';
 import reg from '../data/conflicts.json';
 import manifest from '../data/source-manifest.json';
 import { fmtMaybe, fmtNum } from '../lib/format';
+import { WHATSAPP_URL } from '../lib/site';
 import siaya from '../data/siaya.json';
 
 // The Siaya ten-year series' provenance (owner directive 18 Dec 2026: /data/ folded into /datasets/, one data page):
@@ -127,17 +128,9 @@ export default function SeriesProvenance() {
       </section>
       <section className="card" id="conflicts" aria-labelledby="reg-h">
         <h2 id="reg-h">Source conflict register</h2>
-        <p className="lead">{reg.meta.rule}</p>
+        <p className="lead">{reg.meta.rule} Where a case lists fiscal-ledger IDs below, those are machine-classified pairs (<Link href="/counties/siaya/ledger/#two-registers">why there are two registers</Link>).</p>
         <div className="log">
-          {reg.conflicts.map((c) => (/^imf-wb-/.test(c.id) ? (
-            // IMF against World Bank cases are national definitions, set out once on the Kenya page (owner directive
-            // 18 Dec 2026); the register keeps the case and its status and links there.
-            <article key={c.id} id={c.id} className="term-card">
-              <p><span className={`tag ${c.status === 'open' ? 'warn' : 'good'}`}>{c.status === 'open' ? 'Open' : 'Resolved'}</span></p>
-              <h3>{c.measure}</h3>
-              <p>Both values, the definitions and the hypothesis are on the <Link href="/kenya/#imf-wb">Kenya page, IMF and World Bank</Link>.</p>
-            </article>
-          ) : (
+          {reg.conflicts.filter((c) => !/^imf-wb-/.test(c.id)).map((c) => (
             <article key={c.id} id={c.id} className="term-card">
               <p><span className={`tag ${c.status === 'open' ? 'warn' : 'good'}`}>{c.status === 'open' ? 'Open' : 'Resolved'}</span>{c.register === 'our_correction' ? <> <span className="tag" data-register="our_correction">Our correction</span></> : c.register === 'source_error' ? <> <span className="tag warn" data-register="source_error">Source error in original</span></> : null}</p>
               <h3>{c.measure}</h3>
@@ -149,13 +142,31 @@ export default function SeriesProvenance() {
                 </table>
               </TableWrap>
               {typeof c.values[0].value === 'number' ? <p><b>Difference:</b> {fmtNum(Math.abs(c.values[0].value - c.values[1].value), { dp: 2 })} {c.unit} ({((Math.abs(c.values[0].value - c.values[1].value) / c.values[0].value) * 100).toFixed(1)}% of the first value)</p> : <p><b>Difference:</b> a label, citation or licence, not an amount.</p>}
-              {c.ledger_cases ? <p><b>Fiscal-ledger cases comparing these values:</b> {c.ledger_cases.map((id, i) => <span key={id}>{i ? ', ' : ''}<a href={`/counties/siaya/ledger/?case=${id}#led-cases`}>{id}</a></span>)} (machine-classified pairs; <Link href="/counties/siaya/ledger/#two-registers">why there are two registers</Link>).</p> : null}
+              {c.ledger_cases ? <p><b>Fiscal-ledger cases comparing these values:</b> {c.ledger_cases.map((id, i) => <span key={id}>{i ? ', ' : ''}<a href={`/counties/siaya/ledger/?case=${id}#led-cases`}>{id}</a></span>)}.</p> : null}
               <p><b>Definitions:</b> {plain(c.definitions)}</p>
               <p><b>Hypothesis, not established:</b> {plain(c.hypothesis)}</p>
               {/* A caveat shared by several cases is stated once, at its first case (owner decision U3). */}
               {(() => { const first = reg.conflicts.find((x) => x.effect === c.effect); return first.id === c.id ? <p><b>Effect on the site:</b> {plain(c.effect)}</p> : <p><b>Effect on the site:</b> as for case <a href={`#${first.id}`}>{first.id}</a>.</p>; })()}
             </article>
-          )))}
+          ))}
+          {(() => {
+            // IMF against World Bank cases are national definitions, set out once on the Kenya page (owner directive
+            // 18 Dec 2026); grouped into one card here while preserving each case's anchor ID and status.
+            const imfWb = reg.conflicts.filter((c) => /^imf-wb-/.test(c.id));
+            return imfWb.length ? (
+              <article id="imf-wb" className="term-card">
+                <h3>IMF and World Bank national indicators ({imfWb.length} cases)</h3>
+                <p>Both values, the definitions and the hypothesis for these national indicators are set out once on the <Link href="/kenya/#imf-wb">Kenya page, IMF and World Bank</Link>.</p>
+                <ul className="how">
+                  {imfWb.map((c) => (
+                    <li key={c.id} id={c.id}>
+                      <span className={`tag ${c.status === 'open' ? 'warn' : 'good'}`}>{c.status === 'open' ? 'Open' : 'Resolved'}</span> {c.measure}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ) : null;
+          })()}
         </div>
         <p className="how">Review status: {reg.meta.reviewed}. Register last updated {reg.meta.updated}.</p>
       </section>
@@ -170,7 +181,7 @@ export default function SeriesProvenance() {
             </article>
           ))}
         </div>
-        <p className="how">To report an error, <a href="https://wa.me/message/GPPIKMENXJVWO1" target="_blank" rel="noopener noreferrer">message us on WhatsApp</a> with the page, the figure and the document that shows the right value.</p>
+        <p className="how">To report an error, <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">message us on WhatsApp</a> with the page, the figure and the document that shows the right value.</p>
       </section>
   </>);
 }

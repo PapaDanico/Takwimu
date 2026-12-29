@@ -16,7 +16,6 @@ export async function generateMetadata(props) {
 
 // Page keys a source is used on (lib/county-pages.js sources): the label is the page title, the route its key.
 const USED = { ...cp.PAGE_TITLES, people: 'Population', wards: 'Wards and constituencies' };
-const HREF = (u) => u;
 
 export default async function CountySources(props) {
   const params = await props.params;
@@ -55,7 +54,7 @@ export default async function CountySources(props) {
                   <th scope="row">{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.period ? <><br /><small>{s.period}</small></> : null}</th>
                   <td data-dup="cite">{s.publisher || 'Not stated'}</td>
                   <td>{s.published || 'Not stated'}</td>
-                  <td>{s.used_on.map((u, i) => <span key={u}>{i ? ', ' : ''}<Link href={`/counties/${slug}/${HREF(u)}/`}>{USED[u] || u}</Link></span>)}</td>
+                  <td>{s.used_on.map((u, i) => <span key={u}>{i ? ', ' : ''}<Link href={`/counties/${slug}/${u}/`}>{USED[u] || u}</Link></span>)}</td>
                   <td><small>{s.licence || 'Licence not stated: cite and link.'}</small><br /><small className="hash">SHA-256: {s.sha256 ? <code>{s.sha256}</code> : 'not held'}</small></td>
                 </tr>
               ))}

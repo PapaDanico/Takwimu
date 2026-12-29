@@ -5,6 +5,7 @@ import TableWrap from '../TableWrap';
 import CountyCite from './Cite';
 import FoldTables from '../FoldTables';
 import FragmentDetails from '../FragmentDetails';
+import { escHtml } from '../../lib/fragment';
 
 // Key figures (owner review item 10): for each table, the county total the abstract itself prints for the latest year,
 // when it prints one (a row labelled exactly "Total" and a column that is the year or "<year>: Total"). Nothing is
@@ -44,14 +45,13 @@ export function KeyFigures({ tables, name }) {
 // Release 28.6: the table body is one server-built HTML string, not a React element tree, so the page's RSC payload
 // carries each cell once as text (about half the bytes). Same markup as before: th scope="row", data-obs on every
 // printed cell, "Not printed" and withheld labels; scripts/test-abstract-html.js checks it against the records.
-const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export function bodyHtml(t) {
-  return t.rows.map((r) => `<tr><th scope="row">${esc(t.rowLabel[r])}</th>${t.cols.map((c) => {
+  return t.rows.map((r) => `<tr><th scope="row">${escHtml(t.rowLabel[r])}</th>${t.cols.map((c) => {
     const x = t.cell[`${r}\u0000${c}`];
     if (!x) return '<td><span class="muted">Not printed</span></td>';
-    const obs = x.review && x.review.key ? ` data-obs="${esc(x.review.key)}"` : '';
-    if (x.review && x.review.hide) return `<td${obs}><span class="muted withheld">${esc(x.review.label)}</span></td>`;
-    const v = x.v == null ? '<span class="muted">Not printed</span>' : esc(x.v);
+    const obs = x.review && x.review.key ? ` data-obs="${escHtml(x.review.key)}"` : '';
+    if (x.review && x.review.hide) return `<td${obs}><span class="muted withheld">${escHtml(x.review.label)}</span></td>`;
+    const v = x.v == null ? '<span class="muted">Not printed</span>' : escHtml(x.v);
     return `<td${obs}>${v}${x.needs_page_check ? '<span class="sr-only" data-needs-page-check> (needs page check)</span>' : ''}</td>`;
   }).join('')}</tr>`).join('');
 }

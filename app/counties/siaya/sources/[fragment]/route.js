@@ -1,5 +1,5 @@
 // Value-free static HTML fragment for the full Siaya Source Library list (no-JS fallback for /counties/siaya/sources/).
-import { fragmentResponse } from '../../../../../lib/fragment';
+import { fragmentResponse, OSR_EXPLAIN } from '../../../../../lib/fragment';
 import lib from '../../../../../data/source-library.json';
 import { STATUS, COVERAGE } from '../../../../../lib/source-library';
 
@@ -43,7 +43,7 @@ export async function GET() {
     title: `Siaya Source Library: all ${lib.documents.length} documents`,
     page: '/counties/siaya/sources/',
     id: 'siaya-library',
-    explain: ['/learn/#own-source-revenue', 'own-source revenue explained'],
+    explain: OSR_EXPLAIN,
     values: false,
     body: <SiayaLibraryTable />,
   });

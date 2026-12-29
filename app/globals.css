@@ -262,11 +262,9 @@ table.data th { color: var(--ink-muted); font-weight: 700; font-size: var(--text
 .dl a.file:hover { border-color: var(--accent); }
 .dl .name { font-family: var(--mono); font-weight: 700; font-size: var(--text-sm); }
 .dl .what { font-size: var(--text-xs); color: var(--ink-muted); }
-.pill-row { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .legend { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); font-size: var(--text-xs); color: var(--ink-muted); margin-top: var(--space-3); }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: var(--r-xs); margin-right: var(--space-2); vertical-align: -1px; }
 .rubric td:first-child { font-family: var(--mono); font-weight: 700; white-space: nowrap; }
-.log-date { font-family: var(--mono); font-size: var(--text-xs); color: var(--ink-muted); white-space: nowrap; }
 .nf { text-align: center; padding-block: var(--space-16); }
 .nf h1 { font-size: var(--text-display); margin: 0; }
 
@@ -303,10 +301,6 @@ table.data th { color: var(--ink-muted); font-weight: 700; font-size: var(--text
   .page a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 9pt; word-break: break-all; }
   h1, h2, h3 { break-after: avoid; }
 }
-
-.footer-legal { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-5); margin: var(--space-4) 0 var(--space-1); font-size: var(--text-md); font-weight: 600; }
-.footer-legal a { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center; }
-.footer-legal a:hover { color: var(--brand-orange); }
 
 /* Charts: line, column and donut. Marks are thin, grid is quiet, text uses text tokens. */
 .chart { margin: var(--space-4) 0 0; min-width: 0; }
@@ -396,7 +390,7 @@ table.data th { color: var(--ink-muted); font-weight: 700; font-size: var(--text
 .hero .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
 .legal .btn { display: inline-block; padding: var(--space-3) var(--space-5); border-radius: var(--r-pill); background: var(--accent-strong); color: var(--on-accent); font-weight: 700; text-decoration: none; }
 
-/* County menu and footer directory */
+/* County menu */
 .county-menu { position: relative; margin-left: var(--space-2); }
 .county-menu summary { cursor: pointer; font-size: var(--text-md); font-weight: 600; padding: var(--space-2) var(--space-3); border-radius: var(--r-pill); border: 1px solid var(--rule); list-style: none; }
 .county-menu summary::-webkit-details-marker { display: none; }
@@ -404,11 +398,6 @@ table.data th { color: var(--ink-muted); font-weight: 700; font-size: var(--text
 .county-menu li a { display: block; padding: var(--space-2) var(--space-2); border-radius: var(--r-sm); color: var(--ink); text-decoration: none; font-size: var(--text-md); }
 .county-menu li a:hover { background: var(--sand-200); }
 @media (max-width: 900px) { .county-menu { display: none; } }
-.footer-counties { margin: var(--space-7) 0 var(--space-2); padding-top: var(--space-5); border-top: 1px solid var(--footer-rule); }
-.footer-counties h3 { margin: 0 0 var(--space-3); }
-.footer-counties ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: var(--space-2) var(--space-4); }
-.footer-counties a { color: inherit; text-decoration: none; opacity: .86; font-size: var(--text-md); }
-.footer-counties a:hover { text-decoration: underline; opacity: 1; }
 
 /* Kenya map */
 .kmap { margin: var(--space-4) 0 0; }
@@ -546,21 +535,15 @@ table.data th { color: var(--ink-muted); font-weight: 700; font-size: var(--text
 .field { display: grid; gap: var(--space-2); min-width: 0; }
 .field > label, .field > legend, .field-l { font-size: var(--text-sm); font-weight: 700; color: var(--ink); padding: 0; }
 fieldset.field { border: 0; margin: 0; padding: 0; }
-.field select, .field input[type="search"], .field input[type="text"], .field input[type="email"], .field textarea { width: 100%; min-height: 44px; padding: var(--space-2) var(--space-3); font: inherit; font-size: var(--text-body); color: var(--ink); background: var(--sand-200); border: 1px solid var(--line-strong); border-radius: var(--r-md); }
+.field select, .field input[type="search"] { width: 100%; min-height: 44px; padding: var(--space-2) var(--space-3); font: inherit; font-size: var(--text-body); color: var(--ink); background: var(--sand-200); border: 1px solid var(--line-strong); border-radius: var(--r-md); }
 .field input::placeholder { color: var(--ink-muted); opacity: 1; }
-.field select:focus-visible, .field input:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.field select:focus-visible, .field input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .radios { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .radios label { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: var(--space-2) var(--space-3); border: 1px solid var(--rule); border-radius: var(--r-pill); background: var(--sand-50); font-size: var(--text-sm); font-weight: 600; cursor: pointer; }
 .radios label:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
 .radios input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
 .radios input:disabled + span { color: var(--ink-faint); }
 .hint { margin: 0; font-size: var(--text-xs); color: var(--ink-muted); }
-.req-form { display: grid; gap: var(--space-4); max-width: 36rem; margin-top: var(--space-4); }
-.field textarea { resize: vertical; min-height: 120px; }
-.consent { display: flex; gap: var(--space-3); align-items: flex-start; font-size: var(--text-md); color: var(--ink-soft); }
-.consent input { accent-color: var(--accent); width: 20px; height: 20px; margin: var(--space-1) 0 0; flex: none; }
-.consent a { color: var(--accent); }
-.req-form .btn-s { min-height: 44px; padding: var(--space-2) var(--space-5); font-size: var(--text-base); }
 .invalid { margin: var(--space-2) 0 0; padding: var(--space-2) var(--space-3); border-radius: var(--r-md); border-left: 4px solid var(--gold-600); background: color-mix(in srgb, var(--gold-500) 12%, var(--sand-50)); font-size: var(--text-sm); color: var(--ink); }
 .notice { margin: var(--space-3) 0 0; padding: var(--space-3) var(--space-4); border-radius: var(--r-md); border: 1px solid var(--rule); background: var(--sand-200); font-size: var(--text-sm); color: var(--ink-soft); }
 .empty { margin: var(--space-3) 0 0; padding: var(--space-5); border: 1px dashed var(--sand-400); border-radius: var(--r-lg); text-align: center; color: var(--ink-soft); font-size: var(--text-md); }
@@ -629,13 +612,12 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 .chips-sel button:hover { background: var(--sand-200); }
 .addrow { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: end; }
 .addrow .field { flex: 1 1 220px; }
-table.data td.na, .na-text { color: var(--ink-muted); font-style: italic; }
+table.data td.na { color: var(--ink-muted); font-style: italic; }
 table.data td small { display: block; font-size: var(--text-xs); color: var(--ink-muted); font-style: normal; }
 table.data td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .story { max-width: 46rem; }
 .story p { color: var(--ink-soft); font-size: var(--text-base); }
 .story h2 { margin-top: var(--space-6); }
-.sector-h { margin: 0; font-size: var(--text-xl); font-weight: 800; }
 .indicator { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule); scroll-margin-top: 90px; }
 .indicator h3 { margin: 0; font-size: var(--text-body); font-weight: 800; }
 .indicator .meta { margin: var(--space-1) 0 0; font-size: var(--text-xs); color: var(--ink-muted); }
@@ -741,7 +723,7 @@ details.more > summary:hover { border-color: var(--accent); }
 details.more[open] > summary { margin-bottom: var(--space-1); }
 @media print { .secnav { display: none !important; } details.more > summary { display: none; } }
 /* Standalone links in card footers, stat cards and table row headers: at least 24px tall. */
-.asof a, a.stat-n, table.data th small > a:only-child, .src-links a { display: inline-flex; align-items: center; min-height: 24px; }
+.asof a, a.stat-n, table.data th small > a:only-child { display: inline-flex; align-items: center; min-height: 24px; }
 td.links a { display: inline-flex; align-items: center; min-height: 24px; }
 /* Superscript note marks: at least 12px, with a taller hit area that does not change the line. */
 sup, sub { font-size: var(--text-xs); }

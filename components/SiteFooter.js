@@ -1,7 +1,5 @@
 import Link from 'next/link';
-import { SITE_UPDATED } from '../lib/site';
-
-import { ISSUES_URL } from '../lib/site';
+import { ISSUES_URL, SITE_UPDATED } from '../lib/site';
 
 const COLUMNS = [
   {
