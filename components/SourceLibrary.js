@@ -1,6 +1,6 @@
 'use client';
 // Searchable list of the Siaya Source Library. Search and filters are held in memory only: nothing is stored or sent.
-import { useId, useState } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { STATUS, COVERAGE } from '../lib/source-library';
 import { licenceLabel, TERMS_HREF, COMMERCIAL_LABEL } from '../lib/licence';
 
@@ -24,11 +24,30 @@ function FilterRow({ label, options, value, onChange, counts }) {
 const short = (h) => `${h.slice(0, 12)}…${h.slice(-6)}`;
 const sizeOf = (b) => (b >= 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`);
 
-export default function SourceLibrary({ documents }) {
+export default function SourceLibrary({ documents: initialDocs, documentsUrl, totalCount, reviewByDoc, fragmentHref }) {
   const uid = useId();
+  const [docs, setDocs] = useState(() => initialDocs || null);
+  const [loadErr, setLoadErr] = useState(false);
   const [qRaw, setQ] = useState('');
   const [status, setStatus] = useState('');
   const [cov, setCov] = useState('');
+
+  useEffect(() => {
+    if (initialDocs || !documentsUrl) return;
+    let alive = true;
+    fetch(documentsUrl)
+      .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((data) => {
+        if (!alive) return;
+        const list = Array.isArray(data?.documents) ? data.documents : [];
+        setDocs(reviewByDoc ? list.map((d) => (reviewByDoc[d.document_id] ? { ...d, values_review: reviewByDoc[d.document_id] } : d)) : list);
+      })
+      .catch(() => { if (alive) setLoadErr(true); });
+    return () => { alive = false; };
+  }, [initialDocs, documentsUrl, reviewByDoc]);
+
+  const documents = docs || [];
+  const total = docs ? documents.length : (totalCount || 0);
   const q = qRaw.slice(0, MAX_Q);
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
   const text = (d) => [d.document_id, d.title, d.publisher, d.document_type, d.reference_period, d.siaya_relevance, d.research_use, d.licence, d.retrieval_note].join(' ').toLowerCase();
@@ -48,8 +67,11 @@ export default function SourceLibrary({ documents }) {
       </div>
       <FilterRow label="Retrieval status" options={Object.fromEntries(Object.entries(STATUS).map(([k, v]) => [k, v.label]))} value={status} onChange={setStatus} counts={countBy(matchText, 'retrieval_status')} />
       <FilterRow label="Coverage" options={COVERAGE} value={cov} onChange={setCov} counts={countBy(matchText, 'geographic_coverage')} />
-      <p className="count" role="status" aria-live="polite" id="lib-count">Showing {shown.length} of {documents.length} records</p>
-      {shown.length ? (
+      <p className="count" role="status" aria-live="polite" id="lib-count">
+        {docs ? `Showing ${shown.length} of ${total} records` : (loadErr ? `Could not load the interactive list (${total} records).` : `Loading ${total} records…`)}
+      </p>
+      {fragmentHref ? <p className="src">Plain HTML list (no JavaScript needed): <a href={fragmentHref}>all {total} documents as a static table</a>.</p> : null}
+      {!docs ? null : shown.length ? (
         <ul className="ds-list lib-list">
           {shown.map((d) => (
             <li key={d.document_id} className="ds lib-item" id={`doc-${d.document_id}`}>

@@ -48,7 +48,7 @@ export function WageBill() {
         </table>
       </TableWrap>
       <p className="how">The two ratios use different denominators: ours is the whole county government&rsquo;s revenue received as the Controller of Budget reports it; the Auditor-General uses the County Executive&rsquo;s own receipts or revenue. They are shown side by side and not compared as one series.</p>
-      <details className="tableview"><summary>Every record, with its formula and inputs</summary><CalcTable dataset={DS} caption="Wage bill share: every record with inputs" records={records(d.records)} id="calc-b1" /></details>
+      <FragmentDetails href={WAGE_B1_FRAGMENT} label={`every record (${d.records.length}), with its formula and inputs`} />
     </section>
   );
 }
@@ -71,7 +71,7 @@ export function DevShare() {
           ))}</tbody>
         </table>
       </TableWrap>
-      <details className="tableview"><summary>Every record, with its formula and inputs</summary><CalcTable dataset={DS} caption="Development share: every record with inputs" records={records(d.records)} id="calc-b2" /></details>
+      <FragmentDetails href={DEV_B2_FRAGMENT} label={`every record (${d.records.length}), with its formula and inputs`} />
     </section>
   );
 }
@@ -177,7 +177,19 @@ export function OsrSeries() {
   );
 }
 
-// The full records table behind the B3 charts, as its fragment shows it (app/counties/siaya/ledger/[fragment]/route.js).
+// The full records tables behind B1, B2 and B3 charts, rendered into static HTML fragments.
+export const WAGE_B1_FRAGMENT = '/counties/siaya/analysis/spending/table-calc-b1.html';
+export function WageBillRecords() {
+  const d = b1();
+  return <CalcTable dataset={DS} caption="Wage bill share: every record with inputs" records={records(d.records)} id="calc-b1" />;
+}
+
+export const DEV_B2_FRAGMENT = '/counties/siaya/analysis/spending/table-calc-b2.html';
+export function DevShareRecords() {
+  const d = b2();
+  return <CalcTable dataset={DS} caption="Development share: every record with inputs" records={records(d.records)} id="calc-b2" />;
+}
+
 export const OSR_B3_FRAGMENT = '/counties/siaya/ledger/table-calc-b3.html';
 export function OsrB3Records() {
   const t = b3();

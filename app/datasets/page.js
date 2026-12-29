@@ -28,9 +28,7 @@ function Loading() {
     <section className="card" aria-busy="true">
       <p className="loading" role="status">Loading the catalogue…</p>
       <noscript>
-        <ul className="ds-list">
-          {datasets.map((d) => <li key={d.id} className="ds"><h3>{d.title}</h3><p>{d.description}</p><div className="ds-links">{d.files.csv ? <><a className="file" href={d.files.csv}>CSV</a><a className="file" href={d.files.json}>JSON</a></> : <span>Link and cite only: no download</span>}</div></li>)}
-        </ul>
+        <p className="src"><a href="/datasets/table-catalogue.html">View all {datasets.length} datasets as a static table</a> or download <a href="/data/datasets/catalogue.json">catalogue.json</a>.</p>
       </noscript>
     </section>
   );
@@ -44,7 +42,7 @@ export default function DatasetsPage() {
       <Abbrs list={['PCRA', 'FLLoCA', 'IATI', 'CBTS', 'GCP', 'FIF', 'A-i-A']} />
       <PageToc items={[['find-h', 'Find a dataset'], ['list-h', 'Datasets'], ['status-h', 'What the status means'], ['saved-h', 'Saved views'], ['gaps-h', 'Not available'], ...SERIES_TOC]} />
       <Suspense fallback={<Loading />}>
-        <DatasetCatalogue datasets={datasets} sectors={SECTORS} sources={sources} years={years} />
+        <DatasetCatalogue catalogueUrl="/data/datasets/catalogue.json" totalCount={datasets.length} fragmentHref="/datasets/table-catalogue.html" sectors={SECTORS} sources={sources} years={years} />
       </Suspense>
       <section className="card" id="status" aria-labelledby="status-h">
         <h2 id="status-h">What the status means</h2>

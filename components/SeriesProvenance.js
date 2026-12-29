@@ -1,3 +1,4 @@
+import FragmentDetails from './FragmentDetails';
 import Link from 'next/link';
 import SourceErrorFlag from './SourceErrorFlag';
 import CorrectionNote, { CorrectionMark } from './CorrectionNote';
@@ -107,38 +108,7 @@ export default function SeriesProvenance() {
       <section className="card" id="page-references" aria-labelledby="pref-h">
         <h2 id="pref-h">Where each figure was read</h2>
         <p className="lead">Every figure in the ten-year series, the audit opinions and the own-source revenue series names the document it came from (with its checksum in source-manifest.json) and the page where we found it. PDF page counts from the first page of the file; printed page is the number on the page, given only where the report numbers its pages consistently. A figure we could not find again is marked not located rather than given a guessed page.</p>
-        {hist.years.map((y) => (
-          <details key={y.fy} className="refs">
-            <summary>FY {y.fy}: {Object.keys(y.provenance).length} figures</summary>
-            <div className="tablewrap" tabIndex={0} role="region" aria-label={`Page references, FY ${y.fy}`}>
-              <table className="data">
-                <caption className="sr-only">Page references for FY {y.fy}</caption>
-                {REF_HEAD}
-                <tbody><RefRows rows={Object.entries(y.provenance).map(([k, r]) => [k, FIELD[k] || k, y[k], r, `years:${y.fy}:${k}`])} /></tbody>
-              </table>
-            </div>
-          </details>
-        ))}
-        <details className="refs">
-          <summary>Audit opinions: {hist.audits.points.length} years</summary>
-          <div className="tablewrap" tabIndex={0} role="region" aria-label="Page references, audit opinions">
-            <table className="data">
-              <caption className="sr-only">Page references for audit opinions</caption>
-              {REF_HEAD}
-              <tbody><RefRows rows={hist.audits.points.map((a) => [a.fy, `Audit opinion, FY ${a.fy}`, a.opinion, a])} /></tbody>
-            </table>
-          </div>
-        </details>
-        <details className="refs">
-          <summary>Own-source revenue series: {hist.osr_series.points.length} years and {hist.osr_series.points.filter((p) => p.alternate).length} alternates</summary>
-          <div className="tablewrap" tabIndex={0} role="region" aria-label="Page references, own-source revenue">
-            <table className="data">
-              <caption className="sr-only">Page references for the own-source revenue series</caption>
-              {REF_HEAD}
-              <tbody><RefRows rows={hist.osr_series.points.flatMap((p) => [[p.fy, `Own-source revenue, FY ${p.fy} (KSh m)`, p.value, p], ...(p.alternate ? [[`${p.fy}-alt`, `Own-source revenue, FY ${p.fy}, alternate (KSh m)`, p.alternate.value, p.alternate]] : [])])} /></tbody>
-            </table>
-          </div>
-        </details>
+        <FragmentDetails href={PROVENANCE_FRAGMENT} label={`all page references (${hist.years.length} fiscal years, ${hist.audits.points.length} audit opinions and ${hist.osr_series.points.length} own-source revenue years)`} />
         <p className="how">FY {hist.in_year.fy} in-year figures and the FY 2019/20 documents below carry their PDF pages in their own tables.</p>
       </section>
       <section className="card" id="other-documents" aria-labelledby="supp-h">
@@ -203,4 +173,44 @@ export default function SeriesProvenance() {
         <p className="how">To report an error, <a href="https://wa.me/message/GPPIKMENXJVWO1" target="_blank" rel="noopener noreferrer">message us on WhatsApp</a> with the page, the figure and the document that shows the right value.</p>
       </section>
   </>);
+}
+
+export const PROVENANCE_FRAGMENT = '/datasets/table-provenance.html';
+export function ProvenanceTables() {
+  return (
+    <>
+      {hist.years.map((y) => (
+        <details key={y.fy} className="refs" open>
+          <summary>FY {y.fy}: {Object.keys(y.provenance).length} figures</summary>
+          <div className="tablewrap" tabIndex={0} role="region" aria-label={`Page references, FY ${y.fy}`}>
+            <table className="data">
+              <caption className="sr-only">Page references for FY {y.fy}</caption>
+              {REF_HEAD}
+              <tbody><RefRows rows={Object.entries(y.provenance).map(([k, r]) => [k, FIELD[k] || k, y[k], r, `years:${y.fy}:${k}`])} /></tbody>
+            </table>
+          </div>
+        </details>
+      ))}
+      <details className="refs" open>
+        <summary>Audit opinions: {hist.audits.points.length} years</summary>
+        <div className="tablewrap" tabIndex={0} role="region" aria-label="Page references, audit opinions">
+          <table className="data">
+            <caption className="sr-only">Page references for audit opinions</caption>
+            {REF_HEAD}
+            <tbody><RefRows rows={hist.audits.points.map((a) => [a.fy, `Audit opinion, FY ${a.fy}`, a.opinion, a])} /></tbody>
+          </table>
+        </div>
+      </details>
+      <details className="refs" open>
+        <summary>Own-source revenue series: {hist.osr_series.points.length} years and {hist.osr_series.points.filter((p) => p.alternate).length} alternates</summary>
+        <div className="tablewrap" tabIndex={0} role="region" aria-label="Page references, own-source revenue">
+          <table className="data">
+            <caption className="sr-only">Page references for the own-source revenue series</caption>
+            {REF_HEAD}
+            <tbody><RefRows rows={hist.osr_series.points.flatMap((p) => [[p.fy, `Own-source revenue, FY ${p.fy} (KSh m)`, p.value, p], ...(p.alternate ? [[`${p.fy}-alt`, `Own-source revenue, FY ${p.fy}, alternate (KSh m)`, p.alternate.value, p.alternate]] : [])])} /></tbody>
+          </table>
+        </div>
+      </details>
+    </>
+  );
 }

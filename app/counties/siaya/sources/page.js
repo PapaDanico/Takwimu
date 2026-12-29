@@ -15,7 +15,8 @@ export const metadata = pageMeta('/counties/siaya/sources/', {
 
 // Each document carries the editorial review state of the values that cite it (lib/review-status.js), with any value
 // withdrawn after review listed with its rationale.
-const docs = lib.documents.map((d) => { const r = bySource(d.document_id); return r ? { ...d, values_review: r } : d; });
+const docs = lib.documents;
+const reviewByDoc = Object.fromEntries(docs.map((d) => [d.document_id, bySource(d.document_id)]).filter(([, r]) => r));
 const n = (f) => docs.filter(f).length;
 const byStatus = Object.keys(STATUS).map((k) => [k, n((d) => d.retrieval_status === k)]);
 const ORIGIN = [
@@ -46,7 +47,7 @@ export default function SiayaSources() {
         </ul>
       </section>
 
-      <SourceLibrary documents={docs} />
+      <SourceLibrary documentsUrl="/data/source-library.json" totalCount={docs.length} reviewByDoc={reviewByDoc} fragmentHref="/counties/siaya/sources/table-library.html" />
 
       <section className="card" aria-labelledby="lib-how">
         <h2 id="lib-how">How to read this</h2>
