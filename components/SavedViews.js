@@ -15,7 +15,7 @@ export default function SavedViews() {
     <div>
       {views === null ? <p className="muted" role="status">Loading saved views…</p> : null}
       {views !== null && !ok ? <p className="empty">This browser does not allow saving (private browsing or blocked site data). Bookmark a page instead; its address keeps your choices.</p> : null}
-      {views !== null && ok && views.length === 0 ? <p className="empty">No saved views yet. On the datasets, Kenya, compare and trends pages, choose &ldquo;Save this view&rdquo; to keep its filters here. They stay in this browser only.</p> : null}
+      {views !== null && ok && views.length === 0 ? <p className="empty">No saved views yet. On the datasets, Kenya and compare pages, choose &ldquo;Save this view&rdquo; to keep its filters here. They stay in this browser only.</p> : null}
       {views && views.length > 0 ? (
         <ul className="saved-list">
           {views.map((v) => (

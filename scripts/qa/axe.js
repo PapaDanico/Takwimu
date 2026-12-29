@@ -18,6 +18,7 @@ const srv = http.createServer((req, res) => {
 }).listen(0, async () => {
   const port = srv.address().port;
   const b = await chromium.launch();
+  let totalViolations = 0;
   for (const scheme of ['light', 'dark']) {
     for (const url of SITEMAP) {
       const ctx = await b.newContext({ colorScheme: scheme, viewport: { width: 1280, height: 900 } });
@@ -25,11 +26,16 @@ const srv = http.createServer((req, res) => {
       await pg.goto(`http://localhost:${port}${url}`, { waitUntil: 'load' });
       await pg.evaluate(axeSrc);
       const r = await pg.evaluate(() => axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] } }));
+      totalViolations += r.violations.length;
       console.log(scheme, url, 'violations:', r.violations.length, 'incomplete:', r.incomplete.length);
       r.violations.forEach((v) => console.log('  -', v.id, v.impact, v.nodes.length, 'nodes:', v.nodes.slice(0, 2).map((n) => n.target.join(' ')).join(' | ')));
       r.incomplete.forEach((v) => console.log('  ? incomplete', v.id, v.nodes.length, v.nodes.slice(0,6).map((n) => n.target.join(' ') + ' => ' + (n.any[0] && n.any[0].message || '').slice(0,90)).join(' || ')));
       await ctx.close();
     }
+  }
+  if (totalViolations > 0) {
+    console.error(`qa:axe failed with ${totalViolations} violation(s)`);
+    process.exitCode = 1;
   }
   await b.close(); srv.close();
 });

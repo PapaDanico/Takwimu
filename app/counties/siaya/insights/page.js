@@ -31,44 +31,35 @@ const m = fmtInt;
 const withSpend = years.filter((y) => y.spent !== undefined);
 const first = withSpend.find((y) => y.fy === '2014/15');
 const last = withSpend[withSpend.length - 1];
+const by = Object.fromEntries(years.map((y) => [y.fy, y]));
+const cur = by[BASE];
 const realFirst = realOf(first.spent, first.fy);
-const realGrowth = ((last.spent / realFirst) - 1) * 100;
+const realGrowth = ((cur.spent / realFirst) - 1) * 100;
+const nomGrowthBase = ((cur.spent / first.spent) - 1) * 100;
 const nomGrowth = ((last.spent / first.spent) - 1) * 100;
 
-const dev = years.filter((y) => y.development_absorption_pct !== undefined);
-const devMax = dev.reduce((a, b) => (b.development_absorption_pct > a.development_absorption_pct ? b : a));
-const devMin = dev.reduce((a, b) => (b.development_absorption_pct < a.development_absorption_pct ? b : a));
-
 const pend = years.map((y) => ({ fy: y.fy, v: y.pending_total_m ?? (y.pending_development_m !== undefined && y.pending_recurrent_m !== undefined ? y.pending_development_m + y.pending_recurrent_m : undefined) })).filter((p) => p.v !== undefined);
-const pendFirst = pend[0];
 const pendLast = pend[pend.length - 1];
 // Years whose year-end stock has an open discrepancy in the fiscal ledger (another document gives a different stock).
 const PEND_DISPUTED = new Set(ledger.discrepancies.filter((d) => d.indicator_id === 'pending_bills_close' && d.status === 'open').map((d) => d.period.replace('FY ', '')));
 // Years whose own-source revenue total has an open discrepancy in the fiscal ledger (as on the Siaya hub).
 const OSR_DISPUTED = new Set(ledger.discrepancies.filter((d) => d.indicator_id === 'osr_total_actual' && d.status === 'open').map((d) => d.period.replace('FY ', '')));
 
-const osr = hist.osr_series.points;
-const osrFirst = osr[0];
-const osrLast = osr[osr.length - 1];
-const osrRealFirst = realOf(osrFirst.value, osrFirst.fy);
-const osrRealMultiple = osrLast.value / osrRealFirst;
-
 const audits = hist.audits.points;
 const auditRange = `FY ${audits[0].fy} to FY ${audits[audits.length - 1].fy}`;
 
 const FYS = SIAYA_FYS;
-const by = Object.fromEntries(years.map((y) => [y.fy, y]));
 const SHORT = SIAYA_FY_SHORT;
 // A year missing a field (e.g. FY 2019/20 has no spending) is a gap: any non-finite result becomes null, never NaN.
 const finiteOrNull = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
 const col = (fn) => FYS.map((fy) => (by[fy] ? finiteOrNull(fn(by[fy])) : null));
 const osrByFy = SIAYA_OSR_BY_FY;
-const cur = by['2024/25'];
 const absLast = years.filter((y) => y.development_absorption_pct !== undefined).slice(-1)[0];
 const osrPts = hist.osr_series.points;
+const lastEndYear = Number(FYS[FYS.length - 1].slice(0, 4)) + 1;
 const kpis = [
-  { label: 'Spent, FY 2024/25', value: bn(cur.spent), unit: 'KSh bn', delta: `${Math.round(nomGrowth)}% above FY 2014/15`, note: 'Nominal', spark: col((y) => y.spent) },
-  { label: 'Real change in ten years', value: `${realGrowth >= 0 ? '+' : ''}${Math.round(realGrowth)}%`, delta: 'After adjusting for prices', tone: realGrowth >= 0 ? 'up' : 'down', note: `${label(first.fy)} to ${label(last.fy)}`, spark: col((y) => realOf(y.spent, y.fy)) },
+  { label: `Spent, FY ${BASE}`, value: bn(cur.spent), unit: 'KSh bn', delta: `${Math.round(nomGrowthBase)}% above FY 2014/15`, note: 'Nominal', spark: col((y) => y.spent) },
+  { label: 'Real change in ten years', value: `${realGrowth >= 0 ? '+' : ''}${Math.round(realGrowth)}%`, delta: 'After adjusting for prices', tone: realGrowth >= 0 ? 'up' : 'down', note: `${label(first.fy)} to ${label(cur.fy)}`, spark: col((y) => realOf(y.spent, y.fy)) },
   { label: 'Share of development budget spent', value: `${absLast.development_absorption_pct}%`, delta: label(absLast.fy), spark: col((y) => y.development_absorption_pct), href: '/counties/siaya/analysis/spending/#spent', link: 'Ten years, with recurrent, on Siaya analysis' },
   { label: 'Pending bills', value: m(pendLast.v), unit: 'KSh m', delta: `at end of ${label(pendLast.fy)}${PEND_DISPUTED.has(pendLast.fy) ? '; sources disagree' : ''}`, spark: col(pendOf), href: '/counties/siaya/analysis/pending-bills/#pending', link: 'Every year and the roll-forward, on Siaya analysis' },
   { label: 'Own-source revenue', value: m(osrPts[osrPts.length - 1].value), unit: 'KSh m', delta: `${label(osrPts[osrPts.length - 1].fy)}${OSR_DISPUTED.has(osrPts[osrPts.length - 1].fy) ? '; sources disagree' : ''}`, spark: FYS.map((fy) => (osrByFy[fy] ? osrByFy[fy].value : null)), href: '/counties/siaya/ledger/#osr-ten', link: 'Every source and year, on the ledger' },
@@ -78,8 +69,8 @@ const kpis = [
 export default function Insights() {
   return (
     <main id="main" className="wrap page">
-      <PageHead county={{ slug: 'siaya', name: 'Siaya' }} eyebrow="Insights" title="Ten years of Siaya County finances" sub="What ten years of Controller of Budget and Auditor-General reports add up to, FY 2014/15 to FY 2024/25, in plain language. Each measure has one home page with every figure and source; this page links to it. Gaps are marked, never filled in." path="/counties/siaya/insights/" shareText="Ten years of Siaya County finances" />
-      <DataStamp period={`FY 2014/15 to FY ${FYS[FYS.length - 1]} (July 2014 to June 2025); FY 2013/14 (16 months) shown where available`} updated={shortDate(SITE_UPDATED)} completeness={`Spending for ${years.filter((y) => y.spent !== undefined).length} of ${FYS.length} years; budget for ${years.filter((y) => y.approved !== undefined).length}; audit opinions for ${hist.audits.points.length}. Missing years are left blank, never filled.`} />
+      <PageHead county={{ slug: 'siaya', name: 'Siaya' }} eyebrow="Insights" title="Ten years of Siaya County finances" sub={`What ten years of Controller of Budget and Auditor-General reports add up to, FY 2014/15 to FY ${FYS[FYS.length - 1]}, in plain language. Each measure has one home page with every figure and source; this page links to it. Gaps are marked, never filled in.`} path="/counties/siaya/insights/" shareText="Ten years of Siaya County finances" />
+      <DataStamp period={`FY 2014/15 to FY ${FYS[FYS.length - 1]} (July 2014 to June ${lastEndYear}); FY 2013/14 (16 months) shown where available`} updated={shortDate(SITE_UPDATED)} completeness={`Spending for ${years.filter((y) => y.spent !== undefined).length} of ${FYS.length} years; budget for ${years.filter((y) => y.approved !== undefined).length}; audit opinions for ${hist.audits.points.length}. Missing years are left blank, never filled.`} />
 
       <Provisional dataset={['history', 'siaya-fiscal-ledger']} />
 
@@ -92,9 +83,9 @@ export default function Insights() {
 
       <section id="spending" className="card insight" aria-labelledby="spending-h">
         <p className="eyebrow">Insight 1</p>
-        <h2 id="spending-h">Spending rose {Math.round(nomGrowth)} per cent in shillings and about {Math.round(realGrowth)} per cent after prices</h2>
+        <h2 id="spending-h">Spending rose {Math.round(nomGrowthBase)} per cent in shillings and about {Math.round(realGrowth)} per cent after prices</h2>
         <p className="finding">
-          The county spent KSh {bn(first.spent)} billion in {label(first.fy)} and KSh {bn(last.spent)} billion in {label(last.fy)}. Prices rose over the same period, so the same {label(first.fy)} spending is worth about KSh {bn(realFirst)} billion in {label(BASE)} prices. In real terms the county spends {realGrowth >= 0 ? 'about' : 'about'} {Math.abs(Math.round(realGrowth))} per cent {realGrowth >= 0 ? 'more' : 'less'} than ten years ago, while its population grew.
+          The county spent KSh {bn(first.spent)} billion in {label(first.fy)} and KSh {bn(cur.spent)} billion in {label(cur.fy)}. Prices rose over the same period, so the same {label(first.fy)} spending is worth about KSh {bn(realFirst)} billion in {label(BASE)} prices. In real terms the county spends about {Math.abs(Math.round(realGrowth))} per cent {realGrowth >= 0 ? 'more' : 'less'} than ten years ago, while its population grew.{last.fy !== cur.fy ? ` In ${label(last.fy)} (no CPI yet) it spent KSh ${bn(last.spent)} billion (${Math.round(nomGrowth)} per cent above ${label(first.fy)} in shillings).` : ''}
         </p>
         <div className="chartgrid two">
           <div>
