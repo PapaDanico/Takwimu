@@ -7,7 +7,7 @@ import ObsTable, { Cite, Provisional } from '../../../../components/ObsTable';
 import { source } from '../../../../lib/siaya-sources';
 import { masked, badge } from '../../../../lib/review-status';
 import Reviewed from '../../../../components/Reviewed';
-import { fmtNum } from '../../../../lib/format';
+import { fmtNum, hoistNotes } from '../../../../lib/format';
 import { pageMeta } from '../../../../lib/page-meta';
 const c = masked('siaya-climate');
 
@@ -20,6 +20,7 @@ const obs = c.observations;
 const byId = Object.fromEntries(obs.map((o) => [o.id, o]));
 const ward = (s) => obs.filter((o) => o.series === s);
 const wardRows = [...ward('pcra-ward-flood'), ...ward('pcra-ward-drought')].sort((x, y) => x.ward_register_name.localeCompare(y.ward_register_name) || x.series.localeCompare(y.series));
+const rankH = hoistNotes(wardRows.map((o) => o.rank_as_printed));
 const present = new Set(wardRows.map((o) => o.ward_register_name));
 const noTable = c.ward_register.wards.filter((w) => !present.has(w.name));
 const otherHazards = obs.filter((o) => o.kind === 'hazard ranking' && !/^pcra-ward-/.test(o.series));
@@ -59,18 +60,19 @@ export default function SiayaClimate() {
         <TableWrap label="Siaya ward flood and drought hotspots as printed in the PCRA">
           <table className="data" id="hotspots">
             <caption className="sr-only">Siaya ward flood and drought hotspots as printed in the PCRA 2023</caption>
-            <thead><tr><th scope="col">Ward</th><th scope="col">Hazard as printed</th><th scope="col">Hotspots as printed</th><th scope="col">Ranking</th><th scope="col">Source and page</th></tr></thead>
+            <thead><tr><th scope="col">Ward</th><th scope="col">Hazard as printed</th><th scope="col">Hotspots as printed</th>{rankH.all ? null : <th scope="col">Ranking</th>}<th scope="col">Source and page</th></tr></thead>
             <tbody>
               {wardRows.map((o) => (
                 <tr key={o.id}>
                   <th scope="row">{o.ward_register_name}<br /><small>{o.sub_county}{o.spelling_note ? `; ${o.spelling_note}` : ''}</small></th>
                   <td>{o.hazard}</td>
                   <Reviewed b={badge('siaya-climate', o.id)} as="td">{o.hotspots_as_printed}</Reviewed>
-                  <td><small>{o.rank_as_printed}</small></td>
+                  {rankH.all ? null : <td><small>{o.rank_as_printed}</small></td>}
                   <td><Cite id={o.source_id} page={o.pdf_page} printed={o.printed_page} confidence={o.confidence} /></td>
                 </tr>
               ))}
             </tbody>
+            {rankH.all ? <tfoot><tr><td colSpan={4}><small className="cite">Ranking (every ward above): {rankH.all}.</small></td></tr></tfoot> : null}
           </table>
         </TableWrap>
         <h3 id="no-table">Wards with no ward table in the PCRA ({noTable.length})</h3>

@@ -4,6 +4,7 @@ import CountyNav from '../../../../components/county/CountyNav';
 import TableWrap from '../../../../components/TableWrap';
 import { paramsFor } from '../../../../components/county/params';
 import * as cp from '../../../../lib/county-pages';
+import { hoistNotes } from '../../../../lib/format';
 import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
@@ -22,6 +23,8 @@ export default async function CountySources(props) {
   const { slug } = params;
   const m = cp.meta(slug);
   const list = cp.sources(slug);
+  const licText = (s) => s.licence || 'Licence not stated: cite and link.';
+  const licH = hoistNotes(list.map(licText));
   return (<>
     <main id="main" className="wrap page">
       <PageHead county={{ slug, name: m.name }} eyebrow="Sources" title="Sources"
@@ -49,18 +52,29 @@ export default async function CountySources(props) {
             <caption className="sr-only">Documents cited on the {m.name} County pages, with publisher, publication date, period, pages that use them, licence and hash</caption>
             <thead><tr><th scope="col">Document</th><th scope="col">Publisher</th><th scope="col">Published</th><th scope="col">Used on</th><th scope="col">Licence and hash</th></tr></thead>
             <tbody>
-              {list.map((s) => (
-                <tr key={s.id} id={`src-${s.id}`}>
-                  <th scope="row">{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.period ? <><br /><small>{s.period}</small></> : null}</th>
-                  <td data-dup="cite">{s.publisher || 'Not stated'}</td>
-                  <td>{s.published || 'Not stated'}</td>
-                  <td>{s.used_on.map((u, i) => <span key={u}>{i ? ', ' : ''}<Link href={`/counties/${slug}/${u}/`}>{USED[u] || u}</Link></span>)}</td>
-                  <td><small>{s.licence || 'Licence not stated: cite and link.'}</small><br /><small className="hash">SHA-256: {s.sha256 ? <code>{s.sha256}</code> : 'not held'}</small></td>
-                </tr>
-              ))}
+              {list.map((s) => {
+                const lic = licText(s);
+                const lIdx = licH.indexOf(lic);
+                return (
+                  <tr key={s.id} id={`src-${s.id}`}>
+                    <th scope="row">{s.url ? <a href={s.url} rel="noopener">{s.title}</a> : s.title}{s.period ? <><br /><small>{s.period}</small></> : null}</th>
+                    <td data-dup="cite">{s.publisher || 'Not stated'}</td>
+                    <td>{s.published || 'Not stated'}</td>
+                    <td>{s.used_on.map((u, i) => <span key={u}>{i ? ', ' : ''}<Link href={`/counties/${slug}/${u}/`}>{USED[u] || u}</Link></span>)}</td>
+                    <td><small>{licH.all ? 'Shared licence (below).' : lIdx ? `See licence ${lIdx}.` : lic}</small><br /><small className="hash">SHA-256: {s.sha256 ? <code>{s.sha256}</code> : 'not held'}</small></td>
+                  </tr>
+                );
+              })}
             </tbody>
+            {licH.all ? <tfoot><tr><td colSpan={5}><small className="cite">Licence (every document above): {licH.all}</small></td></tr></tfoot> : null}
           </table>
         </TableWrap>
+        {licH.notes.length ? (
+          <>
+            <h3 id="shared-licences">Licences shared by several documents</h3>
+            <ol className="how" aria-label="Shared licences">{licH.notes.map((l) => <li key={l}><small>{l}</small></li>)}</ol>
+          </>
+        ) : null}
       </section>
     </main>
     <CountyNav name={m.name} links={cp.nav(slug)} current={`/counties/${slug}/sources/`} />
