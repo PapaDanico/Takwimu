@@ -6,12 +6,14 @@ import * as cp from '../../../../lib/county-pages';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('governance');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/governance/`, { title: `${m.name}: governance and public services`, description: `${m.name} County budget transparency (IBP Kenya CBTS 2021 and 2022, each item as printed) and governance statistics from the KNBS County Statistical Abstract 2024: Huduma Centre customer flow by month, 2019-2023, as printed; registered voters by ward are on the wards page.` });
 }
 
-export default function CountyGovernance({ params }) {
+export default async function CountyGovernance(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const g = cp.isPublic(slug, 'governance') ? cp.cbts(slug) : null;

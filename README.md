@@ -8,7 +8,7 @@ Live site: https://takwimukenya.com (primary domain from 28 Nov 2026; https://ta
 
 ## Stack and hosting
 
-- Next.js 14 static export (`output: 'export'`, `trailingSlash: true`, output in `dist/`), React 18, hand-written CSS design tokens (`app/globals.css`). TypeScript is used for type checking (`tsc --noEmit` with `// @ts-check`).
+- Next.js 16 static export (`output: 'export'`, `trailingSlash: true`, output in `dist/`), React 19, hand-written CSS design tokens (`app/globals.css`). TypeScript is used for type checking (`tsc --noEmit` with `// @ts-check`).
 - Hosted on Netlify only. No server, functions, database, accounts, forms, analytics or cookies.
 - Production is `main`. Netlify is linked to this repository (27 Nov 2026) and builds `main` on every merge; branch pushes do not deploy. Work happens on feature branches and is merged by pull request at each release. See `docs/architecture-map.md`.
 
@@ -28,7 +28,7 @@ netlify.toml  build command, headers (CSP), redirects
 
 ## Build and gates
 
-Node 20.
+Node 22.
 
 ```bash
 npm install

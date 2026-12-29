@@ -16,7 +16,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 // scripts/make-brief-pdf.js --county <slug>; scripts/test-reports.js checks it.
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('brief');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/brief/`, { title: `${m.name} County fiscal brief`, description: `A three-page printable brief on ${m.name} County finances: headline figures for FY 2024/25, budget, spending and absorption trends, spending per person, ${m.name} beside Siaya and all counties, audit opinions, open questions, gaps and sources.` });
 }
@@ -28,7 +29,8 @@ const m0 = (v) => (v == null ? '—' : fmtNum(Math.round(v / 1e6)));
 const p1 = (v) => (v == null ? '—' : fmtNum(v, { minDp: 1, dp: 1 }));
 const pageOf = (r) => (r ? `PDF p. ${r.pdf_page}` : '');
 
-export default function CountyBrief({ params }) {
+export default async function CountyBrief(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const l = cp.ledger(slug);

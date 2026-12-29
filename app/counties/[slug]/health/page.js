@@ -10,12 +10,14 @@ import * as cp from '../../../../lib/county-pages';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('health');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/health/`, { title: `${m.name}: health`, description: `${m.name} County health statistics from the KNBS County Statistical Abstract 2024: health facilities by type and ownership, beds and cots, and facilities against the norm by sub-county, community health promoters by ward, bed capacity, cancer cases and screening, HIV clients on treatment, malaria cases and deaths and outpatient use by sub-county, 2019-2023, each table as printed with its page.` });
 }
 
-export default function CountyHealth({ params }) {
+export default async function CountyHealth(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const tables = cp.abstractTables(slug, cp.sectorTables(slug, 'health'));

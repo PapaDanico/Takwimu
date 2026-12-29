@@ -360,7 +360,7 @@ REG_COUNTIES.forEach((slug) => { kis[slug] = { counts: cr.counts(slug), by_datas
 const kc = reg.has('kisumu', 'conflicts') ? reg.load('kisumu', 'conflicts').conflicts.length : null;
 const y1920 = H.years.find((y) => y.fy === '2019/20') || {};
 const y1920vals = Object.entries(y1920).filter(([k, v]) => typeof v === 'number').map(([k]) => k).sort();
-const distPages = DIST && fs.existsSync(DIST) ? (function walk(d) { return fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') && !/^(measure|table)-/.test(e.name) ? [1] : [])); })(DIST).length : null;
+const distPages = DIST && fs.existsSync(DIST) ? (function walk(d) { return fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? (e.name === '_not-found' ? [] : walk(path.join(d, e.name))) : e.name.endsWith('.html') && !/^(measure|table)-/.test(e.name) ? [1] : [])); })(DIST).length : null;
 const packSet = new Set(packs.entries.map((e) => `${e.dataset}|${e.record_id}`));
 const siayaKeys = siayaScope.map((e) => `${e.dataset}|${e.id}`);
 const sources448 = KR.sources.length;

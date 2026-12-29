@@ -12,7 +12,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('people');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/people/`, { title: `${m.name}: population`, description: `${m.name} County population: the 2019 census count by sex and sub-county and the KNBS projections for later years, each labelled count or projection, with source and page.` });
 }
@@ -20,7 +21,8 @@ export function generateMetadata({ params }) {
 const nameOf = (s) => s.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ');
 const n = (v) => (v == null ? <span className="muted">Not printed</span> : fmtNum(v));
 
-export default function CountyPeople({ params }) {
+export default async function CountyPeople(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const p = cp.people(slug);

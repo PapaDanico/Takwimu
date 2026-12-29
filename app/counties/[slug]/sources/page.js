@@ -8,7 +8,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('sources');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/sources/`, { title: `${m.name}: sources`, description: `Every document cited on the ${m.name} County pages: publisher, publication date, period, link, licence and SHA-256 hash where held.` });
 }
@@ -17,7 +18,8 @@ export function generateMetadata({ params }) {
 const USED = { ...cp.PAGE_TITLES, people: 'Population', wards: 'Wards and constituencies' };
 const HREF = (u) => u;
 
-export default function CountySources({ params }) {
+export default async function CountySources(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const list = cp.sources(slug);

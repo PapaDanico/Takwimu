@@ -3,7 +3,7 @@
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
 
 [[headers]]
   for = "/data/*"
@@ -48,8 +48,8 @@
   [headers.values]
     Cache-Control = "public, max-age=86400"
 
-# Next.js route payloads (index.txt). Netlify serves .txt as text/plain, and Next then reloads the whole page on every
-# internal link instead of navigating client-side; the correct type keeps navigation fast. Sweep 13, 21 Nov 2026.
+# Next.js route payloads (index.txt and Next 16 segment __next.*.txt). Netlify serves .txt as text/plain, and Next
+# then reloads the whole page on every internal link instead of navigating client-side; the correct type keeps navigation fast.
 [[headers]]
   for = "/index.txt"
   [headers.values]
@@ -57,6 +57,16 @@
 
 [[headers]]
   for = "/*/index.txt"
+  [headers.values]
+    Content-Type = "text/x-component"
+
+[[headers]]
+  for = "/__next.*.txt"
+  [headers.values]
+    Content-Type = "text/x-component"
+
+[[headers]]
+  for = "/*/__next.*.txt"
   [headers.values]
     Content-Type = "text/x-component"
 

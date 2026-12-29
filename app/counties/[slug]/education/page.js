@@ -11,14 +11,16 @@ import * as cp from '../../../../lib/county-pages';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('education');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/education/`, { title: `${m.name}: education`, description: `${m.name} County education statistics from the KNBS County Statistical Abstract 2024: early childhood (ECDE) centres, enrolment, teachers and facilities by ward; primary, secondary, adult and special needs schools and teachers by sub-county, 2019-2023, each table as printed with its page.` });
 }
 
 const short = (t) => t.title.replace(/^Table [\d.]+:\s*/, '').replace(/ by Sub County.*$/, '').replace(/,? \d{4}-\d{4}$/, '');
 
-export default function CountyEducation({ params }) {
+export default async function CountyEducation(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const tables = cp.abstractTables(slug, cp.sectorTables(slug, 'education'));

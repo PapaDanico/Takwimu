@@ -11,7 +11,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('ngcdf');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/ngcdf/`, { title: `${m.name}: NG-CDF by constituency`, description: `National Government Constituencies Development Fund accounts for each constituency in ${m.name} County, year by year, from the Auditor-General's reports: transfers received, total receipts, total payments and the surplus or deficit, with both printings of each year side by side.` });
 }
@@ -40,7 +41,8 @@ function Cell({ c }) {
   );
 }
 
-export default function CountyNgcdf({ params }) {
+export default async function CountyNgcdf(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const n = cp.ngcdf(slug);

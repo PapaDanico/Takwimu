@@ -12,7 +12,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('transport');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/transport/`, { title: `${m.name}: roads and transport`, description: `${m.name} County's roads as KNBS prints them: rural (Class C) roads by surface, the Roads 2000 programme, major road works in progress, road length by class, sub-county and agency, and public service vehicles, with each source edition side by side.` });
 }
@@ -28,7 +29,8 @@ function Cell({ o }) {
 
 const ES = (e) => `ES ${e}`;
 
-export default function CountyTransport({ params }) {
+export default async function CountyTransport(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const t = cp.transport(slug);
