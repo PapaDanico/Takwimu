@@ -1,3 +1,4 @@
+// @ts-check
 import { fmtNum } from '../lib/format';
 // Donut chart for a small number of parts of one whole (six at most). Segments are separated by a 2 px gap,
 // every segment is labelled in the legend with its value and share, and the same numbers are in the list,
@@ -5,6 +6,9 @@ import { fmtNum } from '../lib/format';
 const R = 72;
 const C = 2 * Math.PI * R;
 
+/**
+ * @param {{ items: { label: string, value: number, color?: number }[], centerValue?: string, centerLabel?: string, format?: (v: number) => string, unit?: string, ariaLabel: string }} props
+ */
 export default function Donut({ items, centerValue, centerLabel, format = (v) => fmtNum(v), unit = '', ariaLabel }) {
   const total = items.reduce((s, i) => s + i.value, 0);
   const gap = items.length > 1 ? 2.2 : 0;

@@ -1,7 +1,9 @@
 'use client';
+// @ts-check
 // Downloads of exactly what a view shows, built in the browser from the rows on screen (no server).
 import { toCSV } from '../lib/csv';
 
+/** @param {string} name @param {string} type @param {string} text */
 function save(name, type, text) {
   const blob = new Blob([text], { type });
   const url = URL.createObjectURL(blob);
@@ -11,7 +13,10 @@ function save(name, type, text) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-// rows: array of plain objects; columns: optional column order; meta: title, source and notes for the JSON file.
+/**
+ * rows: array of plain objects; columns: optional column order; meta: title, source and notes for the JSON file.
+ * @param {{ rows?: Record<string, unknown>[], columns?: string[], name: string, meta?: Record<string, unknown>, label?: string }} props
+ */
 export default function DownloadView({ rows, columns, name, meta, label = 'Download what is shown' }) {
   const empty = !rows || rows.length === 0;
   const viewUrl = () => (typeof window === 'undefined' ? '' : `${window.location.origin}${window.location.pathname}${window.location.search}`);
