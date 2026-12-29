@@ -12,4 +12,5 @@ const srv=http.createServer((q,r)=>{let p=decodeURIComponent(q.url.split('?')[0]
  for(const [t,us] of Object.entries(titles))if(us.length>1)issues.push('duplicate title "'+t+'" on '+us.length+' pages e.g. '+us.slice(0,3).join(','));
  for(const h of seen){if(!h||h.startsWith('//'))continue;const r=await pg.request.get(base+h);if(!r.ok())broken.add(h)}
  console.log('pages',urls.length,'unique internal links',seen.size,'broken',[...broken].join(' ')||'none');console.log(issues.slice(0,40).join('\n')||'no page issues');
+ if(broken.size||issues.length)process.exitCode=1;
  await b.close();srv.close()});

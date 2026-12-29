@@ -14,7 +14,7 @@ export default function Donut({ items, centerValue, centerLabel, format = (v) =>
       <svg viewBox="0 0 200 200" role="img" aria-label={ariaLabel} width="200" height="200">
         <g transform="rotate(-90 100 100)">
           <circle cx="100" cy="100" r={R} fill="none" strokeWidth="30" style={{ stroke: 'var(--track)', opacity: 0.35 }} />
-          {items.map((it, k) => {
+          {total > 0 ? items.map((it, k) => {
             const len = Math.max((it.value / total) * C - gap, 0.5);
             const el = (
               <circle key={it.label} cx="100" cy="100" r={R} fill="none" strokeWidth="30" strokeDasharray={`${len} ${C - len}`} strokeDashoffset={-offset} style={{ stroke: `var(--s${it.color || k + 1})` }}>
@@ -23,7 +23,7 @@ export default function Donut({ items, centerValue, centerLabel, format = (v) =>
             );
             offset += (it.value / total) * C;
             return el;
-          })}
+          }) : null}
         </g>
         {centerValue && <text x="100" y="98" textAnchor="middle" className="donut-v">{centerValue}</text>}
         {centerLabel && <text x="100" y="118" textAnchor="middle" className="donut-l">{centerLabel}</text>}
@@ -34,7 +34,7 @@ export default function Donut({ items, centerValue, centerLabel, format = (v) =>
             <li key={it.label}>
               <i style={{ background: `var(--s${it.color || k + 1})` }} aria-hidden="true" />
               <span className="dl-name">{it.label}</span>
-              <span className="dl-val">{format(it.value)}{unit}<small>{((it.value / total) * 100).toFixed(1)}%</small></span>
+              <span className="dl-val">{format(it.value)}{unit}<small>{total > 0 ? `${((it.value / total) * 100).toFixed(1)}%` : '0.0%'}</small></span>
             </li>
           ))}
         </ul>

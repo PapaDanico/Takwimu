@@ -2,11 +2,12 @@
 // Opens any closed <details> that holds the element named in the address (#id), on load and when the hash changes, so
 // a link to a row or block inside a collapsed section lands on it. Nothing is rendered; the content is already static.
 import { useEffect } from 'react';
+import { safeDecodeHash } from '../lib/url-state';
 
 export default function OpenTarget() {
   useEffect(() => {
     const open = () => {
-      const id = decodeURIComponent(window.location.hash.slice(1));
+      const id = safeDecodeHash();
       const el = id && document.getElementById(id);
       if (!el) return;
       let d = el.closest('details');

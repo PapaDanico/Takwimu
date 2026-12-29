@@ -24,14 +24,21 @@ export default function ProjectExplorer({ projects, states, sectors, wards }) {
   const [status, setStatus] = useState('');
   // Filters follow the address, as on /compare/ (owner decision U7): read once after load, written on every change.
   const [ready, setReady] = useState(false);
-  useEffect(() => { const q = readParams(['sector', 'ward', 'status']); setSector(q.sector); setWard(q.ward); setStatus(q.status); setReady(true); }, []);
+  useEffect(() => {
+    const q = readParams(['sector', 'ward', 'status']);
+    setSector(Object.prototype.hasOwnProperty.call(sectors, q.sector) ? q.sector : '');
+    setWard(wards.some((w) => w.id === q.ward) ? q.ward : '');
+    setStatus(states.some((s) => s.state === q.status) ? q.status : '');
+    setReady(true);
+  }, [sectors, wards, states]);
   useEffect(() => { if (ready) writeParams({ sector, ward, status }); }, [ready, sector, ward, status]);
   const base = projects.filter((p) => (!sector || p.sector === sector) && (!ward || p.wards.some((w) => w.id === ward)));
   const shown = base.filter((p) => !status || p.status === status);
   // A project withdrawn in editorial review has no status (lib/projects.js): it is listed, never counted by status.
   const withdrawn = base.filter((p) => p.review && p.review.hide).length;
   const usedSectors = Object.keys(sectors).filter((k) => projects.some((p) => p.sector === k));
-  const scope = `${sector ? sectors[sector] : 'all sectors'}, ${ward ? `${wards.find((w) => w.id === ward).name} ward` : 'all wards and county-wide'}`;
+  const wardObj = ward ? wards.find((w) => w.id === ward) : null;
+  const scope = `${sector && sectors[sector] ? sectors[sector] : 'all sectors'}, ${wardObj ? `${wardObj.name} ward` : 'all wards and county-wide'}`;
   return (
     <section className="card" aria-labelledby="pr-find">
       <h2 id="pr-find">Projects by sector, ward and status</h2>

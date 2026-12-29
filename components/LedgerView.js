@@ -9,6 +9,7 @@
 // caseIndex: the measure of each case, so a link to one case opens its measure.
 import { useEffect, useId, useRef, useState } from 'react';
 import ClassBadge from './ClassBadge';
+import { safeDecodeHash } from '../lib/url-state';
 
 export { ClassBadge };
 export const fragmentHref = (base, key) => `${base}measure-${key}.html`;
@@ -25,8 +26,8 @@ export default function LedgerView({ measures, table, stats, caseIndex, initial,
   // A link to one case (/counties/siaya/ledger/?case=D-L…#led-cases, e.g. from the conflict register, or #D-L…)
   // opens its measure and scrolls to it once its block is in place.
   useEffect(() => {
-    const id = new URLSearchParams(window.location.search).get('case') || decodeURIComponent(window.location.hash.slice(1));
-    if (!caseIndex[id]) return;
+    const id = new URLSearchParams(window.location.search).get('case') || safeDecodeHash();
+    if (!id || !Object.prototype.hasOwnProperty.call(caseIndex, id)) return;
     pendingCase.current = id;
     setM(caseIndex[id]);
   }, [caseIndex]);

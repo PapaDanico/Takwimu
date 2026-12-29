@@ -40,7 +40,7 @@ export default function CountyUrban({ params }) {
       <PageHead county={{ slug, name: m.name }} eyebrow="Urban programmes" title="Urban programmes: KISIP and KUSP"
         sub={`The World Bank-financed Kenya Urban Support Program (KUSP) and Kenya Informal Settlements Improvement Projects (KISIP 1 and 2) in ${m.name} County, as the World Bank's project documents and the county's Annual Development Plans print them.`}
         path={base} shareText={`${m.name}: urban programmes KISIP and KUSP`} />
-      <PageToc items={[['ur-read', 'How to read this page'], ['ur-county', 'Money planned for the county'], ['ur-local', 'Projects in the city and municipalities'], ['ur-national', 'National programme figures (not Kisumu)'], ['ur-conf', 'Where two documents differ'], ['ur-gaps', 'Gaps'], ['ur-src', 'Documents read']]} />
+      <PageToc items={[['ur-read', 'How to read this page'], ['ur-county', 'Money planned for the county'], ['ur-local', 'Projects in the city and municipalities'], ['ur-national', `National programme figures (not ${m.name})`], ['ur-conf', 'Where two documents differ'], ['ur-gaps', 'Gaps'], ['ur-src', 'Documents read']]} />
 
       <section className="card gold" aria-labelledby="ur-read">
         <h2 id="ur-read">How to read this page</h2>
@@ -121,7 +121,7 @@ export default function CountyUrban({ params }) {
 
       <section className="card" aria-labelledby="ur-src">
         <h2 id="ur-src">Documents read</h2>
-        <ul className="how">{u.sources.map((x) => <li key={x.source_id}><a href={x.url} rel="noopener">{x.title}</a>; <small data-dup="cite">{x.publisher}, {x.publication_date}; {x.doc_type}{x.wb_project_id ? `, ${x.wb_project_id}` : ''}</small></li>)}</ul>
+        <ul className="how">{u.sources.map((x) => <li key={x.source_id}>{x.url ? <a href={x.url} rel="noopener">{x.title}</a> : x.title}; <small data-dup="cite">{x.publisher}, {x.publication_date}; {x.doc_type}{x.wb_project_id ? `, ${x.wb_project_id}` : ''}</small></li>)}</ul>
         <p className="how">Every document with its hash is also on the <Link href={`/counties/${slug}/sources/`}>{m.name} sources</Link> page. County spending by department is on <Link href={`/counties/${slug}/departments/`}>budget by department</Link>.</p>
       </section>
     </main>
