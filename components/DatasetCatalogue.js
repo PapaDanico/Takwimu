@@ -2,7 +2,7 @@
 // Searchable, filterable dataset catalogue. Search and filters live in the address (?q=&sector=&geo=&year=&source=),
 // so a filtered list can be shared or saved.
 import Link from 'next/link';
-import { useId } from 'react';
+import { useEffect, useId, useState } from 'react';
 import useUrlParams from '../lib/use-url-params';
 import DownloadView from './DownloadView';
 import SaveView from './SaveView';
@@ -12,9 +12,24 @@ const MAX_Q = 80;
 const GEO = { national: 'National (Kenya)', county: 'County', constituency: 'Constituency' };
 const when = (s) => (/^\d{4}-\d{2}-\d{2}$/.test(s) ? shortDate(s) : /^\d{4}-\d{2}$/.test(s) ? shortDate(`${s}-01`).replace(/^1 /, '') : s);
 
-export default function DatasetCatalogue({ datasets, sectors, sources, years }) {
+export default function DatasetCatalogue({ datasets: initialDatasets, catalogueUrl, totalCount, fragmentHref, sectors, sources, years }) {
   const [sp, set] = useUrlParams();
   const uid = useId();
+  const [loaded, setLoaded] = useState(() => initialDatasets || null);
+  const [loadErr, setLoadErr] = useState(false);
+
+  useEffect(() => {
+    if (initialDatasets || !catalogueUrl) return;
+    let alive = true;
+    fetch(catalogueUrl)
+      .then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((data) => { if (alive) setLoaded(Array.isArray(data?.datasets) ? data.datasets : []); })
+      .catch(() => { if (alive) setLoadErr(true); });
+    return () => { alive = false; };
+  }, [initialDatasets, catalogueUrl]);
+
+  const datasets = loaded || [];
+  const total = loaded ? datasets.length : (totalCount || 0);
   const problems = [];
   const qRaw = sp.get('q') || '';
   const q = qRaw.slice(0, MAX_Q);
@@ -84,8 +99,11 @@ export default function DatasetCatalogue({ datasets, sectors, sources, years }) 
 
       <section className="card" aria-labelledby="list-h">
         <h2 id="list-h">Datasets</h2>
-        <p className="count" role="status" aria-live="polite">{shown.length} of {datasets.length} datasets{active ? ' match' : ''}</p>
-        {shown.length === 0 ? (
+        <p className="count" role="status" aria-live="polite">
+          {loaded ? `${shown.length} of ${total} datasets${active ? ' match' : ''}` : (loadErr ? `Could not load the interactive catalogue (${total} datasets).` : `Loading ${total} datasets…`)}
+        </p>
+        {fragmentHref ? <p className="src">Plain HTML list (no JavaScript needed): <a href={fragmentHref}>all {total} datasets as a static table</a>.</p> : null}
+        {!loaded ? null : shown.length === 0 ? (
           <div className="empty">
             <p style={{ margin: 0 }}>No dataset matches {q ? <>&ldquo;{q}&rdquo;</> : 'these filters'}{active > 1 ? ' with these filters' : ''}.</p>
             <p style={{ margin: '8px 0 0' }}>Try fewer words, another spelling, or <button type="button" className="btn-s ghost" onClick={() => set({ q: null, sector: null, geo: null, year: null, source: null })}>clear search and filters</button></p>

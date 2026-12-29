@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import FragmentDetails from '../FragmentDetails';
 import TableWrap from '../TableWrap';
 import { LineChart } from '../Charts';
 import CalcTable from '../CalcTable';
@@ -134,9 +135,14 @@ export function PrintedRecalculated() {
           </tbody>
         </table>
       </TableWrap>
-      <Records caption="Share of budget spent: every record with inputs" records={a3} id="calc-a3" />
+      <FragmentDetails href={A3_FRAGMENT} label={`every record (${a3.length}), with its formula and inputs`} />
     </section>
   );
+}
+
+export const A3_FRAGMENT = '/counties/siaya/analysis/spending/table-calc-a3.html';
+export function PrintedRecalculatedRecords() {
+  return <CalcTable caption="Share of budget spent: every record with inputs" records={a3} id="calc-a3" />;
 }
 
 export function PendingBySource() {

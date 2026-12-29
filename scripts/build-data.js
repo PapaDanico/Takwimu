@@ -450,6 +450,11 @@ Object.entries(files)
   });
   fs.writeFileSync(path.join(dir, 'catalogue.json'), JSON.stringify({ updated: '2026-11-21', status_vocabulary: STATUS_VOCABULARY, datasets: catalogue() }, null, 1) + '\n');
   console.log(`Generated public/data/datasets/ (${n} files and catalogue.json, ${DATASETS.length} datasets)`);
+  // Kenya dashboard bulk download rows: served from /data/kenya-dashboard.json instead of being inlined in /kenya/ HTML.
+  const { natIndicators } = require('../lib/explore');
+  const kenyaRows = natIndicators.filter((x) => x.hasValues).flatMap((x) => x.series.map((p) => ({ indicator_code: x.code, indicator: x.name, year: p.year, value: p.value, unit: x.unit, status: p.value === null ? 'not available' : 'published', source: x.source, api_url: x.api_url, last_updated: x.last_updated })));
+  fs.writeFileSync(path.join(outDir, 'kenya-dashboard.json'), JSON.stringify(kenyaRows) + '\n');
+  console.log(`Generated public/data/kenya-dashboard.json (${kenyaRows.length} rows)`);
 }());
 
 // The fiscal brief PDF moved to /reports/siaya-fiscal-brief.pdf (sweep N2). netlify.toml answers the old

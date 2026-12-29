@@ -99,7 +99,7 @@ export default function KenyaPage() {
       <section className="card no-print-break" aria-labelledby="tools-h">
         <h2 id="tools-h">Use this dashboard</h2>
         <div className="toolbar">
-          <DownloadView rows={dlRows} name="takwimu-kenya-dashboard" meta={{ title: 'Kenya dashboard: every series shown', source: 'World Bank, World Development Indicators', retrieved: nat.meta.retrieved }} label="Download every series shown" />
+          <DownloadView rowsUrl="/data/kenya-dashboard.json" rowCount={dlRows.length} name="takwimu-kenya-dashboard" meta={{ title: 'Kenya dashboard: every series shown', source: 'World Bank, World Development Indicators', retrieved: nat.meta.retrieved }} label="Download every series shown" />
           <SaveView title="Kenya dashboard" />
           <PrintButton />
         </div>

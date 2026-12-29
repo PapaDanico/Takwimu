@@ -3,37 +3,15 @@
   "target_kb": 500,
   "default_kb": 600,
   "pages": {
-    "/kenya/": 797,
     "/compare/": 580,
-    "/datasets/": 889,
     "/counties/siaya/audits/": 685,
     "/counties/siaya/ledger/": 559,
-    "/counties/siaya/analysis/spending/": 1011,
     "/counties/siaya/analysis/revenue/": 566,
     "/counties/siaya/education/": 518,
     "/counties/siaya/projects/": 667,
-    "/counties/siaya/sources/": 943,
     "/reports/siaya-fiscal-accountability/": 968,
-    "/counties/kisumu/indicators/": {
-      "kb": 608,
-      "raised_from": 607,
-      "reasons": [
-        "nav: kind adp published, 28.9"
-      ]
-    },
-    "/counties/kisumu/education/": {
-      "kb": 598,
-      "raised_from": 597,
-      "reasons": [
-        "nav: kind adp published, 28.9"
-      ]
-    },
-    "/counties/kisumu/departments/": {
-      "kb": 659,
-      "raised_from": 658,
-      "reasons": [
-        "nav: kind adp published, 28.9"
-      ]
-    }
+    "/counties/kisumu/indicators/": 607,
+    "/counties/kisumu/education/": 597,
+    "/counties/kisumu/departments/": 658
   }
 }
