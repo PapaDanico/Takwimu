@@ -1,12 +1,15 @@
 'use client';
+// @ts-check
 // Release 28.7: a large table that lives in a static fragment (lib/fragment.js). The page shows an inline summary and
 // this <details> "Full table"; opening it loads the fragment and inserts its table. Without JS (or if loading fails)
 // it holds a plain link to the same fragment, which opens as a standalone page. Nothing is stored or sent.
 import { useState } from 'react';
 
+/** @param {{ href: string, label: string, summary?: string }} props */
 export default function FragmentDetails({ href, label, summary = 'Full table' }) {
-  const [html, setHtml] = useState(null);
+  const [html, setHtml] = useState(/** @type {string | null} */ (null));
   const [state, setState] = useState('idle');
+  /** @param {import('react').SyntheticEvent<HTMLDetailsElement>} e */
   const load = (e) => {
     if (!e.currentTarget.open || html || state === 'loading') return;
     setState('loading');

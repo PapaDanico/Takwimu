@@ -1,4 +1,5 @@
 'use client';
+// @ts-check
 // The list of views saved in this browser, with a remove button for each. Empty state when there are none.
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
@@ -6,10 +7,11 @@ import { loadViews, removeView, storageAvailable } from '../lib/saved-views';
 import { shortDate } from '../lib/format';
 
 export default function SavedViews() {
-  const [views, setViews] = useState(null);
+  const [views, setViews] = useState(/** @type {import('../lib/saved-views').SavedView[] | null} */ (null));
   const [ok, setOk] = useState(true);
   const [msg, setMsg] = useState('');
   useEffect(() => { setOk(storageAvailable()); setViews(loadViews()); }, []);
+  /** @param {import('../lib/saved-views').SavedView} v */
   const remove = (v) => { removeView(v.url); setViews(loadViews()); setMsg(`Removed "${v.title}".`); };
   return (
     <div>

@@ -8,14 +8,14 @@ Live site: https://takwimukenya.com (primary domain from 28 Nov 2026; https://ta
 
 ## Stack and hosting
 
-- Next.js 14 static export (`output: 'export'`, `trailingSlash: true`, output in `dist/`), React 18, Tailwind 3. TypeScript is used for type checking only.
+- Next.js 14 static export (`output: 'export'`, `trailingSlash: true`, output in `dist/`), React 18, hand-written CSS design tokens (`app/globals.css`). TypeScript is used for type checking (`tsc --noEmit` with `// @ts-check`).
 - Hosted on Netlify only. No server, functions, database, accounts, forms, analytics or cookies.
-- Production is `main`. Netlify is linked to this repository (27 Nov 2026) and builds `main` on every merge; branch pushes do not deploy. Work happens on `claude/eager-rubin-7bpcgq` and is merged by pull request at each release. See `docs/architecture-map.md`.
+- Production is `main`. Netlify is linked to this repository (27 Nov 2026) and builds `main` on every merge; branch pushes do not deploy. Work happens on feature branches and is merged by pull request at each release. See `docs/architecture-map.md`.
 
 ## Layout
 
 ```
-app/          pages (app/_held/ is deliberately not routed)
+app/          pages
 components/   charts (Charts.js, Donut.js), maps, explorers
 lib/          shared code (counties.js lists the 47 counties)
 data/         versioned source data with provenance (the source of truth)

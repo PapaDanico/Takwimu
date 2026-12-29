@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { PAGES, EXPLORE } from '../lib/site';
 
 export const metadata = { title: 'Page not found' };
 
@@ -15,14 +14,6 @@ export default function NotFound() {
           <Link className="btn-s ghost" href="/datasets/">Explore the data</Link>
           <Link className="btn-s ghost" href="/counties/">Find a county</Link>
         </p>
-        <h2 className="mini">Explore</h2>
-        <ul className="toc" style={{ justifyContent: 'center', marginTop: 8 }}>
-          {EXPLORE.map((p) => <li key={p.href}><Link href={p.href}>{p.label}</Link></li>)}
-        </ul>
-        <h2 className="mini">Every page</h2>
-        <ul className="toc" style={{ justifyContent: 'center', marginTop: 8 }}>
-          {PAGES.map((p) => <li key={p.href}><Link href={p.href}>{p.label}</Link></li>)}
-        </ul>
       </section>
     </main>
   );
