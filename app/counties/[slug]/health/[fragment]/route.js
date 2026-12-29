@@ -4,6 +4,7 @@ import { abstractFragment, abstractFragmentParams } from '../../../../../compone
 export const dynamic = 'force-static';
 export const dynamicParams = false;
 export const generateStaticParams = () => abstractFragmentParams('health');
-export function GET(_req, { params }) {
+export async function GET(_req, context) {
+  const params = await context.params;
   return abstractFragment('health', params);
 }

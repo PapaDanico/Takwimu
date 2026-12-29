@@ -615,6 +615,23 @@ const srv = http.createServer((req, res) => {
     await pg.goto(base + AN('pending-bills'), { waitUntil: 'load' });
     check(/545\.95/.test(await pg.locator('#pending-2025-summary').innerText()) && await pg.locator('#pending-2025-summary a[href="/counties/siaya/ledger/#pending-2025"]').count() === 1, 'analysis: pending-bills section summarises the 30 June 2025 values (lowest KSh 545.95 million) and links the side-by-side table on the ledger (duplication sweep D01)');
   }
+  // Bug sweep regressions (29 Dec 2026): invalid URL params/hashes must not crash or print "undefined";
+  // years missing from data/cpi.json (FY 2025/26) must not coerce null deflator to 0 in real growth charts.
+  {
+    for (const u of ['/counties/siaya/projects/?ward=invalid', '/counties/siaya/ledger/?case=constructor', '/counties/siaya/ledger/#%E0%A4%A']) {
+      await pg.goto(base + u, { waitUntil: 'load' });
+      const h1 = (await pg.locator('main h1').first().innerText()).trim();
+      check(h1 !== 'This view could not be shown', `${u}: invalid query/hash does not crash the page`);
+    }
+    await pg.goto(base + '/counties/siaya/audits/?entity=invalid', { waitUntil: 'load' });
+    check(!/\bundefined\b/.test(await pg.locator('#aud-chart-h').innerText()), '/counties/siaya/audits/?entity=invalid: unknown entity does not print "undefined"');
+    await pg.goto(base + AN('spending'), { waitUntil: 'load' });
+    const growthTxt = await pg.locator('#growth').innerText();
+    check(!/FY 2025\/26[\s\S]{0,40}100\.0/.test(growthTxt), 'Siaya analysis/spending: missing FY 2025/26 CPI does not produce a fabricated 100.0% fall');
+    await pg.goto(base + '/counties/siaya/insights/', { waitUntil: 'load' });
+    const insTxt = await pg.locator('main').innerText();
+    check(/86% above FY 2014\/15/.test(insTxt) && /\+3%/.test(insTxt) && !/July 2014 to June 2025/.test(insTxt), 'Siaya insights: FY 2024/25 tile uses 86% nominal and +3% real growth, and DataStamp ends June 2026');
+  }
   check(bad.length === 0, `no CSP violations or page errors ${bad.slice(0, 2).join(' | ')}`);
   await b.close(); srv.close();
   process.exit(failed ? 1 : 0);

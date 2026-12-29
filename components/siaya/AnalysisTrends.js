@@ -45,7 +45,9 @@ const growthRows = [
 ].map((r) => ({ ...r, nom: cagr(r.a, r.b, 10), real: cagr(r.a * defl('2014/15'), r.b, 10) }));
 const realYoY = spendYears.slice(1).map((y, i) => {
   const prev = spendYears[i];
-  return Number(y.fy.slice(0, 4)) - Number(prev.fy.slice(0, 4)) === 1 ? { fy: y.fy, g: ((y.spent * defl(y.fy)) / (prev.spent * defl(prev.fy)) - 1) * 100 } : null;
+  if (Number(y.fy.slice(0, 4)) - Number(prev.fy.slice(0, 4)) !== 1) return null;
+  const d1 = defl(y.fy); const d0 = defl(prev.fy);
+  return d1 !== null && d0 !== null ? { fy: y.fy, g: ((y.spent * d1) / (prev.spent * d0) - 1) * 100 } : null;
 }).filter(Boolean);
 
 const stat = (lab, rows, get) => { const xs = rows.map(get); return { label: lab, n: xs.length, mean: mean(xs), median: median(xs), sd: sd(xs), cv: cv(xs), min: Math.min(...xs), max: Math.max(...xs), q1: quantile(xs, 0.25), q3: quantile(xs, 0.75), outliers: iqrOutliers(rows, get).outliers }; };
@@ -56,8 +58,12 @@ const spread = [
 ];
 const devMax = devRows.reduce((a, b) => (b.development_absorption_pct > a.development_absorption_pct ? b : a));
 const devMin = devRows.reduce((a, b) => (b.development_absorption_pct < a.development_absorption_pct ? b : a));
-const unspent = years.filter((y) => y.approved !== undefined && y.spent !== undefined).map((y) => ({ fy: y.fy, pct: ((y.approved - y.spent) / y.approved) * 100, real: (y.approved - y.spent) * defl(y.fy) }));
-const unspentReal = unspent.reduce((s, u) => s + u.real, 0);
+const unspent = years.filter((y) => y.approved !== undefined && y.spent !== undefined).map((y) => {
+  const d = defl(y.fy);
+  return { fy: y.fy, pct: ((y.approved - y.spent) / y.approved) * 100, real: d !== null ? (y.approved - y.spent) * d : null };
+});
+const unspentRealYears = unspent.filter((u) => u.real !== null);
+const unspentReal = unspentRealYears.reduce((s, u) => s + u.real, 0);
 const pend = years.map((y) => ({ fy: y.fy, v: pendOf(y) })).filter((p) => p.v !== undefined);
 const pendMonths = years.map((y) => (pendOf(y) !== undefined && y.spent !== undefined ? { fy: y.fy, months: pendOf(y) / ((y.spent * 1000) / 12), ratio: (pendOf(y) / (y.spent * 1000)) * 100 } : null)).filter(Boolean);
 const PEND_DISPUTED = new Set(ledger.discrepancies.filter((d) => d.indicator_id === 'pending_bills_close' && d.status === 'open').map((d) => d.period.replace('FY ', '')));
@@ -136,8 +142,8 @@ export function SpentTenYear() {
 export function Unspent() {
   return (
     <section className="card" id="unspent" aria-labelledby="unspent-h">
-      <h2 id="unspent-h">Unspent budget: about KSh {Math.round(unspentReal)} billion over {unspent.length} years, in FY {BASE} prices</h2>
-      <p className="lead">Unspent money is not always lost: some rolls over to the next year as a cash balance, so this total is not money that disappeared. It is approved budget minus spending, year by year, at FY {BASE} prices (KSh {bn(unspentReal)} billion before rounding). It shows how much planned spending was not paid out in the year; it does not show which projects were or were not delivered.</p>
+      <h2 id="unspent-h">Unspent budget: about KSh {Math.round(unspentReal)} billion over {unspentRealYears.length} years, in FY {BASE} prices</h2>
+      <p className="lead">Unspent money is not always lost: some rolls over to the next year as a cash balance, so this total is not money that disappeared. It is approved budget minus spending, year by year for years with CPI, at FY {BASE} prices (KSh {bn(unspentReal)} billion before rounding). It shows how much planned spending was not paid out in the year; it does not show which projects were or were not delivered.</p>
       <ColumnChart labels={SHORT} yFormat="one" unit="%" source={`Calculated by Takwimu Kenya: approved budget minus spending, from the ${CB} for each year. Read ${READ}.`} ariaLabel="Unspent approved budget as a share of the budget, by fiscal year" series={[{ name: 'Unspent, % of approved budget', color: 4, values: fillBy(unspent, (u) => u.pct) }]} />
     </section>
   );
@@ -203,7 +209,7 @@ export function Growth() {
       </TableWrap>
       <h3 className="mini">Real spending, change on the previous year, per cent</h3>
       <BarList label="Year-on-year change in real spending" unit="%" format={(v) => one(v)} accent="navy" items={realYoY.map((r) => ({ label: `FY ${r.fy}`, value: Math.abs(r.g), sub: r.g >= 0 ? 'Rise' : 'Fall' }))} />
-      <p className="how"><b>How.</b> CAGR = (end ÷ start)^(1 ÷ 10) − 1. Real values use the price index on the <Link href="/method/#prices">method</Link> page. The bars show size of change; the label under each says whether spending rose or fell. The step into FY 2020/21 is left out because FY 2019/20 has no Controller of Budget report.</p>
+      <p className="how"><b>How.</b> CAGR = (end ÷ start)^(1 ÷ 10) − 1. Real values use the price index on the <Link href="/method/#prices">method</Link> page. The bars show size of change; the label under each says whether spending rose or fell. Years without a CoB report (FY 2019/20) or CPI (FY 2025/26) are left out.</p>
     </section>
   );
 }

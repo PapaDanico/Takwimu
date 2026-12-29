@@ -13,7 +13,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('ledger');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   const l = cp.ledger(params.slug);
   return pageMeta(`/counties/${params.slug}/ledger/`, { title: `${m.name}: fiscal reconciliation`, description: `${m.name} County fiscal figures from the Controller of Budget, the County Treasury and the Auditor-General, side by side by year with page links, FY ${l.years[0]} to FY ${l.years[l.years.length - 1]}: which values exist, and where the sources differ.` });
@@ -21,7 +22,8 @@ export function generateMetadata({ params }) {
 
 const sup = (i) => <sup><a href={`#gap-${i + 1}`} aria-label={`reason ${i + 1}`}>{i + 1}</a></sup>;
 
-export default function CountyLedger({ params }) {
+export default async function CountyLedger(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const l = cp.ledger(slug);

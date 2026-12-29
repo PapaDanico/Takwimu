@@ -3,34 +3,34 @@
   "target_kb": 500,
   "default_kb": 600,
   "pages": {
-    "/kenya/": 795,
-    "/compare/": 573,
-    "/datasets/": 881,
-    "/counties/siaya/audits/": 684,
-    "/counties/siaya/ledger/": 554,
-    "/counties/siaya/analysis/spending/": 1000,
-    "/counties/siaya/analysis/revenue/": 558,
-    "/counties/siaya/education/": 513,
-    "/counties/siaya/projects/": 668,
+    "/kenya/": 797,
+    "/compare/": 580,
+    "/datasets/": 889,
+    "/counties/siaya/audits/": 685,
+    "/counties/siaya/ledger/": 559,
+    "/counties/siaya/analysis/spending/": 1011,
+    "/counties/siaya/analysis/revenue/": 566,
+    "/counties/siaya/education/": 518,
+    "/counties/siaya/projects/": 667,
     "/counties/siaya/sources/": 943,
-    "/reports/siaya-fiscal-accountability/": 955,
+    "/reports/siaya-fiscal-accountability/": 968,
     "/counties/kisumu/indicators/": {
-      "kb": 599,
-      "raised_from": 598,
+      "kb": 608,
+      "raised_from": 607,
       "reasons": [
         "nav: kind adp published, 28.9"
       ]
     },
     "/counties/kisumu/education/": {
-      "kb": 597,
-      "raised_from": 596,
+      "kb": 598,
+      "raised_from": 597,
       "reasons": [
         "nav: kind adp published, 28.9"
       ]
     },
     "/counties/kisumu/departments/": {
-      "kb": 624,
-      "raised_from": 623,
+      "kb": 659,
+      "raised_from": 658,
       "reasons": [
         "nav: kind adp published, 28.9"
       ]

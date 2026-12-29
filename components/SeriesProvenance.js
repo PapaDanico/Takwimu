@@ -102,7 +102,7 @@ export default function SeriesProvenance() {
           <li>Values are nominal KSh. Use cpi.json to adjust for prices; the method is on the Method page.</li>
           <li>Where two reports disagree, both values appear in the file as an alternate.</li>
         </ul>
-        <p className="how">{hist.meta.gaps.length} gaps in the series are listed, with their reasons, once: <Link href="/method/#known-gaps">known gaps</Link>. The printable one-page brief built from the same files is on <Link href="/reports/#briefs">Reports</Link>.</p>
+        <p className="how">{hist.meta.gaps.length} gaps in the series are listed, with their reasons, once: <Link href="/method/#known-gaps">known gaps</Link>. The printable three-page brief built from the same files is on <Link href="/reports/#briefs">Reports</Link>.</p>
       </section>
       <section className="card" id="page-references" aria-labelledby="pref-h">
         <h2 id="pref-h">Where each figure was read</h2>

@@ -12,7 +12,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('grants');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/grants/`, { title: `${m.name}: grants and partners`, description: `${m.name} County conditional grants and additional allocations from the national government and development partners, by year, as the Controller of Budget prints them: budget, receipts and the share received, with funders named only where the printed grant name names them.` });
 }
@@ -27,7 +28,8 @@ function Cell({ k, c }) {
   return <td data-obs={c.key}>{fmtNum(c.value)}{k === 'receipts_pct' ? '%' : ''}</td>;
 }
 
-export default function CountyGrants({ params }) {
+export default async function CountyGrants(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const g = cp.grants(slug);

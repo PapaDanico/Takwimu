@@ -13,13 +13,15 @@ import * as cp from '../../../../lib/county-pages';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('wards');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   const { g } = cp.wards(params.slug);
   return pageMeta(`/counties/${params.slug}/wards/`, { title: `${m.name}: wards and constituencies`, description: `${m.name} County's ${g.constituencies.length} IEBC constituencies and ${g.wards.length} county assembly wards on a map, with IEBC codes and registered voters, the KNBS sub-counties and their census population, and the boundary checks.` });
 }
 
-export default function CountyWards({ params }) {
+export default async function CountyWards(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const { g, wardsGeo, consGeo, census, voters } = cp.wards(slug);

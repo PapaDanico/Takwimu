@@ -14,7 +14,7 @@ export const metadata = pageMeta('/counties/siaya/analysis/', {
   description: 'Measures calculated by Takwimu Kenya from published figures for Siaya, one page per topic: the latest year; spending and the share of budget spent; revenue (transfers and own-source revenue); pending bills; audit findings that recur; spending per person, beside services and climate finance; and the gaps with their reasons.',
 });
 
-const forward = `(function(){var m=${JSON.stringify(MOVED_ANCHORS)};var h=decodeURIComponent(location.hash.slice(1));if(h&&m[h])location.replace(m[h]);})();`;
+const forward = `(function(){try{var m=${JSON.stringify(MOVED_ANCHORS)};var h=decodeURIComponent(location.hash.slice(1));if(h&&Object.prototype.hasOwnProperty.call(m,h))location.replace(m[h]);}catch(e){}})();`;
 
 export default function SiayaAnalysis() {
   return (

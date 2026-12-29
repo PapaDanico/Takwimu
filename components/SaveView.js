@@ -1,9 +1,11 @@
 'use client';
+// @ts-check
 // "Save this view": stores the current address (filters and choices included) in this browser only.
 import Link from 'next/link';
 import { useState } from 'react';
 import { saveView } from '../lib/saved-views';
 
+/** @param {{ title: string | (() => string) }} props */
 export default function SaveView({ title }) {
   const [msg, setMsg] = useState('');
   const onSave = () => {

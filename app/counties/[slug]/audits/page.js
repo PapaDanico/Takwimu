@@ -11,7 +11,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('audits');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/audits/`, { title: `${m.name}: audit opinions`, description: `Auditor-General opinions on the accounts of ${m.name} County's executive, assembly and separately audited bodies, by year, each quoted as printed with the report and page; years with no primary report listed.` });
 }
@@ -29,7 +30,8 @@ function Opinion({ o }) {
   );
 }
 
-export default function CountyAudits({ params }) {
+export default async function CountyAudits(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const a = cp.audits(slug);

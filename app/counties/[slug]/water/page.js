@@ -12,7 +12,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('water');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/water/`, { title: `${m.name}: water utility`, description: `${m.name} County's water utility year by year, as the Water Services Regulatory Board's IMPACT reports print it: water quality, non-revenue water, coverage, hours of supply, staff productivity, revenue collection, cost coverage, metering, score and rank.` });
 }
@@ -30,7 +31,8 @@ function Cell({ o }) {
   return <td data-obs={o.review.key}>{inner(o.value == null ? <span className="muted">Not printed</span> : fmtCell(o))}</td>;
 }
 
-export default function CountyWater({ params }) {
+export default async function CountyWater(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const w = cp.water(slug);

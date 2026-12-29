@@ -12,7 +12,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('adp');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   const a = cp.adp(params.slug);
   return pageMeta(`/counties/${params.slug}/adp/`, { title: `${m.name}: development plans (ADP)`, description: `What ${m.name} County's Annual Development Plans proposed to spend, ${a.years[0]} to ${a.years[a.years.length - 1]}: each plan's proposed budget by sector as printed, and the county totals beside the Controller of Budget's approved budget and expenditure for the same year.` });
@@ -31,7 +32,8 @@ function Val({ o }) {
 const Cob = ({ c }) => (!c ? <span className="muted">Not held</span> : c.withheld ? <span className="muted withheld">Withheld after editorial review</span> : <>{m1(c.cob_value)}</>);
 const Diff = ({ c }) => (!c || c.withheld ? '' : <>{c.difference > 0 ? '+' : ''}{m1(c.difference)}</>);
 
-export default function CountyAdp({ params }) {
+export default async function CountyAdp(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const a = cp.adp(slug);
