@@ -8,7 +8,7 @@ import { Provisional } from '../../../../components/ObsTable';
 import { source } from '../../../../lib/siaya-sources';
 import { masked, badge } from '../../../../lib/review-status';
 import Reviewed from '../../../../components/Reviewed';
-import { fmtMaybe } from '../../../../lib/format';
+import { fmtMaybe, hoistNotes } from '../../../../lib/format';
 import { pageMeta } from '../../../../lib/page-meta';
 
 const g = masked('siaya-programmes');
@@ -35,7 +35,8 @@ const period = (p) => `${p.period.start || '?'} to ${p.period.end || 'not stated
 const totals = g.summary.siaya_development_partner_grants_kes.map((t) => { const bad = t.record_ids.map((id) => badge('siaya-programmes', id)).find((b) => b && b.hide); return bad ? { ...t, total: null, withheld: bad } : t; });
 const fys = [...new Set(totals.map((t) => t.period))];
 
-function Programme({ p, isPooled }) {
+function Programme({ p, isPooled, geoH }) {
+  const gIdx = isPooled && geoH ? geoH.indexOf(p.geography.note) : 0;
   return (
     <tr id={p.id}>
       <th scope="row">{p.title}<br /><small><code>{p.id}</code> · {p.sector.replace(/_/g, ' ')}</small></th>
@@ -45,22 +46,31 @@ function Programme({ p, isPooled }) {
         <Reviewed b={badge('siaya-programmes', p.id)}>{() => (p.amounts.length ? <ul className="inputs">{p.amounts.map((a, i) => (
           <li key={i}>{a.kind}: {a.value === null ? <span className="muted">{a.value_as_printed ? `printed "${a.value_as_printed}"` : 'not printed'} (not zero)</span> : `${a.currency} ${n(a.value)}`} ({a.period}){a.pooled ? <> <span className="tag warn">Pooled total: not a Siaya figure</span></> : null}<br /><Src s={a.source} /></li>
         ))}</ul> : <span className="muted">No amount recorded</span>)}</Reviewed>
-        {isPooled && p.geography.note ? <small>{p.geography.note}</small> : null}
+        {isPooled && p.geography.note && !(geoH && geoH.all) ? <small>{gIdx ? `See note ${gIdx}.` : p.geography.note}</small> : null}
         {!isPooled && p.geography.wards_as_printed && p.geography.wards_as_printed.length ? <small>Places as printed: {p.geography.wards_as_printed.join(', ')}</small> : null}
         <br /><small>Sources: {p.sources.map((s, i) => <span key={i}>{i ? '; ' : ''}<Src s={s} /></span>)}</small>
       </td>
     </tr>
   );
 }
-const Table = ({ rows, caption, id, isPooled }) => (
-  <TableWrap label={caption}>
-    <table className="data" id={id}>
-      <caption className="sr-only">{caption}</caption>
-      <thead><tr><th scope="col">Programme</th><th scope="col">Implementer and funder</th><th scope="col">Period and evidence</th><th scope="col">Amounts and sources</th></tr></thead>
-      <tbody>{rows.map((p) => <Programme key={p.id} p={p} isPooled={isPooled} />)}</tbody>
-    </table>
-  </TableWrap>
-);
+function Table({ rows, caption, id, isPooled }) {
+  const geoH = isPooled ? hoistNotes(rows.map((p) => p.geography.note)) : null;
+  return (
+    <TableWrap label={caption}>
+      <table className="data" id={id}>
+        <caption className="sr-only">{caption}</caption>
+        <thead><tr><th scope="col">Programme</th><th scope="col">Implementer and funder</th><th scope="col">Period and evidence</th><th scope="col">Amounts and sources</th></tr></thead>
+        <tbody>{rows.map((p) => <Programme key={p.id} p={p} isPooled={isPooled} geoH={geoH} />)}</tbody>
+        {geoH && (geoH.all || geoH.notes.length) ? (
+          <tfoot><tr><td colSpan={4}>
+            {geoH.all ? <small className="cite">Every row above: {geoH.all}</small> : null}
+            {geoH.notes.length ? <ol className="how" aria-label="Shared geography notes">{geoH.notes.map((t) => <li key={t}><small>{t}</small></li>)}</ol> : null}
+          </td></tr></tfoot>
+        ) : null}
+      </table>
+    </TableWrap>
+  );
+}
 
 export default function SiayaProgrammes() {
   return (

@@ -66,31 +66,45 @@ export function MeasureTable({ measure, values, kinds }) {
   );
 }
 
+const OPEN_STATUS = 'Open, not yet reviewed. Both values stand.';
+const caseStatus = (c) => (c.cls === 'resolved by source' ? 'Settled by the printed source; not yet reviewed. Both values stand as printed.' : OPEN_STATUS);
+
 // The open discrepancy cases of one measure. curatedBase: where the curated conflict register lives (Siaya:
 // /datasets/#; another county: its own ledger page). unclassed: the county's cases have no class yet
 // (data/ledger-classes.json covers Siaya only).
 export function MeasureCases({ measure, cases, curatedBase = '/datasets/#', unclassed = false }) {
   const open = cases.filter((c) => c.measure === measure.key && c.status === 'open');
+  const hasDefault = open.some((c) => c.cls !== 'resolved by source');
+  const hasException = open.some((c) => c.cls === 'resolved by source');
   return (
     <>
       <h3 id="led-cases">Open discrepancy cases: {measure.label}</h3>
       {open.length ? (
-        <ol className="ds-list" id="led-case-list">
-          {open.map((c) => (
-            <li key={c.id} className="ds" id={c.id}>
-              <h4>{c.period}: {c.withheld ? 'amounts withheld' : <>{num(c.a_m)} against {num(c.b_m)} (KSh million)</>} <ClassBadge cls={c.cls} /></h4>
-              <dl>
-                <dt>Claim A</dt><dd><Reviewed b={c.a.review}>{() => amount(c.a)}</Reviewed>, <a href={c.a.url} rel="noopener">{c.a.source}</a>, {pages(c.a)}{c.a.printed ? <> (printed: &ldquo;{c.a.printed}&rdquo;)</> : null}</dd>
-                <dt>Claim B</dt><dd><Reviewed b={c.b.review}>{() => amount(c.b)}</Reviewed>, <a href={c.b.url} rel="noopener">{c.b.source}</a>, {pages(c.b)}{c.b.printed ? <> (printed: &ldquo;{c.b.printed}&rdquo;)</> : null}</dd>
-                <dt>Difference</dt><dd>{c.withheld ? `Withheld: ${c.withheld.reason}` : <>KSh {num(c.diff)} million, {num(c.pct)} per cent of the smaller value</>}</dd>
-                <dt>Possible basis mismatch</dt><dd><ul className="plain">{c.basis.map((b) => <li key={b}>{b}</li>)}</ul></dd>
-                {unclassed ? <><dt>Class</dt><dd>Not yet classed. A specialist reads both pages before any class is given.</dd></> : <><dt>Class</dt><dd><ClassBadge cls={c.cls} /> {c.cls_reason} <small className="cite">Evidence: {c.cls_evidence.join('; ')}</small></dd></>}
-                {c.curated && c.curated.length ? <><dt>Curated register</dt><dd>Also explained as {c.curated.map((id, i) => <span key={id}>{i ? ', ' : ''}case <a href={`${curatedBase}${id}`}>{id}</a></span>)} in the conflict register.</dd></> : null}
-                <dt>Status</dt><dd>{c.cls === 'resolved by source' ? 'Settled by the printed source; not yet reviewed. Both values stand as printed.' : 'Open, not yet reviewed. Both values stand.'}</dd>
-              </dl>
-            </li>
-          ))}
-        </ol>
+        <>
+          {hasDefault || unclassed ? (
+            <p className="how">
+              {hasDefault ? <>{hasException ? 'Every case below is open and not yet reviewed (both values stand) unless noted otherwise.' : `Every case below: ${OPEN_STATUS}`}</> : null}
+              {hasDefault && unclassed ? ' ' : null}
+              {unclassed ? <>Class: not yet classed (a specialist reads both pages before any class is given).</> : null}
+            </p>
+          ) : null}
+          <ol className="ds-list" id="led-case-list">
+            {open.map((c) => (
+              <li key={c.id} className="ds" id={c.id}>
+                <h4>{c.period}: {c.withheld ? 'amounts withheld' : <>{num(c.a_m)} against {num(c.b_m)} (KSh million)</>} <ClassBadge cls={c.cls} /></h4>
+                <dl>
+                  <dt>Claim A</dt><dd><Reviewed b={c.a.review}>{() => amount(c.a)}</Reviewed>, <a href={c.a.url} rel="noopener">{c.a.source}</a>, {pages(c.a)}{c.a.printed ? <> (printed: &ldquo;{c.a.printed}&rdquo;)</> : null}</dd>
+                  <dt>Claim B</dt><dd><Reviewed b={c.b.review}>{() => amount(c.b)}</Reviewed>, <a href={c.b.url} rel="noopener">{c.b.source}</a>, {pages(c.b)}{c.b.printed ? <> (printed: &ldquo;{c.b.printed}&rdquo;)</> : null}</dd>
+                  <dt>Difference</dt><dd>{c.withheld ? `Withheld: ${c.withheld.reason}` : <>KSh {num(c.diff)} million, {num(c.pct)} per cent of the smaller value</>}</dd>
+                  <dt>Possible basis mismatch</dt><dd><ul className="plain">{c.basis.map((b) => <li key={b}>{b}</li>)}</ul></dd>
+                  {unclassed ? null : <><dt>Class</dt><dd><ClassBadge cls={c.cls} /> {c.cls_reason} <small className="cite">Evidence: {c.cls_evidence.join('; ')}</small></dd></>}
+                  {c.curated && c.curated.length ? <><dt>Curated register</dt><dd>Also explained as {c.curated.map((id, i) => <span key={id}>{i ? ', ' : ''}case <a href={`${curatedBase}${id}`}>{id}</a></span>)} in the conflict register.</dd></> : null}
+                  {c.cls === 'resolved by source' ? <><dt>Status</dt><dd>{caseStatus(c)}</dd></> : null}
+                </dl>
+              </li>
+            ))}
+          </ol>
+        </>
       ) : <p>No open case for this measure: where more than one source gives a value, they agree within the threshold.</p>}
     </>
   );

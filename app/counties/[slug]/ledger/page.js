@@ -7,7 +7,7 @@ import { ledgerTables } from '../../../../components/LedgerTables';
 import CountyProvisional from '../../../../components/county/CountyProvisional';
 import CountyTrends from '../../../../components/county/CountyTrends';
 import { paramsFor } from '../../../../components/county/params';
-import { fmtNum } from '../../../../lib/format';
+import { fmtNum, hoistNotes } from '../../../../lib/format';
 import * as cp from '../../../../lib/county-pages';
 import { pageMeta } from '../../../../lib/page-meta';
 
@@ -80,26 +80,50 @@ export default async function CountyLedger(props) {
 
       <section className="card" aria-labelledby="conflicts-h" id="conflicts">
         <h2 id="conflicts-h">Explained conflicts: both values side by side</h2>
-        <p className="lead">{reg.length} cases where an editor has set out what each document measures and a possible explanation. The explanation is a hypothesis to test against the documents, not a finding; both values stand.</p>
-        <ol className="ds-list">
-          {reg.map((c) => (
-            <li key={c.id} className="ds" id={c.id}>
-              <h3>{c.measure}</h3>
-              <TableWrap label={`${c.measure}: values by source`}>
-                <table className="data">
-                  <caption className="sr-only">{c.measure}: each source&rsquo;s value as printed</caption>
-                  <thead><tr><th scope="col">Source and page</th><th scope="col">Value ({c.unit})</th></tr></thead>
-                  <tbody>{c.values.map((v) => <tr key={v.label}><th scope="row">{v.url ? <a href={v.url} rel="noopener">{v.label}</a> : v.label}</th><td>{v.value == null ? <span className="muted">Not printed</span> : fmtNum(v.value, { dp: 2 })}</td></tr>)}</tbody>
-                </table>
-              </TableWrap>
-              <dl>
-                <dt>What each measures</dt><dd>{c.definitions}</dd>
-                <dt>Possible explanation</dt><dd>{c.hypothesis}</dd>
-                <dt>Status</dt><dd>{c.status === 'open' ? 'Open, not yet reviewed. Both values stand.' : c.status}{c.page_image_checked ? '' : ' Page images not yet checked.'}{c.ledger_cases.length ? <> Ledger case{c.ledger_cases.length > 1 ? 's' : ''}: {c.ledger_cases.join(', ')}.</> : null}</dd>
-              </dl>
-            </li>
-          ))}
-        </ol>
+        {(() => {
+          const hypH = hoistNotes(reg.map((c) => c.hypothesis));
+          const hasOpen = reg.some((c) => c.status === 'open');
+          const hasNonOpen = reg.some((c) => c.status !== 'open');
+          const noneChecked = reg.length > 1 && reg.every((c) => !c.page_image_checked);
+          return (
+            <>
+              <p className="lead">{reg.length} cases where an editor has set out what each document measures and a possible explanation. The explanation is a hypothesis to test against the documents, not a finding; both values stand.{hasOpen ? (hasNonOpen ? ' Every case below is open and not yet reviewed unless noted otherwise.' : ' Every case below is open and not yet reviewed.') : ''}{noneChecked ? ' Page images not yet checked.' : ''}</p>
+              <ol className="ds-list">
+                {reg.map((c) => {
+                  const hIdx = hypH.indexOf(c.hypothesis);
+                  const isException = c.status !== 'open';
+                  const needCheckNote = !noneChecked && !c.page_image_checked;
+                  const showStatusRow = isException || needCheckNote;
+                  return (
+                    <li key={c.id} className="ds" id={c.id}>
+                      <h3>{c.measure}</h3>
+                      <TableWrap label={`${c.measure}: values by source`}>
+                        <table className="data">
+                          <caption className="sr-only">{c.measure}: each source&rsquo;s value as printed</caption>
+                          <thead><tr><th scope="col">Source and page</th><th scope="col">Value ({c.unit})</th></tr></thead>
+                          <tbody>{c.values.map((v) => <tr key={v.label}><th scope="row">{v.url ? <a href={v.url} rel="noopener">{v.label}</a> : v.label}</th><td>{v.value == null ? <span className="muted">Not printed</span> : fmtNum(v.value, { dp: 2 })}</td></tr>)}</tbody>
+                        </table>
+                      </TableWrap>
+                      <dl>
+                        <dt>What each measures</dt><dd>{c.definitions}</dd>
+                        <dt>Possible explanation</dt><dd>{hypH.all ? 'Shared explanation (below).' : hIdx ? `See shared explanation ${hIdx} below.` : c.hypothesis}</dd>
+                        {showStatusRow ? <><dt>Status</dt><dd>{isException ? c.status : ''}{isException && needCheckNote ? '. ' : ''}{needCheckNote ? 'Page images not yet checked.' : ''}</dd></> : null}
+                        {c.ledger_cases.length ? <><dt>Ledger cases</dt><dd>{c.ledger_cases.join(', ')}</dd></> : null}
+                      </dl>
+                    </li>
+                  );
+                })}
+              </ol>
+              {hypH.all ? <p className="how"><b>Shared explanation (every case above):</b> {hypH.all}</p> : null}
+              {hypH.notes.length ? (
+                <>
+                  <h3 id="shared-explanations">Explanations shared by several cases</h3>
+                  <ol className="how" aria-label="Shared conflict explanations">{hypH.notes.map((t) => <li key={t}>{t}</li>)}</ol>
+                </>
+              ) : null}
+            </>
+          );
+        })()}
       </section>
 
       <section className="card" aria-labelledby="led-sum">
