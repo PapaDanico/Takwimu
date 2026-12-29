@@ -1,14 +1,12 @@
 // Static HTML fragments for /datasets/:
 // - table-provenance.html: "Where each figure was read" page reference tables (values with data-obs).
 // - table-catalogue.html: no-JS static table of all datasets (value-free document index).
-import { fragmentResponse } from '../../../lib/fragment';
+import { fragmentResponse, OSR_EXPLAIN } from '../../../lib/fragment';
 import { ProvenanceTables } from '../../../components/SeriesProvenance';
 import { catalogue } from '../../../lib/explore';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
-
-const OSR = ['/learn/#own-source-revenue', 'own-source revenue explained'];
 
 export const generateStaticParams = () => [
   { fragment: 'table-provenance.html' },
@@ -53,7 +51,7 @@ export async function GET(_req, context) {
       title: 'Datasets catalogue: all datasets',
       page: '/datasets/',
       id: 'catalogue',
-      explain: OSR,
+      explain: OSR_EXPLAIN,
       values: false,
       body: <CatalogueTable />,
     });
@@ -62,7 +60,7 @@ export async function GET(_req, context) {
     title: 'Siaya ten-year series: where each figure was read',
     page: '/datasets/',
     id: 'provenance',
-    explain: OSR,
+    explain: OSR_EXPLAIN,
     body: <ProvenanceTables />,
   });
 }

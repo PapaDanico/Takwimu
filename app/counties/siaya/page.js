@@ -77,7 +77,7 @@ export default function Home() {
       <PageToc items={[['where-h', 'Where Siaya is'], ['position', 'County position'], ['key-h', 'Key figures'], ['obl', 'Pending bills, arrears and stalled projects'], ['aud', 'Audit'], ['tenh', 'Ten years'], ['inyh', `FY ${IY.fy} in-year reports`], ['where', 'Sub-counties']]} />
       <section className="card" aria-labelledby="where-h">
         <h2 id="where-h">Where Siaya is</h2>
-        <KenyaMap focus="siaya" ariaLabel="Map of Kenya with Siaya County highlighted" />
+        <KenyaMap focus="siaya" listHref="#position" ariaLabel="Map of Kenya with Siaya County highlighted" />
       </section>
 
       <section className="card gold" aria-labelledby="position">

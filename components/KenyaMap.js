@@ -15,7 +15,7 @@ const show = (v, dec) => fmtFixed(v, dec);
 
 export const mapScale = (values) => equalSteps(Object.values(values));
 
-export default function KenyaMap({ focus, ariaLabel = 'Map of Kenya showing its 47 counties', values, valueUnit = '', valueDec = 0, valueLabel, valueNotes = {}, mapId = 'kmap', boundaryNote = false, licenceNote = null }) {
+export default function KenyaMap({ focus, listHref, ariaLabel = 'Map of Kenya showing its 47 counties', values, valueUnit = '', valueDec = 0, valueLabel, valueNotes = {}, mapId = 'kmap', boundaryNote = false, licenceNote = null }) {
   const { width, height } = geo.meta;
   let box = `0 0 ${width} ${height}`;
   if (focus) {
@@ -30,12 +30,14 @@ export default function KenyaMap({ focus, ariaLabel = 'Map of Kenya showing its 
   const scale = values ? mapScale(values) : null;
   const fmtV = (v) => `${show(v, valueDec)}${valueUnit === '%' ? '%' : valueUnit ? ` ${valueUnit}` : ''}`;
   // Design review P2-4/P2-6: the 47 county links are 47 tab stops, so a skip link (shown on focus) jumps past them;
-  // the map without values also has a list view (county and status), which is the keyboard and screen-reader route.
+  // when a page does not already have a county list (listHref), the map provides its own list view for keyboard/screen-reader users.
+  const showList = !values && !listHref;
   const after = values ? `${mapId}-after` : `${mapId}-list`;
-  const byName = [...geo.areas].sort((x, y) => x.name.localeCompare(y.name));
+  const skipTarget = listHref || `#${after}`;
+  const byName = showList ? [...geo.areas].sort((x, y) => x.name.localeCompare(y.name)) : [];
   return (
     <>
-    <a className="skip-map" href={`#${after}`}>Skip the map{values ? '' : ': go to the list of counties'}</a>
+    <a className="skip-map" href={skipTarget}>Skip the map{showList ? ': go to the list of counties' : ''}</a>
     <figure className={`kmap${focus ? ' kmap-focus' : ''}${values ? ' kmap-values' : ''}`}>
       <svg viewBox={box} role="group" aria-label={ariaLabel} className="kmap-svg">
         {values ? (
@@ -84,7 +86,7 @@ export default function KenyaMap({ focus, ariaLabel = 'Map of Kenya showing its 
         {boundaryNote ? <span id="boundaries" data-record="kenya-counties-map:meta.licence">Boundaries: {geo.meta.source}, {geo.meta.licence}<CorrectionMark notes={licenceNote} />, simplified for display. Not for measuring area or distance.<CorrectionNote notes={licenceNote} /></span>
           : <span className="kmap-src" data-dup="cite">Boundaries: geoBoundaries gbOpen Kenya ADM1, retrieved {geo.meta.retrieved}, simplified for display. <a className="kmap-blink" href="/counties/#boundaries">Source and licence</a></span>}
       </figcaption>
-      {values ? null : (
+      {showList ? (
         <details className="tableview" id={after}>
           <summary>View as list: {COUNTIES.length} counties and their status</summary>
           <div className="tablewrap" tabIndex={0} role="region" aria-label="Counties and their status">
@@ -95,7 +97,7 @@ export default function KenyaMap({ focus, ariaLabel = 'Map of Kenya showing its 
             </table>
           </div>
         </details>
-      )}
+      ) : null}
     </figure>
     {values ? <span id={after} tabIndex={-1} /> : null}
     </>

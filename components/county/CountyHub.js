@@ -4,7 +4,6 @@ import TableWrap from '../TableWrap';
 import KenyaMap from '../KenyaMap';
 import WardMap from '../WardMap';
 import CountyProvisional from './CountyProvisional';
-import CountyNav from './CountyNav';
 import HubGroups from './HubGroups';
 import PageToc from '../PageToc';
 import CountyCite, { ValueFlags } from './Cite';
@@ -16,26 +15,6 @@ import * as cp from '../../lib/county-pages';
 // what is not yet here. Shared by every registry county; nothing is estimated or filled.
 const HEADLINE = ['budget_total', 'expenditure_total', 'osr_total_actual', 'pending_bills_close'];
 const amount = (o) => (o.unit === 'KSh billion' ? `KSh ${fmtNum(o.value, { dp: 2 })} billion` : `KSh ${fmtNum(o.value, { dp: 2 })} million`);
-
-// Kisumu topics with no page of their own (owner rule: one canonical home per table): one line each, linking the pages
-// that hold the published figures, and the evidence not yet held. A page is added only when a new kind supports it.
-const THEMES = {
-  kisumu: {
-    title: 'City, water, lake and transport',
-    lines: [
-      ['City of Kisumu', [['departments', 'the city\u2019s budget, spending and absorption, as a department of the county']]],
-      ['Water (KIWASCO)', [['water', 'performance indicators year by year'], ['indicators', 'other regulator figures'], ['environment', 'piped water connections by sub-county'], ['audits', 'audit opinions on the county-owned water company']]],
-      ['Lake Victoria', [['agriculture', 'beach management units, fishing boats, fish outlets and aquaculture'], ['indicators', 'cage fish farming']]],
-      ['Transport', [['transport', 'roads by class and agency, Roads 2000, major road works and public service vehicles'], ['safety', 'reported road traffic accidents by category']]],
-    ],
-    gaps: [
-      'Urban upgrading programme spending and results in the city (KISIP): not yet held.',
-      'Lake Victoria fish landings for the county (KeFS annual statistics): the publisher\u2019s site certificate expired on 14 September 2026, so the file was not retrieved; the check is not bypassed.',
-      'National road agencies\u2019 spending on roads in the county (KURA and KeNHA): not yet held.',
-      'Kisumu International Airport traffic and Lake Victoria port and shipping: not yet held (listed on the roads and transport page).',
-    ],
-  },
-};
 
 function LatestTable({ id, label, caption, rows }) {
   return (
@@ -103,12 +82,12 @@ export default function CountyHub({ slug }) {
     ...(m.pages.includes('health') ? [['Health', <>Facility list (KMHFR) not yet added</>]] : []),
     ...(m.pages.includes('economy') ? [['Economy and markets', <>No share of national GDP and no annual real growth published</>]] : []),
     ...(m.pages.includes('governance') ? [['Governance and public services', <>No APRM county review published</>]] : []),
-    ...(m.pages.includes('agriculture') ? [['Agriculture and fisheries', <>Crop and fish production are not on this page; they are on the indicators page</>]] : []),
+    ...(m.pages.includes('agriculture') ? [['Agriculture and fisheries', <>Crop and fish production are on the indicators page; Lake Victoria county fish landings (KeFS) could not be retrieved because the publisher&rsquo;s site certificate expired</>]] : []),
     ...(m.pages.includes('environment') ? [['Water and environment', <>Station rainfall only; no county average</>]] : []),
     ...(m.pages.includes('social') ? [['Social protection and community services', <>Books borrowed 2023 not in the record set</>]] : []),
     ...(m.pages.includes('safety') ? [['Road safety and communications', <>Counts only; no rates</>]] : []),
     ...(m.pages.includes('grants') ? [['Grants and partners', <>Grant tables for FY 2014/15 to 2017/18, 2019/20 and 2020/21 not yet read</>]] : []),
-    ...(m.pages.includes('projects') ? [['Projects', <>Annual development plans and FY 2019/20 and 2020/21 project tables not yet read</>]] : []),
+    ...(m.pages.includes('projects') ? [['Projects', <>FY 2020/21 Controller of Budget project table not yet held</>]] : []),
     ...(m.pages.includes('findings') ? [['Audit findings', <>Reports not yet coded are listed, not estimated</>]] : []),
     ...(m.pages.includes('library') ? [['Research library', <>Documents blocked to automated clients or not public are listed with their status</>]] : []),
     ...(m.pages.includes('analysis') ? [['Analysis', <>No all-county spending per person (population bases differ)</>]] : []),
@@ -116,7 +95,7 @@ export default function CountyHub({ slug }) {
     ...(ind ? [['Social and economic indicators', <>{ind.gaps.length} listed</>]] : []),
     ['Sources', <>Documents not yet obtained are listed on the pages where they would be used</>],
   ];
-  return (<>
+  return (
     <main id="main" className="wrap page">
       <PageHead county={{ slug, name: m.name }} eyebrow={`County ${m.code3}`} title={`${m.name} County`}
         sub={`${m.name} County's budget, spending, own-source revenue, pending bills, audit opinions, population${ind ? ' and social and economic indicators' : ''}, each figure as its official source printed it, with the page it was read from. Where sources differ, both values are shown side by side.`}
@@ -125,11 +104,11 @@ export default function CountyHub({ slug }) {
       <HubGroups name={m.name} groups={cp.navGroups(slug)} />
       {m.pages.includes('brief') ? <p className="asof"><a href={`/reports/${slug}-fiscal-brief.pdf`} download>Download the fiscal brief (PDF, three A4 pages)</a></p> : null}
       <CountyProvisional counts={counts} datasets={cp.datasets(slug)} full />
-      <PageToc items={[['hub-loc', `Where ${m.name} is`], ['hub-key', 'Key figures'], ...(pend.length ? [['hub-pend', 'Pending bills']] : []), ['hub-aud', 'Audit opinions'], ['hub-years', 'Years held'], ...(THEMES[slug] ? [['hub-themes', THEMES[slug].title]] : []), ['hub-not', 'Not yet here']]} />
+      <PageToc items={[['hub-loc', `Where ${m.name} is`], ['hub-key', 'Key figures'], ...(pend.length ? [['hub-pend', 'Pending bills']] : []), ['hub-aud', 'Audit opinions'], ['hub-years', 'Years held'], ['hub-not', 'Not yet here']]} />
 
       <section className="card" aria-labelledby="hub-loc">
         <h2 id="hub-loc">Where {m.name} is</h2>
-        <KenyaMap focus={slug} ariaLabel={`Map of Kenya with ${m.name} County highlighted`} />
+        <KenyaMap focus={slug} listHref="#hub-key" ariaLabel={`Map of Kenya with ${m.name} County highlighted`} />
         {geo ? <><h3>{m.name}&rsquo;s constituencies</h3><WardMap geo={geo.consGeo} countyName={m.name} unit="constituency" mapId="hubmap" ariaLabel={`Outline of ${m.name} County and its ${geo.g.constituencies.length} IEBC constituencies`} /><p className="how">The {geo.g.wards.length} wards, the KNBS sub-counties and the figures for each are on the <Link href={`/counties/${slug}/wards/`}>wards and constituencies</Link> page.</p></> : null}
       </section>
 
@@ -172,23 +151,12 @@ export default function CountyHub({ slug }) {
         </TableWrap>
       </section>
 
-      {THEMES[slug] ? (
-        <section className="card" aria-labelledby="hub-themes">
-          <h2 id="hub-themes">{THEMES[slug].title}</h2>
-          <p className="lead">Where the figures already published for these topics are held in full. There is no separate page for each yet: one will be added when new evidence for it is published.</p>
-          <ul className="how">{THEMES[slug].lines.filter(([, links]) => links.every(([p]) => m.pages.includes(p))).map(([topic, links]) => <li key={topic}><b>{topic}:</b> {links.map(([p, text], i) => <span key={p + text}>{i ? '; ' : ''}<Link href={`/counties/${slug}/${p}/`}>{text}</Link></span>)}.</li>)}</ul>
-          <p>Not yet held:</p>
-          <ul className="how">{THEMES[slug].gaps.map((g) => <li key={g}>{g}</li>)}</ul>
-        </section>
-      ) : null}
-
       <section className="card" aria-labelledby="hub-not">
         <h2 id="hub-not">Not yet here</h2>
-        <p className="lead">{ind ? 'Health facility lists, urban services, climate, projects and development-partner programmes' : 'Health, education, agriculture and fisheries, water and sanitation, urban services, climate, wards, projects and development-partner programmes'} are being researched for {m.name}. They will be added one domain at a time, each to the same standard. Until then nothing is estimated in their place.</p>
+        <p className="lead">{ind ? 'Health facility lists, climate and development-partner programmes' : 'Health, education, agriculture and fisheries, water and sanitation, urban services, climate, wards, projects and development-partner programmes'} are being researched for {m.name}. They will be added one domain at a time, each to the same standard. Until then nothing is estimated in their place.</p>
         <h3 id="hub-gaps">Gaps on the published pages</h3>
         <ul className="how">{pageGaps.map(([t, g]) => <li key={t}><b>{t}:</b> {g}</li>)}</ul>
       </section>
     </main>
-    <CountyNav name={m.name} links={cp.nav(slug)} current={`/counties/${slug}/`} />
-  </>);
+  );
 }

@@ -17,7 +17,7 @@ export default function Publications() {
   const reports = SLUGS.map(buildReport);
   return (
     <main id="main" className="wrap page">
-      <header><p className="eyebrow">Publications</p><h1>Publications</h1>
+      <header><p className="eyebrow">Reports and briefs</p><h1>Publications</h1>
       <p className="page-sub">Everything here is built only from the data files on this site. Every figure gives its source, page, period, unit and confidence. While any figure is unreviewed, a publication is marked DRAFT and says so once, at the top.</p>
       <Provisional dataset={DATASET_IDS.filter((d) => d !== 'imf')} /></header>
       <nav aria-label="Sections on this page"><ul className="toc">

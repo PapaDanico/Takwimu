@@ -39,7 +39,7 @@ export default async function CountyPending(props) {
       <PageHead county={{ slug: c.slug, name: c.name }} eyebrow={`County ${String(c.code).padStart(2, '0')}`} title={`${c.name} County: in preparation`} sub="This county page is being prepared. Until its figures meet the same evidence standard as every published county, we show no estimates or national averages in their place." path={`/counties/${c.slug}/`} shareText={`${c.name} County on Takwimu Kenya`} />
       <section className="card" aria-labelledby="loc-h">
         <h2 id="loc-h">Where {c.name} is</h2>
-        <KenyaMap focus={c.slug} ariaLabel={`Map of Kenya with ${c.name} County highlighted`} />
+        <KenyaMap focus={c.slug} listHref="#need-h" ariaLabel={`Map of Kenya with ${c.name} County highlighted`} />
       </section>
       <section className="card" aria-labelledby="need-h">
         <h2 id="need-h">What a published county page needs</h2>
