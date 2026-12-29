@@ -14,7 +14,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('analysis');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/analysis/`, { title: `${m.name}: analysis`, description: `${m.name} County spending per person in real terms, the share of the budget spent over ten years, and ${m.name} beside Siaya and all 47 counties in the Controller of Budget tables, FY 2021/22 to 2024/25, worked out from published figures with every input cited.` });
 }
@@ -22,7 +23,8 @@ export function generateMetadata({ params }) {
 const gap = (why) => <span className="muted">Gap: {why}</span>;
 const pct = (c) => (c ? `${fmtFixed(c.value, 1)}%` : <span className="muted">Not available</span>);
 
-export default function CountyAnalysis({ params }) {
+export default async function CountyAnalysis(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const pp = ca.perPerson(slug);

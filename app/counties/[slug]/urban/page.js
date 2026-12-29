@@ -10,7 +10,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('urban');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/urban/`, { title: `${m.name}: urban programmes (KISIP, KUSP)`, description: `The Kenya Urban Support Program (KUSP) and the Kenya Informal Settlements Improvement Projects (KISIP 1 and 2) in ${m.name} County, as World Bank project documents and the county's Annual Development Plans print them: money planned for the county, projects and their reported costs, and national programme figures kept apart. Nothing is split across wards.` });
 }
@@ -26,7 +27,8 @@ function Val({ o }) {
 const unitOf = (o) => (o.unit === 'percent' ? '' : o.unit);
 const where = (o) => (o.ward ? <>{o.area}<br /><small>Ward as printed: {o.ward}</small></> : o.area);
 
-export default function CountyUrban({ params }) {
+export default async function CountyUrban(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const u = cp.urban(slug);

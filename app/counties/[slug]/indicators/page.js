@@ -11,12 +11,14 @@ import * as cp from '../../../../lib/county-pages';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('indicators');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/indicators/`, { title: `${m.name}: social and economic indicators`, description: `${m.name} County poverty, household survey, water utility, agriculture and fisheries indicators as printed by KNBS, WASREB and the county, each with its kind, denominator, source and page; conflicting figures side by side.` });
 }
 
-export default function CountyIndicators({ params }) {
+export default async function CountyIndicators(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const ind = cp.indicators(slug);

@@ -12,7 +12,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('departments');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/departments/`, { title: `${m.name}: budget by department`, description: `${m.name} County budget, exchequer issues, spending and absorption by department, FY 2014/15 to 2024/25, from the Controller of Budget's annual reports, cell by cell as printed with page references and the report's own inconsistencies footnoted.` });
 }
@@ -30,7 +31,8 @@ function Cell({ k, c, mark }) {
   return <td data-obs={c.key}>{/_pct$/.test(k) ? fmtNum(c.value) : fmtFixed(c.value, 2)}{mark ? <sup><a href={`#n-${mark.id}`} aria-label={`Note ${mark.n}`}>{mark.n}</a></sup> : null}</td>;
 }
 
-export default function CountyDepartments({ params }) {
+export default async function CountyDepartments(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const d = cp.departments(slug);

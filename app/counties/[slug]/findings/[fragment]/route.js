@@ -9,7 +9,8 @@ export const dynamic = 'force-static';
 export const dynamicParams = false;
 const large = (slug) => cp.findings(slug).groups.filter((g) => g.list.length > FRAG_FINDINGS);
 export const generateStaticParams = () => paramsFor('findings').flatMap(({ slug }) => large(slug).map((g) => ({ slug, fragment: `table-${groupId(g)}.html` })));
-export function GET(_req, { params }) {
+export async function GET(_req, context) {
+  const params = await context.params;
   const g = large(params.slug).find((x) => `table-${groupId(x)}.html` === params.fragment);
   return fragmentResponse({ title: `${cp.meta(params.slug).name}: audit findings, ${g.entityLabel}, FY ${g.fy}`, page: `/counties/${params.slug}/findings/`, id: groupId(g), explain: ['/learn/#own-source-revenue', 'own-source revenue, FIF and A-i-A explained'], body: <FindingsTable g={g} /> });
 }

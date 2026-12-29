@@ -18,7 +18,7 @@ const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e
 const digest = () => {
   const id = fs.readFileSync(path.join(root, '.next', 'BUILD_ID'), 'utf8').trim();
   const files = {};
-  walk(dist).sort().forEach((f) => { files[path.relative(dist, f).split(id).join('ID')] = sha(Buffer.from(fs.readFileSync(f).toString('latin1').split(id).join('ID'), 'latin1')); });
+  walk(dist).map((f) => [path.relative(dist, f).split(id).join('ID'), f]).sort(([x], [y]) => x.localeCompare(y)).forEach(([k, f]) => { files[k] = sha(Buffer.from(fs.readFileSync(f).toString('latin1').split(id).join('ID'), 'latin1')); });
   return { id, files };
 };
 const inputs = () => {

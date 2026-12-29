@@ -141,10 +141,13 @@ if (dist) {
   ok(!relFiles.some((f) => /(^|\/)data\/counties\//.test(f)), 'dist/ holds a data/counties/ file');
   counties.slugs().filter((s) => !counties.legacy(s)).forEach((slug) => {
     const own = relFiles.filter((f) => new RegExp(`(^|/)counties/${slug}(/|$)`).test(f));
-    const allowed = counties.state(slug) === 'published' ? counties.pages(slug).flatMap((p) => [`counties/${slug}/${p ? `${p}/` : ''}index.html`, `counties/${slug}/${p ? `${p}/` : ''}index.txt`]) : [`counties/${slug}/index.html`, `counties/${slug}/index.txt`];
+    const allowedDirs = counties.state(slug) === 'published' ? counties.pages(slug).map((p) => `counties/${slug}/${p ? `${p}/` : ''}`) : [`counties/${slug}/`];
+    const allowed = allowedDirs.flatMap((d) => [`${d}index.html`, `${d}index.txt`]);
+    // Next 16 static export emits per-segment RSC flight payloads (__next.*.txt) alongside index.txt (still leak-scanned by leaks.scan).
+    const isNextFlight = (f) => allowedDirs.some((d) => f.startsWith(d) && /^__next\.[a-z0-9_$.-]+\.txt$/i.test(f.slice(d.length)));
     // Release 28.7: a published page's route folder may also hold its static table fragments (scripts/check-fragments.js).
     const isFragment = (f) => counties.state(slug) === 'published' && counties.pages(slug).some((p) => p && new RegExp(`^counties/${slug}/${p}/(measure|table)-[a-z0-9_.-]+\\.html$`, 'i').test(f));
-    own.forEach((f) => ok(allowed.includes(f) || isFragment(f), `${slug}: dist/${f} is not a page its state (${counties.state(slug)}) allows`));
+    own.forEach((f) => ok(allowed.includes(f) || isNextFlight(f) || isFragment(f), `${slug}: dist/${f} is not a page its state (${counties.state(slug)}) allows`));
     if (counties.state(slug) === 'published') {
       counties.pages(slug).forEach((p) => ok(own.includes(`counties/${slug}/${p ? `${p}/` : ''}index.html`), `${slug}: listed page "${p}" is missing from dist/`));
       // Every value of a public kind is on a page, with its review label.
