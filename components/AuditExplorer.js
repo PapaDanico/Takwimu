@@ -13,7 +13,13 @@ export default function AuditExplorer({ findings, entities, categories, years })
   const [cat, setCat] = useState('');
   // Filters follow the address, as on /compare/ (owner decision U7): read once after load, written on every change.
   const [ready, setReady] = useState(false);
-  useEffect(() => { const q = readParams(['fy', 'entity', 'category']); setFy(q.fy); setEntity(q.entity); setCat(q.category); setReady(true); }, []);
+  useEffect(() => {
+    const q = readParams(['fy', 'entity', 'category']);
+    setFy(years.includes(q.fy) ? q.fy : '');
+    setEntity(Object.prototype.hasOwnProperty.call(entities, q.entity) ? q.entity : '');
+    setCat(Object.prototype.hasOwnProperty.call(categories, q.category) ? q.category : '');
+    setReady(true);
+  }, [years, entities, categories]);
   useEffect(() => { if (ready) writeParams({ fy, entity, category: cat }); }, [ready, fy, entity, cat]);
   const base = findings.filter((f) => (!fy || f.fy === fy) && (!entity || f.entity === entity));
   const shown = base.filter((f) => !cat || f.category === cat);
@@ -22,7 +28,7 @@ export default function AuditExplorer({ findings, entities, categories, years })
   // A finding withdrawn in editorial review has no title or category (lib/audits.js): listed as withdrawn, never counted.
   const withdrawn = base.filter((f) => f.withdrawn).length;
   const withdrawnNote = withdrawn ? `${withdrawn} finding${withdrawn === 1 ? '' : 's'} withdrawn after review` : '';
-  const scope = `${entity ? entities[entity] : 'all entities'}, ${fy ? `FY ${fy}` : 'all years with a report'}`;
+  const scope = `${entity && entities[entity] ? entities[entity] : 'all entities'}, ${fy ? `FY ${fy}` : 'all years with a report'}`;
 
   return (
     <section className="card" aria-labelledby="aud-find">

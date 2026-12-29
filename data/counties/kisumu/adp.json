@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Kisumu: Annual Development Plans FY 2018/19 to 2025/26, proposed budget by sector as printed, with county totals compared to Controller of Budget budget and expenditure",
+    "title": "Kisumu: Annual Development Plans FY 2018/19 to 2025/26, proposed budget by sector as printed, with county totals compared to Controller of Budget budget and expenditure (published on /counties/kisumu/adp/)",
     "county": "Kisumu",
     "county_code": 42,
     "unit": "KSh million",
     "rule": "One record per row of each ADP's \"proposed budget by sector\" (sectoral resource requirements) table, as printed, with PDF page and the column heading's unit. Amounts printed in other units (B, shillings) are converted to KSh million; amounts printed without a unit are read using the row's printed percentage and say so. Sector names are kept as printed and never mapped to CoB department names. Comparisons are computed only for county totals, against the CoB department table total row for the same year (departments.json), and are labelled computed. Every value is provisional until a reviewer approves it.",
     "status": "Provisional: awaiting editorial review",
-    "held": true,
+    "held": false,
     "extracted": "2026-12-25",
     "unlocks": "ADP planned vs actual (coordinator queue item 2)"
   },

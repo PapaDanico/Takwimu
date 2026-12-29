@@ -6,12 +6,14 @@ import * as cp from '../../../../lib/county-pages';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('economy');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/economy/`, { title: `${m.name}: economy and markets`, description: `${m.name} County Gross County Product from the KNBS GCP 2025 and GCP 2024 editions side by side (current and constant prices, by activity, revisions), and trade statistics from the County Statistical Abstract 2024, as printed with page references.` });
 }
 
-export default function CountyEconomy({ params }) {
+export default async function CountyEconomy(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const e = cp.isPublic(slug, 'gcp') ? cp.gcp(slug) : null;

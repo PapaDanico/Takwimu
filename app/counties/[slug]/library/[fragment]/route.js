@@ -9,7 +9,8 @@ import * as cp from '../../../../../lib/county-pages';
 export const dynamic = 'force-static';
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('library').filter(({ slug }) => cp.library(slug).groups.some((g) => g.evidence_class === LIBRARY_FRAGMENT_CLASS)).map(({ slug }) => ({ slug, fragment: 'table-library.html' }));
-export function GET(_req, { params }) {
+export async function GET(_req, context) {
+  const params = await context.params;
   const m = cp.meta(params.slug);
   const g = cp.library(params.slug).groups.find((x) => x.evidence_class === LIBRARY_FRAGMENT_CLASS);
   return fragmentResponse({ title: `${m.name} research library: ${g.evidence_class}, all ${g.docs.length} documents`, page: `/counties/${params.slug}/library/`, id: 'library', explain: ['/learn/#own-source-revenue', 'own-source revenue explained'], values: false, body: <LibraryTable m={m} g={g} /> });

@@ -31,7 +31,8 @@ const srv = http.createServer((req, res) => {
         const hrefs = await pg.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')));
         for (const h of hrefs) {
           if (!h.startsWith('/')) continue;
-          const [pathPart, hash] = h.split('?')[0].split('#');
+          const [noHash, hash] = h.split('#');
+          const pathPart = noHash.split('?')[0];
           const f = path.join(root, pathPart.endsWith('/') ? pathPart + 'index.html' : pathPart);
           if (!fs.existsSync(f)) bad.push(`${u} -> ${h} (missing file)`);
           else if (hash) {

@@ -12,7 +12,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('projects');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/projects/`, { title: `${m.name}: projects`, description: `${m.name} County development projects: those the Controller of Budget lists with the highest spending each year, with amounts and status as printed, and the flagship projects planned in the county integrated development plan 2023-2027. No contractor is named.` });
 }
@@ -22,7 +23,8 @@ const STATUS = { 'completed-reported': 'Reported completed', active: 'Ongoing', 
 const amt = (a) => (a.unit === 'KSh' ? `KSh ${fmtNum(a.value)}` : a.unit === '%' ? `${fmtNum(a.value)}%` : `${fmtNum(a.value)} ${a.unit}`);
 const docTitle = (L, id) => (L.docs[id] && (L.docs[id].table || L.docs[id].title)) || id;
 
-export default function CountyProjects({ params }) {
+export default async function CountyProjects(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const L = cp.projects(slug);

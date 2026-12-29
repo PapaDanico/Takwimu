@@ -134,15 +134,15 @@ export default function CompareView({ data }) {
                 {r.value === null ? <span className="r-na">{naText(r)}</span> : (
                   <>
                     <span className="r-track" aria-hidden="true"><span className="r-fill" style={{ width: `${max > 0 ? (Math.max(r.value, 0) / max) * 100 : 0}%` }} /></span>
-                    <span className="r-val">{fmtNum(f, r.value)}{mark(r) ? <sup className="note-mark"><a href={`#${uid.replace(/:/g, '')}-n${mark(r)}`} aria-label={`Note ${mark(r)}: ${caveat(r)}`}>{mark(r)}</a></sup> : null}</span>
+                    <span className="r-val">{fmtNum(f, r.value)}{mark(r) ? <sup className="note-mark"><a href={`#${uid.replace(/[^a-zA-Z0-9_-]/g, '')}-n${mark(r)}`} aria-label={`Note ${mark(r)}: ${caveat(r)}`}>{mark(r)}</a></sup> : null}</span>
                   </>
                 )}
               </li>
             ))}
           </ul>
-          <KenyaMap valueNotes={mapNotes} values={mapValues} valueUnit={f.kind === 'pct' ? '%' : 'KSh m'} valueDec={f.kind === 'pct' ? 0 : 0} valueLabel={`${f.label}, FY ${fy}`} ariaLabel={`Map of Kenya's 47 counties shaded by ${f.label.toLowerCase()}, FY ${fy}`} mapId={`${uid.replace(/:/g, '')}map`} />
+          <KenyaMap valueNotes={mapNotes} values={mapValues} valueUnit={f.kind === 'pct' ? '%' : 'KSh m'} valueDec={f.kind === 'pct' ? 0 : 0} valueLabel={`${f.label}, FY ${fy}`} ariaLabel={`Map of Kenya's 47 counties shaded by ${f.label.toLowerCase()}, FY ${fy}`} mapId={`${uid.replace(/[^a-zA-Z0-9_-]/g, '')}map`} />
         </div>
-        {notes.length ? <ol className="footnotes" aria-label="Notes on values">{notes.map((n, i) => <li key={n} id={`${uid.replace(/:/g, '')}-n${i + 1}`}>{n}</li>)}</ol> : null}
+        {notes.length ? <ol className="footnotes" aria-label="Notes on values">{notes.map((n, i) => <li key={n} id={`${uid.replace(/[^a-zA-Z0-9_-]/g, '')}-n${i + 1}`}>{n}</li>)}</ol> : null}
         <details className="tableview">
           <summary>View as table, with page references</summary>
           <TableWrap label={`${f.label}, FY ${fy}`}>

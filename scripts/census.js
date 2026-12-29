@@ -181,17 +181,33 @@ function siayaRow(dataset, item, packed) {
   out.known = out.sources.map((s) => docKnown(dataset, s));
   return out;
 }
+const COUNTY_CACHE = {};
+function countyCache(slug) {
+  if (COUNTY_CACHE[slug]) return COUNTY_CACHE[slug];
+  const src = cr.sources(slug);
+  const byKind = {};
+  for (const kind of ['ledger', 'audits', 'population']) {
+    if (!reg.has(slug, kind)) continue;
+    const D = reg.load(slug, kind);
+    const items = kind === 'ledger' ? D.observations : kind === 'audits' ? D.opinions : D.points;
+    const map = new Map();
+    items.forEach((x) => map.set(kind === 'audits' ? `opinion:${x.entity}:${x.fy}` : x.id, x));
+    const docs = kind === 'audits' ? new Map(D.documents.map((d) => [d.doc_id, d])) : null;
+    byKind[kind] = { map, docs };
+  }
+  return (COUNTY_CACHE[slug] = { src, byKind });
+}
 function countyRow(slug, e) {
   const kind = /fiscal-ledger$/.test(e.dataset) ? 'ledger' : /audits$/.test(e.dataset) ? 'audits' : 'population';
-  const D = reg.load(slug, kind);
-  const o = kind === 'ledger' ? D.observations.find((x) => x.id === e.id) : kind === 'audits' ? D.opinions.find((x) => `opinion:${x.entity}:${x.fy}` === e.id) : D.points.find((x) => x.id === e.id);
-  const src = cr.sources(slug);
+  const { src, byKind } = countyCache(slug);
+  const bucket = byKind[kind] || {};
+  const o = bucket.map ? bucket.map.get(e.id) : undefined;
   return {
     dataset: e.dataset, id: e.id, kind: e.kind, sources: e.sources, period: e.period, unit: e.unit, page: first(e, ['pdf_page', 'printed_page']),
     confidence: first(o, ['confidence']), confidence_basis: blank((o || {}).confidence) ? null : 'record', obs_tier: tierOfLabel(first(o, ['source_type', 'tier'])),
     value: e.value, null_reason: blank(e.value) ? first(o, REASON_KEYS) : null, state: e.state_code,
     hashes: e.sources.map((s) => (src[s] || {}).sha256 || rp.doc(s).sha256 || null), pub: e.sources.map((s) => (src[s] || {}).publication_date || rp.doc(s).publication_date || null),
-    pub_reason: e.sources.map((s) => { const d = kind === 'audits' ? D.documents.find((x) => x.doc_id === s) : null; return d && !d.report_date && !blank(d.date_note) ? d.date_note : null; }),
+    pub_reason: e.sources.map((s) => { const d = bucket.docs ? bucket.docs.get(s) : null; return d && !d.report_date && !blank(d.date_note) ? d.date_note : null; }),
     known: e.sources.map((s) => Boolean(src[s]) || docKnown(null, s)),
   };
 }
@@ -344,7 +360,7 @@ REG_COUNTIES.forEach((slug) => { kis[slug] = { counts: cr.counts(slug), by_datas
 const kc = reg.has('kisumu', 'conflicts') ? reg.load('kisumu', 'conflicts').conflicts.length : null;
 const y1920 = H.years.find((y) => y.fy === '2019/20') || {};
 const y1920vals = Object.entries(y1920).filter(([k, v]) => typeof v === 'number').map(([k]) => k).sort();
-const distPages = DIST && fs.existsSync(DIST) ? (function walk(d) { return fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') && !/^(measure|table)-/.test(e.name) ? [1] : [])); })(DIST).length : null;
+const distPages = DIST && fs.existsSync(DIST) ? (function walk(d) { return fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? (e.name === '_not-found' ? [] : walk(path.join(d, e.name))) : e.name.endsWith('.html') && !/^(measure|table)-/.test(e.name) ? [1] : [])); })(DIST).length : null;
 const packSet = new Set(packs.entries.map((e) => `${e.dataset}|${e.record_id}`));
 const siayaKeys = siayaScope.map((e) => `${e.dataset}|${e.id}`);
 const sources448 = KR.sources.length;

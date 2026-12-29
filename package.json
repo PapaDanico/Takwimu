@@ -3,11 +3,11 @@
   "version": "2.0.0",
   "private": true,
   "engines": {
-    "node": ">=20 <21"
+    "node": ">=22 <23"
   },
   "scripts": {
-    "validate": "node scripts/test-analytics.js && node scripts/validate-data.js && node scripts/test-reconciliation.js && node scripts/test-explore.js && node scripts/test-derived.js && node scripts/test-economy.js && node scripts/test-economy.js data/counties/kisumu/gcp.json && node scripts/test-governance.js && node scripts/test-governance.js data/counties/kisumu/governance.json && node scripts/test-audits.js && node scripts/test-audit-findings.js && node scripts/test-county-departments.js && node scripts/test-county-water.js && node scripts/test-county-transport.js && node scripts/test-county-ngcdf.js && node scripts/test-county-urban.js && node scripts/test-county-adp.js && node scripts/test-county-source-library.js && node scripts/test-county-grants.js && node scripts/test-county-projects.js && node scripts/test-fiscal-ledger.js && node scripts/build-county-ledger.js --county kisumu --check && node scripts/test-county-reconciliation.js && node scripts/test-county-population.js && node scripts/test-county-geography.js && node scripts/test-county-analysis.js && node scripts/test-indicators.js && node scripts/test-unpublished-counties.js && node scripts/test-health.js && node scripts/test-education.js && node scripts/test-agriculture.js && node scripts/test-geography.js && node scripts/test-wards-geo.js && node scripts/test-climate.js && node scripts/test-budget-departments.js && node scripts/test-county-series.js && node scripts/test-analysis-layers.js && node scripts/test-siaya-analysis.js && node scripts/test-projects.js && node scripts/test-programmes.js && node scripts/test-research-deliverables.js && node scripts/test-reviews.js && node scripts/test-review-logic.js && node scripts/test-machine-checks.js && node scripts/test-corrections.js && node scripts/test-imf.js && node scripts/ops/test-ops.js",
-    "build": "node scripts/test-analytics.js && node scripts/validate-data.js && node scripts/test-reconciliation.js && node scripts/test-explore.js && node scripts/test-derived.js && node scripts/test-economy.js && node scripts/test-economy.js data/counties/kisumu/gcp.json && node scripts/test-governance.js && node scripts/test-governance.js data/counties/kisumu/governance.json && node scripts/test-audits.js && node scripts/test-audit-findings.js && node scripts/test-county-departments.js && node scripts/test-county-water.js && node scripts/test-county-transport.js && node scripts/test-county-ngcdf.js && node scripts/test-county-urban.js && node scripts/test-county-adp.js && node scripts/test-county-source-library.js && node scripts/test-county-grants.js && node scripts/test-county-projects.js && node scripts/test-fiscal-ledger.js && node scripts/build-county-ledger.js --county kisumu --check && node scripts/test-county-reconciliation.js && node scripts/test-county-population.js && node scripts/test-county-geography.js && node scripts/test-county-analysis.js && node scripts/test-indicators.js && node scripts/test-unpublished-counties.js && node scripts/test-health.js && node scripts/test-education.js && node scripts/test-agriculture.js && node scripts/test-geography.js && node scripts/test-wards-geo.js && node scripts/test-climate.js && node scripts/test-budget-departments.js && node scripts/test-county-series.js && node scripts/test-analysis-layers.js && node scripts/test-siaya-analysis.js && node scripts/test-projects.js && node scripts/test-programmes.js && node scripts/test-research-deliverables.js && node scripts/test-reviews.js && node scripts/test-review-logic.js && node scripts/test-machine-checks.js && node scripts/test-corrections.js && node scripts/test-imf.js && node scripts/ops/test-ops.js && node scripts/build-data.js && next build && node scripts/check-built-html.js dist && node scripts/check-host.js dist && node scripts/check-meta.js dist && node scripts/census.js --check --dist dist && node scripts/check-redirects.js dist && node scripts/check-osr-links.js dist && node scripts/check-duplication.js dist && node scripts/test-abstract-html.js dist && node scripts/check-payload.js dist && node scripts/check-fragments.js dist && node scripts/test-corrections.js dist && node scripts/test-reviews.js dist --synthetic && node scripts/test-unpublished-counties.js dist",
+    "validate": "node scripts/run-validate.js",
+    "build": "node scripts/run-validate.js && node scripts/build-data.js && next build && node scripts/check-built-html.js dist && node scripts/check-host.js dist && node scripts/check-meta.js dist && node scripts/census.js --check --dist dist && node scripts/check-redirects.js dist && node scripts/check-osr-links.js dist && node scripts/check-duplication.js dist && node scripts/test-abstract-html.js dist && node scripts/check-payload.js dist && node scripts/check-fragments.js dist && node scripts/test-corrections.js dist && node scripts/run-build-reviews.js dist && node scripts/test-unpublished-counties.js dist",
     "dev": "next dev",
     "typecheck": "tsc --noEmit",
     "smoke": "node scripts/smoke-test.js dist",
@@ -27,19 +27,14 @@
     "ops:backup-drill": "bash scripts/ops/backup-drill.sh"
   },
   "dependencies": {
-    "lucide-react": "^0.400.0",
-    "next": "14.2.35",
-    "react": "^18.3.0",
-    "react-dom": "^18.3.0"
+    "next": "16.5.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@netlify/plugin-sitemap": "0.8.1",
-    "@types/node": "^20.0.0",
-    "@types/react": "^18.3.0",
-    "@types/react-dom": "^18.3.0",
-    "autoprefixer": "^10.4.0",
-    "postcss": "^8.4.0",
-    "tailwindcss": "^3.4.0",
-    "typescript": "^5.4.0"
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0"
   }
 }

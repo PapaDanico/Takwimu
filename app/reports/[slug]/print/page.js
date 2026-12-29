@@ -11,7 +11,8 @@ export function generateStaticParams() {
   return SLUGS.map((slug) => ({ slug }));
 }
 
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const r = buildReport(params.slug);
   if (!r) return {};
   return {
@@ -22,7 +23,8 @@ export function generateMetadata({ params }) {
   };
 }
 
-export default function ReportPrintPage({ params }) {
+export default async function ReportPrintPage(props) {
+  const params = await props.params;
   const r = buildReport(params.slug);
   if (!r) notFound();
   return <Report r={r} edition="print" />;

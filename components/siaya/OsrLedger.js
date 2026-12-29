@@ -35,8 +35,9 @@ const fin = (v) => (typeof v === 'number' && Number.isFinite(v) ? v : null);
 const m0 = fmtInt;
 const osrPts = hist.osr_series.points;
 const osrByFy = SIAYA_OSR_BY_FY;
+const osrRealLast = [...osrPts].reverse().find((p) => deflator(p.fy) !== null);
 const OSR_CAGR = (() => { const a = by['2014/15'].osr_m; const b = by[BASE].osr_m; return { nom: cagr(a, b, 10), real: cagr(a * deflator('2014/15'), b, 10) }; })();
-const osrRealMultiple = osrPts[osrPts.length - 1].value / realOf(osrPts[0].value, osrPts[0].fy);
+const osrRealMultiple = realOf(osrRealLast.value, osrRealLast.fy) / realOf(osrPts[0].value, osrPts[0].fy);
 
 export const OSR_TOC = [['osr-latest', 'FY 2024/25 sources'], ['osr-mix', 'How it is made up'], ['osr-ten', 'Ten years'], ['osr-share', 'Share of spending and of target']];
 
@@ -154,8 +155,8 @@ export default function OsrLedger() {
       </section>
 
       <section className="card" id="osr-ten" aria-labelledby="osr-ten-h">
-        <h2 id="osr-ten-h">Ten years of own-source revenue: about {osrRealMultiple.toFixed(1)} times its real level of FY 2013/14, but the definition changed</h2>
-        <p className="lead">The county&apos;s own revenue rose from KSh {m0(osrPts[0].value)} million in FY {osrPts[0].fy} to KSh {m0(osrPts[osrPts.length - 1].value)} million in FY {osrPts[osrPts.length - 1].fy}; FY {osrPts[0].fy} is worth about KSh {m0(realOf(osrPts[0].value, osrPts[0].fy))} million in FY {BASE} prices. The FY 2020/21 report attributes that year&apos;s jump to enhanced collection of NHIF capitation and Linda Mama revenue, so the series is not like for like. Hollow markers show the other report&apos;s value where two reports disagree.</p>
+        <h2 id="osr-ten-h">Ten years of own-source revenue: about {osrRealMultiple.toFixed(1)} times its real level of FY 2013/14 (to FY {osrRealLast.fy}), but the definition changed</h2>
+        <p className="lead">The county&apos;s own revenue rose from KSh {m0(osrPts[0].value)} million in FY {osrPts[0].fy} to KSh {m0(osrRealLast.value)} million in FY {osrRealLast.fy}{osrPts[osrPts.length - 1].fy !== osrRealLast.fy ? ` (and KSh ${m0(osrPts[osrPts.length - 1].value)} million in FY ${osrPts[osrPts.length - 1].fy}, no CPI yet)` : ''}; FY {osrPts[0].fy} is worth about KSh {m0(realOf(osrPts[0].value, osrPts[0].fy))} million in FY {BASE} prices. The FY 2020/21 report attributes that year&apos;s jump to enhanced collection of NHIF capitation and Linda Mama revenue, so the series is not like for like. Hollow markers show the other report&apos;s value where two reports disagree.</p>
         <LineChart labels={SHORT} yFormat="int" unit="KSh m" ariaLabel="Own-source revenue by fiscal year, KSh million, nominal and real" series={[{ name: 'Nominal', color: 1, values: FYS.map((fy) => (osrByFy[fy] ? osrByFy[fy].value : null)), alt: FYS.map((fy) => (osrByFy[fy] && osrByFy[fy].alternate ? osrByFy[fy].alternate.value : null)) }, { name: `Real (FY ${BASE} prices)`, color: 2, dash: true, values: FYS.map((fy) => (osrByFy[fy] ? realOf(osrByFy[fy].value, fy) : null)) }]} />
         <ul className="how">
           {hist.osr_series.conflicts.map((c) => <li key={c}>{c}</li>)}

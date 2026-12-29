@@ -2,19 +2,8 @@
   command = "npm run build"
   publish = "dist"
 
-# Netlify's sitemap plugin (also enabled in the site UI) regenerates sitemap.xml from every HTML file after the build,
-# listing redirect stubs, /404 and noindex print pages. Declared here so its output goes to a side path and the
-# site's own sitemap (app/sitemap.js; checked by scripts/check-redirects.js) stays at /sitemap.xml.
-[[plugins]]
-  package = "@netlify/plugin-sitemap"
-  [plugins.inputs]
-    filePath = "plugin-sitemap/sitemap.xml"
-    prettyURLs = true
-    trailingSlash = true
-    exclude = ["./dist/404.html", "./dist/404/index.html", "./dist/**/print/index.html"]
-
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
 
 [[headers]]
   for = "/data/*"
@@ -28,8 +17,8 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "DENY"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
-    Strict-Transport-Security = "max-age=31536000"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
     Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'; object-src 'none'"
 
 # Hashed build assets never change under the same name: cache them for a year (Netlify's default revalidates each visit).
@@ -38,8 +27,29 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Next.js route payloads (index.txt). Netlify serves .txt as text/plain, and Next then reloads the whole page on every
-# internal link instead of navigating client-side; the correct type keeps navigation fast. Sweep 13, 21 Nov 2026.
+# Self-hosted font files are immutable; brand images, icons and report PDFs change only on release.
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/brand/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/reports/*.pdf"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# Next.js route payloads (index.txt and Next 16 segment __next.*.txt). Netlify serves .txt as text/plain, and Next
+# then reloads the whole page on every internal link instead of navigating client-side; the correct type keeps navigation fast.
 [[headers]]
   for = "/index.txt"
   [headers.values]
@@ -47,6 +57,16 @@
 
 [[headers]]
   for = "/*/index.txt"
+  [headers.values]
+    Content-Type = "text/x-component"
+
+[[headers]]
+  for = "/__next.*.txt"
+  [headers.values]
+    Content-Type = "text/x-component"
+
+[[headers]]
+  for = "/*/__next.*.txt"
   [headers.values]
     Content-Type = "text/x-component"
 

@@ -8,14 +8,14 @@ Live site: https://takwimukenya.com (primary domain from 28 Nov 2026; https://ta
 
 ## Stack and hosting
 
-- Next.js 14 static export (`output: 'export'`, `trailingSlash: true`, output in `dist/`), React 18, Tailwind 3. TypeScript is used for type checking only.
+- Next.js 16 static export (`output: 'export'`, `trailingSlash: true`, output in `dist/`), React 19, hand-written CSS design tokens (`app/globals.css`). TypeScript is used for type checking (`tsc --noEmit` with `// @ts-check`).
 - Hosted on Netlify only. No server, functions, database, accounts, forms, analytics or cookies.
-- Production is `main`. Netlify is linked to this repository (27 Nov 2026) and builds `main` on every merge; branch pushes do not deploy. Work happens on `claude/eager-rubin-7bpcgq` and is merged by pull request at each release. See `docs/architecture-map.md`.
+- Production is `main`. Netlify is linked to this repository (27 Nov 2026) and builds `main` on every merge; branch pushes do not deploy. Work happens on feature branches and is merged by pull request at each release. See `docs/architecture-map.md`.
 
 ## Layout
 
 ```
-app/          pages (app/_held/ is deliberately not routed)
+app/          pages
 components/   charts (Charts.js, Donut.js), maps, explorers
 lib/          shared code (counties.js lists the 47 counties)
 data/         versioned source data with provenance (the source of truth)
@@ -28,7 +28,7 @@ netlify.toml  build command, headers (CSP), redirects
 
 ## Build and gates
 
-Node 20.
+Node 22.
 
 ```bash
 npm install
@@ -79,7 +79,7 @@ Monitoring (not part of the build; see `docs/ops/monitoring.md`): `npm run ops:c
 - Kisumu pages from their own kinds (Releases 28.1 to 28.3, Dec 2026): water utility `/counties/kisumu/water/` (kind `water`, WASREB IMPACT 8 to 18), roads and transport `/counties/kisumu/transport/` (kind `transport`, Economic Surveys 2024 to 2026 and Abstract road tables), NG-CDF by constituency `/counties/kisumu/ngcdf/` (kind `ngcdf`, Auditor-General reports, cash basis to FY 2023/24 and accrual FY 2024/25 kept apart). Held: Lake Victoria 2025 rows in the indicators kind, and urban programme data (KISIP/KUSP) when it arrives.
 - Kisumu statistical abstract (`data/counties/kisumu/abstract.json`, kind `abstract`): published table by table through `public_tables` in `lib/county-registry.js` (ward voters Table 1.7.1, eleven health (with facilities, beds and cots, and facilities against the norm by KNBS sub-county, Release 28.4), thirteen education, two trade, one governance, sixteen agriculture and fisheries, ten water and environment, eleven social and two road safety and communications tables); every other abstract table stays held and leak-scanned by record.
 - County release states (`lib/county-states.js`): draft / reviewable / published, set by hand. `scripts/test-unpublished-counties.js` checks states against routes, the per-county `public_kinds` allowlist, and scans dist/ (HTML, RSC payloads, CSV, JSON, PDF text) for held records by dataset and record id, with a deliberately leaked fixture; it fails closed.
-- Site: 143 pages, 92 downloadable datasets plus 1 link-only (IMF), a three-page fiscal brief and 9 draft reports. Layers B1, B2, B4, B5 on /counties/siaya/analysis/; B3 and own-source revenue by publisher on /counties/siaya/ledger/.
+- Site: 144 pages, 92 downloadable datasets plus 1 link-only (IMF), a three-page fiscal brief and 9 draft reports. Layers B1, B2, B4, B5 on /counties/siaya/analysis/; B3 and own-source revenue by publisher on /counties/siaya/ledger/.
 
 ## Deploying
 

@@ -18,7 +18,7 @@ Checked 21 Nov 2026. This answers the handover's P0 gate.
 Each deploy logs its deploy id in `/tmp` during a session; the Netlify dashboard keeps the full history and can roll back to any earlier deploy.
 
 ## Branches
-`main` holds the live product since pull request 1 was merged (22 Nov 2026). Work happens on `claude/eager-rubin-7bpcgq` and is merged into `main` by pull request at each release. `app/_held/` and `lib/data.js` hold unverified or bilingual material that is deliberately not routed; the site is English only.
+`main` holds the live product since pull request 1 was merged (22 Nov 2026). Work happens on feature branches and is merged into `main` by pull request at each release. Unused v1 held files (`app/_held/`, `lib/data.js`, `lib/sheng.js`) were retired on 29 Dec 2026; the site is English only.
 
 ## Release process (current)
 1. Work on the branch; commit and push often. Pushing the branch does not deploy (Netlify deploys the production branch only).

@@ -12,13 +12,15 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('findings');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/findings/`, { title: `${m.name}: audit findings`, description: `What the Auditor-General reported on the County Executive of ${m.name}: each numbered finding coded by topic, with the amounts the report prints and a link to the report page. Offices only; no personal or firm names.` });
 }
 
 
-export default function CountyFindings({ params }) {
+export default async function CountyFindings(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const f = cp.findings(slug);

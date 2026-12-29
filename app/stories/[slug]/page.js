@@ -10,7 +10,8 @@ import { pageMeta } from '../../../lib/page-meta';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return STORIES.map((s) => ({ slug: s.slug })); }
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const s = STORIES.find((x) => x.slug === params.slug);
   return s ? pageMeta(`/stories/${s.slug}/`, { title: s.title, description: s.blurb }) : {};
 }
@@ -134,7 +135,8 @@ const bannerDataset = (story) => (story.datasets.some((id) => id.startsWith('cou
 
 const BODY = { 'county-budget-absorption': Absorption, 'population-and-towns': Population, 'own-source-revenue': OwnRevenue };
 
-export default function StoryPage({ params }) {
+export default async function StoryPage(props) {
+  const params = await props.params;
   const story = STORIES.find((x) => x.slug === params.slug);
   if (!story) notFound();
   const Body = BODY[story.slug];

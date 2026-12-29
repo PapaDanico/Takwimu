@@ -11,7 +11,8 @@ import { pageMeta } from '../../../../lib/page-meta';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('library');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/library/`, { title: `${m.name}: research library`, description: `Every document gathered on ${m.name} County, grouped by what it can support: official reports and statistics that carry figures, and secondary copies, official claims, media reports and academic studies that are listed for context and never cited as fact.` });
 }
@@ -28,7 +29,8 @@ const CLASS_NOTE = {
 };
 const anchor = (k) => `lib-${k.replace(/[^a-z]+/g, '-').replace(/-+$/, '')}`;
 
-export default function CountyLibrary({ params }) {
+export default async function CountyLibrary(props) {
+  const params = await props.params;
   const { slug } = params;
   const m = cp.meta(slug);
   const L = cp.library(slug);

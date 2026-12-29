@@ -12,7 +12,8 @@ export const dynamicParams = false;
 export function generateStaticParams() {
   return COUNTIES.filter((c) => c.slug !== 'siaya' && (!c.published || ON_PAGES.includes(c.slug))).map((c) => ({ slug: c.slug }));
 }
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const c = bySlug(params.slug);
   if (ON_PAGES.includes(params.slug)) return pageMeta(`/counties/${params.slug}/`, { title: `${c.name} County`, description: `${c.name} County public finance: budget, spending, own-source revenue, pending bills, audit opinions and population, every figure with its official source and page, conflicting sources side by side.` });
   // A county still in preparation shows the same status text as every other one, so it is kept out of search and out
@@ -29,7 +30,8 @@ const NEEDED = [
   'A checked boundary file for the county and its sub-counties',
 ];
 
-export default function CountyPending({ params }) {
+export default async function CountyPending(props) {
+  const params = await props.params;
   if (ON_PAGES.includes(params.slug)) return <CountyHub slug={params.slug} />;
   const c = bySlug(params.slug);
   return (

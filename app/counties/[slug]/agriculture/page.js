@@ -5,12 +5,14 @@ import * as cp from '../../../../lib/county-pages';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => paramsFor('agriculture');
-export function generateMetadata({ params }) {
+export async function generateMetadata(props) {
+  const params = await props.params;
   const m = cp.meta(params.slug);
   return pageMeta(`/counties/${params.slug}/agriculture/`, { title: `${m.name}: agriculture and fisheries`, description: `${m.name} County agriculture, livestock and fisheries statistics from the KNBS County Statistical Abstract 2024: milk coolers, beehives, irrigation, beach management units, fishing boats, aquaculture, sugar and rice processing and sugarcane acreage by sub-county, 2019-2023, as printed with page references.` });
 }
 
-export default function CountyAgriculture({ params }) {
+export default async function CountyAgriculture(props) {
+  const params = await props.params;
   const { slug } = params;
   return <SectorPage slug={slug} page="agriculture" sector="agriculture/fisheries" title="Agriculture and fisheries"
     sub="Dairy, beekeeping, irrigation, Lake Victoria fisheries, aquaculture and agro-processing in Kisumu County, 2019 to 2023, as the county statistical abstract prints them."
